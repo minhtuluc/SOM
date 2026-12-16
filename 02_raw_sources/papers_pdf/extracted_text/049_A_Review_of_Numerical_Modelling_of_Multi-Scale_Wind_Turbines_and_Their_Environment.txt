@@ -1,0 +1,1302 @@
+--- PAGE 1 ---
+computation
+Review
+A Review of Numerical Modelling of Multi-Scale
+Wind T urbines and Their Environment
+Katrina Calautit 1,*, Angelo Aquino 2, John Kaiser Calautit 1,* ID , Payam Nejat 3,
+Fatemeh Jomehzadeh 3 and Ben Richard Hughes 2
+1 Department of Architecture and Built Environment, University of Nottingham, Nottingham NG7 2JA, UK
+2 Department of Mechanical Engineering, University of Shefﬁeld, Shefﬁeld S10 2TN, UK;
+aiaquino1@shefﬁeld.ac.uk (A.A.); ben.hughes@shefﬁeld.ac.uk (B.R.H.)
+3 Faculty of Civil Engineering, Universiti Teknologi Malaysia, UTM, Skudai 81310, Malaysia;
+payam.nejaat@gmail.com (P .N.); Fjomehzadeh@gmail.com (F.J.)
+* Correspondence: calautitkatrina@gmail.com (K.C.); john.calautit1@nottingham.ac.uk (J.K.C.);
+Tel.: +44-0787-3928-164 (K.C.); +44-780-268-5370 (J.K.C.)
+Received: 14 January 2018; Accepted: 2 March 2018; Published: 5 March 2018
+Abstract: Global demand for energy continues to increase rapidly, due to economic and population
+growth, especially for increasing market economies. These lead to challenges and worries about
+energy security that can increase as more users need more energy resources. Also, higher consumption
+of fossil fuels leads to more greenhouse gas emissions, which contribute to global warming. Moreover,
+there are still more people without access to electricity. Several studies have reported that one of
+the rapidly developing source of power is wind energy and with declining costs due to technology
+and manufacturing advancements and concerns over energy security and environmental issues,
+the trend is predicted to continue. As a result, tools and methods to simulate and optimize wind
+energy technologies must also continue to advance. This paper reviews the most recently published
+works in Computational Fluid Dynamic (CFD) simulations of micro to small wind turbines, building
+integrated with wind turbines, and wind turbines installed in wind farms. In addition, the existing
+limitations and complications included with the wind energy system modelling were examined and
+issues that needs further work are highlighted. This study investigated the current development of
+CFD modelling of wind energy systems. Studies on aerodynamic interaction among the atmospheric
+boundary layer or wind farm terrain and the turbine rotor and their wakes were investigated.
+Furthermore, CFD combined with other tools such as blade element momentum were examined.
+Keywords: Computational Fluid Dynamic (CFD); micro to small wind turbine; building integrated
+with wind turbine; wind farm; aerodynamic interaction; wind energy systems; atmospheric boundary
+layer (ABL); blade element momentum (BEM)
+1. Introduction
+Over the last decade, the production of renewable energy has rapidly increased and this
+development is expected to continue. Wind energy generation contributed a great share to this
+expansion and has attracted institutional investors. Wind resource is one of the most used sources of
+energy and about 50 GW have been installed in the year 2014 [1]. The global warming effect, increasing
+price of fossil products, instability of the energy market, and desire for clean-smart cities are the main
+drivers for increasing awareness in renewable technologies. Creating an environment which is clean
+and sustainable for the future is one of the greatest challenges of our time. As conventional sources like
+coal, oil, and other fossil fuels are limited and continue to be depleted, it is very important to search for
+renewable energy sources and develop technologies [2]. Researchers continue to develop and optimise
+wind turbines to eliminate the drawbacks associated with these devices. Due to all of these issues,
+Computation 2018, 6, 24; doi:10.3390/computation6010024 www.mdpi.com/journal/computation
+
+--- PAGE 2 ---
+Computation 2018, 6, 24 2 of 37
+the trend of increasing production from wind power resulted in wind farm constructions in locations
+with highly complex orography and, therefore, predicting its performance using simpliﬁed and linear
+models may not be adequate or accurate enough. The installation of wind turbines in complex terrain
+landscapes represents a major challenge due to the combination of uncertain wind resources and the
+ﬂow accelerations from the surrounding terrain and wake effects from other turbines [ 3]. Another
+example is the installation of wind turbines in buildings or building-integrated wind turbines (BIWT),
+where the wind resource and condition are uncertain due to the surrounding buildings.
+The proﬁtability of energy production from wind resource is dependent on the turbine
+productivity, price of energy and generation costs, taking into account the total cost over the entire
+lifetime [4,5]. Micro-siting or the selection of the most efﬁcient and effective type of wind turbine and
+exact location are very important factors that should be considered during the planning stage of a
+wind energy project. A lot of present tools/methods are not sufﬁcient to completely predict the wind
+ﬂow multifaceted and complex settings where the estimation of acceleration–deceleration wind effects
+is challenging. The error associated with the energy data presents a growing issue as the accuracy
+concerning the quantity of the energy which could be commercialised is even greater. Recent studies
+have shown that the integration of numerical Computational Fluid Dynamics (CFD) modelling with
+other tools such as wind tunnel or ﬁeld measurements could provide a solution for the assessment
+of wind power in complex conditions [6,7]. Complex conditions, speciﬁcally in urban areas, presents
+substantial challenges for the integration of wind turbines. Also, there is lack of understanding and
+uncertainty concerning the impact of turbulence on the effectiveness of wind turbines in urban areas.
+Figure 1 shows the different sizes and capacities of wind turbines [7]. A number of exhaustive
+studies have been made in small and medium scale wind turbine blades and most of them have used
+CFD and traditional BEM or blade element momentum to design the blades and compute the forces that
+act on it. Many studies on searching the optimum chord lengths have been prepared using different
+evolutionary optimising strategies. Issues including high turbulence, low wind velocity, and frequent
+direction of the wind change can affect the performance of HAWT or Horizontal-Axis Wind Turbine.
+Some VAWT or Vertical-Axis Wind Turbine designs can operate well in complex operating conditions
+however many possess low power coefﬁcient [8,9].
+Computation 2017, 5, x FOR PEER REVIEW  2 of 37 
+ 
+continue to develop and optimise wind turbines to eliminate the drawback s associated with these 
+devices. Due to all of these issues, the trend of in creasing production from wind power resulted in 
+wind farm constructions in locations with highly complex orography and, therefore, predicting its 
+performance using simplified and linear models ma y not be adequate or accurate enough. The 
+installation of wind turbines in complex terrain landscapes represents a major challenge due to the 
+combination of uncertain wind resources and the flow accelerations from the surrounding terrain 
+and wake effects from other turbines [3]. Another example is the installation of wind turbines in 
+buildings or building-integrated wind turbines (B IWT), where the wind resource and condition are 
+uncertain due to the surrounding buildings. 
+The profitability of energy production from  wind resource is dependent on the turbine 
+productivity, price of energy and generation costs, ta king into account the total cost over the entire 
+lifetime [4,5]. Micro-siting or the selection of the most efficient and effective type of wind turbine and 
+exact location are very important factors that should be considered during the planning stage of a 
+wind energy project. A lot of present tools/methods are not sufficient to completely predict the wind 
+flow multifaceted and complex settings where the es timation of acceleration–deceleration wind 
+effects is challenging. The error associated with the energy data presents a growing issue as the 
+accuracy concerning the quantity of the energy which could be commercialised is even greater. 
+Recent studies have shown that the integration of numerical Computational Fluid Dynamics (CFD) 
+modelling with other tools such as wind tunnel or  field measurements could provide a solution for 
+the assessment of wind power in complex conditions [6,7]. Complex conditions, specifically in urban 
+areas, presents substantial challenges for the inte gration of wind turbines. Also, there is lack of 
+understanding and uncertainty concerning the impact  of turbulence on the effectiveness of wind 
+turbines in urban areas. 
+Figure 1 shows the different sizes and capacities of wind turbines [7]. A number of exhaustive 
+studies have been made in small and medium scale wind turbine blades and most of them have used 
+CFD and traditional BEM or blade element momentum to design the blades and compute the forces 
+that act on it. Many studies on searching the optimum chord lengths have been prepared using 
+different evolutionary optimising strategies. Issues including high turbulence, low wind velocity, and 
+frequent direction of the wind change can affect the performance of HAWT or Horizontal-Axis Wind 
+Turbine. Some VAWT or Vertical-Axis Wind Turbine designs can operate well in complex operating 
+conditions however many possess low power coefficient [8,9]. 
+ 
+ 
+Figure 1. Different sizes and capacity of wind turbines. 
+Buildings or roofs integrated with micro-wind tu rbines are also creating great attention for 
+decentralised power production and promising lo w cost renewable energy devices in populated 
+areas, but, there is an uncertaint y concerning the viability of these wind turbines. In high density 
+urban/suburban areas, the installation of wind turbines is fairly limited because of problems 
+including high turbulence intensity, low wind speeds, and possibly of greater levels of noise 
+Figure 1. Different sizes and capacity of wind turbines.
+Buildings or roofs integrated with micro-wind turbines are also creating great attention for
+decentralised power production and promising low cost renewable energy devices in populated
+areas, but, there is an uncertainty concerning the viability of these wind turbines. In high density
+urban/suburban areas, the installation of wind turbines is fairly limited because of problems including
+high turbulence intensity, low wind speeds, and possibly of greater levels of noise produced by
+the turbine. In order to make use of the application of micro-small renewable-energy production,
+
+--- PAGE 3 ---
+Computation 2018, 6, 24 3 of 37
+particularly smaller turbines, allowing for tower heights that permits max utilisation of the accessible
+wind resource is important [10]. Between the different classiﬁcations of wind systems, small-scale
+VAWT showed the greatest potential for the generation of power in off-grid locations [11]. But the
+wind turbines are mostly being utilised in wind power farms or high-rise buildings where the wind
+with high speed is available. Few studies focus on the micro-wind utilisation in low-rise buildings due
+to the bottleneck i.e., wind speed cannot meet the minimal speed requirement of small wind turbines.
+Recently, the optimisation of wind farms using CFD has received much attention in literature.
+For uniform terrains, the wind farm layout optimisation has been addressed through many works
+using various strategies; but currently, optimising the layout of wind farm on non-uniform/complex
+terrains is a challenge because of the absence of accurate and computationally tractable wake models
+for the assessment of the layout of wind farm. CFD modelling solutions such as actuator-disk and
+-line were established to predict the interaction with non-uniform terrains and phenomena of wake
+though these methods are computationally expensive particularly during the process of optimisation.
+There is an ongoing debate on the health effects of wind turbines, especially in terms of
+aerodynamic noise, coming from the rotational motion of the blades of these devices. Therefore,
+set-back distances have been reported globally in order to avoid or minimise possible criticisms or
+impacts from the population located nearby the turbines [12]. The noise coming from the wind turbine
+has been an issue for years which resulted in barrier to widespread the use of wind turbines [13]. It is
+one of the most typical obstacles to the application of wind turbines, it is necessary to design the wind
+turbine rotors as quiet as possible. Currently, there is limited work available to examine the sources of
+noise for these devices, in particular, smaller wind turbines. The noise can create a negative inﬂuence
+on people nearby wind turbine [14]. In addition, these devices can also have adversative impact on
+animals, speciﬁcally by collision with the turbine blades [15].
+Large scale wind turbines were found to affect the local climatic conditions and the atmosphere,
+while smaller wind turbines can provide a good possibility for providing power that could be sufﬁcient
+for local demands without changing the local conditions. The growing attention on the installation
+of sustainable energy systems has led to a wide range of micro-wind turbine methods introduced
+in the market. Though most of the commercially used wind turbines are the HAWT, vertical axis is
+recognised to have a potential technology for the future. The application of micro-small-scale wind
+turbine is increasing with also the legislation and support encouraging further development [16].
+It is known that the environmental impacts produced in the operational process of wind turbines
+are lower compared to the ones produced by fossil fuels-based systems [ 17], however, the overall
+contribution of smaller wind turbines may be limited. The environmental effects of small-micro
+turbines and their capability to contribute to climate change targets in the UK was examined by [18].
+Installation of small wind turbines in the domestic sector would only save around 0.6–1% of greenhouse
+emissions of 2009. So, its potential to contribute to the climate change targets of the UK is limited.
+CFD modelling has been used by several researchers to predict the wind energy systems’
+performance over the last few decades. With the growing computing capacity of modern computers,
+CFD modelling has developed to a substantial tool to numerically assess the wind conditions within
+the investigated site or environment [ 19–21]. Current developments in wind turbine using CFD
+simulation have shown progress from ﬂow modelling of ﬂow around two-dimensional aerofoils to
+ABL or atmospheric boundary layer ﬂow by arrangements of turbines or wind farms. The velocity
+proﬁle of the wind depends on the boundary layer based on a complex terrain layout that varies
+signiﬁcantly on the roughness of surface and local Reynolds number. Accuracy of CFD simulations of
+wind ﬂow is important for choosing wind farm locations and the design of suitable wind turbines.
+The rising computational resource and power in the past few years permitted the CFD simulation of
+the sites containing the wind turbines.
+To respond to the challenges associated with the modelling of wind turbines in various scales,
+this study will review the state of the art and most recent literature (2010–2018) on the CFD modelling
+of wind turbine energy systems. Different types of wind turbine categories will be investigated: micro
+
+--- PAGE 4 ---
+Computation 2018, 6, 24 4 of 37
+to small-scale, building mounted, and large-scale wind turbines based on the analysis of performance
+of these devices using CFD simulations. To identify articles for this review, a computerised literature
+search using terms such as “Wind Turbine”, “Micro to Small Wind Turbine”, “Building Mounted with
+Wind Turbine”, “Wind Turbine installed in Wind Farm”, and “CFD” in the Sciencedirect, Researchgate,
+and Springer database for publications available to date. These databases include scientiﬁc books,
+journals, articles, and papers from conference proceedings. Several publications were removed due to
+duplicates or unrelated to the CFD simulation. Moreover, only articles that were written in English
+were selected.
+2. Micro-Small Scale
+Decentralised or on-site energy generation by exploiting various types of energy resources has
+the prospective to deliver extensively applicable low carbon electricity generation at the urban or
+built environment level [22,23]. Generation of power at the point of use can minimise the energy loss
+associated with the transmission of electricity. Due to these, micro to small-scale renewables such
+as solar panels and wind turbines have gained increasing attention. Small micro-wind turbines are
+generally classiﬁed based on swept area (<25 m2) and have rated power of up to 6 kW [24,25]. Different
+types of small micro wind turbine are shown in Figure 2. This section will review the recent studies
+that assess the wind energy systems in the micro-small scale using CFD and addresses the challenges
+associated with its applications, including design, optimisation, low velocity and high turbulence of
+urban wind, vibration and noise problems.
+Computation 2017, 5, x FOR PEER REVIEW  4 of 37 
+ 
+To respond to the challenges associated with th e modelling of wind turbines in various scales, 
+this study will review the state of the art and most recent literature (2010–2018) on the CFD modelling 
+of wind turbine energy systems. Different types of wind turbine categories will be investigated: micro 
+to small-scale, building mounted, and large-scale wind turbines based on the analysis of performance 
+of these devices using CFD simulations. To identify articles for this review, a computerised literature 
+search using terms such as “Wind Turbine”, “Micro to Small Wind Turbine”, “Building Mounted 
+with Wind Turbine”, “Wind Turbine installed in Wind Farm”, and “CFD” in the Sciencedirect, 
+Researchgate, and Springer database for publications available to date. These databases include 
+scientific books, journals, articles, and papers from conference proceedings. Several publications were 
+removed due to duplicates or unre lated to the CFD simulation. Moreover, only articles that were 
+written in English were selected. 
+2. Micro-Small Scale 
+Decentralised or on-site energy generation by ex ploiting various types of energy resources has 
+the prospective to deliver extensively applicable low carbon electricity generation at the urban or 
+built environment level [22,23]. Generation of power at the point of use can minimise the energy loss 
+associated with the transmission of electricity. Due to these, micro to small-scale renewables such as 
+solar panels and wind turbines have gained increasing attention. Small micro-wind turbines are 
+generally classified bas ed on swept area (<25 m
+2) and have rated power of up to 6 kW [24,25]. 
+Different types of small micro wind turbine are shown in Figure 2. This section will review the recent 
+studies that assess the wind energy systems in the micro-small scale using CFD and addresses the 
+challenges associated with its applications, including design, optimisation, low velocity and high 
+turbulence of urban wind, vibration and noise problems. 
+ 
+Figure 2. Different types of micro wind turbine: ( a) Twisted H-Darrieus VAWT; ( b) Three-blade 
+propeller HAWT; (c) Savonius VAWT [24]. 
+De-Santoli et al. [26] conducted CFD and experimental analysis of an AM300 vertical axis micro-
+wind turbine with an electrical power of 3.7 kW. The study assessed the viability and energy 
+generation in low wind speed locations. The initial energy results demonstrated that the electricity 
+production of the prototype was higher than that  generated by a typical generator with the same 
+technical features. Hence, a lower cut in wind speed for the power curve was achieved. The CFD 
+analysis highlighted that adding the convergent duct to the H-rotor Darrieus turbine (see Figure 3) 
+improved its energy generation. The percentage of power rises at roughly 125% for wind speed equal 
+to 8 m/s. Although the CFD model was able to ev aluate the speed amplification effect due to the 
+convergent duct, experiments were conducted to assess the power increase. 
+Figure 2. Different types of micro wind turbine: ( a) Twisted H-Darrieus VAWT; (b) Three-blade
+propeller HAWT; (c) Savonius VAWT [24].
+De-Santoli et al. [ 26] conducted CFD and experimental analysis of an AM300 vertical axis
+micro-wind turbine with an electrical power of 3.7 kW. The study assessed the viability and energy
+generation in low wind speed locations. The initial energy results demonstrated that the electricity
+production of the prototype was higher than that generated by a typical generator with the same
+technical features. Hence, a lower cut in wind speed for the power curve was achieved. The CFD
+analysis highlighted that adding the convergent duct to the H-rotor Darrieus turbine (see Figure 3)
+improved its energy generation. The percentage of power rises at roughly 125% for wind speed equal
+to 8 m/s. Although the CFD model was able to evaluate the speed ampliﬁcation effect due to the
+convergent duct, experiments were conducted to assess the power increase.
+
+--- PAGE 5 ---
+Computation 2018, 6, 24 5 of 37
+Computation 2017, 5, x FOR PEER REVIEW  5 of 37 
+ 
+ 
+Figure 3. Schematic of the AM300: A micro VAWT with convergent duct [26]. 
+A similar study by El-Zahaby et al. [27] used a 2-D axisymmetric CFD model based on standard 
+k-ε turbulence model to investigate a micro wind turbine contained in a diffuser with flanges to 
+enhance power generation. The work focused on the influence of flange’s angles on velocity at 
+diffuser entrance. The verification of the pres ent model showed good agreement among earlier 
+published experimental data. The numerical results demonstrated the vortices which were generated 
+at the leeward side of the flange which caused a dr op in pressure and increased the diffuser’s flow 
+rate. The work concluded that the right flange wi th 15° angle was the most effective in terms of 
+accelerating the flow at the inlet of diffuser. The work only focused on the diffuser geometry and did 
+not consider the rotor of the turbine. 
+Several recent studies have focused on optimizing the blades of micro scale wind turbines using 
+CFD modelling. A 3D CFD analysis of the performance of a lotus shape wind turbine based on the 
+Savonius type VAWT was studied by Wang and Zhan [28]. Using CFD based on unsteady continuity 
+RANS with realisable k-ε turbulence model, three types of configurations were compared as shown 
+in Figure 4; wind turbine with semi-circular blades , Savonius type with helically-twisted blades or 
+semi-cylindrical. Its rotation was simulated using the sliding mesh method in CFD. The results 
+showed that the performance of the semi-circular blade configuration was equivalent to that of the 
+semi-cylindrical configuration and was lower as compared to the helically-twisted type. The study, 
+however, ignored the influence of the guide blades on the systems performance.  
+ 
+Figure 4. Model of the rotors with (a) semi-cylindrical (b) helically-twisted and (c) semi-circular blades [28]. 
+Mohamed et al. [29] used CFD based on the SST k- ω and Realisable  k-ε models in order to 
+investigate 25 different types of blade aerofoil sections and blade pitch angles (−10–10°) of a small H-
+rotor Darrieus turbine. The results showed that LS (1)-0413 aerofoil had a power coefficient 10% 
+higher than the NACA 0018. In another study [30], the same author compared the performance of 20 
+different symmetrical and unsymmetrical aerofoil shapes (Figure 5) to maximise the power and 
+Figure 3. Schematic of the AM300: A micro VAWT with convergent duct [26].
+A similar study by El-Zahaby et al. [27] used a 2-D axisymmetric CFD model based on standard
+k-ε turbulence model to investigate a micro wind turbine contained in a diffuser with ﬂanges to
+enhance power generation. The work focused on the inﬂuence of ﬂange’s angles on velocity at diffuser
+entrance. The veriﬁcation of the present model showed good agreement among earlier published
+experimental data. The numerical results demonstrated the vortices which were generated at the
+leeward side of the ﬂange which caused a drop in pressure and increased the diffuser’s ﬂow rate.
+The work concluded that the right ﬂange with 15 ◦ angle was the most effective in terms of accelerating
+the ﬂow at the inlet of diffuser. The work only focused on the diffuser geometry and did not consider
+the rotor of the turbine.
+Several recent studies have focused on optimizing the blades of micro scale wind turbines using
+CFD modelling. A 3D CFD analysis of the performance of a lotus shape wind turbine based on the
+Savonius type VAWT was studied by Wang and Zhan [28]. Using CFD based on unsteady continuity
+RANS with realisable k-ε turbulence model, three types of conﬁgurations were compared as shown
+in Figure 4; wind turbine with semi-circular blades, Savonius type with helically-twisted blades
+or semi-cylindrical. Its rotation was simulated using the sliding mesh method in CFD. The results
+showed that the performance of the semi-circular blade conﬁguration was equivalent to that of the
+semi-cylindrical conﬁguration and was lower as compared to the helically-twisted type. The study,
+however, ignored the inﬂuence of the guide blades on the systems performance.
+Computation 2017, 5, x FOR PEER REVIEW  5 of 37 
+ 
+ 
+Figure 3. Schematic of the AM300: A micro VAWT with convergent duct [26]. 
+A similar study by El-Zahaby et al. [27] used a 2-D axisymmetric CFD model based on standard 
+k-ε turbulence model to investigate a micro wind turbine contained in a diffuser with flanges to 
+enhance power generation. The work focused on the influence of flange’s angles on velocity at 
+diffuser entrance. The verification of the pres ent model showed good agreement among earlier 
+published experimental data. The numerical results demonstrated the vortices which were generated 
+at the leeward side of the flange which caused a dr op in pressure and increased the diffuser’s flow 
+rate. The work concluded that the right flange wi th 15° angle was the most effective in terms of 
+accelerating the flow at the inlet of diffuser. The work only focused on the diffuser geometry and did 
+not consider the rotor of the turbine. 
+Several recent studies have focused on optimizing the blades of micro scale wind turbines using 
+CFD modelling. A 3D CFD analysis of the performance of a lotus shape wind turbine based on the 
+Savonius type VAWT was studied by Wang and Zhan [28]. Using CFD based on unsteady continuity 
+RANS with realisable k-ε turbulence model, three types of configurations were compared as shown 
+in Figure 4; wind turbine with semi-circular blades , Savonius type with helically-twisted blades or 
+semi-cylindrical. Its rotation was simulated using the sliding mesh method in CFD. The results 
+showed that the performance of the semi-circular blade configuration was equivalent to that of the 
+semi-cylindrical configuration and was lower as compared to the helically-twisted type. The study, 
+however, ignored the influence of the guide blades on the systems performance.  
+ 
+Figure 4. Model of the rotors with (a) semi-cylindrical (b) helically-twisted and (c) semi-circular blades [28]. 
+Mohamed et al. [29] used CFD based on the SST k- ω and Realisable  k-ε models in order to 
+investigate 25 different types of blade aerofoil sections and blade pitch angles (−10–10°) of a small H-
+rotor Darrieus turbine. The results showed that LS (1)-0413 aerofoil had a power coefficient 10% 
+higher than the NACA 0018. In another study [30], the same author compared the performance of 20 
+different symmetrical and unsymmetrical aerofoil shapes (Figure 5) to maximise the power and 
+Figure 4. Model of the rotors with (a) semi-cylindrical (b) helically-twisted and (c) semi-circular blades [28].
+Mohamed et al. [ 29] used CFD based on the SST k- ω and Realisable k-ε models in order to
+investigate 25 different types of blade aerofoil sections and blade pitch angles (−10–10◦) of a small
+
+--- PAGE 6 ---
+Computation 2018, 6, 24 6 of 37
+H-rotor Darrieus turbine. The results showed that LS (1)-0413 aerofoil had a power coefﬁcient 10%
+higher than the NACA 0018. In another study [ 30], the same author compared the performance
+of 20 different symmetrical and unsymmetrical aerofoil shapes (Figure 5) to maximise the power
+and torque coefﬁcient. The results indicated that the S-1046 aerofoil section led to a 27% increase
+in maximum power output coefﬁcient compared to the standard symmetrical NACA aerofoils.
+Elkhoury et al. [ 31] used CFD based on LES or large eddy simulation with the dynamic SGS or
+Smagorinsky–Subgrid scale model to investigate the micro VAWT’s performance with variable-pitch.
+The variable-pitch mechanism was simulated using the sliding mesh method. The results showed
+that thicker aerofoils had improved performance for the studied high-solidity ratio ﬁxed pitch wind
+turbine. Furthermore, good consistency was seen among the LES numerical model and experimental
+results, both for the variable and ﬁxed pitch mechanisms as detailed in Figure 6.
+ 
+Figure 5. Different symmetric and non-symmetric aerofoils investigated in [30]. 
+ 
+Figure 5. Different symmetric and non-symmetric aerofoils investigated in [30].
+Computation 2017, 5, x FOR PEER REVIEW  6 of 37 
+ 
+torque coefficient. The results indicated that the S-1046 aerofoil section led to a 27% increase in 
+maximum power output coefficient compared to  the standard symmetrical NACA aerofoils. 
+Elkhoury et al. [31] used CFD based on LES or large eddy simulation with the dynamic SGS or 
+Smagorinsky–Subgrid scale model to investigate the micro VAWT’s performance with variable-pitch. 
+The variable-pitch mechanism was simulated using the sliding mesh method. The results showed 
+that thicker aerofoils had improved performance for the studied high-solidity ratio fixed pitch wind 
+turbine. Furthermore, good consistency was seen among the LES numerical model and experimental 
+results, both for the variable and fixed pitch mechanisms as detailed in Figure 6. 
+ 
+Figure 5. Different symmetric and non-symmetric aerofoils investigated in [30]. 
+ 
+Figure 6. Comparison between experiment and CFD LES  model prediction of the average power 
+coefficient for an adjustable- and fixed-pitch angle, NACA0018 [31]. 
+VAWTs such as H-Darrieus rotor can be effective in low wind speed conditions but since blades 
+with symmetrical profiles are generally used, it had poor self-starting capabilities. Its starting 
+performance can be improved by using high solidity cambered or unsymmetrical blades. Bausas and 
+Danao [32] used CFD modelling to study the overall performance of a camber-bladed VAWT under 
+Figure 6. Comparison between experiment and CFD LES model prediction of the average power
+coefﬁcient for an adjustable- and ﬁxed-pitch angle, NACA0018 [31].
+
+--- PAGE 7 ---
+Computation 2018, 6, 24 7 of 37
+VAWTs such as H-Darrieus rotor can be effective in low wind speed conditions but since blades
+with symmetrical proﬁles are generally used, it had poor self-starting capabilities. Its starting
+performance can be improved by using high solidity cambered or unsymmetrical blades. Bausas and
+Danao [32] used CFD modelling to study the overall performance of a camber-bladed VAWT under
+varying wind conditions. The CFD analysis highlighted that variable wind causes a negative effect on
+the VAWT’s performance with up to 9% drop in pressure coefﬁcient. In addition, the camber slightly
+improved VAWT’s performance. Similarly, Sengupta et al. [33] also conducted a CFD investigation
+to evaluate the self-starting features and efﬁciency of a H-Darrieus turbine with unsymmetrical
+blades under low wind conditions. The study concluded that the unsymmetrical blades had a higher
+power and static and dynamic torque coefﬁcient than the evaluated symmetrical blades. Li et al. [34]
+conducted 3D transient CFD analysis of a straight-bladed turbine to assess the inﬂuence of near-wake
+and thrust coefﬁcient. The results showed that the momentum amount is minimum at the tip of blade
+and maximum at the centre of the blade. Furthermore, the CFD model based on the k-epsilon SST
+transport model provided reasonable predictions as compared to the experimental results. In another
+study, Li et al. [35] predicted the aerodynamic performance of the same VAWT model in the span-wise
+direction. Based on the evaluation of the experimental and CFD data, it was seen that the ﬂuid force
+reduced as the spanwise position increased.
+The study of Abdalrahman et al. [36] focused on investigating an intelligent controller for blade
+pitch of a small H-type VAWT for optimising its power production. CFD was used to examine the
+performance at various tip speed ratios. The ﬂow was investigated using two methods: sliding mesh
+and MRF or multiple reference frame method. The power coefﬁcient was solved for each conﬁguration
+and validated with available experimental data. Due to the complexity related to the dynamic response
+modelling of the turbine rotor, the numerical data was used for mapping the rotor’s variable- and
+ﬁxed-pitch angle system models using an artiﬁcial neural network. Results showed that the proposed
+technique improved the output by up to 25%, as compared to a ﬁxed blade conﬁguration.
+One of the beneﬁts of the VAWT is its capability to extract wind power from any wind angle
+or direction and hence it does not require costly pitch and yaw system [ 37]. Although this also
+results in deceleration because of the torque (negative) on the returning blades, which then decreases
+performance. To address this, Stout et al. [38] examined the efﬁciency improvement of a small VAWT
+as a result of the addition of an upstream deﬂector or guide vanes. A 2D VAWT was simulated using
+ANSYS Fluent CFD to calculate the unsteady Navier–Stokes equation and the k-epsilon RNG model.
+At the initial process, the performance was enhanced by modifying the pitch angle and orientation,
+before assessing the impact on increasing wind velocity had on the turbine efﬁciency. Results showed
+that it reached 19% maximum efﬁciency and employed as the design for open rotor. Installed deﬂectors
+redirected the ﬂuid ﬂow from the returning turbine blade, thus minimising the negative torque on
+the device. Moreover, deﬂectors with width angles between 36 and 45 ◦ were observed to enhance the
+performance of the turbine by up to 1.27%.
+CFD simulations were conducted by Arpino et al. [ 39] to examine the optimal formation of
+straight-blade Darrieus type VAWT, particularly designed for energy conversion at low wind velocities.
+The system consisted of three aerofoilpairs, composed of primary and secondary blades with various
+chord lengths. Analyses were conducted using CFD OpenFOAM, taking into account various
+turbulence models and using the moving mesh method. The simulation data were compared to
+the results gathered from the experimental wind tunnel tests of a scaled model and it was concluded
+that the most accurate model for the analysis of the investigated turbine was the Spalart–Allmaras one
+equation model.
+Various numerical models were developed over the years to accurately simulate the aerodynamic
+performance of VAWTs. The numerical models can be categorised into the main types, stream-tube,
+vortex method and CFD modelling. The study of Delaﬁn et al. [40] compared the RANS CFD modelling
+method with other two low order aerodynamic models (double multiple streamtube model and
+free-wake vortex mode) based on the prediction of VAWT’s performance, examined by Sandia National
+
+--- PAGE 8 ---
+Computation 2018, 6, 24 8 of 37
+Laboratories. The models were assessed based on the prediction of the power coefﬁcient, power, thrust,
+lateral force and instantaneous turbine torque. All the models agreed well with the test at the optimum
+tip speed ratio (see Figure 7), but away from the optimal value, the stream tube model greatly differs
+from other numerical models and experimental data. The RANS CFD model results compared well
+with the conducted tests, but to some extent underestimating the power coefﬁcient values.
+Computation 2017, 5, x FOR PEER REVIEW  8 of 37 
+ 
+CFD model results compared well with the conducted tests, but to some extent underestimating the 
+power coefficient values. 
+ 
+Figure 7. Error of the predicted power by CFD, stream-tube, vortex methods from the experiments at 
+several tip speed ratios (TSR) [40]. 
+Accurate prediction of the performance of turbines by means of CFD necessitates an adequately 
+fine grid or mesh resolution and azimuthal increment in order to capture important flow details. The 
+size of the computational domains also requires to be adequately large to minimise the impact of 
+blockage caused by the device in the domain. The work of Rezaeiha et al. [41] examined the effect of 
+the aforementioned computational parameters on a small two-bladed VAWT operating at 4.5 tip 
+speed ratio using CFD with the uRANS or unsteady  Reynolds averaged Navier–Strokes. Figure 8 
+shows the sizing of the computational domain. The study highlighted that a distance from the turbine 
+center to the domain inlet d
+i and outlet do of 10 D (10 × diameter of turbine) each, a 20D domain width 
+W and a diameter of the rotating core dc of 1.5D were seen to be safe choices to reduce the effects of 
+blockage and uncertainty in the boundary conditions on the results. Klein et al. [42] used CFD 
+modelling to investigate the impact of blockage on the blade performance. The study compared the 
+r e s u l t s  o f  t h e  C F D  c o d e  w i t h  a  L L F V W  o r  L i f t i n g  L i n e  F r e e  V o r t e x  W a k e  c o d e  a n d  w i n d  t u n n e l  
+experiment. Good comparison was observed between the numerical and wind tunnel data. 
+In the study of Chowdhury et al. [43], a parametric investigation of turbulence models, time step, 
+and mesh independence were conducted for accura te simulation of an upright and tilted small 
+VAWT. Based on the results, the Spalart–Allmaras turbulence model had the worst performance in 
+regards to vortices capturing. While the SST k-omega modelled the vortices in wake better compared 
+to Spalart–Allmaras and RNG k-epsilon turbulence models. The analysis proved that CFD was better 
+as compared to BEM in terms of aerodynamic feat ure predictions. Furthermore, the tilted VAWT 
+configuration produced better downwind torque than the upright VAWT configuration.  
+Yang et al. [44] examined the effect of tip vortex on small VAWT wake using CFD simulations 
+based on the k omega SST or shear-stress transpor t model at various TSRs. To accurately study the 
+tip vortex formation, the grid which had a substantial effect on the vortex evolution was concentrated 
+in the rotor blade area, as shown in Figure 9. Th e vortex structure distribution was more complex 
+with the span wise direction at a lower TSR and the tip vortex had an extended dissipation distance 
+at a high TSR. Moreover, the average wind velocity results demonstrated a small value beside the 
+blade and large value behind the blade tip, due to the vortex effect. 
+-50
+50
+150
+250
+350
+450
+TSR = 7.98 TSR = 4.6 TSR = 2.02
+Percentage error (%)
+CFD
+Vortex
+Streamtube model
+Figure 7. Error of the predicted power by CFD, stream-tube, vortex methods from the experiments at
+several tip speed ratios (TSR) [40].
+Accurate prediction of the performance of turbines by means of CFD necessitates an adequately
+ﬁne grid or mesh resolution and azimuthal increment in order to capture important ﬂow details.
+The size of the computational domains also requires to be adequately large to minimise the impact of
+blockage caused by the device in the domain. The work of Rezaeiha et al. [41] examined the effect of
+the aforementioned computational parameters on a small two-bladed VAWT operating at 4.5 tip speed
+ratio using CFD with the uRANS or unsteady Reynolds averaged Navier–Strokes. Figure 8 shows the
+sizing of the computational domain. The study highlighted that a distance from the turbine center to
+the domain inlet di and outlet do of 10 D (10 × diameter of turbine) each, a 20D domain width W and a
+diameter of the rotating core dc of 1.5D were seen to be safe choices to reduce the effects of blockage
+and uncertainty in the boundary conditions on the results. Klein et al. [ 42] used CFD modelling to
+investigate the impact of blockage on the blade performance. The study compared the results of the
+CFD code with a LLFVW or Lifting Line Free Vortex Wake code and wind tunnel experiment. Good
+comparison was observed between the numerical and wind tunnel data.
+In the study of Chowdhury et al. [ 43], a parametric investigation of turbulence models, time
+step, and mesh independence were conducted for accurate simulation of an upright and tilted small
+VAWT. Based on the results, the Spalart–Allmaras turbulence model had the worst performance in
+regards to vortices capturing. While the SST k-omega modelled the vortices in wake better compared
+to Spalart–Allmaras and RNG k-epsilon turbulence models. The analysis proved that CFD was better
+as compared to BEM in terms of aerodynamic feature predictions. Furthermore, the tilted VAWT
+conﬁguration produced better downwind torque than the upright VAWT conﬁguration.
+Yang et al. [44] examined the effect of tip vortex on small VAWT wake using CFD simulations
+based on the k omega SST or shear-stress transport model at various TSRs. To accurately study the tip
+
+--- PAGE 9 ---
+Computation 2018, 6, 24 9 of 37
+vortex formation, the grid which had a substantial effect on the vortex evolution was concentrated in
+the rotor blade area, as shown in Figure 9. The vortex structure distribution was more complex with
+the span wise direction at a lower TSR and the tip vortex had an extended dissipation distance at a
+high TSR. Moreover, the average wind velocity results demonstrated a small value beside the blade
+and large value behind the blade tip, due to the vortex effect.
+Computation 2017, 5, x FOR PEER REVIEW  9 of 37 
+ 
+ 
+Figure 8. 2D Computational domain for the analysis of VAWT. 
+ 
+Figure 9. Meshing strategy for the VAWT rotor investigated in [44]. 
+Small VAWTs can be easily integrated into urban areas for decentralised power generation. Due 
+to its size, it is generally considered to be sufficiently quiet assuming that its utilisation in urban 
+environments means that the noise output will hardly exceed that of the surroundings, hence only a 
+small number of work has studied its noise output. However, it is still important to conduct noise 
+prediction during the early stage turbine design so that its integration into urban environments can 
+be approved. Botha et al. [45] developed on optimised technique for calculating aerodynamically 
+produced noise by a small VAWT. This technique enhances the current prediction of noise and 
+integrates currently established aerofoil prediction models. The self-noise methods and inflow 
+turbulence were considered. Time-dependent CFD simulations were conducte d to calculate or the 
+aerodynamic solution and noise predictions were reliant on the input data. The analytical flow 
+approaches were also compared against the CFD resu lts to quantity errors in the previous method. 
+The results showed that the dominant source of noise was the inflow turbulence. The work concluded 
+that the integration with CFD enhanced the prediction accuracy when compared with analytic 
+methods. While Ghasemian and Nejat [46] and Wasala  et al. [47] also employed CFD but using LES 
+to predict the flow field in combination with FW-H or Ffowcs Williams and Hawkings method to 
+predict the generated noise by a wind turbine at different tip speed ratios. 
+Several recent studies (Bremseth and Duraisamy [48], Dabiri [49], Giorgetti et al. [50]) suggested 
+that unlike HAWTs, VAWTs demand less string ent spacing requirements and optimising the 
+positioning and rotation (co-/counter-rotating) of the closely spaced multi VAWT arrangement, could 
+lead to improved performance. Giorgetti et al. [50] used CFD to investigate the enhancement in power 
+that can be achieved by setting medium to high solidity and thus low TSR Darrieus micro turbines in 
+close proximity. CFD simulations were conducted to assess the aerodynamic interferences in two- 
+and four-rotor formations as shown in Figure 10. In addition, the performance of counter-rotating 
+and co-rotating arrangements was compared. The resu lts of the simulations demonstrated a rise in 
+production of around 10% as compared to an isolated turbine. The study concluded that acceleration 
+of the freestream flow among the turbines was th e reason of the improvement of power extraction 
+through re-energisation and contraction of the turbine wakes. 
+Figure 8. 2D Computational domain for the analysis of VAWT.
+Computation 2017, 5, x FOR PEER REVIEW  9 of 37 
+ 
+ 
+Figure 8. 2D Computational domain for the analysis of VAWT. 
+ 
+Figure 9. Meshing strategy for the VAWT rotor investigated in [44]. 
+Small VAWTs can be easily integrated into urban areas for decentralised power generation. Due 
+to its size, it is generally considered to be sufficiently quiet assuming that its utilisation in urban 
+environments means that the noise output will hardly exceed that of the surroundings, hence only a 
+small number of work has studied its noise output. However, it is still important to conduct noise 
+prediction during the early stage turbine design so that its integration into urban environments can 
+be approved. Botha et al. [45] developed on optimised technique for calculating aerodynamically 
+produced noise by a small VAWT. This technique enhances the current prediction of noise and 
+integrates currently established aerofoil prediction models. The self-noise methods and inflow 
+turbulence were considered. Time-dependent CFD simulations were conducte d to calculate or the 
+aerodynamic solution and noise predictions were reliant on the input data. The analytical flow 
+approaches were also compared against the CFD resu lts to quantity errors in the previous method. 
+The results showed that the dominant source of noise was the inflow turbulence. The work concluded 
+that the integration with CFD enhanced the prediction accuracy when compared with analytic 
+methods. While Ghasemian and Nejat [46] and Wasala  et al. [47] also employed CFD but using LES 
+to predict the flow field in combination with FW-H or Ffowcs Williams and Hawkings method to 
+predict the generated noise by a wind turbine at different tip speed ratios. 
+Several recent studies (Bremseth and Duraisamy [48], Dabiri [49], Giorgetti et al. [50]) suggested 
+that unlike HAWTs, VAWTs demand less string ent spacing requirements and optimising the 
+positioning and rotation (co-/counter-rotating) of the closely spaced multi VAWT arrangement, could 
+lead to improved performance. Giorgetti et al. [50] used CFD to investigate the enhancement in power 
+that can be achieved by setting medium to high solidity and thus low TSR Darrieus micro turbines in 
+close proximity. CFD simulations were conducted to assess the aerodynamic interferences in two- 
+and four-rotor formations as shown in Figure 10. In addition, the performance of counter-rotating 
+and co-rotating arrangements was compared. The resu lts of the simulations demonstrated a rise in 
+production of around 10% as compared to an isolated turbine. The study concluded that acceleration 
+of the freestream flow among the turbines was th e reason of the improvement of power extraction 
+through re-energisation and contraction of the turbine wakes. 
+Figure 9. Meshing strategy for the VAWT rotor investigated in [44].
+Small VAWTs can be easily integrated into urban areas for decentralised power generation.
+Due to its size, it is generally considered to be sufﬁciently quiet assuming that its utilisation in urban
+environments means that the noise output will hardly exceed that of the surroundings, hence only
+a small number of work has studied its noise output. However, it is still important to conduct noise
+prediction during the early stage turbine design so that its integration into urban environments can
+be approved. Botha et al. [ 45] developed on optimised technique for calculating aerodynamically
+produced noise by a small VAWT. This technique enhances the current prediction of noise and
+integrates currently established aerofoil prediction models. The self-noise methods and inﬂow
+turbulence were considered. Time-dependent CFD simulations were conducted to calculate or the
+aerodynamic solution and noise predictions were reliant on the input data. The analytical ﬂow
+approaches were also compared against the CFD results to quantity errors in the previous method.
+The results showed that the dominant source of noise was the inﬂow turbulence. The work concluded
+that the integration with CFD enhanced the prediction accuracy when compared with analytic methods.
+While Ghasemian and Nejat [46] and Wasala et al. [47] also employed CFD but using LES to predict
+the ﬂow ﬁeld in combination with FW-H or Ffowcs Williams and Hawkings method to predict the
+generated noise by a wind turbine at different tip speed ratios.
+Several recent studies (Bremseth and Duraisamy [48], Dabiri [49], Giorgetti et al. [50]) suggested
+that unlike HAWTs, VAWTs demand less stringent spacing requirements and optimising the positioning
+and rotation (co-/counter-rotating) of the closely spaced multi VAWT arrangement, could lead to
+
+--- PAGE 10 ---
+Computation 2018, 6, 24 10 of 37
+improved performance. Giorgetti et al. [ 50] used CFD to investigate the enhancement in power
+that can be achieved by setting medium to high solidity and thus low TSR Darrieus micro turbines
+in close proximity. CFD simulations were conducted to assess the aerodynamic interferences in
+two- and four-rotor formations as shown in Figure 10. In addition, the performance of counter-rotating
+and co-rotating arrangements was compared. The results of the simulations demonstrated a rise in
+production of around 10% as compared to an isolated turbine. The study concluded that acceleration
+of the freestream ﬂow among the turbines was the reason of the improvement of power extraction
+through re-energisation and contraction of the turbine wakes.
+Computation 2017, 5, x FOR PEER REVIEW  10 of 37 
+ 
+ 
+Figure 10. Schematic diagram of close proximity VAWT in ( a) inward counter-rotating; (b) outward 
+counter-rotating; (c) 4-rotors configuration. 
+A similar CFD study was conducted by Zanforlin and Nishino [51] to investigate the 
+enhancement of power generation due to the pairing of counter-ro tating VAWTs. They concluded 
+that two main mechanisms contribute to the powe r increase of a side by side counter-rotating 
+VAWTs: (1) modification of lateral velocity in the windward pathway due to the existence of the 
+adjacent wind turbine and (2) wake contraction in the downwind path. Ghasemian et al. [52] 
+emphasised that the grouping of VAWTs results in distributed flows downwind of rotors with 
+reduced wind speed and the optimum arrangement can enhance the power generation.  
+Table 1 summarises the different CFD studies on  wind turbines in the micro to small scale 
+including augmentation using guide vanes and shro uds, blade profile modi fication optimisation, 
+wind turbine wake interaction, aeroacoustics of wi nd turbines, unsteady wind flow conditions and 
+self-starting characteristics. The effects of differ ent geometrical and operating parameters including 
+tip speed ratio, blade number and blade shapes , wind speed, solidity on the wind turbine 
+performance and self-starting characteristics were investigated. Several studies highlighted the 
+importance of CFD in accelerating the design process of micro to small scale wind turbines and 
+bringing down the overall cost of design. Many research on micro to small scale wind turbines have 
+used CFD for designing the blades and computing the forces acting on it. Various numerical models 
+were established over the years to accurately simulate the aerodynamic performance of micro to small 
+scale wind turbines. The numerical models can be mainly categorised into stream-tube, vortex 
+method and CFD modelling. Many of the CFD studies carried out used low order models including 
+the k-epsilon, SST k-ω, or Spalart–Allmaras models and few investigations used models such as LES 
+and Reynolds Stress Transport models. Few studies have studied the noise output of small scale wind 
+turbines. Several studies have employed CFD to predict the turbulent flow field in combination with 
+analytical method to accurately predict the noise generation by a wind turbine. 
+Figure 10. Schematic diagram of close proximity VAWT in (a) inward counter-rotating; (b) outward
+counter-rotating; (c) 4-rotors conﬁguration.
+A similar CFD study was conducted by Zanforlin and Nishino [51] to investigate the enhancement
+of power generation due to the pairing of counter-rotating VAWTs. They concluded that two main
+mechanisms contribute to the power increase of a side by side counter-rotating VAWTs: (1) modiﬁcation
+of lateral velocity in the windward pathway due to the existence of the adjacent wind turbine
+and (2) wake contraction in the downwind path. Ghasemian et al. [52] emphasised that the grouping
+of VAWTs results in distributed ﬂows downwind of rotors with reduced wind speed and the optimum
+arrangement can enhance the power generation.
+Table 1 summarises the different CFD studies on wind turbines in the micro to small scale
+including augmentation using guide vanes and shrouds, blade proﬁle modiﬁcation optimisation,
+wind turbine wake interaction, aeroacoustics of wind turbines, unsteady wind ﬂow conditions and
+self-starting characteristics. The effects of different geometrical and operating parameters including tip
+speed ratio, blade number and blade shapes, wind speed, solidity on the wind turbine performance
+and self-starting characteristics were investigated. Several studies highlighted the importance of
+CFD in accelerating the design process of micro to small scale wind turbines and bringing down
+the overall cost of design. Many research on micro to small scale wind turbines have used CFD for
+designing the blades and computing the forces acting on it. Various numerical models were established
+over the years to accurately simulate the aerodynamic performance of micro to small scale wind
+turbines. The numerical models can be mainly categorised into stream-tube, vortex method and CFD
+modelling. Many of the CFD studies carried out used low order models including the k-epsilon, SST
+k-ω, or Spalart–Allmaras models and few investigations used models such as LES and Reynolds Stress
+Transport models. Few studies have studied the noise output of small scale wind turbines. Several
+studies have employed CFD to predict the turbulent ﬂow ﬁeld in combination with analytical method
+to accurately predict the noise generation by a wind turbine.
+
+--- PAGE 11 ---
+Computation 2018, 6, 24 11 of 37
+Table 1. Wind Turbine Assessment—Small Wind Turbine.
+Author Type No of WT Capacity Tool/Method Key Findings
+De-Santoli et al. (2014) VAWT Micro WT
+(AM300) 1 Nominal electric
+power of 3.7 kW FLUENT, 3D
+The proposed WT’s electricity production is 6000 kWh annually.
+The electricity generation is improved by 50% with the use of PV array to
+the device.
+Wang and Zhan (2013) Savonius VAWT 2 - FLUENT, RANS, 3D,
+Realizable k-ε
+The wind rotor performance integrated with semi-circular blades was
+almost similar to the semi-cylindrical wind rotor and slower compared to
+the shape of spiral twisted wind rotor but the semi-circular wind rotor
+operates more smoothly.
+El-Zahaby et al. (2016)
+Diffuser augmented
+wind turbines
+(DAWT)
+- FLUENT, 2D,
+standard k-ε
+Expected power increase level at optimal ﬂange angle reaches a value of
+1.953 related to the expected power of standard turbine, whereas the
+estimated power increase ratio of normal ﬂange reaches 1.903 which
+means that the improvement in power generation is about 5% due to the
+optimal ﬂange angle.
+Abdalrahman et al. (2017)Darrieus VAWT
+(H-type VAWT) - FLUENT, 2D Blade pitch angle method increases the power output of the H-type VAWT,
+an average 25% improvement.
+Mohamed (2012) Darrieus turbine
+(H-rotor VAWT) - - FLUENT, URANS,
+Realizableκk-ε
+The investigation on aerodynamic was conducted for 20 different aerofoil
+s (Symmetric and Non-symmetric) by 2-dimensional CFD to maximise
+output torque and output power coefﬁcient. An improvement of the
+H-rotor Darrieus turbine performance can be achieved in this method.
+Elkhoury et al. (2015)
+VAWT with low
+aspect ratio 3 straight
+blades with struts
+- - FLUENT, LES, 3D
+The greatest power coefﬁcient distribution changes were found in the tests
+at low level of wind speeds of 6 m/s and 4 m/s for the NACA0018
+ﬁxed-pitch and aerofoils NACA 634-221.
+Bausas and Danao (2015) VAWT - 5kW FLUENT, 2D,
+standard k-ε
+Despite of the increase in wind energy because of varying wind at 233.13
+W in a wind cycle compared to 229.69 W for the stable 5 m/s wind speed,
+generated power by the camber-bladed VAWT decreased to 74.96 W from
+the steady 78.32 W wind rotor power.
+Sengupta et al. (2016) VAWT
+(H-Darrieus rotor) - - FLUENT, 2D, RNG
+k-ε
+The investigation showed that asymmetrical blade rotor had greater vital
+torque and greater power level compared to the asymmetrical EN0005 and
+even blade H-Darrieus rotors.
+Li et al. (2016) Straight-bladed VAWT- - FLUENT, 3D, RANS,
+SST k-ε
+The ﬂuid force was reduced with the increase of span wise positions
+excluding the position of support structure.
+Stout et al. (2017) VAWT with an
+Upstream Deﬂector 2 - FLUENT 14.0
+The application of small, curve upstream deﬂectors were seen to enhance
+the turbine performance up to 1.266%; with the WT that requiring
+decreased rotational speed to offer optimal performance values.
+
+--- PAGE 12 ---
+Computation 2018, 6, 24 12 of 37
+Table 1. Cont.
+Author Type No of WT Capacity Tool/Method Key Findings
+Arpino et al. (2017) VAWT 2 - Open FOAM
+The simulation of the power coefﬁcient-TSR curves of a VAWT and the
+moving mesh method combined with SpalartAllmaras turbulence model
+provided acceptable results, in spite of few discrepancies among
+experimental and numerical data.
+Yang et al. (2017) VAWT 1 - WAsP , LES, RANS
+The vortex structure distribution with the span wise direction was more
+complicated at a lower tip speed ratio and the tip vortex had a longer
+dissipation distance at a highertip speed ratio. Moreover, the average
+wind speed demonstrated a higher value near the tip of the blade and a
+small value close to the blade due to the vortex effect.
+Delaﬁn et al. (2017) VAWT - -
+ANSYS CFX,
+CACTUS, 3D, RANS
+k-omega SST
+Double Multi-Streamtube method was seen to be less accurate compared
+to the vortex method, which itself was seen to be less accurate than the
+RANS CFD. For all the tip speed ratios tested, the Double
+Multi-Streamtube method over-predicted the torque amplitude while the
+RANS CFD gave a good prediction of this amplitude.
+Rezaeiha et al. (2017) VAWT - - FLUENT, SIMPLE,
+2D URANS
+A domain width of 20× diameter and a rotating core of 1.5× diameter
+were seen to be safe choices to reduce uncertainty in the boundary
+conditions and effects of blockage on the results.
+Klein et al. (2017) HAWT and VAWT - 450 kW fan
+FLOWer, 3D,
+URANS, SST
+turbulence
+Good accordance was seen for the ﬂow ﬁelds, the on-blade speed and the
+angle between the line of the chord of an aero foil and relative airﬂow.
+Deviations occulted for the bending moments.
+Chowdhury et al. (2016) VAWT upright and
+tilted positions - - URANS, SST
+k-omega
+It was seen that in the situation of tilted structure the wake stream shifts
+downward. This characteristics of VAWT in tilted state may result into
+effective sea surface application in ﬂoating offshore wind farms.
+Botha et al. (2017) VAWT 2 2 and 5 kW FLUENT, 2D, 3D,
+RANS, DES
+Calculations from the CFD was found to enhance the accurateness of noise
+projections when compared to the analytical ﬂow solution; for the
+inﬂow-turbulence noise sources, blade produced turbulence dominates
+the atmospheric inﬂow turbulence.
+Ghasemian and
+Nejat (2015) H-Darrieus VAWT - - Incompressible LES
+The study showed direct relation among the strength of the rotational
+speed and the radiated noise. Moreover, the effect of receiver distance on
+the Overall Sound Pressure Level was investigated and it was concluded
+that it varies with a logarithmic trend with the receiver distance.
+Wasala et al. (2015) HAWT
+CART-2 - 660 kW LES, 3D
+The study showed that noise evaluations can be achieved with less
+computational expense as compared to carrying out full WT models,
+and with greater accurateness compared to using semi empirical noise
+anticipated codes. Moreover, the study recommended that the expected
+0 radial ﬂow was used for computing the farﬁeld noise at high TSR.
+
+--- PAGE 13 ---
+Computation 2018, 6, 24 13 of 37
+Table 1. Cont.
+Author Type No of WT Capacity Tool/Method Key Findings
+Bremseth and
+Duraisamy (2016) VAWT - -
+OVERTURNS,
+URANS,
+e-Spalart–Allmaras
+turbulence
+Studies of VAWT in multiple columns demonstrated that the downstream
+columns may be more effective than the leading column, a proposition
+which could result to radical enhancement in productivity of small scale
+wind farm.
+Dabiri (2011) Counter-rotating
+VAWT 6 - Numerical
+Simulations
+Results recommended an alternative method to small scale wind farming
+that could concurrently lessen the cost, size, and environmental effects of
+wind farms.
+Giorgetti et al. (2015)
+Straight-bladed
+Darrieus Vertical Axis
+micro-turbines
+2 1.2kW VAWT Fluent, 2D, URANS,
+k-ω SST
+The accelerated free-stream ﬂow between the turbines was the main cause
+of the power extraction improvement by means of re-energisation and
+contraction of the turbine wakes. CFD projections of a four-rotor
+conﬁguration proved this hypothesis, also the wind direction greatly
+affects the overall efﬁciency
+Zanforlin and
+Nishino (2016) VAWT 2 1.2 kW Unsteady (URANS),
+2D
+Results demonstrated that the total power of a staggered pair of turbines
+cannot surpass that of a side-by-side pair of turbines.
+Ghasemian et al. (2017) Darrieus vertical axis
+wind turbines - -
+FLUENT, k-ε
+turbulence k-ω
+(SST), RANS-LES
+Power variation decreased through increasing the blade number. Greater
+number of blades allows the maximum power coefﬁcient to be reach at
+lower angular velocities. The guide vane is a good strategy to increase the
+performance of wind turbines and enhance their self-starting ability
+speciﬁcally at lower level of wind speeds.
+
+--- PAGE 14 ---
+Computation 2018, 6, 24 14 of 37
+3. Building Scale
+There has been renewed interest by architects, built environment engineers, developers and
+governments regarding the installation of wind turbines into urban or built environments due to their
+capability to provide delocalised power which could provide a solution to the increasing urbanisation
+and renewable energy demand and interest in low energy and sustainable buildings [ 53,54]. Wind
+turbines positioned at the rooftop of a tall building to extract wind energy, in theory, could take
+advantage of a higher area of the wind velocity proﬁle (see Figure 11) which is not signiﬁcantly affected
+by the surface roughness [55,56]. Prominent examples include, the World Trade Centre in Bahrain,
+Strata Tower in London, and Pearl River Tower in Guangzhou which have building-integrated wind
+turbines [57].
+Computation 2017, 5, x FOR PEER REVIEW  14 of 37 
+ 
+3. Building Scale 
+There has been renewed interest by architects , built environment engineers, developers and 
+governments regarding the installation of wind turbines into urban or built environments due to their 
+capability to provide delocalised power which could provide a solution to the increasing urbanisation 
+and renewable energy demand and interest in lo w energy and sustainable bu ildings [53,54]. Wind 
+turbines positioned at the rooftop of a tall building to extract wind energy, in theory, could take 
+advantage of a higher area of the wind velocity profile (see Figure 11) which is not significantly 
+affected by the surface roughness [55,56]. Promin ent examples include, the World Trade Centre in 
+Bahrain, Strata Tower in London, and Pearl River Tower in Guangzhou which have building-
+integrated wind turbines [57].  
+ 
+Figure 11. Wind velocity profile in the internal boundary layer in an urban area. 
+Currently, there are several challenges to installing wind turbines in urban areas, particularly 
+turbines near an urban environment. The main challenge is the availability of adequate wind resource 
+in these environments. The wind conditions in urban areas are highly complex due to surface 
+roughness and the presence of obstacles, i.e., buildings and structures, characterised by low wind 
+speed and high turbulence which are not desirabl e regarding power production by WTs [58,59]. 
+Furthermore, the wind turbines in buildings also raise other concerns such as aesthetic 
+dissatisfaction, vibration and aerodynamic noise [60]. 
+Several researchers have employed CFD modelling to establish the feasibility of building 
+integrated turbines. CFD can investigate how the wind flows over a building, the effect of the speed, 
+direction and turbulence of flow and the interference effects of surrounding buildings or structures. 
+It is important to carefully assess the position of the WT on a building so that the great volume of 
+power can be gathered. Figure 12 illustrates exam ples of the incorporation of large scale wind 
+turbines (roof, between buildings, within the structure) and small-scale wind turbines into buildings. 
+Ayhan and Sa ğlam [20] conducted an investigation of wind turbine installations in buildings 
+using CFD modelling. The wind flows and aerodynamics were examined according to the local 
+meteorological data and local buildings features. To achieve the grea test potential resource of wind 
+energy and prevent turbulent places, CFD was used to simulate the annual wind flows with buildings 
+to assist in locating, analysing, and designing wi nd turbines around and on buildings. The work 
+highlighted that the height of mounted WT was essential as wind can be extremely strong at rooftop 
+height. Moreover, smaller VAWTs are more advisable to use in urban areas. The typical Darrieus WT 
+was not suitable because it was observed to be too noisy, while the Savonious rotor has the drawback 
+of low power levels. Through improvement of the initial design of Darrieus by decreasing the TSR, 
+the noise can be minimised.  
+Figure 11. Wind velocity proﬁle in the internal boundary layer in an urban area.
+Currently, there are several challenges to installing wind turbines in urban areas, particularly
+turbines near an urban environment. The main challenge is the availability of adequate wind resource
+in these environments. The wind conditions in urban areas are highly complex due to surface roughness
+and the presence of obstacles, i.e., buildings and structures, characterised by low wind speed and
+high turbulence which are not desirable regarding power production by WTs [58,59]. Furthermore,
+the wind turbines in buildings also raise other concerns such as aesthetic dissatisfaction, vibration and
+aerodynamic noise [60].
+Several researchers have employed CFD modelling to establish the feasibility of building
+integrated turbines. CFD can investigate how the wind ﬂows over a building, the effect of the speed,
+direction and turbulence of ﬂow and the interference effects of surrounding buildings or structures.
+It is important to carefully assess the position of the WT on a building so that the great volume of
+power can be gathered. Figure 12 illustrates examples of the incorporation of large scale wind turbines
+(roof, between buildings, within the structure) and small-scale wind turbines into buildings.
+Ayhan and Sa˘ glam [20] conducted an investigation of wind turbine installations in buildings
+using CFD modelling. The wind ﬂows and aerodynamics were examined according to the local
+meteorological data and local buildings features. To achieve the greatest potential resource of wind
+energy and prevent turbulent places, CFD was used to simulate the annual wind ﬂows with buildings
+to assist in locating, analysing, and designing wind turbines around and on buildings. The work
+highlighted that the height of mounted WT was essential as wind can be extremely strong at rooftop
+height. Moreover, smaller VAWTs are more advisable to use in urban areas. The typical Darrieus WT
+was not suitable because it was observed to be too noisy, while the Savonious rotor has the drawback
+of low power levels. Through improvement of the initial design of Darrieus by decreasing the TSR,
+the noise can be minimised.
+
+--- PAGE 15 ---
+Computation 2018, 6, 24 15 of 37
+Computation 2017, 5, x FOR PEER REVIEW  15 of 37 
+ 
+ 
+Figure 12. Building integration of (a) large scale WTs and (b) small scale WTs. 
+The size of WTs for building integration is constrained by the available space. To highlight this 
+issue, a number of studies have tried to increase power by forcing air through a duct with a turbine 
+which accelerates velocity and increases the kinetic energy of the air. This acceleration can also be 
+attained by locating the wind turbine between tw o buildings. These increases in wind velocity 
+occurring between two buildings are also known as the Venturi effects [61] or building augmented 
+wind turbine (BAWT) [62]. Heo et al. [63] conducted CFD analysis of a 110-kW BAWT with different 
+reference wind speed and flow angles. Figure 13 shows the structure of the wind turbine and sky 
+bridge on the buildings. The turbulence mode l used was the RANS-SST. Results showed that 
+aerodynamic power production of 110 kW BAWT was more compared to 110 kW stand-alone WT 
+because of the concentration effect produced by the wind acceleration among buildings when flow 
+angle is between −30 and 15°. Because of the steady rotational direction of the WT, the impact of flow 
+angle showed unsymmetrical nature.  
+ 
+Figure 13. Configuration of the 110-kW wind turbine and buildings with a sky bridge studied in [63]. 
+Figure 12. Building integration of (a) large scale WTs and (b) small scale WTs.
+The size of WTs for building integration is constrained by the available space. To highlight
+this issue, a number of studies have tried to increase power by forcing air through a duct with a
+turbine which accelerates velocity and increases the kinetic energy of the air. This acceleration can
+also be attained by locating the wind turbine between two buildings. These increases in wind velocity
+occurring between two buildings are also known as the Venturi effects [61] or building augmented
+wind turbine (BAWT) [62]. Heo et al. [63] conducted CFD analysis of a 110-kW BAWT with different
+reference wind speed and ﬂow angles. Figure 13 shows the structure of the wind turbine and sky bridge
+on the buildings. The turbulence model used was the RANS-SST. Results showed that aerodynamic
+power production of 110 kW BAWT was more compared to 110 kW stand-alone WT because of the
+concentration effect produced by the wind acceleration among buildings when ﬂow angle is between
+−30 and 15◦. Because of the steady rotational direction of the WT, the impact of ﬂow angle showed
+unsymmetrical nature.
+Computation 2017, 5, x FOR PEER REVIEW  15 of 37 
+ 
+ 
+Figure 12. Building integration of (a) large scale WTs and (b) small scale WTs. 
+The size of WTs for building integration is constrained by the available space. To highlight this 
+issue, a number of studies have tried to increase power by forcing air through a duct with a turbine 
+which accelerates velocity and increases the kinetic energy of the air. This acceleration can also be 
+attained by locating the wind turbine between tw o buildings. These increases in wind velocity 
+occurring between two buildings are also known as the Venturi effects [61] or building augmented 
+wind turbine (BAWT) [62]. Heo et al. [63] conducted CFD analysis of a 110-kW BAWT with different 
+reference wind speed and flow angles. Figure 13 shows the structure of the wind turbine and sky 
+bridge on the buildings. The turbulence mode l used was the RANS-SST. Results showed that 
+aerodynamic power production of 110 kW BAWT was more compared to 110 kW stand-alone WT 
+because of the concentration effect produced by the wind acceleration among buildings when flow 
+angle is between −30 and 15°. Because of the steady rotational direction of the WT, the impact of flow 
+angle showed unsymmetrical nature.  
+ 
+Figure 13. Configuration of the 110-kW wind turbine and buildings with a sky bridge studied in [63]. 
+Figure 13. Conﬁguration of the 110-kW wind turbine and buildings with a sky bridge studied in [63].
+
+--- PAGE 16 ---
+Computation 2018, 6, 24 16 of 37
+A similar study by Chaudhry et al. [ 64] also used CFD to analyse the efﬁciency of BAWT but
+focused on the shape or structural morphology of the building. The performance of the turbines
+integrated into buildings with triangular, square and circular cross-sections (see Figure 14) was
+analysed and compared with a benchmark model which was based on the Bahrain Trade Centre. Based
+on the simulated conditions, the results showed that the circular building shape was the most effective
+orientation, particularly in the areas with a dominant wind direction. Wang et al. [ 65] established
+the relationship between potential of wind energy and two perpendicular building conﬁgurations
+(converging and diverging) by conducting CFD analysis. The results showed that, in a converging
+conﬁguration, the wind energy potential at the rooftop normally increased when the corner separation
+became bigger, while in a separating conﬁguration, it decreased gradually with corner enlargement.
+Veena et al. [66] conducted research on the optimal sitting of wind turbines with high rise buildings
+using CFD simulations. Two conﬁgurations were compared: wind turbines in between twin towers
+and building with roof top wind turbines. The use of realistic wind proﬁles gathered from a weather
+projection model was the focus of the study. Results have shown that for a standalone high-rise
+building, there was a substantial fraction on which winds were enough to be used in wind power
+production. In the case of twin buildings, WTs wind can be positioned also in between the buildings
+and not only at the roof top. The velocity of 2 m/s can be achieved for a separation distance of fraction
+0.2 and 2–2.8 m/s for 0.5.
+Computation 2017, 5, x FOR PEER REVIEW  16 of 37 
+ 
+A similar study by Chaudhry et al. [64] also us ed CFD to analyse the efficiency of BAWT but 
+focused on the shape or structural morphology of  the building. The performance of the turbines 
+integrated into buildings with triangular, square  and circular cross-sections (see Figure 14) was 
+analysed and compared with a benchmark model which was based on the Bahrain Trade Centre. 
+Based on the simulated conditions, the results showed that the circular building shape was the most 
+effective orientation, particularly in the areas wi th a dominant wind direct ion. Wang et al. [65] 
+established the relationship between potential of wind energy and two perpendicular building 
+configurations (converging and diverging) by conducting CFD analysis. The results showed that, in 
+a converging configuration, the wind energy potential at the rooftop normally increased when the 
+corner separation became bigger, while in a separating configuration, it decreased gradually with 
+corner enlargement. Veena et al. [66] conducted research on the optimal sitting of wind turbines with 
+high rise buildings using CFD simulations. Two configurations were compared: wind turbines in 
+between twin towers and building with roof top wi nd turbines. The use of realistic wind profiles 
+gathered from a weather projection model was the focus of the study. Results have shown that for a 
+standalone high-rise building, there was a substant ial fraction on which winds were enough to be 
+used in wind power production. In the case of twin buildings, WTs wind can be positioned also in 
+between the buildings and not only at the roof top. The velocity of 2 m/s can be achieved for a 
+separation distance of fraction 0.2 and 2–2.8 m/s for 0.5. 
+ 
+Figure 14. Integration of wind turbines into buildings with different shapes. 
+Locating a roof-mounted wind turbines where there is a significant separated zone will subject 
+the WT to low wind velocity and positioning it where there is high turbulence intensity could cause 
+early blade failure. Hence, CFD simulation of the wind flow around the building rooftop with wind 
+turbines could help mitigate the issues during the early stages of the design. Ledo et al. [10] studied 
+the wind flow characteristics around three typical suburban roof profiles including flat, pyramidal, 
+pitched roofs.  
+The wind flow in such areas was simulated using CFD based on SST k-ω turbulence model and 
+to search the most effective and efficient turbine place of installation. Find ings showed that power 
+outputs of WT installed on flat roofs were more consistent and with higher power as compared to 
+some roof profiles. The work of Balduzzi et al. [55,67] presented a comprehensive CFD analysis of 
+the suitability of rooftop installation of Darrieu s wind. The effects of ge ometric proportion, roof 
+shape, and building height on the performance were evaluated. Padmanabhan [68] used CFD to 
+investigate the feasibility of wind turbines on an adjustable roof to increase power production and 
+wind velocity of small WTs positioned in urban environments. 
+Figure 14. Integration of wind turbines into buildings with different shapes.
+Locating a roof-mounted wind turbines where there is a signiﬁcant separated zone will subject
+the WT to low wind velocity and positioning it where there is high turbulence intensity could cause
+early blade failure. Hence, CFD simulation of the wind ﬂow around the building rooftop with wind
+turbines could help mitigate the issues during the early stages of the design. Ledo et al. [10] studied
+the wind ﬂow characteristics around three typical suburban roof proﬁles including ﬂat, pyramidal,
+pitched roofs.
+The wind ﬂow in such areas was simulated using CFD based on SST k-ω turbulence model and
+to search the most effective and efﬁcient turbine place of installation. Findings showed that power
+outputs of WT installed on ﬂat roofs were more consistent and with higher power as compared to
+some roof proﬁles. The work of Balduzzi et al. [55,67] presented a comprehensive CFD analysis of the
+suitability of rooftop installation of Darrieus wind. The effects of geometric proportion, roof shape,
+and building height on the performance were evaluated. Padmanabhan [68] used CFD to investigate
+
+--- PAGE 17 ---
+Computation 2018, 6, 24 17 of 37
+the feasibility of wind turbines on an adjustable roof to increase power production and wind velocity
+of small WTs positioned in urban environments.
+A CFD study was conducted by Abohela et al. [ 69,70] to investigate wind ﬂow on top of six
+different roof shapes including vaulted, ﬂat, gabled, wedged, domed, and pyramidal roofs, to identify
+the most efﬁcient location of the WT and the most efﬁcient roof shape for installing WTs, as shown
+in Figure 15. Results showed that the vaulted roof was the most effective roof shape as the WT
+generated 56% more electricity compared to a stand-alone WT at the exact place with similar ﬂow
+settings. In contrary, the wedged roof showed the least accelerating effect on wind on top of it.
+The Tabrizi et al. [71] study also investigated the performance of a WT installation on a rooftop of a
+warehouse using CFD. The analysis also included the surrounding buildings to a radius of 200 m.
+Although many studies [72–75] have shown that Large Eddy Simulation (LES) presents better
+agreement with experiments than RANS in particular when predicting the behaviour of the separated
+ﬂows around buildings, its computational cost for modelling full scale geometries is very high. Hence
+RANS models are still widely used. Toja-Silva et al. [72] performed CFD simulations based on several
+RANS turbulence models of the airﬂow around different types of roof-mounted wind turbines (HAWT,
+VAWT and ducted). The focus was to replicate actual measurements data for both airﬂow velocity and
+turbulence kinetic energy around the roof of a building. The work provided guidelines on the optimum
+positioning of wind turbines on top of an isolated building model. Mohamed and Wood [73] modiﬁed
+the standard k-ε model by developing new formulation of the eddy viscosity and compared with
+previous modiﬁcations designed for stagnation regions around buildings. The results showed that the
+developed model provided more accurate k values and displayed comparable results for stream-wise
+mean velocity predicted by the SST model. Furthermore, combination of the developed model and
+eddy viscosity model provided the most accurate estimation of the velocities and turbulence. Many of
+the RANS models showed substantial over estimation of the k or normal stresses at the windward side
+of the building while other RANS models that accurately reproduced the windward side k or normal
+stresses showed signiﬁcant under estimation of the k or normal stresses above the centre or leeward
+side of the building [74].
+Toja-Silva et al. [75] expanded their work by studying the impact of roof solar panels on wind
+turbines. The solar panels were simulated with tilt angles of 10–30◦. The study highlighted that the
+recirculation vortex among the upstream edge of the roof and the ﬁrst array of solar panel had the
+highest velocity and the study recommended to position the Vertical Axis Wind Turbine in a horizontal
+position inside this vortex.
+Computation 2017, 5, x FOR PEER REVIEW  17 of 37 
+ 
+A CFD study was conducted by Abohela et al. [6 9,70] to investigate wind flow on top of six 
+different roof shapes including vaulted, flat, gabled, wedged, do med, and pyramidal roofs, to 
+identify the most efficient location of the WT and the most efficient roof shape for installing WTs, as 
+shown in Figure 15. Results showed that the vaulted roof was the most effective roof shape as the WT 
+generated 56% more electricity compared to a stand- alone WT at the exact place with similar flow 
+settings. In contrary, the wedged roof showed the leas t accelerating effect on wind on top of it. The 
+Tabrizi et al. [71] study also in vestigated the performance of a WT installation on a rooftop of a 
+warehouse using CFD. The analysis also included the surrounding buildings to a radius of 200 m.  
+Although many studies [72–75] have shown that  Large Eddy Simulation (LES) presents better 
+agreement with experiments than RANS in particular when predicting the behaviour of the separated 
+flows around buildings, its computational cost for modelling full scale geometries is very high. Hence 
+RANS models are still widely used. Toja-Silva et al. [72] performed CFD simulations based on several 
+RANS turbulence models of the airflow around different types of roof-mounted wind turbines 
+(HAWT, VAWT and ducted). The focus was to replic ate actual measurements data for both airflow 
+velocity and turbulence kinetic energy around the roof of a building. The work provided guidelines 
+on the optimum positioning of wind turbines on  top of an isolated building model. Mohamed and 
+Wood [73] modified the standard k- ε model by developing new form ulation of the eddy viscosity 
+and compared with previous modifications design ed for stagnation regions around buildings. The 
+results showed that the developed model provided more accurate k values and displayed comparable 
+results for stream-wise mean velocity predicted by the SST model. Furthermore, combination of the 
+developed model and eddy viscosity model provided th e most accurate estimation of the velocities 
+and turbulence. Many of the RANS models showed su bstantial over estimation of the k or normal 
+stresses at the windward side of the building while other RANS models that accurately reproduced 
+the windward side k or normal stresses showed si gnificant under estimation of the k or normal 
+stresses above the centre or leeward side of the building [74]. 
+Toja-Silva et al. [75] expanded their work by stud ying the impact of roof solar panels on wind 
+turbines. The solar panels were simulated with tilt  angles of 10–30°. The study highlighted that the 
+recirculation vortex among the upstream edge of th e roof and the first array of solar panel had the 
+highest velocity and the study recommended to position the Vertical Axis Wind Turbine in a 
+horizontal position inside this vortex. 
+ 
+Figure 15. Vertical stream wise velocity path lines along the central plan for the investigated roof 
+shapes [69]. 
+Wang et al. [76] studied the effect of different forms (flat, trough, double-pitched, gable) of a 
+canopy roof on the airflow over the roof and the potential wind energy generation using CFD 
+simulation. The results showed that under the flat type canopy there is minimal amplification of wind 
+energy amplification. The addition of an overhang to the upstream of the flat canopy slightly 
+improved the wind concentration under the canopy, however, it was disadvantageous for the region 
+Figure 15. Vertical stream wise velocity path lines along the central plan for the investigated
+roof shapes [69].
+
+--- PAGE 18 ---
+Computation 2018, 6, 24 18 of 37
+Wang et al. [ 76] studied the effect of different forms (ﬂat, trough, double-pitched, gable) of
+a canopy roof on the airﬂow over the roof and the potential wind energy generation using CFD
+simulation. The results showed that under the ﬂat type canopy there is minimal ampliﬁcation of wind
+energy ampliﬁcation. The addition of an overhang to the upstream of the ﬂat canopy slightly improved
+the wind concentration under the canopy, however, it was disadvantageous for the region above it (no
+concentration of wind). The trough conﬁguration showed improved wind concentration compared to
+the ﬂat type mainly under its canopy while the gable conﬁguration mainly above its canopy. The double
+pitched type with a 20◦ pitch angle was found to be the best in terms of wind concentration.
+CFD was used to evaluate the impacts of heights and simple house shapes on the air ﬂow reaching
+wind turbines in the study of White and Wakes [77]. Municipal governments in New Zealand have
+authority to impose height of the building constraint in rural areas, including the WTs. Currently,
+there is no sufﬁcient information to understand which height limitations may reduce wind resource
+use by small WTs placed in these areas. The study found that permitted structure height is not high,
+forcing either acceptance of sub-optimal turbine output or length planning consent process. Municipal
+governments can minimise the barriers to small wind turbine installation through taking taller towers
+into account, in the range of 15–20 m. This range is transferrable to all rural area, where a small number
+of small turbines are recognised for installation near dwellings.
+Several studies focused on the impact of surrounding buildings on the performance of BIWT [78–82].
+Zhou et al. [19] focused on ﬁnding the most efﬁcient and effective design that could accelerate the
+speed of wind ﬂow for wind turbines in low-rise residential buildings. Figure 16 shows an example
+of the wind ampliﬁcation effect of the designed building shape in a sample building. According
+to the assessment between different building shapes and CFD assessment using Phoenics software,
+the building shape of composite prism can enable the harvesting of most of the wind power. The tested
+building shape was later tested in a simulated environment of a residential area in China. The long-term
+community system, local wind conditions, and the comfort level needed were all considered in the
+simulation model. The result of the study showed that using wind energy harvesting in low rise
+residential buildings by adopting the proposed building composite prism shape has a great potential.
+Computation 2017, 5, x FOR PEER REVIEW  18 of 37 
+ 
+above it (no concentration of wind). The trough configuration showed improved wind concentration 
+compared to the flat type mainly under its canopy while the gable configuration mainly above its 
+canopy. The double pitched type with a 20° pitch angle was found to be the best in terms of wind 
+concentration.  
+CFD was used to evaluate the impacts of heig hts and simple house shapes on the air flow 
+reaching wind turbines in the study of White and Wakes [77]. Municipal governments in New 
+Zealand have authority to impose height of the building constraint in rural areas, including the WTs. 
+Currently, there is no sufficient information to understand which height limitations may reduce wind 
+resource use by small WTs placed in these areas. The study found that permitted structure height is 
+not high, forcing either acceptance of sub-optimal turbine output or length planning consent process. 
+Municipal governments can minimise the barriers to small wind turbine installation through taking 
+taller towers into account, in the range of 15–20 m. This range is transferrable to all rural area, where 
+a small number of small turbines are recognised for installation near dwellings.  
+Several studies focused on the impact of surro unding buildings on the performance of BIWT 
+[78–82]. Zhou et al. [19] focused on finding the most efficient and effective design that could accelerate 
+the speed of wind flow for wind turbines in low- rise residential buildings. Figure 16 shows an 
+example of the wind amplification effect of the designed building shape in a sample building. 
+According to the assessment between different building shapes and CFD assessment using Phoenics 
+software, the building shape of composite prism can enable the harvesting of most of the wind power. 
+The tested building shape was later tested in a simulated environment of a residential area in China. 
+The long-term community system, local wind cond itions, and the comfort level needed were all 
+considered in the simulation model. The result of the study showed that using wind energy 
+harvesting in low rise residential buildings by adopting the proposed building composite prism 
+shape has a great potential.  
+ 
+Figure 16. Wind amplification effect of the designed building shape in sample building(s) [19]. 
+Micro sitting of wind turbines installed at the rooftop in an urban environment was investigated 
+in Wang et al. [81] study using CFD simulation to  analysed the wind turbulence behaviours on the 
+Engineering and Technology Building (ETB) on campus according to the urban ABL inflow, and the 
+outcomes were validated by lidar measurements. The micrositing method of roof mounted WT was 
+developed based on the CFD simulations that contai ns accurate and preliminary micrositings. The 
+results suggested that the optimu m installation height was 1.51–1.70 times theheight range of 
+building and the best locations were at the front position where the acceleration of the wind reaches 
+the maximum, as the wind direction changes. The methods proposed in this study could offer a viable 
+schem for micrositing of WT installed at the rooftop in urban areas. 
+Figure 16. Wind ampliﬁcation effect of the designed building shape in sample building(s) [19].
+Micro sitting of wind turbines installed at the rooftop in an urban environment was investigated
+in Wang et al. [81] study using CFD simulation to analysed the wind turbulence behaviours on the
+Engineering and Technology Building (ETB) on campus according to the urban ABL inﬂow, and the
+outcomes were validated by lidar measurements. The micrositing method of roof mounted WT
+was developed based on the CFD simulations that contains accurate and preliminary micrositings.
+
+--- PAGE 19 ---
+Computation 2018, 6, 24 19 of 37
+The results suggested that the optimum installation height was 1.51–1.70 times theheight range of
+building and the best locations were at the front position where the acceleration of the wind reaches
+the maximum, as the wind direction changes. The methods proposed in this study could offer a viable
+schem for micrositing of WT installed at the rooftop in urban areas.
+Sunderland et al. [ 6] presented two models which can consider issues such as wind velocity
+variation and how it affects the turbine and wind velocity variation which are entirely based on
+the standard deviation within successive 10-min time intervals and observed mean wind speed.
+These approaches were based on turbulence intensity, appreciation of the standards metric, and in
+conjunction with the power curve of a 2.5-kW WT. The ﬁrst method was an adaptation of a model based
+on the initial results to measure the loss of power performance of turbines with the use of Gaussian
+probability distribution to stimulate turbulence. The second method overcomes these barriers by
+the novel application of the Weibull Distribution. The ﬁrst and second models were assessed at
+suburban and urban locations in Ireland, where sonic anemometry was installed at around 1.5 times
+the standard height of the buildings at particular areas. According to the results of the investigation,
+it was suggested that both methods can replicate this.
+Yang et al. [82] developed an assessment methodology based on CFD to identify the potential
+mounting locations of WTs and calculate the generation while considering the impact of the local
+terrain. The CFD model was validated with ﬁeld experiments and the results of the realisable k- ε
+model agreed well with the experimental data. The authors highlighted the difference between the
+method they proposed and those recommended in the literature which had ﬂaws in offering optimum
+mounting locations in small-scale environments.
+Several authors [83,84] explored the potential of unconventional methods of incorporation of
+wind energy systems into the built environment. Park et al. [ 83] proposed and assessed a BIWT
+systems incorporated into the building façade which combines a series of guide vanes to re-direct and
+accelerate the wind into a rotor. The work used CFD to simulate and optimise the system conﬁguration
+which was also validated by scaled experiments. The results showed that the system can accelerate the
+wind velocity to satisfactory levels and, therefore, increases power production. Hassanli et al. [84] used
+CFD modelling to assess the characteristics of the ﬂow in a Double-Skin Façade (DSF) system with
+openings for harvesting wind energy in high rise buildings. The model was assessed with wind tunnel
+experiments and a good agreement was found between the results (15% discrepancy). The results
+showed that the uniformity of the ﬂow improved while the turbulence progressively decays as the
+ﬂow progressed through the DSF cavity.
+Table 2 summarises the different CFD studies on building integrated wind turbines in urban
+areas. The studies highlighted the complex wind conditions in urban areas which presents major
+challenges for the installation of WTs. The wind conditions in urban locations are very complex due
+to surface roughness and the presence of obstacles, i.e., buildings and structures, characterised with
+low wind speed and high turbulence which are not desirable with regards to power generation by
+wind turbines. Also, there is uncertainty and limited understanding regarding how the turbulence
+within urban areas affects the WT effectiveness. Several researchers have employed CFD modelling to
+establish the feasibility of roof- or building-integrated turbines. CFD was utilised to study how the
+wind ﬂows on a building or a roof, the effect of the speed, direction and turbulence of ﬂow and the
+interference effects of surrounding buildings or structures on the wind turbine. Many studies used
+CFD simulation on WTs integrated in a building to understand the wind ﬂow around the building and
+use the result to optimise the positioning of the wind turbines and maximise the power generation.
+Similar to the small-scale wind turbines, many of the CFD studies used low order models and few
+investigations used models such as LES and Reynolds Stress Transport models.
+
+--- PAGE 20 ---
+Computation 2018, 6, 24 20 of 37
+Table 2. Wind Turbine Assessment—Building Mounted Wind Turbine.
+Author Type/Integration Number of WT Capacity Method/Tool Key Findings
+Ayhan and Saglam (2012)Building mounted wind
+power systems - 1.4 kW FLUENT, 3D,
+standard k-ε
+The typical Darrieus WT was not suitable as it was too noisy. Savonius WT rotor
+shortcoming was its low per power coefﬁcient.
+Decreasing the design TSR and through using blade sweep, noise level can be
+reduced. Standard dimensions were 10–20% of the characteristic building height.
+Heo et al. (2016) Between two buildings 2 110 kW CFX, URANS, 3D,
+SST k-ε
+The aerodynamic power production of 110 kW wind turbine installed on a building
+was higher as compared to a stand-alone 110 kW WT because of the concentration
+effect caused by the wind speed acceleration between buildings. Moreover, this
+advantage showed in ﬂow angle between−30 and 15◦. Because of the ﬁxed
+rotational direction of the WT, the effect of ﬂow angle demonstrated asymmetric
+condition. It is also shown that to exceed Betz limit of 0.593 is possible by the effect of
+buildings similar to the ducts and shrouds.
+Chaudhry et al. (2014) Between two buildings 3 26.9 kW FLUENT RANS, 3D,
+standard k-ε
+Results of the investigation showed that circular building morphology was the most
+effective buildingshape, speciﬁcally suitable to areas with a dominant prevailing
+wind direction.
+Wang et al. (2015) Between two buildings 2 - FLUENT RANS, 3D,
+standard k-ε
+The results demonstrated that in converging inlet mode, wind energy potential on the
+roof rises reasonably as the corner separation becomes larger, whereas in diverging
+inlet mode it reduces gradually with corner enlargement. When compared with
+isolated building, most of the corner conﬁgurations investigated demonstrated more
+wind energy density over the roof.
+Veena et al. (2013) WT on high rise buildings3 - Open FOAM,
+GAMBIT
+Reattachment length decreases on increasing the separation distance. The highest
+velocity rate on the second building was almost similar to that of the ﬁrst building for
+non-dimensional separation distance up to 0.2 while for greater separations,
+the velocity reduces to 75%.
+Zhou et al. (2017) Micro-wind utilisation in
+low-rise buildings - - FLUENT, k-ε
+turbulence
+The potential of applying wind energy in low-rise residential buildings is enormous
+through implementing the proposed building shape of composite prism. Results
+showed great potential for wind energy implementation in built environment.
+Balduzzi 2012
+Darrieus VAWT installed
+at the rooftop of a
+building
+- -
+OpenFOAM, 2D,
+SIMPLE, Standard ke
+3 turbulence
+The study showed 70%notable increase of the capacity factor in the rooftop area of
+installation building can be reached it was reasonably higher compared to the
+surrounding buildings and optimum geometric proportions of the building itself with
+respect to its upwind building were achieved; if not, a continuous detriment of the
+potential energy was observed.
+Tabrizi, 2014 Rooftop wind turbines - - ANSYS CFX 14, WAsP
+Analysis of the model demonstrated that the outcome was mainly sensitive to
+building height and shape, roof shape, turbine installation height and location,
+and wind direction.
+Toja-Silva, 2015 HAWT, VAWT - - OpenFOAM LES,
+RANS
+The most practical areas to install HAWT were above z/0.1 H = 9 from the roof
+surface upstream and above z/0.3 H = 1 downstream. It was suggested to incline the
+HAWT by 5◦ downwards at the upstream region below z/0.3 H = 1. The application
+of VAWT was suggested below these heights. The VAWT installation in horizontal
+position at the central-upstream area near to the roof surface was also taken into
+consideration, to make use of the recirculation of the ﬂow.

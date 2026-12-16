@@ -1,0 +1,74 @@
+{
+  "id": 15,
+  "slug": "15-jin-mao-tower",
+  "tier": "canon",
+  "name": "Jin Mao Tower",
+  "city": "Shanghai",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 420.53,
+  "height_tip_m": 420.5,
+  "height_occupied_m": 348.4,
+  "floors_above": 88,
+  "floors_below": 3,
+  "tower_gfa_m2": 289500,
+  "num_elevators": 61,
+  "top_elevator_speed_ms": 9,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Hotel / Office",
+  "completion_year": 1999,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/jin-mao-tower/189",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Pudong Lujiazui 6-story banquet/retail podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Stepped Pagoda Cruciform / Square-Octagon",
+    "primary_aero_tactic": "13 Harmonic Setbacks (Base-8 Rhythm)",
+    "corner_treatment": "Notched / Re-entrant Stepped Corners",
+    "taper_ratio_top_to_base": 0.42,
+    "setback_count": 13,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Tiered pagoda setbacks disrupt typhoon vortices up to 200 km/h"
+  },
+  "structural_system": {
+    "typology_family": "Octagonal RC Core + 8 Composite Supercolumns + Steel Outriggers",
+    "lateral_system": "Octagonal RC shear core + 2-story steel outriggers (F24-26, 51-53, 85-87) + 8 composite supercolumns",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.24,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 61,
+    "top_elevator_speed_ms": 9
+  },
+  "facade_tectonics": {
+    "expression": "Stainless steel, aluminum lattice & glass expressing structural supercolumn grid",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Composite outriggers + upper hotel pool mass effect"
+  },
+  "sustainability_mep": {
+    "highlights": "35-story central hotel atrium brings daylight to interior core"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.5,
+    "slenderness_occ_est": 6.21,
+    "base_width_est_m": 56.1,
+    "top_width_est_m": 23.6,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 88
+  }
+}

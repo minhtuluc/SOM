@@ -1,0 +1,804 @@
+--- PAGE 1 ---
+Vol.:(0123456789)
+ Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5
+Discover Civil Engineering
+Perspective
+Historical background, current trends and future prospects 
+of supertall buildings
+Tanmoy Konar1 
+Received: 26 November 2024 / Accepted: 4 February 2025
+© The Author(s) 2025  OPEN
+Abstract
+Skyscrapers having a height of 300 m or more, but less than 600 m, are designated as supertall buildings. The first super-
+tall building was constructed in New York City in the year 1930. During the next few decades, only a few more supertall 
+buildings were constructed in the cities of Chicago, New York City, and Houston, all in the USA. The first supertall build-
+ing outside the USA was built in the year 1990, and gradually it became a global phenomenon. Since 2010, a dramatic 
+increase in the number of supertall buildings has been observed. Construction of supertall buildings is an expanding field 
+of study, driven by advancements in technology and the need to address various emerging challenges in a constantly 
+evolving world. This paper presents an in-depth analysis of the engineering factors and non-engineering factors that 
+shaped the current trends of supertall building construction. The chief engineering factors are developments in high-
+strength materials, innovative structural systems, vertical transportation systems, aerodynamic shaping of structures, and 
+supplemental damping technology; while the non-engineering factors include urbanization, economic growth, global 
+competition, architectural ambition, and symbolic significance. The historical background leading to the emergence of 
+supertall buildings is discussed. The paper also looked into the current challenges and explored the future directions for 
+advancements in this rapidly evolving domain.
+Keywords Supertall building · Skyscraper · Sustainability · Urbanization · Aerodynamic shaping · Supplemental 
+damping
+1 Introduction
+The construction of skyscrapers has become a distinctive feature in the skylines of modern cities, a trend driven by rapid 
+urbanization, advances in engineering, and a demand for iconic, space-efficient architecture [1 –4]. Cities around the 
+world, from San Francisco to Tokyo, have witnessed an unprecedented proliferation of skyscrapers, which, beyond their 
+impressive heights, embody the technological and aesthetic ambitions of contemporary urban design. Skyscrapers fulfil 
+both functional and symbolic roles, addressing the space constraints of densely populated urban areas while serving as 
+architectural landmarks that reflect the aspirations of growing economies [5 ].
+In a general term, a skyscraper can be defined as a tall, multi-story building characterized by exceptional height relative 
+to other buildings of its time [6]. Based on their height, the Council on Tall Buildings and Urban Habitat (CTBUH) classified 
+skyscrapers into three groups, namely, tall buildings (architectural height of the building < 300 m), supertall buildings 
+(300 m ≤ architectural height of the building < 600 m), and mega-tall buildings (architectural height of the building ≥ 
+ * Tanmoy Konar, 3tanmoykonar@gmail.com | 1Department of Civil Engineering, West Bengal Police Housing and Infrastructure 
+Development Corporation Limited, Salt Lake, Kolkata 700091, India.
+
+--- PAGE 2 ---
+Vol:.(1234567890)
+Perspective  
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5
+600 m) [7 ]. Here, the architectural height of the building is defined as the vertical distance between the bottom level 
+of the lowest, significant, open-air, pedestrian entrance to the architectural top of the building, including spires, but 
+excluding flagpoles, signage, antennae, or other technical-functional equipment.
+As of October 2024, only four completed buildings worldwide fall into the category of mega-tall buildings. However, 
+recent decades have seen a substantial increase in the construction of tall and supertall skyscrapers [1 ], with the num-
+ber of supertall buildings growing significantly since the late twentieth century, which is a milestone in modern urban 
+development. This paper examines this phenomenon, exploring the factors driving the rapid rise in supertall building 
+construction, and analysing the present challenges and future directions for advancements in this field.
+The structure of this paper is organized as follows: Sect.  2 provides a historical background on the development of 
+supertall buildings. In Sect. 3, the current state-of-the-art in supertall building construction is examined. Section 4 analy-
+ses the engineering and non-engineering factors contributing to the rapid growth in the number of supertall buildings. 
+Section  5 addresses the challenges faced by the industry in constructing supertall buildings, while Sect.  6 discusses 
+potential future directions for advancements in this field. Finally, concluding remarks are presented in Sect.  7.
+2  Historical background
+The Bent Pyramid (see Fig. 1a), constructed under the reign of King Snefru (circa 2575–2551 BCE) and located in present-
+day Dahshur, Egypt, is arguably the earliest man-made structure to exceed 100 m in height [8 , 9]. This monumental 
+pyramid reflects the early Egyptian mastery of large-scale construction. Following the reign of Snefru, his son, King Khufu 
+(circa 2543–2436 BCE), further advanced pyramid construction with the Great Pyramid at Giza, originally standing at an 
+impressive 147 m. Over millennia, natural erosion and the removal of the original limestone casing stones have reduced 
+the pyramid’s height to approximately 137 m [10].
+For thousands of years, the Great Pyramid held the title of the tallest man-made structure globally, with no other 
+built structure surpassing its height until the early fourteenth century, when Gothic cathedrals in Europe began to reach 
+heights exceeding 100 m [11, 12]. The technological advancements that enabled these Gothic cathedrals to reach such 
+heights emerged gradually over the preceding centuries and cantered around several key structural innovations, such as 
+rib vault, flying buttress, and pointed arch. The Old St. Paul’s Cathedral in London (see Fig. 1b), completed around 1310 
+AD, featured a spire reaching a height of 149 m from the ground [13]. Following this, numerous tall cathedrals were con-
+structed across Europe, with several having spire heights surpassing the 150-m mark. Notable examples include Lincoln 
+Cathedral in Lincoln, England; St. Mary’s Church in Stralsund, Germany; and the Cathedral of Saint Peter of Beauvais in 
+Beauvais, France. The Ulm Minster in Germany (see Fig.  1c), standing 161.5 m tall, was constructed between 1377 and 
+1890 AD and remains the tallest cathedral to date.
+In other regions of the world, evidence exists of ancient structures exceeding 100 m in height. Notable examples 
+include the Kanishka Stupa, located in present-day Pakistan and completed around 200 AD [17]; the Jetavanaramaya 
+stupa in Sri Lanka, built between 273 and 301 AD [18]; and the wooden Yongning Pagoda in Luoyang, China, dating 
+back to the sixth century [19].
+Fig. 1  a The Bent Pyramid 
+[14], b A model of the Old St. 
+Paul’s Cathedral [15], c Ulm 
+Minster [16]
+
+--- PAGE 3 ---
+Vol.:(0123456789)
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5 
+ 
+ Perspective
+The industrial revolution, which began in Europe in the mid-eighteenth century, marked a pivotal shift in the quest 
+for greater building heights. Advances in structural engineering, along with innovations in iron and steel production 
+and the development of elevator technology, enabled the construction of taller, lighter, and stronger structures. A 
+significant milestone achiever during this era was the completion of the Eiffel Tower in Paris in 1889, which became 
+the first man-made structure to reach an architectural height of 300 m [20].
+The structures discussed thus far represent symbols of imperial prosperity, religious devotion, or milestones in 
+technological and societal advancement. None of these structures were intended for permanent habitation or daily 
+commercial use. However, technological advancements in the late 19th and early twentieth centuries revolutionized 
+building construction practices and laid the groundwork for early skyscrapers. The invention of steel-frame con-
+struction replaced traditional load-bearing masonry with a skeletal structure capable of supporting unprecedented 
+heights [21]. This innovation not only allowed for taller buildings but also enabled thinner walls, larger windows, and 
+more flexible interior layouts. Equally transformative were the developments in elevator technology. In 1853, Elisha 
+Graves Otis developed a special safety brake that made vertical transportation safe and practical [22]. The first pas-
+senger elevator with the special safety brake went into service on March 23, 1857 [23]. By the late nineteenth century, 
+electric elevators had become faster and more reliable. The first building that truly capitalized on these technologi-
+cal advancements was the 43 m tall Equitable Life Assurance Building (see Fig.  2a), constructed in New York in 1870 
+[24]. Many researchers considered this building to be the first skyscraper [21, 24, 25]. Following the construction of 
+the Equitable Life Assurance  Building, many skyscrapers were subsequently built across the United States. In 1909, 
+the Metropolitan Life Insurance Company Tower (see Fig.  2b) in New York set a new benchmark by surpassing the 
+200-m height barrier. The world’s first supertall building, the 319-m Chrysler Building (see Fig.  2c), also in New York, 
+topped out in 1930. This achievement was quickly followed by the completion of the Empire State Building in 1931, 
+reaching an impressive height of 381 m and transforming the New York City skyline.
+However, the onset of World War II and the subsequent economic challenges led to a hiatus in the construction of 
+supertall buildings, which lasted until 1968. After this period, supertall buildings once again began to emerge in the 
+United States. By the late twentieth century, Asia had become global leaders in supertall building construction, dem-
+onstrating both technological advancements and a shift in economic and cultural influence in high-rise architecture.
+3  Supertall building in the twenty‑first century and current state‑of‑the‑art
+The trend in the construction of supertall buildings globally can be categorized into three distinct phases: 1930–1989, 
+1990–2009, and from 2010 onward. Figure  3 illustrates the cumulative growth of these structures worldwide from 
+1930 to 2024, with each phase marked accordingly. During the initial phase (1930–1989), which spanned six decades, 
+only ten supertall buildings were completed globally. These structures were concentrated in three US cities, namely, 
+Chicago, New York City, and Houston [29]. Of the ten buildings constructed, nine were designated primarily for com-
+mercial purposes, while only the John Hancock Center in Chicago featured mixed-use spaces [30], with residential 
+Fig. 2  a Equitable Life 
+Assurance Building [26], 
+b Metropolitan Life Insur-
+ance Company Tower [27], c 
+Chrysler Building [28]
+
+--- PAGE 4 ---
+Vol:.(1234567890)
+Perspective  
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5
+floors from the 44th to the 92nd stories. By the end of this phase, the 442 m tall Willis Tower or Sears Tower (see 
+Fig. 4a), also located in Chicago, held the distinction of being the tallest building in the world [31].
+During the second phase (1990–2009), a total of 33 supertall buildings were constructed, while two supertall 
+buildings, the One and Two World Trade Centers in New York, were demolished during the September 11, 2001, 
+terrorist attacks [37 ]. This brought the global count of supertall buildings to 41 by the end of the period. The expan -
+sion of supertall buildings during this phase was largely driven by developments in Asia, especially in China and the 
+UAE, reflecting the region’s growing prominence in high-rise construction and urbanization. Notably, this period 
+saw the completion of the Bank of China Tower (see Fig.  4b) in Hong Kong (1990), marking the first supertall build-
+ing constructed outside the USA [38]. Oceania also witnessed its first supertall building, the 323 m tall Q1 building 
+(see Fig. 4c) in Gold Coast, Australia, completed in 2005 [39]. By the end of this period, the 508 m tall Taipei 101 (see 
+Fig. 4d) had become the tallest building globally. The majority of supertall buildings constructed during this phase 
+were dedicated to commercial purposes, although there was a growing presence of residential and mixed-use build-
+ings. This shift reflects an evolving trend in the utilization of supertall buildings.
+The third phase, that is, 2010 onwards, saw a notable increase in the construction of supertall buildings worldwide 
+[39], with projections indicating that the total number of completed supertall structures will exceed 250 by the end 
+of 2025. This upward trend in the cumulative growth of supertall buildings globally post-2009 is clear from Fig.  3. 
+During this period, the epicentre of supertall construction activity shifted predominantly to China. This shift is further 
+highlighted in Fig.  5, which shows the number of supertall buildings in 1989, 2009, and 2024 across the ten countries 
+with the highest counts of such buildings. Currently, China alone accounts for more than half of all supertall buildings 
+worldwide. Additionally, the UAE has surpassed the USA in terms of the number of supertall buildings constructed.
+As of now, all continents except Antarctica have at least one supertall building. The Gran Torre Santiago in Chile, 
+illustrated in Fig.  4e, holds the distinction of being the only supertall building in South America and was completed 
+in 2014 [40]. Africa has recently got its first supertall building with the completion of the 394-m Iconic Tower in 
+Cairo, Egypt, as shown in Fig.  4f [41]. This landmark was officially topped off in 2024. Here it is pertinent to mention 
+that 80% of supertall buildings are located in Asia, while approximately 14% are situated in North America [42, 43].
+City-wise data reveals that Dubai has the highest concentration of completed supertall buildings, with a total of 31 
+[42]. Shenzhen is in second position with 21 supertall buildings, followed by New York City with 17 and Guangzhou with 
+11, completing the top four. Worldwide, there are 68 cities with at least one completed supertall building. Half of these 
+68 cities are located in China [42].
+Fig. 3  Cumulative number of 
+supertall buildings between 
+1930 and 2024 (Based on the 
+data obtained from Council 
+on Tall Buildings and Urban 
+Habitat [29])
+
+--- PAGE 5 ---
+Vol.:(0123456789)
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5 
+ 
+ Perspective
+Fig. 4  a Willis Tower, Chicago 
+[32], b Bank of China Tower, 
+Hong Kong [30], c Q1 Build-
+ing, Gold Coast [33], d Taipei 
+101, Taipei [34], e Gran Torre 
+Santiago, Santiago [35], f 
+Iconic Tower, Cairo [36]
+Fig. 5  Top ten countries with 
+the maximum number of 
+supertall buildings (Based on 
+the data obtained from Coun-
+cil on Tall Buildings and Urban 
+Habitat [29])
+
+--- PAGE 6 ---
+Vol:.(1234567890)
+Perspective  
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5
+4  Factors contributing to rapid growth in supertall buildings
+The rapid growth of supertall buildings is influenced by a combination of engineering and non-engineering factors 
+[1, 44–46]. The major factors, as per the opinion of the author, are illustrated in Fig.  6. In this section, those factors are 
+explained in detail.
+4.1  Engineering factors
+The key engineering factors that acted as catalysts to the rapid increase in supertall building construction include devel-
+opments in high-strength materials, innovative structural systems, vertical transportation systems, aerodynamic shaping 
+of structures, supplemental damping technology, and computational technique.
+ i. High-strength materials: Innovations in materials science, such as the development of high-strength and ultra-high-
+strength concrete [47], as well as steel [48], have markedly improved the load-bearing capacities of buildings. For 
+example, the concrete used for the construction of Taipei 101 has a characteristic compressive strength of 70 MPa, 
+while the structural steel has a characteristic tensile strength of 420 MPa [49]. These advanced materials, capable of 
+withstanding increased stress, enable the construction of slimmer yet structurally sound buildings. This reduction 
+in structural mass decreases the overall weight, permitting additional floors within the same structural footprint. 
+Furthermore, advancements in flowable and self-compacting concrete have facilitated the efficient transport of 
+concrete to great heights, a critical requirement in supertall construction [47]. Additionally, concrete-steel com-
+posite construction has emerged as a pivotal technique in supertall buildings, combining the strengths of both 
+materials to optimize structural resilience and load distribution [50].
+ ii. Innovative structural system: The advancement of innovative structural systems is pivotal in facilitating the con-
+struction of supertall buildings. Structural solutions such as the bundled tube, core-outrigger, super-frame, dia-
+grid, and braced mega-tube systems [51] significantly enhance the lateral stability of these supertall structures, 
+particularly under extreme loading conditions, including dynamic forces from high winds or seismic activity. This 
+Fig. 6  Major factors con-
+tributing to rapid growth in 
+supertall buildings
+Major Factors contributing to rapid 
+growth in supertall buildings
+Engineering factors
+High-strength materials
+Innovative structural 
+system
+Vertical transportation 
+system
+Aerodynamic shaping of 
+structures
+Supplemental damper
+Advanced computational 
+technique
+Advancement in other 
+cutting-edge technologies 
+Non-engineering 
+factors
+Rapid urbanization
+Economic growth
+Global competition and 
+architectural ambition
+Cultural and symbolic 
+significance
+
+--- PAGE 7 ---
+Vol.:(0123456789)
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5 
+ 
+ Perspective
+is essential due to the considerable height and exposure of such structures. Additionally, these structural systems 
+are designed to ensure that lateral displacements remain within acceptable limits, thus enhancing the comfort 
+of occupants and overcoming other serviceability issues [52 ]. Schematics of some of these advanced structural 
+systems are shown in Fig. 7.
+ iii. Vertical transportation system: Effective vertical transportation technology is an essential aspect of the construction 
+and development of supertall buildings. Advancements in elevator technology, such as the development of high-
+speed elevators, innovative braking systems, and destination control systems, have significantly enhanced both 
+the speed and efficacy of vertical movement. Moreover, many novel varieties of elevators have been developed 
+to suit supertall buildings. These include double-deck elevators, heavy-duty twin traction elevators, and multi-
+directional maglev elevators (see Fig. 8) [45]. These innovations contribute to the practicality and functionality of 
+taller buildings for everyday use, supporting their viability and accessibility for occupants.
+ iv. Aerodynamic shaping of structures: Supertall buildings, due to their considerable height and slenderness, are 
+particularly susceptible to the dynamic impacts of wind. Proper aerodynamic shaping of these structures can sig-
+nificantly mitigate these effects. Techniques used in aerodynamic shaping include tapering, setbacks, openings in 
+the building façade, helical twists, and chamfered corners [55, 56]. Photographs of some of the supertall buildings 
+with aerodynamic shaping are shown in Fig.  9. These designs disrupt wind flow patterns, leading to a reduction 
+in vortex shedding, which is a primary cause of wind-induced vibrations. Moreover, advancements in wind tunnel 
+testing facilities enable engineers to perform comprehensive analyses of how different building shapes interact 
+Fig. 7  Some of the innovative structural systems used in supertall buildings: a bundled tube, b core-outrigger, c super-frame, d diagrid, and 
+e braced mega-tube
+Fig. 8  a Double-deck elevator 
+[53], b Heavy-duty twin trac-
+tion elevator [54], c Multi-
+directional maglev eleva-
+tors [121]
+
+--- PAGE 8 ---
+Vol:.(1234567890)
+Perspective  
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5
+with wind flow during the design phase. This empirical approach provides valuable insights that inform adjust -
+ments to the building’s geometry, ensuring optimal performance under real-world conditions [57].
+ v. Supplemental damper: Despite the implementation of innovative structural systems and aerodynamic shaping, 
+the lateral vibrations of supertall buildings under design loads may sometimes exceed acceptable limits [63, 64]. 
+In such instances, supplemental damping devices are employed to reduce these vibrations to within permissible 
+levels. A well-designed supplemental damping device, integrated into the building structure, absorbs and dis-
+sipates a portion of the energy imparted by external excitations, such as wind or seismic activity. This reduces the 
+overall amount of energy responsible for structural vibration, thereby mitigating the amplitude of vibration and 
+enhancing the stability of the building and occupants’ comfort. Various types of damping devices, including tuned 
+mass dampers, tuned sloshing dampers, tuned liquid column dampers, fluid viscous dampers, viscoelastic dampers, 
+metallic dampers, and friction dampers, have been developed and successfully implemented in civil engineering 
+structures [65, 66]. Among these dampers, tuned mass dampers and tuned sloshing dampers are particularly effec-
+tive for supertall buildings. Some examples of supertall buildings where such dampers have been implemented 
+are listed in Table  1. In recent years, research has been conducted on several new varieties of dampers, such as 
+tuned mass damper inerter and inerter-assisted compliant liquid damper, that would be more effective for tall and 
+supertall buildings [67, 68].
+ vi. Advanced computational technique: Another important contributor to the rapid growth in the construction of 
+supertall buildings is advancements in computational techniques. The invention and evolution of computers, along 
+Fig. 9  Supertall buildings with aerodynamic shaping: a The Shard (tapering) [58], b Zifeng Tower (setbacks) [59], c The Shanghai World 
+Financial Center (openings in building façade) [60], d Cayan Tower (helical twists) [61], e Taipei 101 (chamfered corners) [62]
+Table 1  Example of supertall 
+buildings with supplemental 
+damper
+Supertall buildings Type of damper installed References
+Ping An Finance Center, Shenzhen, China; TAIPEI 101, 
+Taipei; Shanghai World Financial Center, Shanghai, 
+China; Petronas Twin Towers 1 and 2, Kuala Lumpur, 
+Malaysia; 432 Park Avenue, New York, USA; 23 Marina, 
+Dubai, UAE; One Vanderbilt, New York, USA
+Tuned mass damper [69]
+Princess Tower, Dubai, UAE; Qingdao Hai Tian Center, 
+Qingdao, China; Suzhou Wharf Tower, Suzhou, China; 
+9 Dekalb Avenue Tower, New York, USA; Comcast 
+Technology Center, Philadelphia, USA
+Tuned sloshing damper [70]
+
+--- PAGE 9 ---
+Vol.:(0123456789)
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5 
+ 
+ Perspective
+with developments in computational techniques such as direct stiffness method [71], finite element method [72], 
+and hybrid simulation [73], have enabled accurate structural analysis of supertall structures. With the development 
+of high-speed computers, it became possible to more precisely model the structural and material nonlinearly, 
+soil-structure interaction effects, and loading and material strength-related uncertainties. Computational fluid 
+dynamics techniques enable the development of full-scale computational models of supertall buildings to analyse 
+and optimize the effects of wind [74]. These models can offer valuable insights that might be overlooked in wind 
+tunnel tests due to scaling limitations. Further, the use of advanced optimization techniques during the design of 
+supertall buildings reduced the cost and enhanced safety [75].
+ vii. Advancement in other cutting-edge technologies: Advancements in other cutting-edge technologies, such as smart 
+glazing systems, and energy-efficient heating, ventilation and air-conditioning (HVAC) systems, are employed in 
+supertall buildings to address challenges like energy consumption and user comfort. For example, the 319-m-tall 
+New York Times Building in New York features a double-skin glass facade with ceramic rod louvers, consisting of 
+clear low-emission interior glass, laminated exterior glass, and an airspace in between [76]. This facade design 
+reduces the annual heating and cooling energy demand by 21% while allowing abundant natural light into all floors 
+[76]. The Shard, a 310-m-tall skyscraper in London, features a triple-skin glass façade with in-between airspace and 
+internal blinds that respond automatically to changes in light intensity [77]. This design is estimated to reduce the 
+energy consumption of the building by 25% [78]. Advanced HVAC systems include variable air volume systems, 
+energy recovery systems, and ice storage systems. For example, Taipei 101 features both a variable air volume 
+system and an ice storage system [79, 80]. The ice storage system uses off-peak (night time) power to freeze water, 
+which is then used to support the air conditioning load during the day to help reduce peak power consumption 
+by the HVAC system.
+4.2  Non‑engineering factors
+Non-engineering factors have also played an important role in the rapid growth of supertall buildings worldwide. These 
+factors include urbanization, economic growth and investment, global competition and architectural ambition, and 
+cultural and symbolic significance.
+ i. Rapid urbanization: In 1960, when the world had only two supertall buildings, approximately one-third of the 
+global population resided in urban areas. In 2007, a significant milestone in world history was reached when the 
+urban population surpassed the rural population for the first time. Today, around 60% of the global population 
+lives in urban areas [81]. This rapid urbanization leading to the need for high-density development has catalysed 
+the construction of supertall buildings. As urban populations grow, cities face space constraints and rising land 
+costs, particularly in central business districts, making vertical expansion a practical solution [82]. Further, space 
+constraints have led to the construction of mixed-use supertall buildings accommodating both residential and 
+commercial needs within limited land areas [83].
+ ii. Economic growth: Economic growth and investment are significant drivers of supertall building construction, par-
+ticularly in rapidly developing regions. Many emerging economies view these structures as symbols of prosperity 
+and modernity, attracting foreign investment, corporations, and tourism [84]. Supertall buildings signal economic 
+vitality, projecting a city’s global standing and economic potential. For instance, in regions like the Middle East Asia, 
+government initiatives and private investments in iconic projects serve to establish these cities as global hubs, 
+supporting not only the construction industry but also ancillary sectors such as tourism, retail, and hospitality [85].
+ iii. Global competition and architectural ambition: Global competition and architectural ambition have been signifi-
+cant drivers in the construction of many supertall buildings. Notably, over one-fourth of existing supertall build-
+ings range in height from 300 to 310 m [43], reflecting the aspiration to be included in the prestigious category of 
+supertall structures while maintaining an optimal building height. The presence of such iconic buildings within a 
+city’s skyline is often associated with an enhanced international reputation. The construction of supertall buildings 
+is thus often fuelled by a desire to achieve architectural prominence, positioning these cities as forward-thinking, 
+competitive, and attractive destinations for global talent and businesses [85].
+ iv. Cultural and symbolic significance: Cultural and symbolic significance is another important factor. Supertall build-
+ings are not just functional structures; they represent power, innovation, and status. In many instances, tall and
+
+--- PAGE 10 ---
+Vol:.(1234567890)
+Perspective  
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5
+supertall buildings are designed to reflect and celebrate local culture, serving as iconic landmarks that resonate 
+with regional identity and heritage [86].
+5  Current challenges
+Despite the global success in supertall building construction in recent decades, substantial challenges are lying ahead, 
+which could significantly hinder the rapid progress in the construction of supertall buildings. The major challenges are 
+as follows:
+ i. Cost implications: Supertall building projects demand significant financial investment due to the use of premium 
+materials, specialized construction techniques, and cutting-edge technology. The cost of construction of some of 
+the recently completed supertall buildings is given in Table 2. These costs sometimes exceed those of conventional 
+high-rise projects and often lead to questions about the return on investment. Cities like Shanghai, Dubai, and 
+New York have justified these investments by positioning themselves as global hubs for business and tourism. 
+However, other cities may struggle to find economic justification for constructing supertall buildings. Addition-
+ally, economic factors, such as inflation, disruptions in the global supply chain, and fluctuating real estate values, 
+further exacerbate these challenges, leading to potential cost overruns and project delays.
+ ii. Environmental impact: Supertall buildings have a substantial environmental impact, as both the production of 
+key construction materials and the construction activity itself are energy-intensive. Concrete, steel, and glass, the 
+main materials used, each carry a significant carbon footprint [98– 100]. Cement production alone is responsible 
+for around 8% of global man-made carbon dioxide 
+/parenleft.s1CO2
+/parenright.s1
+ emissions, exceeding the combined emissions from all 
+trucks worldwide [101]. Manufacturing 1 ton of steel results in approximately 1.83 tons of CO2 emissions [102], while 
+glass production contributes at least 86 million tons of CO2 annually [103]. The operational carbon emissions of 
+supertall buildings are also considerable. A study by Drew et al. [104] indicated that the lifecycle carbon emissions 
+of a supertall building of 442 m height were about 20% higher compared to a cluster of tall buildings designed 
+to accommodate an equivalent number of residents. Additionally, the construction activity of supertall buildings 
+produced a significant amount of solid and liquid waste [105, 106]. Several sustainable technologies have been 
+developed to help mitigate these environmental impacts [107, 108]. However, sustainable technologies often come 
+with additional costs. Using an example building, Xue et al. [109] demonstrated that reducing lifecycle carbon emis-
+sions from 506 kg/m2 to 454 kg/m2 resulted in a 9.7% increase in the lifecycle cost of the building. To address this, 
+multi-objective optimization algorithms for the optimal building design with a trade-off between lifecycle cost and 
+environmental impact across the lifecycle have been proposed by researchers [109, 110]. However, harmonizing 
+the ambition for constructing supertall buildings with the principles of environmental responsibility remains an 
+intricate and pressing challenge.
+Table 2  Cost of construction 
+of some of the recently 
+completed supertall buildings
+Name of the building Height (m) Year of 
+comple-
+tion
+Approximate cost of 
+construction (billion 
+USD)
+References
+Iconic Tower, Cairo, Egypt 394 2024 3 [87]
+Wuhan Greenland Center, Wuhan, China 476 2023 4.5 [88]
+II Primo Tower, Dubai, UAE 356 2023 0.28 [89]
+Azabudai Hills, Tokyo, Japan 325 2023 4.2 [90]
+Varso, Warsaw, Poland 310 2022 0.53 [91]
+The Spiral, New York, USA 314 2022 3.7 [92]
+Steinway Tower, New York, USA 435 2021 2 [93]
+PIF Tower, Riyadh, Saudi Arabia 385 2021 1 [94]
+St. Regis Chicago, Chicago, USA 365 2020 1 [95]
+Australia 108, Melbourne, Australia 317 2020 0.5 [96]
+OCT Tower, Shenzhen, China 300 2020 0.29 [97]
+
+--- PAGE 11 ---
+Vol.:(0123456789)
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5 
+ 
+ Perspective
+ iii. Structural safety and serviceability: Supertall buildings encounter significant static and dynamic loads due to 
+their size and slender nature. These structures are more susceptible to dynamic loads, primarily from wind and 
+earthquakes, which can impact structural safety and cause serviceability issues like occupant discomfort [111]. 
+Wind-induced dynamic forces are particularly critical, as wind load effects increase exponentially with height and 
+as supertall buildings are normally long-period structures [55]. As discussed in Sect. 4.1, aerodynamic shaping and 
+innovative structural systems are used to tackle the effects of wind and earthquakes. However, functional and other 
+practical constraints can restrict the extent of aerodynamic shaping and the implementation of ideal structural 
+systems. The alternative approach involves the installation of a tuned mass or liquid damper. In tall and supertall 
+buildings, these dampers typically constitute 0.25–1.5% of the building’s total mass and must be positioned near 
+the top to effectively control vibrations [65]. For instance, the tuned mass damper in Taipei 101 weighs 660 tons 
+and is suspended from the 92nd floor of the building [112]. Positioning such a heavy damper system at that height 
+presents a significant challenge.
+ iv. Urban and regulatory constraints: Building supertall structures in densely populated urban areas poses a range 
+of legal and regulatory challenges. Compliance with local regulations and laws, including building codes, envi-
+ronmental regulations, and aviation safety rules, often involves navigating complex approval processes that can 
+lead to construction delays [113]. For instance, the construction of the One World Trade Center in New York City 
+experienced significant delays due to regulatory and urban constraints. Building in a dense urban area, combined 
+with strict safety and security requirements post-September 11, 2001 terrorist attacks, extended the timeline con-
+siderably [114, 115]. Further, the impact of supertall buildings on surrounding infrastructure, traffic management, 
+and public safety must be carefully considered, as they can strain city resources and transform urban landscapes.
+ v. Disruption in economic growth: Worldwide economic slowdown in the post-COVID era poses a significant challenge 
+to growth in supertall buildings [116]. Construction of many supertall building projects is delayed or postponed 
+due to economic disruption. To illustrate this point, it is noteworthy that in 2019, a total of 26 supertall buildings 
+were completed worldwide. However, between 2020 and 2024, no single year matched that number of completed 
+supertall buildings globally [117]. Further, China was the main driving force in supertall building construction (see 
+Fig. 6), and the recent downward trend in the Chinese real estate market [118] is expected to negatively influence 
+the worldwide growth of supertall buildings.
+ vi. Fire safety and evacuation: Developing and maintaining fire safety and evacuation measures for supertall buildings 
+can be both technically and financially demanding [119]. Fire evacuation in supertall buildings presents challenges, 
+such as rapid fire and smoke spread due to the chimney effect, the limited capacity of existing evacuation systems 
+for extreme heights, and the increasing time required for full evacuation as building height increases [120]. Further, 
+evacuating the upper stories of a supertall building via staircases, as done in typical buildings, is often impracti-
+cal. Thus, solutions like specially designed fireproof refuges, pressurized stairwells, and sky bridges connecting to 
+neighbouring buildings for emergency exits have been proposed [119]. However, these are costly solutions and 
+significantly increase overall project expenses. Additionally, advanced fire suppression systems and fire-resistant 
+construction materials are recommended for supertall buildings. This further enhances the project cost.
+ vii. Maintenance: Maintenance issues in supertall buildings are significant due to their size, complexity, and height. 
+Maintenance of components like windows, facades, external features, elevators, HVAC systems, and plumbing 
+requires specialized equipment such as cranes, scaffolding, or drones, which can be both costly and logistically 
+challenging. This enhances the overall operational cost of supertall buildings.
+ viii. Lack of social inclusiveness: Super tall buildings have significant social implications, including effects on accessibil-
+ity, gentrification, and urban inequality. While supertall buildings symbolize progress and economic power, their 
+benefits often remain unevenly distributed. These buildings typically cater to high-income groups or corporate 
+entities, limiting their utility for the broader public. Further, the presence of supertall projects often drives up 
+property values and the cost of living in surrounding areas, displacing long-time residents and small businesses.
+6  Future directions
+The following measures are recommended to address the challenges and sustain the trend of supertall building 
+construction:
+
+--- PAGE 12 ---
+Vol:.(1234567890)
+Perspective  
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5
+ i. New materials and construction techniques: Investigating advanced materials, such as graphene, aerogel, high-
+strength glasses, ultra-high strength steel alloys, and carbon fibre composites, along with new construction meth-
+ods like large-scale 3D printing, can push the boundaries of what is achievable in supertall construction. These 
+innovations could lead to stronger, lighter, and cheaper structures that meet the demands of future developments.
+ ii. Sustainable skyscrapers: Emphasizing sustainability in skyscraper design and construction is crucial. Future trends 
+should prioritize carbon–neutral buildings with net-zero energy goals, employing sustainable materials and energy-
+efficient technologies to reduce the environmental impact. Part of the external cladding of buildings may be 
+provided with solar panels, and wind turbines may also be installed on the buildings to harness clean energy. 
+Researchers are also working on eco-friendly ultra-high strength concrete, and steel structural systems with lowered 
+embedded carbon. Space on supertall buildings can be used for urban farming and natural insulation.
+ iii. Lifecycle-based design: The future design of supertall buildings is expected to account for both cost and environ-
+mental impact throughout the entire lifecycle of the building. While, from the environmental point of view, it is 
+ideal to design for carbon neutrality for the entire lifecycle of a building. This may increase the lifecycle cost of the 
+building and potentially jeopardize the economic viability of the project. However, future research should focus 
+on developing technologies that can achieve carbon neutrality for the entire lifecycle of a building with minimum 
+or no impact on lifecycle cost.
+ iv. Autonomous construction and AI-driven building management: The integration of AI and robotic systems has 
+the potential to transform supertall building construction and management. These technologies can streamline 
+processes, reduce construction costs, and enhance operational efficiency. AI-driven building management can 
+also optimize energy use, monitor structural health, and improve overall building performance.
+ v. Modular and prefabrication construction: The use of modular and prefabrication techniques can significantly 
+improve the efficiency of supertall building construction. Off-site fabrication allows for the production of large 
+components in controlled environments, ensuring high-quality standards and precision. This approach reduces 
+the need for extensive on-site labour and speeds up construction processes. Modular systems facilitate quicker 
+assembly of building sections, resulting in cost and time savings while minimizing disturbances in densely popu-
+lated urban settings.
+ vi. Lighter supplemental damper: With the expected development in inerter technology, future supertall buildings are 
+anticipated to incorporate much lighter tuned mass damper inerter and inerter assisted liquid damper instead of 
+heavy tuned mass damper and tuned liquid damper, respectively. For instance, a well-designed tuned mass damper 
+inerter, having only one-tenth of the mass of a traditional tuned mass damper, can achieve an equivalent reduction 
+in structural vibrations of tall buildings under wind or earthquakes. Additionally, researchers are investigating the 
+use of overhead water tanks as mass dampers to help mitigate vibrations in skyscrapers.
+ vii. Diverse and inclusive supertall buildings: Although the landscape of supertall buildings has been dominated by 
+corporate offices and high-end apartments, future projects are expected to focus on more inclusive and diversi-
+fied uses. The trend of mixed-use supertall buildings may grow. A network of interconnected supertall buildings 
+designed on the scale of a city and incorporating affordable housing, healthcare facilities, educational institutions, 
+and recreational spaces could provide an innovative solution to the housing crisis in rapidly urbanizing areas.
+ viii. Focus on health and well-being: Future supertall buildings would promote the psychological and physical well-
+being of the occupants. The development of advanced systems to ensure optimal air circulation and maintain high 
+indoor air quality standards is expected.
+ ix. Future-proofing against climate change: Future supertall buildings are expected to be designed to handle shifting 
+climate patterns, such as rising temperatures, severe floods, sea-level rise, and unprecedented storms. This may 
+require elevated plinths, impact-resistant facades, water-resistant materials, effective flood defence systems, and 
+a quick evacuation strategy. The building designs should also consider the risk of severe earthquakes depending 
+upon the location of the building. Alternatively, with advancements in transportation and communication systems, 
+designers may get the flexibility to select locations for supertall buildings where the impact of environmental 
+hazards is minimized. Further, the integration of carbon capture features in the construction or external surface of 
+supertall buildings may be explored.
+
+--- PAGE 13 ---
+Vol.:(0123456789)
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5 
+ 
+ Perspective
+7  Conclusion
+The advent and development of supertall buildings have marked a significant chapter in the history of urbanization. 
+These buildings highlight advancements in technology, fast-track urbanization, and the requirement for optimal use of 
+precious urban land. Cities, such as Dubai, Shenzhen, New York and Guangzhou have led the way in pushing the frontiers 
+of architectural and engineering achievements, and redefined urban skylines.
+The invention of steel-frame building construction and the developments in elevator technology in the late 19th 
+and early twentieth centuries laid the groundwork for the emergence of supertall buildings. Eventually, the world’s first 
+supertall building was topped out in 1930. However, since the year 2010, rapid progress in the construction of supertall 
+buildings has occurred. This development is catalysed by developments in high-strength materials, innovative struc -
+tural systems, vertical transportation systems, aerodynamic shaping of structures, supplemental damping technology, 
+computational techniques, and developments in other cutting-edge technologies, such as smart glazing systems, and 
+energy-efficient HVAC systems. Non-engineering factors, such as economic growth, global competition, architectural 
+ambition, and symbolic significance have also contributed to this development. During this period, to maximize the 
+value of limited urban land, more supertall buildings are being constructed with mixed-use facilities, integrating offices, 
+retail areas, residential spaces, and entertainment venues. Presently, all continents except Antarctica have at least one 
+supertall building. Remarkably, 80% of the world’s supertall buildings are located in Asia.
+The challenges to constructing supertall buildings chiefly come in terms of economic feasibility, regulatory constraints, 
+and the potential environmental impacts of such massive structures. The high costs associated with building and main-
+taining supertall structures can pose barriers, especially in regions with limited financial resources. Typically, supertall 
+buildings cater to high-income groups or corporate entities, limiting their utility for the broader public. Thus, supertall 
+buildings lack social inclusiveness.
+However, through innovation and sustainable construction practices, these challenges can be navigated. The future of 
+supertall buildings is poised to embrace more innovative technologies such as artificial intelligence, automated systems, 
+adaptive building management systems, lightweight inerter-assisted dampers, advanced fire safety and evacuation sys-
+tems, and high-speed vertical and horizontal transportation systems. This will enhance the functionality and resilience of 
+these structures. Future skyscrapers are expected to be increasingly modular, allowing for flexible adaptation to chang-
+ing needs and the incorporation of new technologies as they become available. A network of interconnected supertall 
+buildings that form vertical cities could help address critical issues like housing shortages and provide inclusive urban 
+spaces. Future supertall buildings are expected to be more focused on the health and well-being of the occupants. The 
+buildings should be designed to be carbon–neutral with net-zero energy goals. The design of future supertall buildings 
+should consider the effects of climate change, such as extreme heat and cold, sea-level rise, severe floods, and unprec -
+edented storms. The designs should also account for the risk of severe earthquakes, particularly when the site is located 
+in seismically active regions.
+Author contributions T.K. wrote the manuscript.
+Data availability No datasets were generated or analysed during the current study.
+Declarations 
+Competing interests The authors declare no competing interests.
+Open Access  This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which 
+permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to 
+the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You 
+do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party 
+material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If 
+material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds 
+the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http:// creat iveco 
+mmons. org/ licen ses/ by- nc- nd/4. 0/.
+
+--- PAGE 14 ---
+Vol:.(1234567890)
+Perspective  
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5
+References
+ 1. Al-Kodmany K. Skyscrapers in the twenty-first century city: a global snapshot. Buildings. 2018. https:// doi. org/ 10. 3390/ build ings8 120175.
+ 2. Yu Y, Yang C, Hu Q, Kong S. Towering sustainability: unraveling the complex effects of skyscrapers on urban resilience. Environ Impact 
+Assess Rev. 2024;108: 107614. https:// doi. org/ 10. 1016/j. eiar. 2024. 107614.
+ 3. Zhao X, Mao X, Lu Y. Skyscraper height and urban development in developing countries: economy and trade. Kybernetes. 2024;53:1505–
+27. https:// doi. org/ 10. 1108/K- 10- 2022- 1484.
+ 4. Kamal MA, Saraswat S. Emerging trends in tall building design: environmental sustainability through renewable energy technologies. 
+Civ Eng Archit. 2014;2:116–20. https:// doi. org/ 10. 13189/ cea. 2014. 020302.
+ 5. Ahlfeldt GM, Barr J. The economics of skyscrapers: a synthesis. J Urban Econ. 2022. https:// doi. org/ 10. 1016/j. jue. 2021. 103419.
+ 6. Ali MM, Moon KS. The first skyscraper revisited. Int J High-Rise Build. 2022;11:1–14. https:// doi. org/ 10. 21022/ IJHRB. 2022. 11.1.1.
+ 7. Tall Building Criteria. Counc Tall Build Urban Habitat n.d. https:// www. ctbuh. org/ resou rce/ height.
+ 8. Snefru -king of Egypt n.d. https:// www. brita nnica. com/ biogr aphy/ Snefru (accessed October 28, 2024).
+ 9. Bernau Jr A. The Tallest Buildings and Structures in the World Throughout History. Alan’s Fact Outlet 2024.
+ 10. Hemeda S, Sonbol A. Sustainability problems of the Giza pyramids. Herit Sci. 2020;8:1–28. https:// doi. org/ 10. 1186/ s40494- 020- 0356-9.
+ 11. List of tallest church buildings n.d. https:// en. wikip edia. org/ wiki/ List_ of_ talle st_ church_ build ings.
+ 12. Prak M. Mega-structures of the Middle Ages: the construction of religious buildings in Europe and Asia, c.1000–1500. J Glob Hist. 
+2011;6:381–406. https:// doi. org/ 10. 1017/ S1740 02281 10003 86.
+ 13. Newbolt WCE. St. Paul’s Cathedral. London, UK: Isbister & Co. Ltd.; 1897.
+ 14. Bent Pyramid. n.d. https:// en. wikip edia. org/ wiki/ Bent_ Pyram id#/ media/ File: Bent_ Pyram id_ 曲折金字塔_-_ panor amio. jpg (accessed 
+October 29, 2024).
+ 15. Old St Paul’s Cathedral photographic reconstruction. n.d. https:// commo ns. wikim edia. org/ wiki/ File: Old_ St_ Paul% 27s_ Cathe dral_ photo 
+graph ic_ recon struc tion. jpg (accessed October 29, 2024).
+ 16. Ulm Minster. n.d. https:// en. wikip edia. org/ wiki/ Ulm_ Minst er#/ media/ File: UlmMi nster 0061a. jpg (accessed October 29, 2024).
+ 17. Loeschner H. The Stūpa of the Kushan Emperor Kanishka the Great, with comments on the Azes era and Kushan chronology. Sino Platonic 
+Pap. 2012;2012:1–24.
+ 18. Samarasinghe GLW. Book of Abstracts: SAARC International Conferance on Archaeology of Buddism. Colombo: SAARC Cultural Centre, 
+Colombo; 2012.
+ 19. Guixiang W. Reevaluating the Original State of the Yongning Temple Pagoda in Northern-Wei Luoyang. J Archit Hist. 2022;3:110–21. 
+https:// doi. org/ 10. 12329/ 20969 368. 2022. 03013.
+ 20. Narayana S. 3D Modelling of Eiffel Tower using the Original Drawings. Politecnico di Torino, 2020.
+ 21. Peet G. The origin of the skyscraper. CTBUH J. 2011;2011:9–20.
+ 22. Simmen J. A cultural history of elevators and lifts. In: Schittich C, editor. Des. Circ. areas Staged paths Innov. floorplan concepts, Munich: 
+DETAIL; 2013, p. 28–33. https:// doi. org/ 10. 11129/ detail. 97839 55531 409. 28.
+ 23. Waxman OB. This Is the Patent for the Device That Made Elevators a Lot Less Dangerous. Time 2017.
+ 24. Peet G. Modern skyscrapers in the late 19th century. Int J High-Rise Build. 2020;9:43–51. https:// doi. org/ 10. 21022/ IJHRB. 2020.9. 1. 43.
+ 25. Ali MM, Larson G. Was the home insurance building the “First Skyscraper”? CTBUH J 2019;2019.
+ 26. Equitable Life Assurance Building. n.d. https:// commo ns. wikim edia. org/ wiki/ File: Equit able_ Life_ Assur ance_ Build ing,_ 120_ Broad way,_ 
+New_ York_ City_ 1870. jpg (accessed October 30, 2024).
+ 27. Metropolitan Life Insurance Company. n.d. https:// commo ns. wikim edia. org/ wiki/ File: Metro polit an_ Life_ Insur ance_ Tower ,_ 2024. jpg 
+(accessed October 30, 2024).
+ 28. Chrysler Building. n.d. https:// commo ns. wikim edia. org/ wiki/ File: Chrys ler_ Build ing_ Nov_ 2021. jpg (accessed October 30, 2024).
+ 29. CTBUH. Tallest buildings 2024. https:// www. skysc raper center. com/ build ings (accessed November 5, 2024).
+ 30. HK Bank of China Tower. n.d. https:// commo ns. wikim edia. org/ wiki/ File: HK_ Bank_ of_ China_ Tower_ 2008_ (2). jpg (accessed November 
+5, 2024).
+ 31. CTBUH. Tall Buildings. n.d. https:// www. skysc raper center. com/ build ings? status= compl eted& mater ial= all& funct ion= all& locat ion= world 
+& year= 2010 (accessed November 5, 2024).
+ 32. Sears Tower. n.d. https:// commo ns. wikim edia. org/ wiki/ File:6_ 102778_ Sears_ Tower. jpg (accessed November 5, 2024).
+ 33. Q1 Tower, Gold Coast, Queensland. n.d. https:// commo ns. wikim edia. org/ wiki/ File: Q1_ Tower ,_ Gold_ Coast ,_ Queen sland. jpg (accessed 
+November 5, 2014).
+ 34. Taipei 101. n.d. https:// commo ns. wikim edia. org/ wiki/ File: Taipei_ 101_ from_ Xiang shan_ 20240 729. jpg (accessed November 5, 2024).
+ 35. Costanera Center Torre. n.d. https:// commo ns. wikim edia. org/ wiki/ File: Costa neraC enter Torre 2016. jpg (accessed November 5, 2024).
+ 36. Iconic Tower.pdf. n.d. https:// commo ns. wikim edia. org/ wiki/ File: The_ Iconic_ tower_ of_ Egypt. jpg (accessed November 5, 2024).
+ 37. Hamburger R, Baker W, Barnett J, Marrion C, Milke J, Nelson H “Bud. ” WTC 1 and WTC 2. FEMA 403 World Trade Cent. Build. Perform. Study, 
+Washington, D.C, USA: Federal Emergency Management Agency; 2002, p. 2–1 to 2–40.
+ 38. Cartier C. The state, property development and symbolic landscape in high-rise Hong Kong. Landsc Res. 1999;24:185–208. https:// doi.  
+org/ 10. 1080/ 01426 39990 87065 58.
+ 39. Torero J, Humphreys K. Reach for the sky: why safety must rule as tall buildings aim higher. Conversat 2017.
+ 40. Garza N. Skyscrapers in Santiago: 300 meters of globalization agenda. J Prop Invest Financ. 2017;35:439–54. https://  doi. org/ 10. 1108/ 
+JPIF- 05- 2016- 0032.
+ 41. Nguyen V. Project in-depth:Iconic Tower. Rethink Futur 2024. https:// www. re- think ingth efutu re. com/ case- studi es/ a9631- proje ct- in- 
+depth iconic- tower/.
+ 42. CTBUH. Cities n.d. https:// www. skysc raper center. com/ cities? list= build ings- 300 (accessed December 14, 2024).
+ 43. List of supertall skyscrapers. n.d. https:// en. wikip edia. org/ wiki/ List_ of_ super tall_ skysc rapers (accessed November 7, 2024).
+
+--- PAGE 15 ---
+Vol.:(0123456789)
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5 
+ 
+ Perspective
+ 44. Szolomicki J, Golasz-Szolomicka H. Technological advances and trends in modern high-rise buildings. Buildings. 2019. https:// doi. org/ 
+10. 3390/ build ings9 090193.
+ 45. Al-Kodmany K. Tall buildings and elevators: a review of recent technological advances. Buildings. 2015;5:1070–104. https:// doi. org/ 10. 
+3390/ build ings5 031070.
+ 46. Soberg O. The Economics of Supertall Buildings. Michigan J Econ 2022.
+ 47. Nehdi ML. Only tall things cast shadows: opportunities, challenges and research needs of self-consolidating concrete in super-tall build-
+ings. Constr Build Mater. 2013;48:80–90. https:// doi. org/ 10. 1016/j. conbu ildmat. 2013. 06. 051.
+ 48. Javidan F, Heidarpour A, Zhao XL, Minkkinen J. Application of high strength and ultra-high strength steel tubes in long hybrid compres-
+sive members: experimental and numerical investigation. Thin Walled Struct. 2016;102:273–85. https:// doi. org/ 10. 1016/j. tws. 2016. 02. 
+002.
+ 49. Fan H, Li QS, Tuan AY, Xu L. Seismic analysis of the world’s tallest building. J Constr Steel Res. 2009;65:1206–15. https:// doi. org/ 10. 1016/j. 
+jcsr. 2008. 10. 005.
+ 50. Lianjin B, Jianxing C, Peng Q, Yongqinag H, Jun T, Dasui W. The new structural design process of supertall buildings in China. Int J High-
+Rise. 2015;4:219–26.
+ 51. Ali MM, Moon KS. Advances in structural systems for tall buildings: emerging developments for contemporary urban giants. Buildings. 
+2018. https:// doi. org/ 10. 3390/ build ings8 080104.
+ 52. Lamb S, Kwok KCS. The effects of motion sickness and sopite syndrome on office workers in an 18-month field study of tall buildings. J 
+Wind Eng Ind Aerodyn. 2019;186:105–22. https:// doi. org/ 10. 1016/j. jweia. 2019. 01. 004.
+ 53. Wikipedia. Double elevator at Midland Square Nagoya n.d. https:// commo ns. wikim edia. org/ wiki/ File: Double_ eleva tor_ at_ Midla nd_ 
+Square_ Nagoya. JPG (accessed November 12, 2024).
+ 54. Kim GY, Jang SH. Elevating innovation: unveiling the twin traction method for a 50-ton load capacity elevator in building and construc-
+tion applications. Buildings. 2024. https:// doi. org/ 10. 3390/ build ings1 40512 44.
+ 55. Sharma A, Mittal H, Gairola A. Mitigation of wind load on tall buildings through aerodynamic modifications: review. J Build Eng. 
+2018;18:180–94. https:// doi. org/ 10. 1016/j. jobe. 2018. 03. 005.
+ 56. Jafari M, Alipour A. Review of approaches, opportunities, and future directions for improving aerodynamics of tall buildings with smart 
+facades. Sustain Cities Soc. 2021;72: 102979. https:// doi. org/ 10. 1016/j. scs. 2021. 102979.
+ 57. Zhao Y, Li R, Feng L, Wu Y, Niu J, Gao N. Boundary layer wind tunnel tests of outdoor airflow field around urban buildings: a review of 
+methods and status. Renew Sustain Energy Rev. 2022;167: 112717. https:// doi. org/ 10. 1016/j. rser. 2022. 112717.
+ 58. The Shard from the Sky Garden 2015 n.d. https:// en. wikip edia. org/ wiki/ File: The_ Shard_ from_ the_ Sky_ Garden_ 2015. jpg (accessed 
+November 14, 2024).
+ 59. Zifeng Tower in Sunset n.d. https:// commo ns. wikim edia. org/ wiki/ File: Zifeng_ Tower_ in_ Sunset. jpg (accessed November 14, 2024).
+ 60. The Shanghai World Financial Center n.d. https:// commo ns. wikim edia. org/ wiki/ File: 上海国际金融中心. jpg (accessed November 14, 
+2024).
+ 61. Cayan Tower n.d. https:// en. wikip edia. org/ wiki/ File: Cayan_ Tower. jpg (accessed November 14, 2024).
+ 62. Forbys Taipei 101 n.d. https:// commo ns. wikim edia. org/ wiki/ File: Forbys_ Taipei_ 101. jpg (accessed November 14, 2024).
+ 63. Housner GW, Bergman LA, Caughey TK, Chassiakos AG, Claus RO, Masri SF, et al. Structural control: past, present, and future. J Eng Mech. 
+1997;123:897–971.
+ 64. Konar T, Ghosh AD, Basu B. Real-world installations of tuned liquid column dampers for wind-induced vibration control of buildings–some 
+important case studies. Struct Infrastruct Eng 2024; https:// doi. org/ 10. 1080/ 15732 479. 2024. 24201 74.
+ 65. Konar T, Ghosh AD. A review on various configurations of the passive tuned liquid damper. J Vib Control. 2023;29:1945–80. https:// doi. 
+org/ 10. 1177/ 10775 46322 10740 77.
+ 66. Kareem A, Kijewski T, Tamura Y. Mitigation of motions of tall buildings with specific examples of recent applications. Wind Struct. 
+1999;2:201–51. https:// doi. org/ 10. 12989/ was. 1999.2. 3. 201.
+ 67. Konar T, Das A, Ghosh AD. Near-fault earthquake-induced vibration control of a supertall benchmark building using an inerter-assisted 
+compliant liquid damper. ASCE-ASME J Risk Uncertain Eng Syst Part A Civ Eng. 2024. https:// doi. org/ 10. 1061/ AJRUA6. RUENG- 1358.
+ 68. Konar T, Ghosh AD. Tuned mass damper inerter for seismic control of multi-story buildings: ten years since inception. Structures. 2024;63: 
+106459. https:// doi. org/ 10. 1016/j. istruc. 2024. 106459.
+ 69. Koutsoloukas L, Nikitas N, Aristidou P . Passive, semi-active, active and hybrid mass dampers: a literature review with associated applica-
+tions on building-like structures. Dev Built Environ. 2022;12: 100094. https:// doi. org/ 10. 1016/j. dibe. 2022. 100094.
+ 70. Motioneering. Relevant Experience–High-Rise Buildings, Spires and Towers n.d. https:// www. motio neeri ng. ca/_ files/ ugd/ a37760_ eb1b9 
+db5b9 d44eb 2ab7c a8e45 3d016 14. pdf (accessed December 14, 2024).
+ 71. Papadrakakis M, Sapountzakis EJ. Programming of direct stiffness method—pframematlab program. Matrix Methods Adv Struct Anal. 
+2018. https:// doi. org/ 10. 1016/ b978-0- 12- 811708- 8. 00012-x.
+ 72. Lourenço PB, Gaetani A. Finite Element Analysis for Building Assessment: Advanced Use and Practical Recommendations. New York, 
+USA: Routledge; 2022. https:// doi. org/ 10. 1201/ 97804 29341 564.
+ 73. Kwon DK, Kareem A. Hybrid simulation of a tall building with a double-decker tuned sloshing damper system under wind loads. Struct 
+Des Tall Spec Build. 2020;29: e1790. https:// doi. org/ 10. 1002/ tal. 1790.
+ 74. Kareem A, Spence SMJ, Bernardini E, Bobby S, Wei D. Using computational fluid dynamics to optimize tall building design. CTBUH J. 
+2013;2013:38–43.
+ 75. Aldwaik M, Adeli H. Advances in optimization of highrise building structures. Struct Multidiscip Optim. 2014;50:899–919. https://  doi. 
+org/ 10. 1007/ s00158- 014- 1148-1.
+ 76. Hedrick MS, Horst K, Leman C, Perez A. The New York Times Building. The Pennsylvania State University, 2010.
+ 77. González MF. The Shard/Renzo Piano Building Workshop. ArchDaily 2012. https:// www. archd aily. com/ 889852/ the- shard- renzo- piano- 
+build ing- works hop.
+ 78. ARUP . Making Western Europe’s tallest building even larger n.d. https:// www. arup. com/ proje cts/ the- shard/ (accessed December 14, 
+2024).
+
+--- PAGE 16 ---
+Vol:.(1234567890)
+Perspective  
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5
+ 79. Taipei 101-Energy Efficiency. n.d. https:// www. taipei- 101. com. (accessed December 14, 2024).
+ 80. Ioana-claudia T. Construction engineering project Taipei 101. n.d.
+ 81. Ritchie H, Samborska V, Roser M. Urbanization. Our World Data 2024. https:// ourwo rldin data. org/ urban izati on (accessed November 15, 
+2024).
+ 82. Memon SA, Zain M, Zhang D, Rehman SKU, Usman M, Lee D. Emerging trends in the growth of structural systems for tall buildings. J 
+Struct Integr Maint. 2020;5:155–70. https:// doi. org/ 10. 1080/ 24705 314. 2020. 17652 70.
+ 83. Ilgın HE. A study on space efficiency in contemporary supertall mixed-use buildings. J Build Eng. 2023;69: 106223. https:// doi. org/ 10. 
+1016/j. jobe. 2023. 106223.
+ 84. Liberto D. Skyscraper Effect: Meaning, Examples, Criticism. Investopedia 2022.
+ 85. Botti G. The Skyscraper: Go East, Go High, Go Hybrid. Des. Emerg. Mark., 2023, p. 163–248. https:// doi. org/ 10. 1007/ 978- 981- 99- 1552-1_5.
+ 86. Yao C. Architects in China adapting to more sustainable and culturally relevant skyscrapers after supertall ban. Dezeen 2022.
+ 87. The Tower, New Administrative Capital, Egypt: A Landmark of Modern Architecture and Governance. Off Egypt Real Estate Platf n.d. 
+https:// blogs. reale state. gov. eg/ the- tower- new- admin istra tive- capit al- egypt/#: ~: text= Econo mic% 20and% 20Bus iness% 20Sig nific 
+ance,and% 20tra de% 20in% 20the% 20reg ion (accessed December 14, 2024).
+ 88. Zhang W. Most expensive buildings in Greater China as of March 2022. Statista 2024. https:// www. stati sta. com/ stati stics/ 10713 66/ 
+china- most- expen sive- build ings/#: ~: text= As% 20of% 20Mar ch% 202022% 2C% 20the ,of% 203.4% 20bil lion% 20U. S.% 20dol lars. (accessed 
+December 12, 2024).
+ 89. TAV Construction. II Primo Tower 2023. https:// www. tavco nstru ction. com/ eng/ buldi ng- proje ct- 11. html (accessed December 14, 2024).
+ 90. Mori Building. Azabudai Hills Fact Book 2023. 2023.
+ 91. Kentish P . Warsaw’s new Varso Tower will be more than just Europe’s tallest building. Emerg Eur 2020.
+ 92. Young M. The Spiral’s First Construction Elevator Comes Down at 66 Hudson Boulevard in Hudson Yards, Manhattan. New York YIMBY 
+2022.
+ 93. Sanjuan LM. The incredible prices of the luxury apartments of the Steinway Tower in New York , the thinnest skyscraper in the world. D 
+AS 2022.
+ 94. Omrania. Public Investment Fund (PIF) Tower-Centerpiece of KAFD and tallest building in Riyadh n.d. https://  omran ia. com/ proje ct/ 
+public- inves tment- fund- pif- tower/ (accessed December 14, 2024).
+ 95. Group MD. The St. Regis Chicago n.d. https:// www. magel lande velop ment. com/ proje cts/ thest regis chica go/ (accessed December 14, 
+2024).
+ 96. Fauzi ZHW. Australia 108 caters for the high life. Edge 2015.
+ 97. Wikipedia. OCT Tower n.d. https:// en. wikip edia. org/ wiki/ OCT_ Tower (accessed December 14, 2024).
+ 98. Hussain A, Kamal MA. Energy efficient sustainable building materials: an overview. Key Eng Mater. 2015;650:38–50. https:// doi. org/ 10. 
+4028/ www. scien tific. net/ KEM. 650. 38.
+ 99. Khan SA, Alam T, Khan MS, Blecich P , Kamal MA, Gupta NK, et al. Life cycle assessment of embodied carbon in buildings: background, 
+approaches and advancements. Buildings. 2022. https:// doi. org/ 10. 3390/ build ings1 21119 44.
+ 100. Hammond GP , Jones CI. Embodied energy and carbon in construction materials. Proc Inst Civ Eng Energy. 2008;161:87–98. https:// doi. 
+org/ 10. 1680/ ener. 2008. 161.2. 87.
+ 101. Dezem V. Cement produces more pollution than all the trucks in the world. Econ Times 2019.
+ 102. Worldsteel Association. Steel’s contribution to a low carbon future and climate resilient societies. 2019.
+ 103. Berard A. New glass cuts carbon footprint by nearly half and is 10x more damage resistant 2023. https:// www. psu. edu/ news/ resea rch/ 
+story/ new- glass- cuts- carbon- footp rint- nearly- half- and- 10x- more- damage- resis tant.
+ 104. Drew C, Fernandez Nova K, Fanning K. High-rise buildings the environmental impact of tall vs small: a comparative study. Int J High-Rise. 
+2015;4:109–16.
+ 105. Brar TS, Kamal MA, Emerson P . Recycling of construction and demolition waste material for energy savings in India. Key Eng Mater. 
+2014;632:107–17. https:// doi. org/ 10. 4028/ www. scien tific. net/ kem. 632. 107.
+ 106. Wang S, Wang H, Deng Y. Effect of meteorological conditions on onsite runoff control for reducing the hydrological footprint of green 
+building. J Clean Prod. 2018;175:333–42. https:// doi. org/ 10. 1016/j. jclep ro. 2017. 12. 049.
+ 107. Kamal MA. Materials and Technologies in Construction with Reference to Energy Efficiency and Sustainable Development. Pfaffikon 
+Switzerland: Trans Tech Publications Ltd.; 2016.
+ 108. Al-Kodmany K. Sustainability and the 21st century vertical city: a review of design approaches of tall buildings. Buildings. 2018. https:// 
+doi. org/ 10. 3390/ build ings8 080102.
+ 109. Xue Q, Wang Z, Chen Q. Multi-objective optimization of building design for life cycle cost and CO2 emissions: a case study of a low-energy 
+residential building in a severe cold climate. Build Simul. 2022;15:83–98. https:// doi. org/ 10. 1007/ s12273- 021- 0796-5.
+ 110. Too J, Ejohwomu OA, Hui FKP , Duffield C, Bukoye OT, Edwards DJ. Framework for standardising carbon neutrality in building projects. J 
+Clean Prod. 2022;373: 133858. https:// doi. org/ 10. 1016/j. jclep ro. 2022. 133858.
+ 111. Kwok KCS, Hitchcock PA, Burton MD. Perception of vibration and occupant comfort in wind-excited tall buildings. J Wind Eng Ind Aerodyn. 
+2009;97:368–80. https:// doi. org/ 10. 1016/j. jweia. 2009. 05. 006.
+ 112. Poon DCK, Shieh S, Joseph LM, Chang C. Structural design of Taipei 101, the world’s tallest building. Proc CTBUH 2004 Seoul Conf Seoul, 
+Korea 2004:271–8.
+ 113. Cheshire PC, Dericks GH. ‘Trophy architects’ and design as rent-seeking: quantifying deadweight losses in a tightly regulated office 
+market. Economica. 2020;87:1078–104. https:// doi. org/ 10. 1111/ ecca. 12339.
+ 114. Edmiston J. A historic milestone: 125-metre spire from Quebec crowns World Trade Centre in N.Y.C after dispute solved. Natl Post 2013.
+ 115. Cooper M. Stalled Talks Are More Bad News for Pataki. New York Times 2006.
+ 116. Safarik D, Miranda W. Towards Post-Crisis Tall Buildings and Cities. CTBUH J 2020:12–21.
+ 117. Year in Review: Tall Trends of 2023. CTBUH 2024. https:// www. skysc raper center. com/ year- in- review/ 2023.
+ 118. Girard B. China’s Property Market : Explaining the Boom and Bust. Dipl 2024.
+
+--- PAGE 17 ---
+Vol.:(0123456789)
+Discover Civil Engineering            (2025) 2:14  | https://doi.org/10.1007/s44290-025-00172-5 
+ 
+ Perspective
+ 119. Jiang J, Chen L, Jiang S, Li GQ, Usmani A. Fire safety assessment of super tall buildings: a case study on Shanghai Tower. Case Stud Fire 
+Saf. 2015;4:28–38. https:// doi. org/ 10. 1016/j. csfs. 2015. 06. 001.
+ 120. Li GQ, Zhang C, Jiang J. A review on fire safety engineering: key issues for high-rise buildings. Int J High-Rise Build. 2018;7:265–85. https:// 
+doi. org/ 10. 21022/ IJHRB. 2018.7. 4. 265.
+ 121. Thyssenkrupp. MULTI A new era of mobility in buildings. 2015. https://alex-ea.com/wp-content/uploads/2018/04/elevator-thyssenkrupp-
+multi-brochure.pdf
+Publisher’s Note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.

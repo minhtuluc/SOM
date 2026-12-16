@@ -1,0 +1,74 @@
+{
+  "id": 2,
+  "slug": "02-hanoi-finance-tower",
+  "tier": "canon",
+  "name": "Hanoi Finance Tower",
+  "city": "Hanoi",
+  "country": "Vietnam",
+  "status": "Proposed",
+  "height_architectural_m": 555.0,
+  "height_tip_m": null,
+  "height_occupied_m": 488.8,
+  "floors_above": 108,
+  "floors_below": 4,
+  "tower_gfa_m2": 328195,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Unspecified (Proposed/UC/On Hold)",
+  "functions": "Residential / SOHO / Hotel / Office",
+  "completion_year": 2035,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/hanoi-finance-tower/50844",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "North Hanoi Smart City transit-oriented TOD plaza"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Split / Twin-Leg Rectangular",
+    "primary_aero_tactic": "Wind-Channeling Portal + Sky Gardens",
+    "corner_treatment": "Chamfered / Softened",
+    "taper_ratio_top_to_base": 0.55,
+    "setback_count": 4,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Split-core vertical voids bleed cross-wind pressure and funnel turbines"
+  },
+  "structural_system": {
+    "typology_family": "Split-Core Aerodynamic Portal",
+    "lateral_system": "Split reinforced concrete/composite core + perimeter megaframe + wind-portal bridge trusses",
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.23,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 25,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Biophilic multi-story sky-garden cutouts + double-skin shading",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Aerodynamic split-core + passive/wind-turbine portal flow"
+  },
+  "sustainability_mep": {
+    "highlights": "Integrated wind turbines, passive cooling, sky gardens"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 8.5,
+    "slenderness_occ_est": 7.49,
+    "base_width_est_m": 65.3,
+    "top_width_est_m": 35.9,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 108
+  }
+}

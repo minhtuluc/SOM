@@ -1,0 +1,1046 @@
+--- PAGE 1 ---
+buildings
+Review
+Skyscrapers in the Twenty-First Century City:
+A Global Snapshot
+Kheir Al-Kodmany
+Department of Urban Planning and Policy, College of Urban Planning and Public Affairs, University of Illinois,
+Chicago, IL 60607, USA; kheir@uic.edu
+Received: 26 October 2018; Accepted: 4 December 2018; Published: 6 December 2018
+/gid00030/gid00035/gid00032/gid00030/gid00038/gid00001/gid00033/gid00042/gid00045/gid00001
+/gid00048/gid00043/gid00031/gid00028/gid00047/gid00032/gid00046
+Abstract: The ﬁrst two decades of the twenty-ﬁrst century represent a major milestone in skyscraper
+developments. By analyzing extensive data, the research presented here contrasts building activities
+of skyscrapers before and after the turn of the 21st century. It examines tall buildings in the
+world’s major continents (Asia, Europe, North America, Oceana, Middle East, South America,
+Central America, and Africa) and their respective cities including Shanghai, Beijing, Shenzhen,
+Bangkok, London, Moscow, New York, Chicago, Miami, San Francisco, Melbourne, Sydney, Dubai,
+Doha, Riyadh, Tel Aviv, São Paulo, Panama City, Mexico City, and Nairobi. By using nearly 40 tables
+and 80 maps, the paper highlights the rapid activities of building signiﬁcant skyscrapers at greater
+heights, elucidates the changes in functions and services, and delineates shifts in spatial patterns and
+visual impact.
+Keywords: emerging and developed skyscraper cities; increased height; greater counts; new morphology
+1. Introduction
+This paper reviews recent skyscraper developments globally. In the past two decades, the world
+has witnessed an unprecedented construction boom of tall buildings. Despite ﬁnancial difﬁculties and
+construction challenges, cities have been building an increasingly greater number of tall buildings
+with greater heights. This paper intends to map out recent construction developments in global cities
+and attempts to answer basic questions, which are shown below.
+• What are the most active regions in constructing tall buildings?
+• What are the tallest buildings?
+• What are the driving forces of building skyscrapers?
+• Are there changes in the functionality of this building typology?
+• How do new skyscraper developments alter the spatial patterns of their respective cities?
+For answering these questions, the paper conducts an extensive literature review and uses
+the Skyscraper Center’s database of the Council on Tall Buildings and Urban Habitat (CTBUH) [1].
+Therefore, all data reported in this paper including the building’s height, use, number of ﬂoors, square
+footages, and date of project completion are based on this database. Reported building heights refer to
+the architectural tip of the building and the reported numbers of ﬂoors refer to those that are above
+ground. All tables and maps in this paper are produced by the same database. Each city is represented
+by four maps grouped with the following order. Two maps at the top compare the larger geographic
+coverage and two maps at the bottom compare the smaller geographic coverage of the same city
+between 2000 and 2020. These comparisons highlight changes and recent activities regarding building
+skyscrapers in these cities.
+Detailed deﬁnitions of tall buildings are offered in previous research [2,3]. For the sake of brevity,
+this paper embraces the following deﬁnitions.
+Buildings 2018, 8, 175; doi:10.3390/buildings8120175 www.mdpi.com/journal/buildings
+
+--- PAGE 2 ---
+Buildings 2018, 8, 175 2 of 45
+1. A tall building, a high-rise, or a tower is a 50 m+ building.
+2. A skyscraper is a 100 m+ building.
+3. A supertall or ultra-tall is a 300 m+ building.
+4. A megatall is a 600 m+ building.
+Regarding building status, the paper embraces the CTBUH’s deﬁnitions as follows [3].
+1. Under construction. Once construction workers complete clearing the site and ﬁnish the
+foundation, the building earns the “under construction” title.
+2. Structurally topped out. Once the highest primary structural element of a building under
+construction is in place, the building earns the “structurally topped out” title.
+3. Architecturally topped out. When a building under construction reaches its full height both
+structurally and architecturally (e.g., including its spire and parapets), it earns the “architecturally
+topped out” title.
+4. On hold. When construction work is suspended indeﬁnitely, the building will be called “on hold”
+if the intention to complete construction to its original design is retained.
+5. Never completed. When construction work is suspended and there is an intention to complete the
+project with different plans than original ones, the research calls this building “never completed.”
+6. Proposed. When a building fulﬁlls the following criteria, it earns the “proposed” title:
+• The project has a speciﬁc site, an owner, and a developer who are seriously interested in
+executing the project.
+• The professional design and planning team has passed the conceptual design stage of the
+project and are progressing toward completing construction drawings.
+• The project has obtained construction permission or in the process to do so.
+• The announcement of the “proposed” building comes from a credible source.
+7. Vision. A building project earns this title when it meets one of the following three criteria:
+• A project idea that does not fulﬁll the “proposed” criteria mentioned above.
+• A “proposed” project that developers could not advance to the construction stage, or
+• A project idea whom architects conceived to be an inspirational proposition.
+8. Demolished. When a building is destroyed by an authority at the end of its life cycle or by a
+nature-made (e.g., earthquake, hurricane, etc.) or a human-made disaster (e.g., terrorist attack,
+war, etc.), it earns the “demolished” title.
+The paper holds the following structure. First, it provides a global overview of the rapid pace of
+constructing tall buildings, highlighting major activities, and the tallest skyscrapers. Then it discusses
+the driving forces of building tall construction projects. Next, it examines case studies within each
+world continent. The examined case studies compare the spatial patterns and tallest skyscrapers in
+2000 and 2020. Afterward, the paper discusses key ﬁndings and closes with a summary conclusion.
+Overview of Constructing Tall Buildings
+Simply put, in the ﬁrst two decades of the 21st century, cities will add 8827 tall buildings to
+the 7513 they built previously. Construction workers are currently erecting 2816 tall buildings while
+developers have proposed 3043 tall building projects. Furthermore, architects and planners have
+presented 2112 visionary projects [1–3]. Regarding height, cities built merely 24 supertalls (300 m+
+buildings) before 2000. In contrast, they have built 144 supertalls since then. This count increases
+signiﬁcantly when categories other than the completed ones are included. Cities also have built three
+megatalls (600 m+ buildings) in recent years. However, they constructed none before. CTBUH research
+notes, “In the 70 years before 9/11, the record for the tallest building grew 230 feet. Since then,
+it has shot up 1234 feet... It is poised to rise much higher over the next decade” [ 4]. Buildings under
+
+--- PAGE 3 ---
+Buildings 2018, 8, 175 3 of 45
+construction will reach greater heights and both proposed and visionary projects suggest building
+even higher. Projecting these planning and construction activities into the future reveals that cities will
+host thousands of taller buildings (Table 1) [1].
+Table 1. Tall buildings in 2000 and 2020. In recent years, we have been building more tall buildings with
+greater heights. In addition, buildings “under construction,” “proposed,” or “visionary” categories
+feature greater heights. Shaded rows highlight the supertall and megatall categories.
+2000 2000-2020
+Building Height (m) Completed Completed Under Construction Proposed Visionary
+50+ 7513 8827 2816 3043 2112
+100+ 3649 5117 1623 1266 1730
+150+ 1139 2715 1111 809 1643
+200+ 261 924 627 469 1108
+250+ 68 255 302 285 749
+300+ 24 144 150 174 527
+350+ 10 29 58 87 361
+400+ 4 16 32 51 259
+450+ 2 9 20 27 195
+500+ 0 6 13 19 156
+550+ 0 3 6 14 114
+600+ 0 3 2 8 93
+Particularly, the last few years have witnessed an accelerated pace of constructing tall buildings.
+According to the CTBUH’s 2015 Year in Review Report[4]: “It’s clear that 2015 was a banner year for
+skyscrapers: Across the globe in that year alone, 106 tall buildings (above 200 meters or 656 feet
+in height) were ﬁnished, surpassing 2014’s previous record of 99.” The year 2016 witnessed even
+greater activities in constructing tall buildings than previous years. According to the CTBUH’s 2016
+Year in Review Report [5]: “128 buildings of 200 meters’ height or greater were completed around
+the world in 2016—setting a new record for annual tall building completions and marking the third
+consecutive record-breaking year. The 128 buildings completed in 2016 beat every previous year on
+record including the previous record high of 114 completions in 2015.” Similarly, the year 2017 has
+witnessed constructing even greater numbers of tall buildings of all categories. For example, in the
+200 m+ category, the world built 144 buildings, which is higher by 128 buildings in 2016 and, in the
+300 m+ category, it built 126 buildings, which is up from 111 in 2016 [6].
+Certainly, taller buildings attract global attention. The tallest building in the world until 1998 was
+the 442 m (1451 ft) high Willis Tower (formerly Sears Tower) in Chicago, Illinois. The Petronas Towers
+in Kuala Lumpur, Malaysia has taken the title in 1998 by standing at 452 m (1483 ft). Soon after that,
+in 2004, Taipei 101 in Taipei, Taiwan surpassed the Petronas Towers by soaring to a height of 509 m
+(1670 ft) to become the world’s tallest building. It retained the title until Dubai completed Burj Khalifa
+in 2010, which rises to a height of 828 m (2717 ft) [2].
+Completed in 2015, the Shanghai Tower in Shanghai, China rises to 632 m (2074 ft) and is
+the world’s second tallest building. Recently, Seoul has completed the 555 m (1821 ft) Lotte World
+Tower, which became the tallest building in South Korea and the world’s ﬁfth tallest. Nevertheless,
+Jeddah Tower (formerly Kingdom Tower) in Jeddah, Saudi Arabia will surpass Burj Khalifa by
+reaching an unprecedented height of 1000 m (3280 ft) and will become the world’s tallest building
+when completed in 2020 [2].
+Architects and engineers believe that we can build even taller than the Jeddah Tower. For example,
+William Baker, a chief structural engineer for Skidmore, Owings, and Merrill (SOM), explains in a
+recent article titled “Is there a limit to how tall buildings can get?” that “We could easily do a mile
+. . . We could do probably quite a bit more” [ 7]. It is remarkable to consider that it took 80 years
+(1930–2010) to build the ﬁrst 50 supertalls while it took merely ﬁve years (2010–2015) to build the next
+
+--- PAGE 4 ---
+Buildings 2018, 8, 175 4 of 45
+50 supertalls [8] (p. 38). Some of the tall buildings under construction will soar even higher than the
+existing tallest buildings [9] (Table 2).
+Table 2. The world’s 10 tallest skyscrapers in 2020. Note that all these buildings will be in Asia and the
+Middle East—North America will have none.
+# Building Name City Height (m) Floors Completion
+1 Jeddah Tower Jeddah (SA) 1000 167 2020
+2 Burj Khalifa Dubai (AE) 828 163 2010
+3 Wuhan Greenland Center Wuhan (CN) 636 125 2018
+4 Shanghai Tower Shanghai (CN) 632 128 2015
+5 Merdeka PNB118 Kuala Lumpur (MY) 630 118 2020
+6 Makkah Royal C lock Tower Mecca (SA) 601 120 2012
+7 Ping An Finance Center Shenzhen (CN) 599 115 2017
+8 Goldin Finance 117 Tianjin (CN) 597 128 2018
+9 Global Financial C enter Tower 1 Shenyang (CN) 568 114 2018
+10 Lotte World Tower Seoul (KR) 555 123 2017
+Continental shares reveal that North America has championed constructing tall buildings in the
+20th century by constructing about 3867 buildings while other continents lagged (see Table 3).
+• North America: 3867
+• Asia: 1593
+• Europe: 968
+• Oceania: 473
+• South America: 286
+• Africa: 132
+• Middle East: 106
+• Central America: 88
+However, in the 21st century, tall building developments exhibit a geographic shift, as follows.
+• Asia: 3962
+• North America: 1710
+• Europe: 1426
+• Middle East: 647
+• Oceania: 473
+• South America: 350
+• Central America: 201
+• Africa: 50
+Table 3. Tall buildings in 2000 and 2020. The table organizes data based on the world’s continents,
+which is listed alphabetically. Note the geographic shift from North America to Asia.
+Continent # of Tall Buildings
+Completed in 2000
+# of Tall Buildings
+Completed in 2020
+Under
+Construction Proposed Visionary
+Africa 132 50 24 19 30
+Asia 1593 3962 1275 845 663
+Central America 88 201 27 20 34
+Europe 968 1426 597 801 510
+Middle East 106 647 220 131 200
+North America 3867 1710 404 719 510
+Oceania 473 465 127 500 109
+South America 286 350 53 29 56
+
+--- PAGE 5 ---
+Buildings 2018, 8, 175 5 of 45
+Overall, Asia accounts for three-quarters of the newly completed tall buildings of the world.
+In addition, “under construction,” “proposed,” and “visionary” categories demonstrate that Asia
+takes the lead. Regarding height, Asia has also been championing the race (Table 4). It has built more
+supertalls (300 m+) in recent years than any other continents.
+• Asia: 48
+• Middle East: 27
+• North America: 6
+• Europe: 5
+• Oceania: 1
+• South America: 0
+• Central America: 0
+• Africa: 0
+Table 4. Tall buildings in 2000 and 2020. The breakdown is based on world continents and buildings’ heights.
+Continent Height (m) # of Tall Buildings
+Completed in 2000
+# of Tall Buildings
+Completed in 2020
+Under
+Construction Proposed Visionary
+Africa
+50+ 132 50 24 19 30
+100+ 83 30 13 6 25
+150+ 4 3 5 5 23
+200+ 1 0 1 5 17
+250+ 0 0 0 4 13
+300+ 0 0 0 3 10
+350+ 0 0 0 2 8
+400+ 0 0 0 1 7
+450+ 0 0 0 1 5
+500+ 0 0 0 1 2
+550+ 0 0 0 0 2
+600+ 0 0 0 0 1
+Asia
+50+ 1593 3788 1275 845 663
+100+ 940 2657 881 407 620
+150+ 488 1875 747 337 599
+200+ 95 645 463 234 461
+250+ 24 162 228 164 339
+300+ 10 48 117 111 262
+350+ 7 12 45 63 188
+400+ 3 9 24 40 134
+450+ 2 6 16 22 98
+500+ 0 3 11 16 80
+550+ 0 1 6 11 51
+600+ 0 1 2 7 41
+Central
+America
+50+ 88 201 27 20 34
+100+ 36 136 20 13 31
+150+ 10 68 13 9 30
+200+ 1 26 6 4 19
+250+ 0 4 3 4 14
+300+ 0 0 0 3 8
+350+ 0 0 0 0 3
+400+ 0 0 0 0 1
+450+ 0 0 0 0 0
+500+ 0 0 0 0 0
+550+ 0 0 0 0 0
+600+ 0 0 0 0 0
+
+--- PAGE 6 ---
+Buildings 2018, 8, 175 6 of 45
+Table 4. Cont.
+Continent Height (m) # of Tall Buildings
+Completed in 2000
+# of Tall Buildings
+Completed in 2020
+Under
+Construction Proposed Visionary
+Europe
+50+ 968 1426 597 801 510
+100+ 316 527 161 194 320
+150+ 42 132 63 71 260
+200+ 11 34 19 22 154
+250+ 2 9 10 6 98
+300+ 0 5 4 4 55
+350+ 0 1 2 1 31
+400+ 0 0 2 1 18
+450+ 0 0 1 0 10
+500+ 0 0 0 0 8
+550+ 0 0 0 0 7
+600+ 0 0 0 0 6
+Middle
+East
+50+ 106 647 220 131 200
+100+ 47 426 117 50 159
+150+ 11 283 85 33 152
+200+ 4 135 65 27 105
+250+ 4 58 36 19 70
+300+ 3 27 18 16 59
+350+ 1 12 9 11 47
+400+ 0 4 5 3 34
+450+ 0 2 2 3 29
+500+ 0 2 2 2 22
+550+ 0 2 1 2 21
+600+ 0 2 1 1 16
+North
+America
+50+ 3867 1710 404 719 510
+100+ 1959 995 273 338 455
+150+ 522 267 134 214 436
+200+ 134 63 58 105 252
+250+ 35 18 22 61 157
+300+ 11 6 12 30 96
+350+ 2 4 4 7 58
+400+ 1 3 2 4 46
+450+ 0 1 1 0 41
+500+ 0 1 0 0 34
+550+ 0 0 0 0 25
+600+ 0 0 0 0 24
+Oceania
+50+ 473 465 127 500 109
+100+ 186 174 67 240 101
+150+ 43 54 26 123 90
+200+ 13 19 11 62 54
+250+ 3 3 6 21 32
+300+ 0 1 1 3 17
+350+ 0 0 0 0 10
+400+ 0 0 0 0 7
+450+ 0 0 0 0 4
+500+ 0 0 0 0 3
+550+ 0 0 0 0 2
+600+ 0 0 0 0 1
+South
+America
+50+ 286 350 53 29 56
+100+ 137 182 39 21 54
+150+ 19 33 24 16 53
+200+ 2 2 12 9 46
+250+ 0 1 4 4 26
+300+ 0 1 0 1 20
+350+ 0 0 0 1 16
+400+ 0 0 0 1 12
+450+ 0 0 0 1 8
+500+ 0 0 0 0 7
+550+ 0 0 0 0 6
+600+ 0 0 0 0 6
+
+--- PAGE 7 ---
+Buildings 2018, 8, 175 7 of 45
+The “under construction” category reveals that Asia surpasses all continents by a large margin.
+• Asia: 117
+• Middle East: 18
+• North America: 12
+• Europe: 4
+• Oceania: 1
+• Central America: 1
+• South America: 0
+• Africa: 0
+The “proposed” category reveals a similar order, as shown below.
+• Asia: 111
+• North America: 30
+• Middle East: 16
+• Europe: 4
+• Central America: 3
+• Oceania: 3
+• Africa: 3
+• South America: 1
+The “megatall” category shows that the Middle East has constructed two megatalls (Burj Khalifa
+and Makkah Royal Clock Tower) and Asia built one (Shanghai Tower). Asia is now constructing three
+megatalls including Wuhan CTF Finance Center in Wuhan, China, Merdeka PNB118 in Kuala Lumpur,
+Maylasia, and Grand Rama 9 Tower in Bangkok, Taiwan while the Middle East is constructing Jeddah
+Tower in Jeddah, Saudi Arabia. Other continents are constructing none. As expected, visionary projects
+“dream” of constructing taller buildings in every continent.
+Among all Asian countries, China stands out as the epicenter of high-rise construction. Many of
+the towers that China built or are under construction have lent a global recognition. Over the past
+two decades, tall building construction has increased dramatically in China, which is a phenomenon
+that moved from ﬁrst-tier to second-tier and third-tier cities. In this regard, Quanhong Li (2017)
+explains, “High-density vertical urban developments are shaping the future identities of these cities by
+way of their strategic locations, massive scale, signiﬁcant functional mix, and large social, economic,
+and environmental impact” [ 9] (p. 32). Meanwhile, tall building projects have been proliferating in
+established skyscraper cities.
+Starting during the 21st century, China has built 52% of all Asia’s tall buildings (1995/3788).
+The rest of Asia (31 countries) shares the remaining 48%. The CTBUH enlightens that China leads the
+world by concentrating on completions of 200 m+ (656 ft+) buildings. While in 2015, China counted
+for 58% of the world’s tall buildings of this height category (62/106), in 2016, it counted for 66%
+(84/128) [5]. Speciﬁcally, China achieved signiﬁcant leaps in this height category in the past few years
+where the total number of 200 m+ (656 ft+) buildings more than doubled between 2000 and 2020.
+Remarkably, despite expecting an economic slowdown for China, the CTBUH predicts that China will
+continue to rank ﬁrst in building skyscrapers for years to come. “With the closest national contender,
+the US, in 2016 having only seven completions and China having 84, it is clear that the gap will take a
+number of years to close, if it ever does” [10].
+European cities that have historically banned tall buildings to protect their valuable built
+heritage—e.g., London, Paris, Frankfurt, Amsterdam, Moscow, and Warsaw—have resumed
+constructing tall buildings. In her article “Development of High-Rise Buildings in Europe in the
+20th and 21st centuries,” Joanna Pietrzak writes [ 11] (p. 31), “It was not until the 1950s that Europe
+began to construct buildings taller than 100 meters. By 2013, skyscrapers had been constructed in over
+
+--- PAGE 8 ---
+Buildings 2018, 8, 175 8 of 45
+100 European cities located in 30 different countries, and the trend towards the expansion of high-rise
+construction continues.” European cities have completed a record number of skyscrapers since the
+turn of the 21st century and this trend is likely to continue in the coming years. Europe had merely
+two 250 m+ (820 ft+) tall buildings before the 21 st century. However, by 2020, Europe will have 23
+buildings of this height category.
+Since the turn of the 21 st century, Russian cities have been experiencing a period of extensive
+high-rise construction. Russian cities such as Moscow, St. Petersburg, and Groznyj have been
+constructing some of Europe’s tallest buildings. This construction boom happened partially because
+of the prosperous recovery of the national economy after the 1998 crisis. These cities are trying to
+convey to the world that the country is reclaiming its glory and joining the global economy. After the
+20th century, Russia has built fourteen 200 m+ (656 ft+) buildings, which equals 40% of all Europe’s
+new buildings of this height category (14/35). There are now six buildings of this category under
+construction as well. Currently, Russia has seven of the 10 tallest skyscrapers in Europe and will have
+eight of the 10 tallest buildings in 2020. Overall, 64% of the tallest buildings in Russia were built in
+the 2000s [2].
+Sustainable land use and transportation are different from the suburban auto-dependent sprawl
+development that has dominated North America’s landscape since 1950. Compact, mixed use,
+walkable, transit-oriented places offer signiﬁcant environmental, economic, and social beneﬁts.
+Consequently, major cities in North America such as New York City, Chicago, Miami, Philadelphia,
+Seattle, San Francisco, Los Angeles, Toronto, Vancouver, and Calgary have also been constructing
+signiﬁcant tall buildings around mass transit nodes. Australian cities are also progressively building
+upward due to multiple reasons such as increased land value. Sydney, Melbourne, Gold Coast,
+and Brisbane are taking the lead.
+Signiﬁcantly, before the turn of the century, the Middle East built only 106 tall buildings and in the
+ﬁrst two decades of the 21st century, it will construct over 647 tall buildings. Currently, the Middle East
+has 28 supertalls and two megatalls. By 2020, it will have 46 supertalls and three megatalls. Cities in
+the Middle East such as Dubai, Abu Dubai, Doha, Jeddah, Mecca, Riyadh, Kuwait, Tel Aviv, and Beirut
+have been among the most active in building signiﬁcant skyscrapers. For example, Mecca and
+Dubai have built two of the world’s three megatalls, Makkah Royal Clock Tower and Burj Khalifa,
+respectively—the third is Shanghai Tower in Shanghai, China. By 2020, Jeddah will add to the Middle
+East another megatall, which is the new world’s tallest building called Jeddah Tower soaring 1000 m
+(3280 ft). Doha, Qatar had no skyscrapers before the turn of the century and, by 2020, it will have
+completed 39 skyscrapers. Likewise, Abu Dhabi, UAE, had merely one skyscraper before the turn of
+the century and now has 31 skyscrapers. Similarly, before the turn of the century, Manama, Bahrain
+had no skyscrapers. However, it has now 15 skyscrapers.
+Since the beginning of the 21st Century, South America has built 350 tall buildings—more than
+it did before (286 buildings). The most active cities in building skyscrapers are Santiago (Chile),
+Bucaramanga, Cartagena (Colombia), Buenos Aires (Argentina), S ão Paulo, Balneario Camboriu,
+and Curitiba (Brazil). Notably, in 2014, South America built its two tallest towers including the 300 m
+(1000 ft) Torre Costanera in Santiago (Chile) and the 219 m (719 ft) Millennium Palace in Balneario
+Camboriu (Brazil). However, there are six buildings currently under construction of remarkable heights
+including: One Tower (280 m (919 ft)), Yachthouse Residence Club towers (270 m each (886 ft)), Inﬁnity
+Coast Tower (237 m (778 ft)), Epic Tower (220 m (722 ft)), and Boreal Tower (220 m (772 ft)) [ 2,11].
+Although South America will continue to build taller, it lags signiﬁcantly on buildings’ height when
+compared to other continents including Asia, Middle East, North America, and Europe.
+Central America has also been active in constructing tall buildings. Since the turn of the century,
+it built 201 tall buildings, which is more than it did before (88 buildings). Regarding height, Central
+America built all of its 26 200 m+ buildings post the turn of the century except one. Among the cities
+constructing tall buildings are Panama City (Panama) and Mexico City, Monterrey, and Guadalajara
+
+--- PAGE 9 ---
+Buildings 2018, 8, 175 9 of 45
+(Mexico) [2]. These cities surpass other cities in the continent regarding counts and heights. Currently,
+the continent has no supertall and will have no supertall by 2020 as well [12,13].
+Comparing to other continents, Africa has the smallest share of tall buildings. It has constructed
+182 tall buildings, 132 of which were completed before the turn of the century and 50 after. Regarding
+height, its buildings are shorter than that of other continents. It has no supertall and merely one
+building that exceeds 200 m (656 ft). By 2020, Africa will also have no supertall and will have merely
+two 200 m+ buildings. Cities engaged in constructing tall buildings include Johannesburg, Pretoria,
+and Sandton (South Africa), Dar es Salaam (Tanzania), Nairobi (Kenya), and Lagos (Nigeria) [14,15].
+Overall, the pace of construction is slow and fewer buildings are of signiﬁcant height in these cities.
+In short, the entire world is witnessing an upsurge of building skyscrapers with increasing heights.
+Tables 5–12 highlight the tallest skyscrapers in the world’s continents in 2020 and Figures 1 and 2
+illustrate some of these examples.
+Table 5. The Middle East’s 10 tallest skyscrapers in 2020.
+# Building Name City Height (m) Floors Completion
+1 Jeddah Tower Jeddah (SA) 1000 167 2020
+2 Burj Khalifa Dubai (AE) 828 163 2010
+3 Makkah Royal Clock Tower Mecca (SA) 601 120 2012
+4 Entisar Tower Dubai (AE) 520 111 2020
+5 Marina 106 Dubai (AE) 445 104 2019
+6 Diamond Tower Jeddah (SA) 432 93 2019
+7 Marina 101 Dubai (AE) 427 101 2017
+8 Princess Tower Dubai (AE) 413 101 2012
+9 Al Hamra Tower Kuwait City (KW) 413 80 2011
+10 23 Marina Dubai (AE) 392 88 2012
+Table 6. Asia’s 10 tallest skyscrapers in 2020.
+# Building Name City Height (m) Floors Completion
+1 Wuhan Greenland Center Wuhan 636 125 2020
+2 Shanghai Tower Shanghai 632 128 2015
+3 Ping An Finance Center Shenzhen 599 115 2017
+4 Goldin Finance 117 Tianjin 597 128 2018
+5 Global Financial Center Tower 1 Shenyang 568 114 2018
+6 Guangzhou CTF Finance Center Guangzhou 530 111 2016
+7 Tianjin CTF Finance Center Tianjin 530 97 2018
+8 China Zun Tower Beijing 528 108 2018
+9 Dalian Greenland Center Dalian 518 88 2019
+10 International Commerce Center Hong Kong 484 108 2010
+Table 7. North America’s 10 tallest skyscrapers in 2020.
+# Building Name City Height (m) Floors Completion
+1 One World Trade Center New York City (US) 541 94 2014
+2 Central Park Tower New York City (US) 472 95 2019
+3 111 West 57th Street New York City (US) 438 80 2018
+4 432 Park Avenue New York City (US) 426 85 2015
+5 30 Hudson Yards New York City (US) 387 73 2019
+6 Vista Tower Chicago (US) 362 98 2020
+7 Comcast Technology Center Philadelphia (US) 342 59 2018
+8 Wilshire Grand Center Los Angeles (US) 335 73 2017
+9 3 World Trade Center New York City (US) 329 69 2018
+10 Salesforce Tower San Francisco (US) 326 61 2018
+
+--- PAGE 10 ---
+Buildings 2018, 8, 175 10 of 45
+Table 8. Europe’s 10 tallest skyscrapers in 2020.
+# Building Name City Height (m) Floors Completion
+1 Lakhta Center St. Petersburg (RU) 462 86 2018
+2 Multifunctional High-Rise
+Complex—Akhmat Tower Groznyj (RU) 435 102 2020
+3 Federation Towers—Vostok Tower Moscow (RU) 374 95 2016
+4 OKO—Residential Tower Moscow (RU) 354 90 2015
+5 Mercury City Tower Moscow (RU) 339 75 2013
+6 NEVA TOWERS 2 Moscow (RU) 338 77 2020
+7 Varso Tower Warsaw (PL) 310 53 2020
+8 Stalnaya Vershina Moscow (RU) 309 72 2015
+9 The Shard London (GB) 306 73 2013
+10 Capital City Moscow Tower Moscow (RU) 302 76 2010
+Table 9. Oceana’s 10 tallest skyscrapers in 2020.
+# Building Name City Height (m) Floors Completion
+1 Australia 108 Melbourne (AU) 317 100 2020
+2 Crown Sydney Hotel and Resort Sydney (AU) 271 75 2019
+3 Brisbane Sky Tower Brisbane (AU) 270 89 2018
+4 Aurora Melbourne Central Melbourne (AU) 269 88 2019
+5 300 George Street Tower 1 Brisbane (AU) 262 81 2018
+6 1 William Street Brisbane (AU) 260 46 2017
+7 Prima Pearl Apartments Melbourne (AU) 254 72 2014
+8 Inﬁnity Brisbane (AU) 249 81 2014
+9 Victoria One Melbourne (AU) 246 75 2018
+10 Soleil Brisbane (AU) 243 79 2012
+Table 10. South America’s 10 tallest skyscrapers in 2020.
+# Building Name City Height Floors Completion
+1 Torre Costanera Santiago (CL) 300 62 2014
+2 Yacht House Residence Club by
+Pininfarina Tower 1 Balneario Camboriu (BR) 270 75 2018
+3 Yachthouse Residence Club by
+Pininfarina Tower 2 Balneario Camboriu (BR) 270 75 2018
+4 One Tower Balneario Camboriu (BR) 263 77 2022
+5 BD Bacata Torre 1 Bogota (CO) 260 67 2017
+6 La Isla Multiespacio Torre Ofﬁcinas Valencia (VE) 244 55 2017
+7 Inﬁnity Coast Tower Balneario Camboriu (BR) 237 66 2017
+8 Alvear Tower Puerto Madero Buenos Aires (AR) 235 54 2017
+9 Parque Central Torre Ofﬁcinas I Caracas (VE) 225 56 1979
+10 Parque Central Torre Ofﬁcinas II Caracas (VE) 225 56 1983
+Table 11. Central America’s 10 tallest skyscrapers in 2020.
+# Building Name City Height Floors Completion
+1 Trump Ocean Club International Hotel & Tower Panama City (PA) 284 70 2011
+2 Torre Vitri Panama City (PA) 281 75 2012
+3 Torre Koi Monterrey (MX) 279 67 2017
+4 Torre Mitikah Mexico City (MX) 267 62 -
+5 Bicsa Financial Center Panama City (PA) 267 66 2013
+6 The Point Panama City (PA) 266 67 2011
+7 YooPanama Inspired by Starck Panama City (PA) 247 78 2013
+8 Torre Reforma Mexico City (MX) 246 56 2016
+9 Ocean Two Panama City (PA) 246 73 2010
+10 Pearl Tower Panama City (PA) 242 70 2011
+
+--- PAGE 11 ---
+Buildings 2018, 8, 175 11 of 45
+Table 12. Africa’s 10 tallest skyscrapers in 2020.
+# Building Name City Height (m) Floors Completion
+1 Carlton Center Johannesburg (ZA) 223 50 1973
+2 Britam Tower Nairobi (KE) 200 33 2017
+3 Commercial Bank of Ethiopia Addis Ababa (ET) 198 46 2018
+4 The Leonardo Sandton (ZA) 188 48 2018
+5 Ponte Tower Johannesburg (ZA) 173 54 1975
+6 JW Marriott Hotel Casablanca (MA) 167 42 2017
+7 UAP Old Mutual Tower Nairobi (KE) 163 33 2016
+8 NECOM House Lagos (NG) 160 32 1979
+9 Abuja World Trade Center Hotel Tower Abuja (NG) 158 37 -
+10 PSPF Commercial Tower A Dar es Salaam (TZ) 153 35 2014
+Buildings 2018, 8, x FOR PEER REVIEW  11 of 45 
+6 JW Marriott Hotel Casablanca (MA) 167 42 2017 
+7 UAP Old Mutual Tower Nairobi (KE) 163 33 2016 
+8 NECOM House Lagos (NG) 160 32 1979 
+9 Abuja World Trade Center Hotel Tower Abuja (NG) 158 37 - 
+10 PSPF Commercial Tower A Dar es Salaam (TZ) 153 35 2014 
+ 
+  
+(a) (b) 
+  
+(c) (d) 
+Figure 1. Examples of world’s tallest buildings built in the 21st Century: ( a) Burj Khalifa (828 m), (b) 
+Shanghai Tower (632 m), ( c) Ping An Finance Center (562 m), and ( d) One World Trade Center (541 
+m), (Photographs by author). 
+Figure 1. Examples of world’s tallest buildings built in the 21st Century: ( a) Burj Khalifa (828 m),
+(b) Shanghai Tower (632 m), ( c) Ping An Finance Center (562 m), and ( d) One World Trade Center
+(541 m), (Photographs by author).
+
+--- PAGE 12 ---
+Buildings 2018, 8, 175 12 of 45
+Buildings 2018, 8, x FOR PEER REVIEW  12 of 45 
+  
+(a) (b) 
+  
+(c) (d) 
+Figure 2.  Examples of the world’s tallest buildings built in the 21st Century: ( a) Shanghai World 
+Financial Center (492 m), ( b) International Commerce Center (484 m), ( c) KK 100 (441 m), and ( d) 
+Trump International Hotel & Tower (423 m) (Photographs by author). 
+2. Driving Forces 
+2.1. Population Increase and Migration  
+Among the pressing issues that have spurred tall building development, and will likely 
+continue, is the exponential increase in urban population worldwide in conjunction with wealth 
+accumulation. Currently, more than half of the wo rld is urban when 20 years ago it was only one-
+Figure 2. Examples of the world’s tallest buildings built in the 21st Century: ( a) Shanghai World
+Financial Center (492 m), ( b) International Commerce Center (484 m), ( c) KK 100 (441 m), and ( d)
+Trump International Hotel & Tower (423 m) (Photographs by author).
+2. Driving Forces
+2.1. Population Increase and Migration
+Among the pressing issues that have spurred tall building development, and will likely continue,
+is the exponential increase in urban population worldwide in conjunction with wealth accumulation.
+Currently, more than half of the world is urban when 20 years ago it was only one-third [ 16,17].
+By 2030, it is expected that about 60% of the world’s population will be urban. In 2050, about 75% of
+the world population will live in urban areas when the world’s population is expected to reach 9 billion.
+
+--- PAGE 13 ---
+Buildings 2018, 8, 175 13 of 45
+At that time, all major cities of the world especially those in Asia, Africa, and Latin America will have
+enormous populations likely ranging from 30 million to 50 million or more [18]. Accommodating such
+a large population in cities will be a colossal challenge. The horizontal scale of cities is continually
+being strained with no alternative but to build upward to accommodate city dwellers. Rural-to-urban
+migration is one of the causes of the urban population increase. In China, it is projected that, by 2025,
+350 million people will migrate from a rural to an urban environment. Marcos Fava Neves predicted,
+“This will require ﬁve million buildings . . . equivalent of 10 cities the size of New York” [19]. In other
+words, Chinese cities need to build an equivalent amount to the U.S. population in merely 13 years to
+accommodate the population increase [19]. In such cases, high-rise development is almost certain to
+be part of the solution.
+2.2. Demographic Change
+Demographic shifts demonstrate that many of the millennials prefer living in urban centers
+that offer cultural amenities, vibrant social life, and mass transit. They prefer a car-free lifestyle
+enabled by having a workplace near home. The US housing market has expected that demand for
+single-family homes will continue to grow tremendously. Nonetheless, this did not occur. Instead,
+many people, particularly millennials and boomers, have decided to move into high-rises of central
+cities (e.g., New York City, Chicago, San Francisco, Atlanta, and Austin), seeking urban living.
+While millennials, or the Creative Class as described by the urban theorist Richard Florida, are ﬁnding
+“hot” jobs in the city, downsizing retirees are moving to walkable neighborhoods to free themselves
+from the maintenance burden of suburban homes. Both crowds, nevertheless, are enjoying urban
+amenities, services, mass transit, walkable places, and civic life offered in these city centers. In San
+Francisco, developers are building residential towers near Twitter’s headquarters. Similarly, Seattle’s
+developers are building residential towers near Amazon’s global headquarters. Overall, “after 50 years
+of an immense suburban sprawl, there is a noteworthy ﬂight back to cities, an increasing acceptance of
+density and demand on urban cores, as well as reemphasis on public transit as a key to a sustainable
+future,” state Rebecca Leonard and Joe Porter [20] (p. 12).
+2.3. Global Competition and Globalization
+The ongoing trend for constructing tall buildings around the world reﬂects the increasing impact
+of global competition on the development of the world’s major cities. These cities compete on the
+global stage to have the title of tallest building in which to announce the conﬁdence and global
+stature of their growing economies. An iconic tall building enhances the global image of the city. It is
+likely to put the city on the world map and signal or promote its signiﬁcant economic progress and
+advancement. Political leaders have supported constructing tall buildings to present their countries as
+emerging global economic powers. In some parts of the world, globalization has immensely promoted
+the local economy and, consequently, the construction of tall buildings. The City of Shenzhen, China,
+for example, was a small ﬁshing village in the 1970s. Due to global forces and rapid foreign investment,
+it was transformed into a modern city of skyscrapers. Foreign nationals have invested billions of
+dollars in building factories and forming joint ventures. Today, the city is home to the headquarters of
+numerous high-tech companies that house their ofﬁces in major tall and supertall buildings [2].
+2.4. Urban Regeneration
+As explained earlier, city centers in developed countries that suffered from the migration of
+their population to the suburbs in the 1970–1990s have witnessed a major return to their centers in
+recent years. Therefore, cities are witnessing an urban renaissance and a desire to return to high-rise
+living in the urban cores. Tall buildings are viewed as tools to encourage central living and working.
+Construction of new attractive high-rises can also beautify and revitalize dilapidated districts and
+neighborhoods within the urban core and surrounding areas. This improves the quality of life in these
+areas by minimizing or eliminating social ills such as crime that might have been prevalent there [2].
+
+--- PAGE 14 ---
+Buildings 2018, 8, 175 14 of 45
+2.5. Agglomeration
+The tallness of buildings is also a matter of agglomeration in business districts. Urban agglomeration
+hinges on the proximity of activities and tall buildings do just that. Clustering tall buildings fosters
+urban synergy for diverse activities and specialized services. The high concentration of activities
+creates “knowledge spillovers” between ﬁrms in the same sector and across sectors that lead to
+increased innovation. In a denser and varied environment, knowledge can spill into unintended
+ﬁelds and a signiﬁcant share of knowledge transfer occurs informally. David Audretsch explains:
+“Since knowledge is generated and transmitted more efﬁciently via local proximity, economic activity
+based on new knowledge has a high propensity to cluster within a geographic region . . . . Greater
+geographic concentration of production leads to more, and not less, dispersion of innovative activity
+. . . ” [ 21] (p. 21). Clearly, the presence of a large concentration of ﬁrms offering similar products
+spurs competition, innovation, and efﬁciency. Agglomeration improves the economy of scale and can
+increase productivity through access to denser markets. Access to competing suppliers helps ﬁrms
+procure more efﬁcient, cheaper, and more appropriate inputs. Researchers have attempted to quantify
+the impact of agglomeration. Colin Buchanan’s research reveals that “a doubling of employment
+density within a given area can lead to a 12.5% additional increase in output per worker in that area.
+For the service sector, the ﬁgure is far higher at 22%” [22] (p. 590).
+2.6. Land Prices
+Land prices have been a prime driver for constructing tall buildings. A phrase for skyscrapers
+came from Cass Gilbert in 1900, “A skyscraper is a machine that makes the land pay” [ 23] (p. 71).
+In large cities, properties are expensive and buildings logically grow upward. Cheaper land keeps
+buildings closer to the ground. Tall buildings are not an attractive option for small towns where
+land is cheap [24]. Land prices recently have been signiﬁcant drivers of tall building development in
+cities seeking to re-populate their urban centers with residential-recreational complexes inserted in
+the predominantly commercial-retail Central Business Districts (CBD). These relatively new markets
+drive up city center land prices, which make building upward for investment return increasingly
+necessary. In some cities such as London, Singapore, and Hong Kong land prices are very high,
+at about $30,000 per square meter. Therefore, developers maximize the site by building ultra-tall
+buildings between 50 to 80 ﬂoors [ 25]. In the case of New York City, Rem Koolhaas, in his book
+Delirious New York, explained that Manhattan has no choice but extruding the city grid vertically [26].
+Similarly, in Mecca, Saudi Arabia, land nearby the Sacred Mosque (Al-Masjid Al-Haram) is limited
+and exceedingly expensive and, therefore, has recently witnessed signiﬁcant high-rise development
+including the ultra-tall Abraj Al-Bait Towers.
+2.7. Land Preservation
+Sustainability promotes compact urban living and vertical density is viewed as a tool to create a
+more sustainable city. Urban planners and institutions such as the Urban Land Institute in the U.S. are
+supporting this view: “By strategically increasing the number of dwelling units per acre, cities not only
+will go a long way toward meeting their sustainability objectives but also will be competitive, resilient,
+and great places to live” [ 27] (p. 67). Dense arrangements help preserve open space—a core goal of
+sustainability—that aims at preserving different types of open spaces including natural areas in and
+around cities and localities that provide a habitat for plants and animals, recreational spaces, farm and
+ranch lands, places of natural beauty, critical environmental areas (e.g., wetlands), and recreational
+community spaces. The availability of open space provides signiﬁcant environmental quality and
+health beneﬁts that include improving air pollution, attenuating noise, controlling the wind, providing
+erosion control, and moderating temperatures. Open space also protects surface and ground water
+resources by ﬁltering trash, debris, and chemical pollutants before they enter a water system. Through
+the “Towers-in-the-Park” model, Le Corbusier advocated the high-density city mainly for increasing
+
+--- PAGE 15 ---
+Buildings 2018, 8, 175 15 of 45
+access to nature. For example, accommodating the same number of people in a tall building of 50
+stories versus ﬁve stories requires about one-tenth of the land [28–30].
+2.8. Climate Change and Energy Conservation
+Global warming could change climate patterns, which makes droughts and excessive rainfall
+more frequent and severe. According to a NASA (National Aeronautics and Space Administration)
+study, the Arctic perennial sea ice has been decreasing at a rate of 9% per decade since the 1970s and
+is caused likely by climate change. These issues are signiﬁcant for living conditions since they can
+profoundly affect our cities. For example, a 6 m (20 ft) rise in sea level would submerge all of South
+Florida [31]. Consequently, ﬁghting global warming and reducing CO2 emissions are becoming prime
+goals of countless cities. The Kyoto Protocol was created in 1997 to ﬁght global warming and more than
+180 states joined the protocol by 2009. In 2015, at the Paris climate conference (COP21), 195 countries
+adopted the “Paris Agreement,” which is the ﬁrst-ever universal, legally binding global climate treaty.
+Therefore, the increase in emissions will result in damaging the climate and, hence, the desperate need
+to stabilize carbon emission can hardly be overemphasized. In this context, tall buildings have the
+potential to consume less energy than low-rise complexes since they have several energy-effective
+attributes such as agglomeration, savings in auto fuel and travel time, and a reduction in losses in
+power lines [32]. The roof is a prime source of energy loss in a building in addition to the façade.
+As such, a 50-story building of 10 apartments per ﬂoor has one roof and 500 single-family homes with
+each having the same ﬂoor area of an apartment with 500 roofs. Energy loss from 500 roofs is greater
+than that from one roof [33]. Overall, vertical development not only reduces carbon emissions but also
+provides opportunities to create compact environments that feature efﬁcient mobility and accessibility
+while offering a higher quality of life. “Compact, mixed use, walkable, transit-oriented places offer
+signiﬁcant environmental, economic, and social beneﬁts” [34].
+2.9. Infrastructure and Transportation
+The high cost of maintaining expansive infrastructure hurts taxpayers and contributes to the
+ﬁscal crisis that local governments face. The costs of providing and maintaining public infrastructure
+and services for a given community in a new sprawling development is higher than to service the
+same community in a “smart growth” or inﬁll development. Largely, vertically conﬁgured buildings
+facilitate more efﬁcient infrastructure. Simply put, a 500-unit single-family subdivision requires many
+more roads, sidewalks, sewers, hydro lines, power and gas lines, light standards, and ﬁre hydrants
+than that of a tall building, which allows integrating these systems efﬁciently in a dense manner.
+A comprehensive review of dozens of studies published by the Urban Land Institute uncovered that
+since 1980, the number of miles Americans drive has grown three times faster than the population and
+almost twice as fast as vehicle registrations. The researchers conclude that one of the greatest ways
+to reduce carbon emission is to build compact places where people can accomplish more with less
+driving. Compact development reduces driving from 20% to 40% [35,36].
+2.10. International Finance
+Wealthy international people increasingly invest in the global economy and real estate. They ﬁnd
+cities such as New York City and London to be safe places to park their money as opposed to keeping
+their wealth in their insecure and politically unstable home countries. International investors view
+tall and supertall buildings as excellent investments because they involve placing a huge amount of
+capital in one place. In these skyscrapers, international owners can choose to rent their residential
+units, live there temporary or permanently, or leave them vacant [2].
+2.11. Air Rights
+Buying “air right,” also called transferable development rights (TDR), has become popular in
+dense cities in recent years due to high demand in areas that have fewer developable lots. Zoning
+
+--- PAGE 16 ---
+Buildings 2018, 8, 175 16 of 45
+codes assign the greatest height for each zone and specify air right rules. The air right concept enables
+a low-rise building’s owner to sell the air above a property (e.g., church, school, museum, apartment
+building) to a neighboring building, which can boost its allowable height. Consequently, the air above
+an “underbuilt” structure or “vertical” real estate space becomes a valuable commodity. Overall,
+the air right concept allows a neighborhood to tap into its “unused potential.” New York City offers an
+illustrative example. NYC introduced the air right concept in 1961 and today, it witnesses a renewed
+demand [2]. For example, One57 (306 m/1004 ft) in Midtown Manhattan added to its height allotment
+by buying air rights from its neighboring buildings including the nine-story 140 West 58th Street built
+in 1930. Completed in 2014, the 92-story ultra-tall building offers splendid views of the nearby Central
+Park. Similarly, 220 Central Park South (nearing completion) will reach new heights by buying air
+rights from neighboring buildings. Remarkably, as land prices soar, air right prices soar as well [37,38].
+2.12. Human Aspirations and Ego
+According to Roberto Assagioli, a pioneer of psycho-synthesis theories, the conception of height
+has to do with “self-realization,” “self-actualization,” and “human potential.” Consequently, humans
+have admired tall structures since ancient times. A commonality of the “seven wonders” of the ancient
+worlds (e.g., the Temple of Artemis at Ephesus, the Lighthouse of Alexandria, and the Great Pyramids
+of Egypt) is that all are tall and visible. Human spirit and resilience were the driving forces behind
+the skyscraper phenomenon that started in the late 19th century. Tall buildings can project a sense of
+socio-economic power and promote the city as a leading and modern commercial center. Skyscrapers
+epitomize people’s pride in their cities and display the achievements of warm architectural passion
+and cold engineering logic [ 15]. Tall structures provide an identity for a city such as Big Ben and
+the Shard in London, the Eiffel Tower in Paris, the Space Needle in Seattle, Willis Tower in Chicago,
+Burj Khalifa in Dubai, and so on. Observation decks celebrate human ascendance over the sky and
+the surrounding landscape by providing unique panoramic views of the world below. Humanity has
+a preoccupation with building large and tall constructs to defy gravity. “Tall has power.” Imagining
+modern cities without skyscrapers is antithetical to the human spirit, pride, and identity. Therefore,
+human ego has a role in building skyscrapers.
+2.13. Emerging Technologies
+The evolution of the tall building has led to major advancements in engineering and technology.
+As today’s technology becomes increasingly sophisticated, architects have an opportunity to build
+taller and implement their desire for the latest and utmost aesthetic expressions of tall buildings.
+Simultaneously, the desire for achieving higher quality tall buildings has encouraged research in areas
+such as building service systems, computer sciences, façade engineering, glazing, daylight and heat
+control, structural framing systems, ceiling systems, lighting, ventilation, exit strategies, water recycling
+systems, and more. Tall buildings have challenged technology itself and allowed to build towers
+more efﬁciently and sustainably and to create internal environments that are comfortable, productive,
+and energy-efﬁcient. The prevalent green movement has propelled the design of high-performance
+tall buildings by employing intelligent technologies and smart materials.
+3. Global Cities
+3.1. Asia
+3.1.1. Shanghai
+As a major global city, Shanghai has been among the most active cities in constructing tall
+buildings. Overall, in the ﬁrst two decades of the 21st Century, Shanghai will add 156 skyscrapers to
+the 69 skyscrapers it built previously. Furthermore, 63 of these skyscrapers are in the Lujiazui Financial
+District. About 40 skyscrapers are located immediately west of the district across the Huangpu River
+
+--- PAGE 17 ---
+Buildings 2018, 8, 175 17 of 45
+and the rest proliferates throughout the city. In addition, 37 of the added 47 200 m+ skyscrapers are
+located in the Lujiazui district and the rest are placed immediately west of the district across the river.
+Three of the ﬁve added supertalls (Shanghai Tower, Shanghai World Financial Center, and Jin Mao)
+are also located in the Lujiazui district, which creates a strong focal point in the city’s skyline [ 39].
+The average height of the 10 tallest skyscrapers in 2000 and 2020 will increase from 235 m to 365 m,
+equaling a 160% increase (Table 13). Certainly, Shanghai is one of the most active cities in building
+signiﬁcant skyscrapers and it has been transformed from a polycentric city to a super polycentric
+city (Figure 3).
+Buildings 2018, 8, x FOR PEER REVIEW  17 of 45 
+Financial District. About 40 skyscrapers are located immediately west of the district across the 
+Huangpu River and the rest proliferates throughout the city. In addition, 37 of the added 47 200 m+ 
+skyscrapers are located in the Lujiazui district and the rest are placed immediately west of the district 
+across the river. Three of the five added supert alls (Shanghai Tower, Shanghai World Financial 
+Center, and Jin Mao) are also located in the Lujiazui district, which creates a strong focal point in the 
+city’s skyline [39]. The average height of the 10 tallest skyscrapers in 2000 and 2020 will increase from 
+235 m to 365 m, equaling a 160% increase (Table 13). Certainly, Shanghai is one of the most active 
+cities in building significant skyscrapers and it has been transformed from a polycentric city to a 
+super polycentric city (Figure 3).  
+ 
+Figure 3. Shanghai in 2000 and 2020. 
+Table 13. Shanghai’s 10 tallest skyscrapers in 2000 and 2020. 
+# Building Name Height (m) Building Name Height (m) 
+1 Jin Mao Tower 420.5 Shanghai Tower 632 
+2 International Ocean Shipping Building 232.4 Shanghai World Financial Center 492 
+3 BOCOM Financial Towers 230.4 Jin Mao Tower 420.5  
+4 Bank of China Tower 226.1 Shimao International Plaza 333.3  
+5 World Finance Tower 212 Zhenru Center 330 
+6 Xinjinqiao Mansion 212 Sinar Mas Center 1 319.6  
+7 Golden Bell Mansion 208 Plaza 66 288.2 
+8 Nan Zheng Mansion 205 Tomorrow Square 284.6 
+9 Lippo Plaza 204 Hong Kong New World Tower 278.3 
+10 HSBC Tower 203.4 Shanghai Wheelock Square 270.5 
+3.1.2. Beijing 
+Beijing, China’s capital, has recently engaged in a race with its rival city, Shanghai, in building 
+significant tall buildings. Scheduled for completion in 2018, China Zun Tower will be the flagship 
+building of a 30-hectare master plan for the central business district. Twenty tall buildings ranging 
+from 150 m to 350 m in height will cluster around  Zun Tower [8,39]. China Zun Tower will rise to 
+528 m (1732 ft) and will become the tallest building in Beijing and the eighth tallest in China. Overall, 
+in the first two decades of the 21st century, Beijin g will add 55 skyscrapers to the 10 skyscrapers it 
+Figure 3. Shanghai in 2000 and 2020.
+Table 13. Shanghai’s 10 tallest skyscrapers in 2000 and 2020.
+# Building Name Height (m) Building Name Height (m)
+1 Jin Mao Tower 420.5 Shanghai Tower 632
+2 International Ocean Shipping Building 232.4 Shanghai World Financial Center 492
+3 BOCOM Financial Towers 230.4 Jin Mao Tower 420.5
+4 Bank of China Tower 226.1 Shimao International Plaza 333.3
+5 World Finance Tower 212 Zhenru Center 330
+6 Xinjinqiao Mansion 212 Sinar Mas Center 1 319.6
+7 Golden Bell Mansion 208 Plaza 66 288.2
+8 Nan Zheng Mansion 205 Tomorrow Square 284.6
+9 Lippo Plaza 204 Hong Kong New World Tower 278.3
+10 HSBC Tower 203.4 Shanghai Wheelock Square 270.5
+3.1.2. Beijing
+Beijing, China’s capital, has recently engaged in a race with its rival city, Shanghai, in building
+signiﬁcant tall buildings. Scheduled for completion in 2018, China Zun Tower will be the ﬂagship
+building of a 30-hectare master plan for the central business district. Twenty tall buildings ranging
+from 150 m to 350 m in height will cluster around Zun Tower [ 8,39]. China Zun Tower will rise to
+528 m (1732 ft) and will become the tallest building in Beijing and the eighth tallest in China. Overall,
+in the ﬁrst two decades of the 21st century, Beijing will add 55 skyscrapers to the 10 skyscrapers it
+built previously. Almost all of these buildings are located in close proximity (within a square mile) in
+
+--- PAGE 18 ---
+Buildings 2018, 8, 175 18 of 45
+the east side of the city center. Eight of the 200 m+ buildings are located in this area including one
+supertall building (Figure 4). The average height of the 10 tallest skyscrapers in 2000 and 2020 will
+increase from 147 m to 291 m, equaling a 200% increase (Table 14).
+Buildings 2018, 8, x FOR PEER REVIEW  18 of 45 
+built previously. Almost all of these buildings are located in close proximity (within a square mile) 
+in the east side of the city center. Eight of the 200 m+ buildings are located in this area including one 
+supertall building (Figure 4). The average height of the 10 tallest skyscrapers in 2000 and 2020 will 
+increase from 147 m to 291 m, equaling a 200% increase (Table 14).  
+ 
+Figure 4. Beijing in 2000 and 2020. 
+Table 14. Beijing’s 10 tallest skyscrapers in 2000 and 2020. 
+# Building Name Height (m) Building Name Height (m) 
+1 Jing Guang Center 208 Citic Tower 528 
+2 Capital Mansion 183 China World Tower 330 
+3 China World Trade Center I 155 China World Trade Center Phase 3B 295.6 
+4 China World Trade Center II 155 Fortune Financial Center 267 
+5 China Merchants Group Tower 148. 1 Samsung China Headquarters 260 
+6 Beijing Silver Tower 145 Beijing Greenland Center 260 
+7 China Life Tower 130.8 Beijing Yintai Center—Park Tower 250 
+8 Beijing Kerry Centre Office Building 123. 5  Sunshine Insurance Headquarters 243 
+9 Henderson Center 110 Beijing Television Center 239 
+10 Henderson Center 110 Z14 Plot Tower 1 & 2 238 
+3.1.3. Shenzhen 
+An important emerging global skyscraper city in China is Shenzhen. Since becoming China’s 
+first Special Economic Zone, Shenzhen has witnessed an unprecedented urban growth and expanded 
+from 300,000-people to more than 10 million-city in 35 years. Shenzhen has built significant 
+skyscrapers. Located in the center of Shenzhen and completed recently, Ping An Finance Center 
+(PAFC) rises to 599 m (1965 ft), which ranks as the second tallest building in China after Shanghai 
+Tower. Overall, in the first two decades of the 21 st Century, Shenzhen will add 172 skyscrapers to 
+the 20 skyscrapers it built previously. This sudden and massive increase in skyscrapers has not only 
+reinforced existing modest clusters but created totally new ones [13,39,40]. The locations of the new 
+79 200 m+ skyscrapers stretch across the two far ends of the city, east and west (Figure 5). The 
+locations of the newly constructed five supertalls reinforce “downtown” clusters. The average height 
+Figure 4. Beijing in 2000 and 2020.
+Table 14. Beijing’s 10 tallest skyscrapers in 2000 and 2020.
+# Building Name Height (m) Building Name Height (m)
+1 Jing Guang Center 208 Citic Tower 528
+2 Capital Mansion 183 China World Tower 330
+3 China World Trade Center I 155 China World Trade Center Phase 3B 295.6
+4 China World Trade Center II 155 Fortune Financial Center 267
+5 China Merchants Group Tower 148.1 Samsung China Headquarters 260
+6 Beijing Silver Tower 145 Beijing Greenland Center 260
+7 China Life Tower 130.8 Beijing Yintai Center—Park Tower 250
+8 Beijing Kerry Centre Ofﬁce Building 123.5 Sunshine Insurance Headquarters 243
+9 Henderson Center 110 Beijing Television Center 239
+10 Henderson Center 110 Z14 Plot Tower 1 & 2 238
+3.1.3. Shenzhen
+An important emerging global skyscraper city in China is Shenzhen. Since becoming China’s ﬁrst
+Special Economic Zone, Shenzhen has witnessed an unprecedented urban growth and expanded from
+300,000-people to more than 10 million-city in 35 years. Shenzhen has built signiﬁcant skyscrapers.
+Located in the center of Shenzhen and completed recently, Ping An Finance Center (PAFC) rises to
+599 m (1965 ft), which ranks as the second tallest building in China after Shanghai Tower. Overall, in the
+ﬁrst two decades of the 21st Century, Shenzhen will add 172 skyscrapers to the 20 skyscrapers it built
+previously. This sudden and massive increase in skyscrapers has not only reinforced existing modest
+clusters but created totally new ones [13,39,40]. The locations of the new 79 200 m+ skyscrapers stretch
+across the two far ends of the city, east and west (Figure 5). The locations of the newly constructed ﬁve
+supertalls reinforce “downtown” clusters. The average height of the 10 tallest skyscrapers in 2000 and
+2020 will increase from 231 m to 393 m, equaling a 170% increase (Table 15).
+
+--- PAGE 19 ---
+Buildings 2018, 8, 175 19 of 45
+Buildings 2018, 8, x FOR PEER REVIEW  19 of 45 
+of the 10 tallest skyscrapers in 2000 and 2020 will increase from 231 m to 393 m, equaling a 170% 
+increase (Table 15).  
+ 
+Figure 5. Shenzhen in 2000 and 2020. 
+Table 15. Shenzhen’s 10 tallest skyscrapers in 2000 and 2020. 
+# Building Name Height 
+(m) Building Name Height 
+(m) 
+1 Shun Hing Square 384 Ping An Finance Center 599.1 
+2 SEG Plaza 291.6 KK100 441.8 
+3 Shenzhen Special Zone Daily To wer 260 China Resources Tower 392.5 
+4 Panglin Plaza 240 Shum Yip Upperhills Tower 1 388.1 
+5 Guotong Building 201 Shun Hing Square 384 
+6 United Plaza A 195 Shenzhen Center 375.6 
+7 New Era Plaza 188.7 Hanking Center Tower 350 
+8 Shenzhen Development Bank 183. 6 One Shenzhen Bay Tower 7 341.4 
+9 Shenzhen International Science and 
+Technology Building 182 Shimao Qianhai Project Tower 1 330 
+10 Electronics Science & Technology Bu ilding 181 Hon Kwok City Center 329.4 
+3.1.4. Bangkok 
+Bangkok, the capital of Thailand, is also an emerging skyscraper city in Asia. Recently, Bangkok 
+has completed its tallest building, which is the 314-m (1031-ft) MahaNakhon. The Magnolias 
+Waterfront Residences Tower 1, however, will sn atch the tallest building title from MahaNakhon 
+soon by rising higher by merely one meter. Other important towers under construction include 
+Capella Residences (300 m (983 ft)), Magnolias Wate rfront Residences Tower 2 (280 m (919 ft)), and 
+Canapaya Residences I (253 m (830 ft)). Lately, SOM has unveiled a vision for a 16-hectare 
+“skyscraper village” in the city [2,14]. Named “One Bangkok”, it will house more than 60,000 people 
+and integrate a variety of parks and plazas, which will total eight hectares. Overall, in the first two 
+decades of the 21st Century, Bangkok will add 95 skyscrapers to the 27 skyscrapers it built previously 
+[2]. The new buildings are located in close proximity to older ones, which reinforce the image of the 
+Figure 5. Shenzhen in 2000 and 2020.
+Table 15. Shenzhen’s 10 tallest skyscrapers in 2000 and 2020.
+# Building Name Height (m) Building Name Height (m)
+1 Shun Hing Square 384 Ping An Finance Center 599.1
+2 SEG Plaza 291.6 KK100 441.8
+3 Shenzhen Special Zone Daily Tower 260 China Resources Tower 392.5
+4 Panglin Plaza 240 Shum Yip Upperhills Tower 1 388.1
+5 Guotong Building 201 Shun Hing Square 384
+6 United Plaza A 195 Shenzhen Center 375.6
+7 New Era Plaza 188.7 Hanking Center Tower 350
+8 Shenzhen Development Bank 183.6 One Shenzhen Bay Tower 7 341.4
+9 Shenzhen International Science and Technology Building182 Shimao Qianhai Project Tower 1 330
+10 Electronics Science & Technology Building 181 Hon Kwok City Center 329.4
+3.1.4. Bangkok
+Bangkok, the capital of Thailand, is also an emerging skyscraper city in Asia. Recently, Bangkok
+has completed its tallest building, which is the 314-m (1031-ft) MahaNakhon. The Magnolias Waterfront
+Residences Tower 1, however, will snatch the tallest building title from MahaNakhon soon by rising
+higher by merely one meter. Other important towers under construction include Capella Residences
+(300 m (983 ft)), Magnolias Waterfront Residences Tower 2 (280 m (919 ft)), and Canapaya Residences
+I (253 m (830 ft)). Lately, SOM has unveiled a vision for a 16-hectare “skyscraper village” in the
+city [2,14]. Named “One Bangkok”, it will house more than 60,000 people and integrate a variety of
+parks and plazas, which will total eight hectares. Overall, in the ﬁrst two decades of the 21st Century,
+Bangkok will add 95 skyscrapers to the 27 skyscrapers it built previously [2]. The new buildings are
+located in close proximity to older ones, which reinforce the image of the city’s downtown (Figure 6).
+The average height of the 10 tallest skyscrapers in 2000 and 2020 will increase from 205 m to 274 m,
+equaling a 134% increase (Table 16).
+
+--- PAGE 20 ---
+Buildings 2018, 8, 175 20 of 45
+Buildings 2018, 8, x FOR PEER REVIEW  20 of 45 
+city’s downtown (Figure 6). The average height of the 10 tallest skyscrapers in 2000 and 2020 will 
+increase from 205 m to 274 m, equaling a 134% increase (Table 16).  
+ 
+Figure 6. Bangkok in 2000 and 2020. 
+Table 16. Bangkok’s 10 tallest skyscrapers in 2000 and 2020. 
+# Building Name Height (m) Building Name Height (m) 
+1 Baiyoke Tower II 304 Magnolias Waterfront Residences Tower 1 315 
+2 Empire Tower 226.8 MahaNakhon 314.2 
+3 Jewelry Trade Center 220.7 Baiyoke Tower II 304 
+4 Sinn Sathorn Tower 195 Four Seasons Hotel and Private Residences 
+and Capella Hotel 299.5 
+5 Thai Wah Tower II 194 Mandarin Oriental Residences Bangkok 268.7 
+6 United Center 187 The River South Tower 258 
+7 Abdulrahim Place 187 Canapaya Residences I 253 
+8 Tipco Tower 180 State Tower 247.2 
+9 Kasikorn Bank Head Office 177 Waldorf Astoria + Magnolias Ratchaprasong 242 
+10 Sathorn House 174.2 Eastin Grand Hotel Phayathai Bangkok 239.7 
+3.2. Europe 
+3.2.1. London 
+As a global financial city, Lond on has been facing an increased demand for commercial office 
+space. Consequently, it has been building significant skyscrapers [41]. Despite the recent Brexit fears 
+and continuing objection by local communities, tall building construction in London continues with 
+full force. In his article “London’s Future Skyline: the 455 New Skyscrapers Turning our Capital into 
+Manhattan,” Patrick Scott (2017) explains, “More tall buildings were constructed in London last year 
+than ever before with 26 opening their doors and 455 more in the pipeline, according to new industry 
+research” [42]. The Shard (306 m (1004 ft)) in 2013, 110 Bishopsgate (230 m (755 ft)) in 2011, Leadenhall 
+Building (224 m (735 ft)) in 2014, and 20 Fenchurch (160 m (525 ft)) in 2014 are among the significantly 
+tall buildings developed recently in London [8,43]. Overall, in the first two decades of the 21st 
+century, London will add 80 skyscrapers to the 23 skyscrapers it built previously. Furthermore, 21 of 
+Figure 6. Bangkok in 2000 and 2020.
+Table 16. Bangkok’s 10 tallest skyscrapers in 2000 and 2020.
+# Building Name Height (m) Building Name Height (m)
+1 Baiyoke Tower II 304 Magnolias Waterfront Residences Tower 1 315
+2 Empire Tower 226.8 MahaNakhon 314.2
+3 Jewelry Trade Center 220.7 Baiyoke Tower II 304
+4 Sinn Sathorn Tower 195 Four Seasons Hotel and Private Residences and Capella Hotel299.5
+5 Thai Wah Tower II 194 Mandarin Oriental Residences Bangkok 268.7
+6 United Center 187 The River South Tower 258
+7 Abdulrahim Place 187 Canapaya Residences I 253
+8 Tipco Tower 180 State Tower 247.2
+9 Kasikorn Bank Head Ofﬁce 177 Waldorf Astoria + Magnolias Ratchaprasong 242
+10 Sathorn House 174.2 Eastin Grand Hotel Phayathai Bangkok 239.7
+3.2. Europe
+3.2.1. London
+As a global ﬁnancial city, London has been facing an increased demand for commercial ofﬁce
+space. Consequently, it has been building signiﬁcant skyscrapers [41]. Despite the recent Brexit fears
+and continuing objection by local communities, tall building construction in London continues with
+full force. In his article “London’s Future Skyline: the 455 New Skyscrapers Turning our Capital into
+Manhattan,” Patrick Scott (2017) explains, “More tall buildings were constructed in London last year
+than ever before with 26 opening their doors and 455 more in the pipeline, according to new industry
+research” [ 42]. The Shard (306 m (1004 ft)) in 2013, 110 Bishopsgate (230 m (755 ft)) in 2011, Leadenhall
+Building (224 m (735 ft)) in 2014, and 20 Fenchurch (160 m (525 ft)) in 2014 are among the signiﬁcantly
+tall buildings developed recently in London [8,43]. Overall, in the ﬁrst two decades of the 21st century,
+London will add 80 skyscrapers to the 23 skyscrapers it built previously. Furthermore, 21 of these new
+skyscrapers are located in Canary Warf, a new mixed-use area east of London’s downtown, while the
+rest are scattered in the downtown north and south of the Thomas River (Figure 7). London added
+only eight 200 m+ skyscrapers including four in Canary Wharf and four in the downtown with only

@@ -1,0 +1,74 @@
+{
+  "id": 3,
+  "slug": "03-burj-jumeira",
+  "tier": "full",
+  "name": "Burj Jumeira",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "status": "Proposed",
+  "height_architectural_m": 550.0,
+  "height_tip_m": 550.0,
+  "height_occupied_m": null,
+  "floors_above": null,
+  "floors_below": null,
+  "tower_gfa_m2": null,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Unspecified (Proposed/UC/On Hold)",
+  "functions": "Residential / Hotel",
+  "completion_year": null,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/burj-jumeira/34811",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Fingerprint-patterned stepped water basin & amphitheater podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Bifurcated Oval / Split-Leg",
+    "primary_aero_tactic": "Central Wind Void + Tapering",
+    "corner_treatment": "Elliptical / Curved",
+    "taper_ratio_top_to_base": 0.5,
+    "setback_count": 3,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Central void reduces cross-wind vortex organization"
+  },
+  "structural_system": {
+    "typology_family": "Perimeter Diagrid Exoskeleton",
+    "lateral_system": "Bifurcated split-form exterior diagrid / braced exoskeleton",
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 12.0,
+    "typical_floor_to_floor_m": 3.4,
+    "mech_outrigger_interval_floors": 25,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Panelized metal cladding directly integrated with exterior diagrid",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Aerodynamic split-void + structural diagrid stiffness"
+  },
+  "sustainability_mep": {
+    "highlights": "Solar-reflective metal skin tuned for desert irradiance"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 8.2,
+    "slenderness_occ_est": null,
+    "base_width_est_m": 67.1,
+    "top_width_est_m": 33.5,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 162
+  }
+}

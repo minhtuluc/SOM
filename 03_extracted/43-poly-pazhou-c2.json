@@ -1,0 +1,74 @@
+{
+  "id": 43,
+  "slug": "43-poly-pazhou-c2",
+  "tier": "full",
+  "name": "Poly Pazhou C2",
+  "city": "Guangzhou",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 311.0,
+  "height_tip_m": 311.0,
+  "height_occupied_m": 296.0,
+  "floors_above": 65,
+  "floors_below": 4,
+  "tower_gfa_m2": 128000,
+  "num_elevators": 57,
+  "top_elevator_speed_ms": 6,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Office",
+  "completion_year": 2017,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/poly-pazhou-c2/16565",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Pazhou Island exhibition/commercial podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Faceted Rectangular",
+    "primary_aero_tactic": "Chamfered / Faceted Profile",
+    "corner_treatment": "Chamfered",
+    "taper_ratio_top_to_base": 0.85,
+    "setback_count": 2,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Faceted massing reduces subtropical typhoon pressure"
+  },
+  "structural_system": {
+    "typology_family": "RC / Composite Core + Perimeter Frame",
+    "lateral_system": "RC central core + perimeter composite moment frame",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 57,
+    "top_elevator_speed_ms": 6
+  },
+  "facade_tectonics": {
+    "expression": "Recessed spandrels + perforated aluminum sunshades for Guangzhou climate",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "RC core + moment frame"
+  },
+  "sustainability_mep": {
+    "highlights": "Subtropical passive solar shading fins"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.8,
+    "slenderness_occ_est": 6.48,
+    "base_width_est_m": 45.7,
+    "top_width_est_m": 38.8,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 65
+  }
+}

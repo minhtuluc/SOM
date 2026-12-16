@@ -1,0 +1,74 @@
+{
+  "id": 42,
+  "slug": "42-citic-financial-center-tower-1",
+  "tier": "full",
+  "name": "CITIC Financial Center Tower 1",
+  "city": "Shenzhen",
+  "country": "China",
+  "status": "Structurally Topped Out",
+  "height_architectural_m": 312.0,
+  "height_tip_m": 312.0,
+  "height_occupied_m": null,
+  "floors_above": null,
+  "floors_below": null,
+  "tower_gfa_m2": null,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Unspecified (Proposed/UC/On Hold)",
+  "functions": "Residential / Office",
+  "completion_year": 2026,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/citic-financial-center-tower-1/30882",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Shenzhen Bay Super Headquarters Base multi-tower podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Stepped / Tapered Rectangular",
+    "primary_aero_tactic": "Load-Responsive Braced Exoskeleton + Setbacks",
+    "corner_treatment": "Chamfered",
+    "taper_ratio_top_to_base": 0.75,
+    "setback_count": 3,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Morphing brace angles optimize stiffness-to-weight ratio from base to crown"
+  },
+  "structural_system": {
+    "typology_family": "Load-Responsive Exoskeleton + Patented Ductile Steel Links",
+    "lateral_system": "Morphing external braced exoskeleton + SOM-patented replaceable ductile steel seismic links + core",
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.21,
+    "target_lease_span_m": 13.5,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Exposed variable-angle structural exoskeleton + deeply shaded glazing",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Patented ductile steel seismic fuse links"
+  },
+  "sustainability_mep": {
+    "highlights": "Radical steel tonnage savings via variable-angle topology"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.0,
+    "slenderness_occ_est": null,
+    "base_width_est_m": 44.6,
+    "top_width_est_m": 33.5,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 76
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": 21,
+  "slug": "21-shum-yip-upperhills-tower-1",
+  "tier": "canon",
+  "name": "Shum Yip Upperhills Tower 1",
+  "city": "Shenzhen",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 388.05,
+  "height_tip_m": 388.1,
+  "height_occupied_m": 379.1,
+  "floors_above": 80,
+  "floors_below": 3,
+  "tower_gfa_m2": null,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Hotel / Office",
+  "completion_year": 2020,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/shum-yip-upperhills-tower-1/16001",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Elevated pedestrian park bridge linking two urban parks"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Slender Rectangular",
+    "primary_aero_tactic": "Slender Beveled Corners + Micro-Tapering",
+    "corner_treatment": "Beveled / Softened",
+    "taper_ratio_top_to_base": 0.85,
+    "setback_count": 1,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Continuous floor-by-floor Ladder-Core tames 9.5:1 slenderness with 28.5m spans"
+  },
+  "structural_system": {
+    "typology_family": "Ladder-Core System (SOM Patented)",
+    "lateral_system": "RC core + 8 perimeter megacolumns tied every floor via composite coupling beams (no discrete outriggers)",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 14.2,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Clean taut curtain wall revealing 8 perimeter megacolumns and deep office bays",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Composite coupling-beam ductility + Ladder-Core stiffness"
+  },
+  "sustainability_mep": {
+    "highlights": "Elimination of bulky outrigger trusses saves material & maximizes leasable space"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 9.5,
+    "slenderness_occ_est": 9.29,
+    "base_width_est_m": 40.8,
+    "top_width_est_m": 34.7,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.5,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 80
+  }
+}

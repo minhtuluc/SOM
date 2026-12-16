@@ -1,0 +1,74 @@
+{
+  "id": 33,
+  "slug": "33-tianjin-modern-city-office-tower",
+  "tier": "full",
+  "name": "Tianjin Modern City Office Tower",
+  "city": "Tianjin",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 338.0,
+  "height_tip_m": 338.0,
+  "height_occupied_m": null,
+  "floors_above": 72,
+  "floors_below": 5,
+  "tower_gfa_m2": null,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Office",
+  "completion_year": 2016,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/tianjin-modern-city-office-tower/9692",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Tianjin Heping commercial retail podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Tapered / Stepped Square",
+    "primary_aero_tactic": "Setbacks + Softened Corners",
+    "corner_treatment": "Chamfered",
+    "taper_ratio_top_to_base": 0.75,
+    "setback_count": 3,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Stepped composite megaframe reduces wind drift"
+  },
+  "structural_system": {
+    "typology_family": "Composite Megaframe + Outrigger/Belt Trusses + RC Core",
+    "lateral_system": "RC core wall + composite megacolumns + belt & outrigger trusses",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.23,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Unitized glass curtain wall with subtle vertical fin articulation",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Outrigger/belt truss stiffness"
+  },
+  "sustainability_mep": {
+    "highlights": "High-performance insulated glazing"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.2,
+    "slenderness_occ_est": null,
+    "base_width_est_m": 46.9,
+    "top_width_est_m": 35.2,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 72
+  }
+}

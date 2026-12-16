@@ -1,0 +1,74 @@
+{
+  "id": 14,
+  "slug": "14-trump-international-hotel-and-tower",
+  "tier": "canon",
+  "name": "Trump International Hotel & Tower",
+  "city": "Chicago",
+  "country": "United States",
+  "status": "Completed",
+  "height_architectural_m": 423.22,
+  "height_tip_m": 423.2,
+  "height_occupied_m": 340.1,
+  "floors_above": 98,
+  "floors_below": 2,
+  "tower_gfa_m2": 241548,
+  "num_elevators": 27,
+  "top_elevator_speed_ms": 8,
+  "structural_material": "All-Concrete",
+  "functions": "Residential / Hotel",
+  "completion_year": 2009,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/trump-international-hotel-tower/203",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Stepped Chicago Riverwalk plaza parallel to riverbank"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Slender Rectangular with Asymmetric Setbacks",
+    "primary_aero_tactic": "3 Asymmetric Setbacks (F16, F29, F51) + Rounded Corners",
+    "corner_treatment": "Filleted / Rounded",
+    "taper_ratio_top_to_base": 0.45,
+    "setback_count": 3,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Setbacks + rounded corners eliminate auxiliary TMD despite high slenderness"
+  },
+  "structural_system": {
+    "typology_family": "All-Concrete Core + Outrigger & Belt Walls",
+    "lateral_system": "All-cast-in-place high-strength RC core (up to 110 MPa) + concrete outriggers & belt walls",
+    "structural_material": "All-Concrete",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.24,
+    "target_lease_span_m": 10.5,
+    "typical_floor_to_floor_m": 3.4,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 27,
+    "top_elevator_speed_ms": 8
+  },
+  "facade_tectonics": {
+    "expression": "Clear anodized aluminum & stainless-steel vertical fins + reflective low-E glass",
+    "curtain_wall_module_m": 1.52
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Inherent high concrete mass & damping (no TMD required)"
+  },
+  "sustainability_mep": {
+    "highlights": "High-durability concrete mix + river-water cooling integration"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 10.2,
+    "slenderness_occ_est": 8.2,
+    "base_width_est_m": 41.5,
+    "top_width_est_m": 18.7,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.14,
+    "mullion_pitch_m": 1.52,
+    "estimated_floors_for_3d": 98
+  }
+}

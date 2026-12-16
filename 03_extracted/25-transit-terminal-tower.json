@@ -1,0 +1,74 @@
+{
+  "id": 25,
+  "slug": "25-transit-terminal-tower",
+  "tier": "full",
+  "name": "Transit Terminal Tower",
+  "city": "Philadelphia",
+  "country": "United States",
+  "status": "Proposed",
+  "height_architectural_m": 365.76,
+  "height_tip_m": 365.8,
+  "height_occupied_m": null,
+  "floors_above": 85,
+  "floors_below": null,
+  "tower_gfa_m2": null,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "All-Steel",
+  "functions": "Office",
+  "completion_year": null,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/transit-terminal-tower/26937",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Typology-Inferred Baseline",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Integrated urban retail & transit podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Chamfered / Tapered Rectangle",
+    "primary_aero_tactic": "Tapering + Corner Chamfers",
+    "corner_treatment": "Chamfered",
+    "taper_ratio_top_to_base": 0.75,
+    "setback_count": 2,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+  },
+  "structural_system": {
+    "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
+    "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (All-Steel)",
+    "structural_material": "All-Steel",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.23,
+    "target_lease_span_m": 13.5,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Unitized curtain wall with vertical mullions/shading fins",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Core-outrigger lateral stiffness"
+  },
+  "sustainability_mep": {
+    "highlights": "High-performance glazing & structural material optimization"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.8,
+    "slenderness_occ_est": null,
+    "base_width_est_m": 53.8,
+    "top_width_est_m": 40.3,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 85
+  }
+}

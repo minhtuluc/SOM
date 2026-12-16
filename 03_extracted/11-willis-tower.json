@@ -1,0 +1,74 @@
+{
+  "id": 11,
+  "slug": "11-willis-tower",
+  "tier": "canon",
+  "name": "Willis Tower",
+  "city": "Chicago",
+  "country": "United States",
+  "status": "Completed",
+  "height_architectural_m": 442.14,
+  "height_tip_m": 527.0,
+  "height_occupied_m": 412.7,
+  "floors_above": 108,
+  "floors_below": 3,
+  "tower_gfa_m2": 423638,
+  "num_elevators": 104,
+  "top_elevator_speed_ms": 8.1,
+  "structural_material": "All-Steel",
+  "functions": "Office",
+  "completion_year": 1974,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/willis-tower/169",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Granite-paved Chicago Loop plaza + multi-level retail atrium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "3x3 Modular Square Grid (Stepped)",
+    "primary_aero_tactic": "Asymmetric Bundled-Tube Step-Backs (Floors 50, 66, 90, 108)",
+    "corner_treatment": "Sharp Orthogonal Grid",
+    "taper_ratio_top_to_base": 0.33,
+    "setback_count": 3,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Asymmetric tube terminations break vortex coherence; ~33 psf steel weight"
+  },
+  "structural_system": {
+    "typology_family": "Bundled Steel Framed Tube",
+    "lateral_system": "3x3 matrix of 22.9x22.9m (75x75 ft) steel framed tubes; columns at 4.57m (15 ft) OC",
+    "structural_material": "All-Steel",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 13.5,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 104,
+    "top_elevator_speed_ms": 8.1
+  },
+  "facade_tectonics": {
+    "expression": "Black anodized aluminum cladding expressing structural tube grid + mechanical band grilles",
+    "curtain_wall_module_m": 1.52
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "High bundled-tube stiffness (twin TMDs proposed/retrofitted studies)"
+  },
+  "sustainability_mep": {
+    "highlights": "Structural steel efficiency (~33 psf vs ~50 psf conventional frame)"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.45,
+    "slenderness_occ_est": 6.02,
+    "base_width_est_m": 68.5,
+    "top_width_est_m": 22.6,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 4.57,
+    "mullion_pitch_m": 1.52,
+    "estimated_floors_for_3d": 108
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": 47,
+  "slug": "47-cayan-tower",
+  "tier": "canon",
+  "name": "Cayan Tower",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "status": "Completed",
+  "height_architectural_m": 306.37,
+  "height_tip_m": 306.4,
+  "height_occupied_m": 263.1,
+  "floors_above": 73,
+  "floors_below": 5,
+  "tower_gfa_m2": 111000,
+  "num_elevators": 7,
+  "top_elevator_speed_ms": 8,
+  "structural_material": "All-Concrete",
+  "functions": "Residential",
+  "completion_year": 2013,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/cayan-tower/464",
+  "source_note": "",
+  "data_quality_flags": [
+    "CTBUH num_elevators outlier (<1.5 elevators/10F; likely partial bank count, excluded from vertical-transit benchmarks)"
+  ],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Dubai Marina waterfront retail podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Helically Twisting Hexagon / Rounded Rectangle (90 deg total)",
+    "primary_aero_tactic": "90-Deg Helical Twist (1.2 deg/floor)",
+    "corner_treatment": "Rounded / Twisting",
+    "taper_ratio_top_to_base": 1.0,
+    "setback_count": 0,
+    "helical_twist_deg": 90.0,
+    "wind_notes": "Continuous 90-deg twist disrupts Karman vortex shedding while keeping identical floor plates"
+  },
+  "structural_system": {
+    "typology_family": "Circular RC Core + Rotating Perimeter Frame (Helical Twist)",
+    "lateral_system": "Cylindrical high-strength RC core + identical perimeter RC columns rotating 1.2 deg/floor",
+    "structural_material": "All-Concrete",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.21,
+    "target_lease_span_m": 10.5,
+    "typical_floor_to_floor_m": 3.4,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 7,
+    "top_elevator_speed_ms": 8
+  },
+  "facade_tectonics": {
+    "expression": "Staggered titanium-colored perforated metal sunshade panels over deep column reveals",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Aerodynamic twist + rigid cylindrical concrete core"
+  },
+  "sustainability_mep": {
+    "highlights": "Deep recessed facade screen blocks harsh desert glare"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.8,
+    "slenderness_occ_est": 5.83,
+    "base_width_est_m": 45.1,
+    "top_width_est_m": 45.1,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 8.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 73
+  }
+}

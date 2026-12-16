@@ -1,0 +1,74 @@
+{
+  "id": 44,
+  "slug": "44-pearl-river-tower",
+  "tier": "canon",
+  "name": "Pearl River Tower",
+  "city": "Guangzhou",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 309.6,
+  "height_tip_m": 309.6,
+  "height_occupied_m": 289.9,
+  "floors_above": 71,
+  "floors_below": 5,
+  "tower_gfa_m2": 165840,
+  "num_elevators": 29,
+  "top_elevator_speed_ms": 9,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Office",
+  "completion_year": 2013,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/pearl-river-tower/454",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Zhujiang New Town civic plaza podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Curved Sculpted Concave-South Rectangle",
+    "primary_aero_tactic": "Aerodynamic Concave Wind-Scoop + 4 Turbine Portals (F24, F48)",
+    "corner_treatment": "Rounded / Curved Ends",
+    "taper_ratio_top_to_base": 0.82,
+    "setback_count": 0,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "4 wind-relief portals bleed perpendicular wind pressure while driving VAWT turbines"
+  },
+  "structural_system": {
+    "typology_family": "Composite Steel-Concrete Outrigger Frame + Wind Portals",
+    "lateral_system": "Steel/composite outrigger frame + RC core interrupted cleanly around 4 elliptical wind-turbine tunnels",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 12.0,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 29,
+    "top_elevator_speed_ms": 9
+  },
+  "facade_tectonics": {
+    "expression": "Double-skin ventilated curtain wall + automated blinds + integrated PV",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Aerodynamic pressure relief portals + outrigger frame"
+  },
+  "sustainability_mep": {
+    "highlights": "Net-zero benchmark: radiant chilled ceilings, underfloor air, VAWT turbines, BIPV"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.4,
+    "slenderness_occ_est": 6.94,
+    "base_width_est_m": 41.8,
+    "top_width_est_m": 34.3,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 71
+  }
+}

@@ -1,0 +1,1171 @@
+--- PAGE 1 ---
+Citation: Ali, M.M.; Al-Kodmany, K.
+Structural Systems for Tall Buildings.
+Encyclopedia 2022, 2, 1260–1286.
+https://doi.org/10.3390/
+encyclopedia2030085
+Academic Editors: Raffaele Barretta,
+Ramesh Agarwal, Krzysztof
+Kamil ˙Zur and Giuseppe Ruta
+Received: 30 May 2022
+Accepted: 1 July 2022
+Published: 5 July 2022
+Publisher’s Note: MDPI stays neutral
+with regard to jurisdictional claims in
+published maps and institutional afﬁl-
+iations.
+Copyright: © 2022 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license (https://
+creativecommons.org/licenses/by/
+4.0/).
+Entry
+Structural Systems for Tall Buildings
+Mir M. Ali 1 and Kheir Al-Kodmany 2,*
+1 Structures Program, School of Architecture, University of Illinois at Urbana-Champaign,
+Champaign, IL 61820, USA; mirali1@illinois.edu
+2 Department of Urban Planning and Policy, University of Illinois at Chicago, Chicago, IL 60607, USA
+* Correspondence: kheir@uic.edu
+Deﬁnition: Structural systems for tall buildings have gone through an evolutionary process. The
+rigid frame became popular in the ﬁrst half of the 20th century but proved to be structurally inefﬁcient
+beyond a certain height of tall buildings. The invention of the tubular structure in the 1960s allowed
+buildings to be built taller with low material consumption. Due to the obstructive nature of the
+closely spaced exterior columns of framed tubes and bracings of braced tubes, the core-outrigger
+system gained acceptance by the architects as it allowed them to freely articulate the façade design.
+However, the conventional tubular structures continued to retain their use for tall buildings to a
+lesser degree and later underwent a resurgence in modiﬁed forms. These and other advanced tubular
+forms in cutting-edge structural systems developed later continue to ﬁnd application in modern
+times. This study presents a detailed narrative of different structural systems for tall buildings that is
+expected to assist structural engineers and architects to collaboratively select appropriate structural
+systems for tall buildings.
+Keywords: tall buildings; gravity-load systems; lateral-load systems; shear walls; bracings; rigid frames;
+structural systems charts; tube structures; core-outrigger systems; interior and exterior systems
+1. Introduction and Historical Background
+A principal characteristic of all tall buildings is their verticality or quality of tallness.
+As buildings become taller, both the gravity loads and lateral loads on them increase. One
+of the most fundamental attributes, which makes tall buildings of ever-growing heights
+physically possible, is to provide structural efﬁciency, i.e., using skeletal frames. Early
+multistory buildings were built using mainly masonry with low compressive strength.
+Thus, the walls carrying the weight from the upper ﬂoors needed to be very thick and
+heavy, so the buildings did not collapse under their own weight and thus became inefﬁcient
+beyond a certain height.
+The invention and application of the skeletal metal frame system, albeit in a rudi-
+mentary form, by William LeBaron Jenney for the Home Insurance Building of 1885 in
+Chicago, generally recognized as the ﬁrst skyscraper of the world, marked the beginning
+of a new era for tall buildings. Although the Council on Tall Buildings and Urban Habitat
+(CTBUH) has deﬁned “tall,” “supertall,” and “megatall” buildings, it has not formally
+deﬁned a “skyscraper” [ 1]. Architectural historians have diverse opinions about what is
+the ﬁrst skyscraper [2]. Ali and Moon offered some essential criteria for characterizing a
+tall building as a skyscraper and reconﬁrmed the Home Insurance Building as the world’s
+ﬁrst skyscraper to satisfy these criteria [3]. The skeletal system reduced the need for a large
+masonry mass to support the tall buildings. It also allowed for a rudimentary curtain wall
+system and interior daylighting. Later, a rigid moment-resisting frame (MRF) in which
+the beam-to-column joints are rigidly connected was developed, making taller and lighter
+buildings possible. However, the taller and lighter framed buildings faced a new problem
+of requiring plentiful structural material to resist lateral wind forces and reduce the build-
+ing’s sway. For tall buildings above 10 to 15 stories, the lateral sway due to wind forces
+Encyclopedia 2022, 2, 1260–1286. https://doi.org/10.3390/encyclopedia2030085 https://www.mdpi.com/journal/encyclopedia
+
+--- PAGE 2 ---
+Encyclopedia 2022, 2 1261
+becomes the dominant design criterion and central concern of structural performance. In
+the absence of a better structural system, all latter-day tall buildings, including New York’s
+Woolworth Building of 1913, Chrysler Building of 1930, and the Empire State Building of
+1931, employed MRF and wind bracing for lateral stability as needed.
+Before 1965, the design of structural systems for tall buildings was conducted utilizing
+the planar rigid frame by fastening together beams and columns to create a stiff structural
+grid to resist wind loads. Fazlur R. Khan questioned this in 1961 and tackled the entire
+issue of structural systems for tall buildings [ 4]. He realized that as buildings become
+taller, there is a “premium for height” to be paid due to lateral loads. The demand for the
+structural system increases dramatically, resulting in an exponential increase in structural
+material consumption [5], pp. 40–41. Khan developed his revolutionary height-based chart
+for structural systems in a hierarchical order for tall steel and concrete buildings [6]. This
+paved the way for generating a plurality of structural systems and made it possible to
+design and build taller and more economical buildings. Many structural and modiﬁed
+systems appeared on the scene to conquer the sky, deﬁning higher skylines of cities. In
+addition to the tubular structure and its various modiﬁed forms that Khan developed, he
+also described the “ultimate structure” in which he demonstrated that maximum efﬁciency
+could be achieved by progressively relocating the exterior columns to the corners of a
+rectangular braced tube [7].
+Beginning in the 1980s, the open-exterior tall buildings became well-liked by architects
+instead of the externally obstructive framed and braced tubes. During the late 1980s and
+1990s, and onward, the outriggers coupling the core and widely spaced perimeter columns,
+creating the core-outrigger system, gained more acceptance amongst architects. Meanwhile,
+structural systems such as composite structures, diagrids, and variations of tube systems,
+also appeared or began to appear on the scene. Starting from about 2000, many other
+structural innovations emerged to meet the challenge of increasing the heights of supertall
+and megatall buildings.
+Details of Evolution of Structural Systems
+The logic behind the development of structural systems rests on rational pragmatism,
+economy of material consumption, simplicity and elegance, and concern for constructability.
+In discussing the progression of structural systems for tall buildings, metamorphosis can
+be observed among them at different times. In the beginning, a tall building was of
+masonry construction occasionally supplemented with metal elements. This was followed
+by skeletal construction with the 10-story Home Insurance Building of 1885, marking
+the commencement of the metal frame skyscraper structure. In 1903, the 15-story Ingalls
+Building in Cincinnati, Ohio, designed and built by A.O. Elzner, was the ﬁrst reinforced
+concrete high-rise building. The ﬁrst detailed study of the “Effects of Scale” was carried
+out by Myron Goldsmith in a master’s thesis at the Illinois Institute of Technology (IIT),
+Chicago, in 1953, under the supervision of Mies van der Rohe [8]. A new era set in for taller
+and cost-effective buildings when during 1961–1969, the frame-shear interaction and, more
+remarkably, the tube systems were developed by Fazlur R. Khan. During 1966–1969, the
+groundbreaking height-based structural systems charts for tall steel and concrete buildings
+were developed by Khan. The 38-story reinforced concrete Brunswick Building using
+the shear wall-frame interaction principle and the 42-story reinforced concrete Dewitt-
+Chestnut Apartment Building using the framed tube concept, both located in Chicago and
+built in 1965, were engineered by Khan. Although the Brunswick Building resembles a
+tube-in-tube structure, it was designed, without regard for any tubular action, as a shear
+wall-frame interaction system, where the exterior frames parallel to wind direction were
+designed for shear wracking, and the three-dimensional behavior of the exterior frames
+was also captured by cantilever analysis [5], pp. 86–87. Meanwhile, in 1964, the 47-story
+reinforced concrete Place Victoria building in Montreal by Pier L. Nervi was built as the
+ﬁrst application of the core-outrigger concept.
+
+--- PAGE 3 ---
+Encyclopedia 2022, 2 1262
+Completed in 1970, the 100-story John Hancock Center in Chicago was designed by
+Fazlur R. Khan as the ﬁrst steel braced tube structure. The 20-story Control Data Center in
+Houston, TX, designed by Khan was the ﬁrst modern steel-concrete composite building
+built in 1971. In 1973, the World Trade Center in New York City (destroyed in 2001) was
+the ﬁrst steel-framed tube structure designed by Leslie Robertson. Shortly after, the 109-
+story Sears Tower in Chicago was built in 1974 and engineered by Khan as the ﬁrst steel
+bundled tube structure. Khan’s 57-story One Magniﬁcent Center of 1983 in Chicago was
+the ﬁrst concrete bundled tube structure. In 1985, the 58-story Onterie Center in Chicago,
+also designed by Khan, was the ﬁrst concrete braced tube building. Since circa 1985, and
+especially 1990 and onward, various structural systems have been used for tall buildings to
+cater to the demands of Postmodernism and later Pluralistic architectural styles.
+2. Floor Framing Systems
+In tall steel buildings, gravity loads are carried by ﬂoors and columns. The standard
+ﬂoor system is a metal deck and concrete topping supported on steel beams, joists, trusses,
+and girders fastened by shear connectors or studs embedded into the concrete. In tall
+concrete buildings, concrete ﬂoors often comprise ﬂat slabs, ﬂat plates, one-way concrete
+joists, and wafﬂe slabs. In addition to carrying the vertical gravity loads, the ﬂoors con-
+taining sheet metal ﬂoor decks with concrete topping act as diaphragms furnishing an
+effective bracing system to vertical structural framing members and transferring the loads
+to shear-resisting elements such as shear walls braced bents, and MRFs. The behavior
+of a diaphragm can be compared to a steel wide-ﬂange beam turned on the side. The
+diaphragm forms the web, and the perimeter structural elements, such as the spandrels,
+act as the ﬂange. The lateral loads are transmitted to the diaphragm as horizontal in-plane
+forces generated by the bending action of the curtain-wall system.
+2.1. Composite Floors
+The main idea of using composite systems is to combine the beneﬁts of both steel and
+concrete to achieve increased strength, stiffnesses, speed of construction, ﬁre resistance, etc.
+Such ﬂoor systems typically involve supporting members acting as the web of a T-beam
+and concrete topping acting as a ﬂange. Metal decks are made with sheet steel with small
+embossments that provide a good bond with the concrete topping and are called composite
+decks, i.e., metal deck and concrete act compositely.
+The composite action of the beam, joist, or truss supporting the deck is through
+the metal studs welded to them through the metal deck. A disadvantage of prismatic
+composite beams is that ductwork and piping must pass under the beams reducing the
+ﬂoor headroom, or the beams must be provided with web penetrations to permit access to
+the ductwork. Since the penetrations need a plate or angle stiffeners, the cost of fabrication
+increases. Consequently, other types of non-prismatic or non-typical girders or beams, such
+as tapered, dapped, castellated, or stub girder systems, were developed [9].
+2.2. Concrete Floors
+Reinforced concrete ﬂat plates are slabs of uniform thickness throughout without
+beams, drop panels, or column capitals. Reinforced concrete ﬂat slabs employ drop panels
+in slabs or column capitals or a combination of both, thereby reducing the slab thickness
+since the maximum shear and moment are the greatest at the columns. These systems
+are generally adequate for ofﬁce and residential tall buildings. However, the deﬂection
+control requirements render the span-to-depth ratios of slabs become limited for structural
+efﬁciency. For ofﬁce applications, due to excessive thickness, the ﬂat plate system becomes
+excessively heavy and imposes a cost premium on the columns and foundations. Concrete
+one-way joists span between core and perimeter frames and can span long distances. This
+system is popular for high-rise construction in North America. The joists are typically
+spaced at 3 ft (0.9 m). A variation of this system is a wide module or skip joist in which
+joists are more widely spaced. Wafﬂe slabs form a two-way system using rows of joists
+
+--- PAGE 4 ---
+Encyclopedia 2022, 2 1263
+perpendicular to each other. However, one-way joist systems for long spans become so
+deep that the ﬂoor-to-ﬂoor height increases, reducing the headroom, and for tall buildings,
+the total height becomes much more signiﬁcant, increasing the cost. Prestressing is a viable
+solution for it. The use of prestressed concrete can substantially increase the ﬂoor span.
+Post-tensioned concrete ﬂoors are also occasionally used for achieving greater spans to
+create ample open ﬂoor space.
+Other advantages of prestressed concrete are that the members are crack-free, more
+durable, and stiffer than conventional members. Thinner and lighter members are needed
+for ﬂoors, thereby achieving lower ﬂoor-ﬂoor height, which is a signiﬁcant motivation for
+their use in tall buildings. It thus results in a reduction in the surface area of cladding
+and the building’s volume with an attendant decrease in heating and cooling loads. Shop-
+fabricated precast, prestressed concrete planks that are commonly post-tensioned simplify
+and expedite the construction process as they are shipped and erected fast with either steel
+or concrete frameworks. The lighter weight of the ﬂoor using the planks with full-length
+longitudinal holes creating void spaces in the planks reduces the weight of the building,
+thereby causing a reduction of column loads transmitted to the foundations resulting in the
+cost-effectiveness of foundations. Precast concrete systems are also used for cladding.
+Some disadvantages of precast systems are that the need for many connections discour-
+ages their use for the entire structure and structural integrity becomes questionable under
+seismic loads and progressive collapse conditions. To preserve structural integrity under
+this condition, all connections between elements in a building using precast concrete panels
+need tensile continuity and ductility by providing horizontal, vertical, and peripheral ties
+between the structural elements.
+3. Lateral Load-Resisting Systems
+Overall, the ﬂoor framing system carries a comparable gravity load on each ﬂoor
+regardless of the structure’s height. If there are no lateral forces such as wind or earthquake
+on a building, any tall building could be designed for gravity loads alone. However, the
+ﬂoor framing system (the girders along the column lines) in the podium or ﬁrst ﬂoors
+should be more robust as part of the lateral load-resisting frame that carries progressively
+larger cumulative lateral forces from above and to increase the building’s lateral stiffness,
+thereby reducing the building’s sway. Similarly, the column dimensions increase gradually
+in the direction of the base to carry the increasing cumulative gravity loads imposed from
+the upper ﬂoors. We note also that the entire structural system will be adjusted to ﬁt a
+desirable span for the interior spaces.
+Nevertheless, as the building height increases, the building’s resistance to sway
+(caused by wind mainly) should increase, placing increasing demands on the girders
+and columns that make up the rigid frame system to carry the lateral forces. The additional
+structural material needed to meet this demand is the “premium for height” principle
+conceived by Fazlur R. Khan (Figure 1). This concept allowed the development of several
+lateral load-resisting structural systems for tall buildings.
+Tall buildings have been historically built in the past using a single type of structural
+material and a single type of lateral load-resisting structural system. Two fundamental
+and early types of lateral load-resisting system are the MRFs, also called rigid frames,
+and shear walls or shear trusses. Other systems were later developed as improvements
+through engineering innovations. Below is a narrative of the lateral load-resisting systems
+commonly used for tall buildings.
+
+--- PAGE 5 ---
+Encyclopedia 2022, 2 1264
+Encyclopedia 2022, 2, FOR PEER REVIEW 5 
+ 
+ 
+ 
+Figure 1. “Premium for height” by Fazlur R. Khan. (Source: [5], p. 41). 
+Tall buildings have been historically built in the past using a single type of structural 
+material and a single type of lateral load-resisting structural system. Two fundamental 
+and early types of lateral load-resisting system are the MRFs, also called rigid frames, and 
+shear walls or shear trusses. Other system s were later developed as improvements 
+through engineering innovations. Below is a narrative of the lateral load-resisting systems 
+commonly used for tall buildings. 
+3.1. Braced Frames 
+Braced frames are also called shear trusses, synonymous with vertical trusses. Their 
+prime function is to resist lateral loads through the members’ axial stiffness. Meanwhile, 
+columns resist the overturning moment, resulting from tension in the windward columns 
+and compression in the leeward column [9]. The elongation and shortening of columns 
+cause lateral deformation. In a concentric braced frame (CVF), the concentric X, K, V, or 
+Chevron (i.e., inverted V) diagonal braces form members’ network to resist horizontal 
+shear in axial compression or tension, based on the inclination direction (Figure 2). 
+Figure 1. “Premium for height” by Fazlur R. Khan. (Source: [5], p. 41).
+3.1. Braced Frames
+Braced frames are also called shear trusses, synonymous with vertical trusses. Their
+prime function is to resist lateral loads through the members’ axial stiffness. Meanwhile,
+columns resist the overturning moment, resulting from tension in the windward columns
+and compression in the leeward column [9]. The elongation and shortening of columns
+cause lateral deformation. In a concentric braced frame (CVF), the concentric X, K, V , or
+Chevron (i.e., inverted V) diagonal braces form members’ network to resist horizontal shear
+in axial compression or tension, based on the inclination direction (Figure 2).
+Encyclopedia 2022, 2, FOR PEER REVIEW 6 
+ 
+ 
+ 
+Figure 2. Types of concentric braces. (Sketch by K. Al-Kodmany; adapted from [10]). 
+Braces are often designed to handle lateral loads, compression, and tension, alt-
+hough, with greater emphasis on handling the former to avoid buckling. Meanwhile, the 
+Eccentric Braced Frame (EBF) connects braces with the floor girders to empower the frame 
+with flexure and shear (Figure 3). This introduces ductility of the structure and, therefore, 
+the EBF is used for structures  in seismic zones. EBF is also used to accommodate wide 
+doors and other openings in the wall [11]. 
+ 
+Figure 3. Types of Eccentrically Braced Frame. (Sketch by K. Al-Kodmany; adapted from [11]). 
+3.2. Moment-Resisting Frames 
+Also called rigid frames, MRFs consist of rigidly connected girders and columns 
+forming a planar grid structure. Such frames  resist loads primarily through the flexural 
+stiffness of the members. The MRF’s lateral deformation is mainly due to the frame’s shear 
+racking and partly due to column elongation and shortening. MRFs are the most common 
+structural systems in both steel and concrete  high-rises and were the primary system in 
+t h e  p a s t  b e f o r e  t h e  a d v e n t  o f  m o r e  a d v a n ced systems. They provide flexibility in the 
+Figure 2. Types of concentric braces. (Sketch by K. Al-Kodmany; adapted from [10]).
+
+--- PAGE 6 ---
+Encyclopedia 2022, 2 1265
+Braces are often designed to handle lateral loads, compression, and tension, although,
+with greater emphasis on handling the former to avoid buckling. Meanwhile, the Eccentric
+Braced Frame (EBF) connects braces with the ﬂoor girders to empower the frame with
+ﬂexure and shear (Figure 3). This introduces ductility of the structure and, therefore, the
+EBF is used for structures in seismic zones. EBF is also used to accommodate wide doors
+and other openings in the wall [11].
+Encyclopedia 2022, 2, FOR PEER REVIEW 6 
+ 
+ 
+ 
+Figure 2. Types of concentric braces. (Sketch by K. Al-Kodmany; adapted from [10]). 
+Braces are often designed to handle lateral loads, compression, and tension, alt-
+hough, with greater emphasis on handling the former to avoid buckling. Meanwhile, the 
+Eccentric Braced Frame (EBF) connects braces with the floor girders to empower the frame 
+with flexure and shear (Figure 3). This introduces ductility of the structure and, therefore, 
+the EBF is used for structures  in seismic zones. EBF is also used to accommodate wide 
+doors and other openings in the wall [11]. 
+ 
+Figure 3. Types of Eccentrically Braced Frame. (Sketch by K. Al-Kodmany; adapted from [11]). 
+3.2. Moment-Resisting Frames 
+Also called rigid frames, MRFs consist of rigidly connected girders and columns 
+forming a planar grid structure. Such frames  resist loads primarily through the flexural 
+stiffness of the members. The MRF’s lateral deformation is mainly due to the frame’s shear 
+racking and partly due to column elongation and shortening. MRFs are the most common 
+structural systems in both steel and concrete  high-rises and were the primary system in 
+t h e  p a s t  b e f o r e  t h e  a d v e n t  o f  m o r e  a d v a n ced systems. They provide flexibility in the 
+Figure 3. Types of Eccentrically Braced Frame. (Sketch by K. Al-Kodmany; adapted from [11]).
+3.2. Moment-Resisting Frames
+Also called rigid frames, MRFs consist of rigidly connected girders and columns
+forming a planar grid structure. Such frames resist loads primarily through the ﬂexural
+stiffness of the members. The MRF’s lateral deformation is mainly due to the frame’s
+shear racking and partly due to column elongation and shortening. MRFs are the most
+common structural systems in both steel and concrete high-rises and were the primary
+system in the past before the advent of more advanced systems. They provide ﬂexibility in
+the architectural planning of tall buildings and are structurally efﬁcient for 20 to 30 stories.
+MRFs for steel structures can be formed either by welded or bolted joints. For reinforced
+concrete frames, the joints are monolithically constructed in which the reinforcing steel
+detailing accommodates stress reversals caused by wind or earthquake forces acting in
+alternate directions.
+3.3. Shear Wall Systems
+Reinforced concrete planar solid and coupled shear walls have been popular systems
+used for high-rise buildings in the past to resist lateral wind and earthquake loads. For cou-
+pled shear walls, two or more shear walls in the same plane are connected by a connecting
+or link beam or slab typically over door openings, and they work as a single integral unit
+(Figure 4), i.e., their total lateral stiffness exceeds the sum of the stiffnesses of the individual
+shear walls. Independent shear walls in combination with core walls making up the shear
+wall and core systems have also been popular. Isolated shear walls and cores made up of
+
+--- PAGE 7 ---
+Encyclopedia 2022, 2 1266
+shear walls are treated as vertical cantilevers ﬁxed at the base. For tall buildings, shear
+walls carry not only the lateral shear but also gravity loads imposed on them, and also
+they act as ﬂexural members. Shear walls in tall ofﬁce buildings are generally located
+around service and elevator cores and stairwells. In residential tall buildings shear walls
+are typically placed between apartments, and in some cases around a smaller number of
+elevators and stairwells.
+Encyclopedia 2022, 2, FOR PEER REVIEW 7 
+ 
+ 
+architectural planning of tall buildings and are structurally efficient for 20 to 30 stories. 
+MRFs for steel structures can be formed either by welded or bolted joints. For reinforced 
+concrete frames, the joints are monolithicall y constructed in which the reinforcing steel 
+detailing accommodates stress reversals caused by wind or earthquake forces acting in 
+alternate directions. 
+3.3. Shear Wall Systems 
+Reinforced concrete planar solid and coupled shear walls have been popular systems 
+used for high-rise buildings in the past to re sist lateral wind and earthquake loads. For 
+coupled shear walls, two or more shear wall s in the same plane are connected by a con-
+necting or link beam or slab typically over door openings, and they work as a single inte-
+gral unit (Figure 4), i.e., their total lateral stiffness exceeds the sum of the stiffnesses of the 
+individual shear walls. Independent shear walls in combination with core walls making 
+up the shear wall and core systems have also been popular. Isolated shear walls and cores 
+made up of shear walls are treated as vertical cantilevers fixed at the base. For tall build-
+ings, shear walls carry not only the lateral shear but also gravity loads imposed on them, 
+and also they act as flexural members. Shear walls in tall office buildings are generally 
+located around service and elevator cores and stairwells. In residential tall buildings shear 
+walls are typically placed between apartments, and in some cases around a smaller num-
+ber of elevators and stairwells. 
+ 
+Figure 4. Coupled Shear Wall. (Sketch by K. Al-Kodmany). 
+Shear walls increase the building’s natura l frequency and reduce wind-induced ac-
+celeration to ensure occupant comfort. This, however, leads to greater seismic forces on 
+the structure, and hence in several cases, shear walls may be undesirable unless they are 
+made sufficiently ductile. However, after a few recent earthquakes, it has been observed 
+that shear walls keep the buildings stable against total collapse and may be beneficial for 
+residential buildings to ensure increased safety of occupants [12–14]. 
+It is noted that the steel braced frames discussed above behave like concrete shear 
+walls. The choice of a particular system fo r a high-rise building depends upon the struc-
+tural designer who makes the decision based on practical considerations in collaboration 
+with the architect. 
+3.4. Shear Wall-Frame and Shear Truss-Frame Interaction Systems 
+It was first recognized by Fazlur Khan th at when shear walls and MRFs are used 
+together in a tall building with standard rigid floor diaphragms connecting them, the two 
+structural systems do not necessarily act in dependently, but respond to the lateral loads 
+as combined systems, i.e., as shear wall-fram e interaction systems [15]. The distribution 
+Figure 4. Coupled Shear Wall. (Sketch by K. Al-Kodmany).
+Shear walls increase the building’s natural frequency and reduce wind-induced ac-
+celeration to ensure occupant comfort. This, however, leads to greater seismic forces on
+the structure, and hence in several cases, shear walls may be undesirable unless they are
+made sufﬁciently ductile. However, after a few recent earthquakes, it has been observed
+that shear walls keep the buildings stable against total collapse and may be beneﬁcial for
+residential buildings to ensure increased safety of occupants [12–14].
+It is noted that the steel braced frames discussed above behave like concrete shear
+walls. The choice of a particular system for a high-rise building depends upon the structural
+designer who makes the decision based on practical considerations in collaboration with
+the architect.
+3.4. Shear Wall-Frame and Shear Truss-Frame Interaction Systems
+It was ﬁrst recognized by Fazlur Khan that when shear walls and MRFs are used
+together in a tall building with standard rigid ﬂoor diaphragms connecting them, the two
+structural systems do not necessarily act independently, but respond to the lateral loads as
+combined systems, i.e., as shear wall-frame interaction systems [15]. The distribution of
+lateral loads to the shear walls and MRFs in multistory or tall buildings is complex and
+depends upon the relative stiffness characteristics of each shear wall and each MRF along
+the entire height of the building. Figure 5 shows the distribution of the internal forces
+and the deﬂection proﬁle of the combined system if the two independent elements act
+interactively. The interactive system results in a typical deﬂected shape of the structure
+as the two elements are forced by the rigid ﬂoor diaphragm to deﬂect in the same way.
+This paved the way for the development of latter-day interactive combined systems for tall
+
+--- PAGE 8 ---
+Encyclopedia 2022, 2 1267
+buildings. When shear trusses are employed with MRFs, the combined system performs a
+similar interactive behavior.
+Encyclopedia 2022, 2, FOR PEER REVIEW 8 
+ 
+ 
+of lateral loads to the shear walls and MRFs in multistory or tall buildings is complex and 
+depends upon the relative stiffness characteristics of each shear wall and each MRF along 
+the entire height of the building. Figure 5 shows the distribution of the internal forces and 
+the deflection profile of the combined system if the two independent elements act interac-
+tively. The interactive system results in a typical deflected shape of the structure as the 
+two elements are forced by the rigid floor di aphragm to deflect in the same way. This 
+paved the way for the development of latte r-day interactive combined systems for tall 
+buildings. When shear trusses are employed with MRFs, the combined system performs 
+a similar interactive behavior. 
+ 
+Figure 5. Shear wall (or shear truss)-frame interaction system. (Sketch by K. Al-Kodmany). 
+3.5. Core-Outrigger Systems 
+The core-outrigger system is an excellent efficient system for tall buildings. The hor-
+izontal outriggers in the form of trusses in steel structures and walls in concrete structures 
+are connected between the structural core and the perimeter structure. They act as stiff 
+headers inducing a tension-comp ression couple at the core and the outer structural sys-
+tem. Belt trusses are often provided to evenly distribute the tensile and compressive forces 
+to the exterior frame columns (Figure 6). They also help in minimizing the differential 
+elongation and shortening of the columns. The outriggers activate the participation of col-
+umns in compression and tension. The core is engaged in resisting the horizontal shears, 
+and the outriggers are used in transferring the vertical shear from the core to the exterior 
+columns. The outriggers provide rotational restraint counteracting rotations to the highly 
+stiff core by creating a reversal of curvature of the core, resulting in the reduction of the 
+overall lateral deflection of the building [16]. 
+ 
+Figure 6. The US Bank (1973) in Milwaukee, WI, showing the belt trusses. (Source: Wikipedia). 
+The core-outrigger systems may be formed in steel, concrete, and composite systems. 
+These systems allow the perimeter columns to be widely spaced, thereby opening the 
+Figure 5. Shear wall (or shear truss)-frame interaction system. (Sketch by K. Al-Kodmany).
+3.5. Core-Outrigger Systems
+The core-outrigger system is an excellent efﬁcient system for tall buildings. The hori-
+zontal outriggers in the form of trusses in steel structures and walls in concrete structures
+are connected between the structural core and the perimeter structure. They act as stiff
+headers inducing a tension-compression couple at the core and the outer structural system.
+Belt trusses are often provided to evenly distribute the tensile and compressive forces to the
+exterior frame columns (Figure 6). They also help in minimizing the differential elongation
+and shortening of the columns. The outriggers activate the participation of columns in
+compression and tension. The core is engaged in resisting the horizontal shears, and the
+outriggers are used in transferring the vertical shear from the core to the exterior columns.
+The outriggers provide rotational restraint counteracting rotations to the highly stiff core by
+creating a reversal of curvature of the core, resulting in the reduction of the overall lateral
+deﬂection of the building [16].
+Encyclopedia 2022, 2, FOR PEER REVIEW 8 
+ 
+ 
+of lateral loads to the shear walls and MRFs in multistory or tall buildings is complex and 
+depends upon the relative stiffness characteristics of each shear wall and each MRF along 
+the entire height of the building. Figure 5 shows the distribution of the internal forces and 
+the deflection profile of the combined system if the two independent elements act interac-
+tively. The interactive system results in a typical deflected shape of the structure as the 
+two elements are forced by the rigid floor di aphragm to deflect in the same way. This 
+paved the way for the development of latte r-day interactive combined systems for tall 
+buildings. When shear trusses are employed with MRFs, the combined system performs 
+a similar interactive behavior. 
+ 
+Figure 5. Shear wall (or shear truss)-frame interaction system. (Sketch by K. Al-Kodmany). 
+3.5. Core-Outrigger Systems 
+The core-outrigger system is an excellent efficient system for tall buildings. The hor-
+izontal outriggers in the form of trusses in steel structures and walls in concrete structures 
+are connected between the structural core and the perimeter structure. They act as stiff 
+headers inducing a tension-comp ression couple at the core and the outer structural sys-
+tem. Belt trusses are often provided to evenly distribute the tensile and compressive forces 
+to the exterior frame columns (Figure 6). They also help in minimizing the differential 
+elongation and shortening of the columns. The outriggers activate the participation of col-
+umns in compression and tension. The core is engaged in resisting the horizontal shears, 
+and the outriggers are used in transferring the vertical shear from the core to the exterior 
+columns. The outriggers provide rotational restraint counteracting rotations to the highly 
+stiff core by creating a reversal of curvature of the core, resulting in the reduction of the 
+overall lateral deflection of the building [16]. 
+ 
+Figure 6. The US Bank (1973) in Milwaukee, WI, showing the belt trusses. (Source: Wikipedia). 
+The core-outrigger systems may be formed in steel, concrete, and composite systems. 
+These systems allow the perimeter columns to be widely spaced, thereby opening the 
+Figure 6. The US Bank (1973) in Milwaukee, WI, showing the belt trusses. (Source: Wikipedia).
+The core-outrigger systems may be formed in steel, concrete, and composite systems.
+These systems allow the perimeter columns to be widely spaced, thereby opening the
+building’s exterior by reducing the obstruction created by the closely spaced columns or
+
+--- PAGE 9 ---
+Encyclopedia 2022, 2 1268
+braces, thus enabling the architects to articulate the façade design freely. Many of the
+functional beneﬁts and the fact that they are adaptable to different heights and structural
+and architectural planning scenarios have made these systems popular [17].
+3.6. Tubular Systems
+A tubular building is a three-dimensional structural system utilizing the perimeter
+framing system comprising closely spaced columns to resist lateral loads. The earlier
+application of a tubular structure is by Fazlur Khan, who initially thought of it in 1961
+and developed the mechanics and mathematical model of the tube form. He designed the
+43-story DeWitt-Chestnut Apartment Building in Chicago, a tubular building completed in
+1965. He created the rationale for the tube concept [5], pp. 8–10. The introduction of tube
+systems for tall buildings was revolutionary since, for the ﬁrst time, the three-dimensional
+response of structures was explicitly recognized, departing from the conventional planar
+rigid-frame system. This system required fewer interior columns to carry gravity loads
+alone that allowed large open spaces with long interior spans, a core, a clearly visible
+column grid, leading to glass-box architecture. The advent of high-speed digital computers
+during the period also made it possible to analyze tube structures of enormous height and
+behavioral complexity. Khan developed the earliest structural forms of tubular system and
+applied them to actual buildings beginning with the basic tubular form called the framed
+tube, as well as braced tube, bundled tube, and tube-in-tube.
+3.6.1. Framed Tube
+This system is based on an analogy to a solid wall tube in which “punched holes” are
+created for window openings by piercing through the walls. In this system, the building
+has closely spaced columns and deep spandrel beams rigidly connected to each other
+throughout the exterior frames. The objective is to design a structure that approaches the
+behavior of a vertical cantilever within practical limits. The monolithic nature of reinforced
+concrete is ideally suited for this system, although it can be also used for steel buildings.
+Exterior column spacing should be between 1.5 m and 4.5 m. Spandrel beam depth should
+be from 0.6 m to 1.2 m. The structural organization offers a structural expression of the
+façade and thus deﬁnes the architectural fenestration and cuts cost by eliminating the need
+for mullions in addition to the saving of materials due to the inherent structural efﬁcacy of
+the tubular form.
+The purpose of efﬁcient design of a framed tube is to minimize the shear lag effect
+in the structure. The axial forces in the corner columns are the greatest in a framed tube
+subjected to lateral forces. As shown in Figure 7, the distribution of axial forces is nonlinear
+in both the web frame (i.e., frame parallel to wind direction) and ﬂange frame (i.e., frame
+perpendicular to wind direction). For a solid wall tube the corresponding distribution is
+linear along the web frame and linear and uniform along the ﬂange frame. The nonlinear
+distribution takes place as the walls are pierced with window openings due to “shear lag”.
+Post-1980s, the framed tubes became less prevalent because they interfered with
+the façade design. However, they reappear in recent examples, such as the 426-m tall
+432 Park Avenue in NYC and the 445-m tall Marina 106 in Dubai, UAE. Notably, these
+towers are residential buildings where the façade design could be adjusted to ﬁt the framed
+tube systems.
+3.6.2. Braced Tube
+Tall structures with diagonalized bracing are not new. Tall structures, such as the
+Eiffel Tower or the steel transmission towers, are examples of this. Myron Goldsmith
+had considered a steel high-rise with a diagonally based exterior as early as 1953 for his
+master’s thesis at the Illinois Institute of Technology [8]. John Skilling’s Pittsburgh Building
+of 1957, which was submitted for his successful nomination as an honorary member of the
+American Institute of Architects, also had diagonal bracing in the building’s perimeter [18].
+However, it was not known in the 1950s that such a system could act as a tubular structure.
+
+--- PAGE 10 ---
+Encyclopedia 2022, 2 1269
+Encyclopedia 2022, 2, FOR PEER REVIEW 10 
+ 
+ 
+ 
+Figure 7. Shear lag. (Source: [5], p. 45). 
+Post-1980s, the framed tubes became less prevalent because they interfered with the 
+façade design. However, they reappear in recent examples, such as the 426-m tall 432 Park 
+Avenue in NYC and the 445-m tall Marina 106 in Dubai, UAE. Notably, these towers are 
+residential buildings where the façade desig n could be adjusted to fit the framed tube 
+systems. 
+3.6.2. Braced Tube 
+Tall structures with diagonalized bracing are not new. Tall structures, such as the 
+Eiffel Tower or the steel transmission towers, are examples of this. Myron Goldsmith had 
+considered a steel high-rise with a diagonally  based exterior as early as 1953 for his 
+master’s thesis at the Illinois Institute of Technology [8]. John Skilling’s Pittsburgh 
+Building of 1957, whic h was submitted for his successful  nomination as an honorary 
+member of the American Institute of Arch itects, also had diagonal bracing in the 
+building’s perimeter [18]. However, it was not known in the 1950s that such a system 
+could act as a tubular structure. 
+The braced tube concept was first applied to the 100-story John Hancock Center 
+(1970) in Chicago (Figure 8). In such a tube, instead of using closely spaced columns in the 
+perimeter, widely spaced columns are stiffened with diagonal braces to create wall-like 
+characteristics. The framed tube becomes inefficient over about 60 stories as the cantilever 
+behavior of the structure is undermined, and the shear lag effects are aggravated. A braced 
+tube immensely stiffens the exterior framing in its own plane, allowing the frame to 
+behave like a wall which enables the building to be taller. The braces also collect gravity 
+loads from floors and act as inclined columns. The concept of the braced tube was also 
+applied to concrete structures. The 58-story O n t e r i e  C e n t e r  o f  1 9 8 5  i n  C h i c a g o  i s  a n  
+example of this. 
+Figure 7. Shear lag. (Source: [5], p. 45).
+The braced tube concept was ﬁrst applied to the 100-story John Hancock Center (1970)
+in Chicago (Figure 8). In such a tube, instead of using closely spaced columns in the
+perimeter, widely spaced columns are stiffened with diagonal braces to create wall-like
+characteristics. The framed tube becomes inefﬁcient over about 60 stories as the cantilever
+behavior of the structure is undermined, and the shear lag effects are aggravated. A braced
+tube immensely stiffens the exterior framing in its own plane, allowing the frame to behave
+like a wall which enables the building to be taller. The braces also collect gravity loads
+from ﬂoors and act as inclined columns. The concept of the braced tube was also applied to
+concrete structures. The 58-story Onterie Center of 1985 in Chicago is an example of this.
+Encyclopedia 2022, 2, FOR PEER REVIEW 11 
+ 
+ 
+ 
+Figure 8. Braced Tube building, the John Hancock Cent er (1970) in Chicago. (Photo by K. Al-
+Kodmany). 
+3.6.3. Bundled Tube 
+When two or more individual tubes are joined together creating a bundled tube they 
+act synergistically as a single unit and allow a tall building to ascend higher than a single 
+tube. For very tall building a single tube loses its structural efficiency as the width of the 
+building at the base becomes enormous to maintain a reasonable height-to-width aspect 
+ratio such that the building is not excessivel y flexible and does not sway too much. For 
+such a building the tubular response of its structure can be improved for strength and 
+stiffness by providing cross walls or cross frames in the building, i.e., creating a bundled 
+tube as a logical structural system. A bundled tube system is suitable for buildings with 
+large footprints and is essentially a multi-duct tube shaft with direct wall-to-wall intersec-
+tions. The first application of this concept was the 109-story Sears Tower (renamed Willis 
+Tower) of 1974 in Chicago. In this building, nine framed tubes are bundled at the base, 
+some of which are terminated at various levels with two continuing from the 90th floor to 
+the roof (Figure 9). 
+Figure 8. Braced Tube building, the John Hancock Center (1970) in Chicago. (Photo by K. Al-Kodmany).
+
+--- PAGE 11 ---
+Encyclopedia 2022, 2 1270
+3.6.3. Bundled Tube
+When two or more individual tubes are joined together creating a bundled tube they
+act synergistically as a single unit and allow a tall building to ascend higher than a single
+tube. For very tall building a single tube loses its structural efﬁciency as the width of the
+building at the base becomes enormous to maintain a reasonable height-to-width aspect
+ratio such that the building is not excessively ﬂexible and does not sway too much. For such
+a building the tubular response of its structure can be improved for strength and stiffness
+by providing cross walls or cross frames in the building, i.e., creating a bundled tube as
+a logical structural system. A bundled tube system is suitable for buildings with large
+footprints and is essentially a multi-duct tube shaft with direct wall-to-wall intersections.
+The ﬁrst application of this concept was the 109-story Sears Tower (renamed Willis Tower)
+of 1974 in Chicago. In this building, nine framed tubes are bundled at the base, some
+of which are terminated at various levels with two continuing from the 90th ﬂoor to the
+roof (Figure 9).
+Such organizational ﬂexibility offered ﬂoor areas from very large to much smaller at
+the top; it gave this system an added advantage. Moreover, its massing ﬂexibility created a
+novel architectural vocabulary.
+A concrete bundled tube was used for One Magniﬁcent Mile of 1983 in Chicago. In
+this building, individual tubes of any conﬁguration were terminated at different heights. It
+is possible to bundle tubes with diagonals or bundle a framed tube with a diagonalized
+tube. In addition, to behave as bundled tubes, the individual tubes could be of various
+shapes, such as rectangular, pentagonal or hexagonal.
+Encyclopedia 2022, 2, FOR PEER REVIEW 12 
+ 
+ 
+ 
+Figure 9. Bundled Tube building. The Sears Tower in Chicago. (Source: [5], pp. 124–125). 
+Such organizational flexibility offered floor areas from very large to much smaller at 
+the top; it gave this system an added advantage. Moreover, its massing flexibility created 
+a novel architectural vocabulary. 
+A concrete bundled tube was used for One Magnificent Mile of 1983 in Chicago. In 
+this building, individual tubes of any configuration were terminated at different heights. 
+It is possible to bundle tubes with diagonals or bundle a framed tube with a diagonalized 
+tube. In addition, to behave as bundled tube s, the individual tube s could be of various 
+shapes, such as rectangular, pentagonal or hexagonal. 
+3.6.4. Tube-in-Tube 
+A tubular structure can be further stiffened by employing a stiff tubular core (solid, 
+framed, or braced), which can carry part of the lateral load. The core acts as the inner tube, 
+and the exterior closely spaced columns act as  the outer tube. Such a system is called a 
+tube-in-tube, examples of which are the 52-story One Shell Plaza of 1971 in Houston, 
+Texas, and the 70-story Olympia Center of 1986  in Chicago. Both are reinforced concrete 
+structures. Because of the confluence of the recent resurgence of framed tube and the 
+growth of tall residential buildings with cores, both of which are typically constructed in 
+concrete, the technology of which has advanc ed substantially as a modern material, the 
+tube-in-tube system has found recent applications for cases where these are well inte-
+grated with residential plan layouts. 
+  
+Figure 9. Bundled Tube building. The Sears Tower in Chicago. (Source: [5], pp. 124–125).
+
+--- PAGE 12 ---
+Encyclopedia 2022, 2 1271
+3.6.4. Tube-in-Tube
+A tubular structure can be further stiffened by employing a stiff tubular core (solid,
+framed, or braced), which can carry part of the lateral load. The core acts as the inner
+tube, and the exterior closely spaced columns act as the outer tube. Such a system is called
+a tube-in-tube, examples of which are the 52-story One Shell Plaza of 1971 in Houston,
+Texas, and the 70-story Olympia Center of 1986 in Chicago. Both are reinforced concrete
+structures. Because of the conﬂuence of the recent resurgence of framed tube and the
+growth of tall residential buildings with cores, both of which are typically constructed in
+concrete, the technology of which has advanced substantially as a modern material, the
+tube-in-tube system has found recent applications for cases where these are well integrated
+with residential plan layouts.
+3.7. Advanced Tubular Systems
+Earlier tall buildings featured simple geometric shapes. They were a result of extruding
+ﬂoor plans of squares and rectangles. Simple geometric forms ﬁt the tubular structural
+systems. Examples include the John Hancock Center and Sears Tower in Chicago and the
+World Trade Center in NYC. All were built prior to the 1980s. Later, architects and engineers
+searched for new forms, featuring non-rectilinear and curvilinear shapes, step-backs, and
+complex tops. In conjunction with the demand for underground parking, tall and open
+entry lobbies, and the desire for fewer columns at the perimeter, these elements gave
+birth to the core-outrigger system. Simultaneously, the tubular systems have witnessed
+signiﬁcant developments to meet these new design criteria and needs. Collectively, these
+new systems have enabled the building of ever taller buildings.
+3.7.1. Superframes
+The superframe for tall buildings has many possibilities. Since the perimeter framing
+provides its lateral load-resisting capability, it is an extended tubular system. Myron
+Goldsmith conceived the initial idea of a superframe in his 1953 master’s thesis at IIT,
+Chicago, in which he worked on a concrete ofﬁce building [ 8]. His superframe had
+eight columns forming three bays supporting seven macro ﬂoors or platforms spaced
+15 stories apart. From each macro ﬂoor, seven stories were hung below, and seven were
+supported above, leaving the ﬂoor midway between the macro ﬂoors column-free. In
+1973, structural engineers Paparoni and Holoma designed the Parque Central Towers,
+comprising two 56-story towers in Caracas, Venezuela. Fazlur Khan advanced the concept
+differently in 1981 by creating a series of vertically stacked telescope-like superframes,
+containing four corner megacolumns (Figure 10). He applied this concept to an unbuilt
+168-story Chicago World Trade Center building [5], pp. 76–78. In this building, he used four
+corner megacolumns that were designed as trussed tubes. The superframe has excellent
+potential for supertall and megatall buildings. The feasible height can be substantially
+increased to dizzying heights with the use of superframed conjoined towers in which a few
+superframes are connected horizontally by tubular bridge structures [15,18].
+3.7.2. Diagrids
+The diagrid structure is a modiﬁed braced tube system and has recently gained
+popularity. In a braced tube, which is a very stiff system, perimeter columns are present
+and large braces are also used. In diagrids, however, many lighter diagonal elements on
+the exterior crisscross at nodes in which the columns are eliminated, creating a lattice-like
+appearance. The exterior system effectively behaves like a shell creating immense in-plane
+stiffness rendering the tall building to approach the behavior as a solid tube (Ali and
+Moon, 2007, pp. 205–223). The Hearst Building of 2003 in New York City (Figure 11) and
+30 St. Mary Axe (Gherkin) of 2004 in London are the earliest tall buildings that used the
+diagrid system [19,20].
+
+--- PAGE 13 ---
+Encyclopedia 2022, 2 1272
+Encyclopedia 2022, 2, FOR PEER REVIEW 14 
+ 
+ 
+ 
+Figure 10. Vertically Stacked Superframes (unbuilt 168-story Chicago World Trade Center). (Source: 
+Wikipedia). 
+3.7.2. Diagrids 
+The diagrid structure is a modified braced tube system and has recently gained pop-
+ularity. In a braced tube, which is a very stiff system, perimeter columns are present and 
+large braces are also used. In diagrids, howe ver, many lighter diagonal elements on the 
+exterior crisscross at nodes in which the columns are eliminated, creating a lattice-like 
+appearance. The exterior system effectively behaves like a shell creating immense in-plane 
+stiffness rendering the tall building to approach the behavior as a solid tube (Ali and 
+Moon, 2007, pp. 205–223). The Hearst Building of 2003 in New York City (Figure 11) and 
+30 St. Mary Axe (Gherkin) of 2004 in London are the earliest tall buildings that used the 
+diagrid system [19,20]. 
+Figure 10. Vertically Stacked Superframes (unbuilt 168-story Chicago World Trade Center).
+(Source: Wikipedia).
+Encyclopedia 2022, 2, FOR PEER REVIEW 15 
+ 
+ 
+ 
+Figure 11. The Hearst Tower (2003) in New York City. (Photo by K. Al-Kodmany). 
+Besides structural capabilities, diagrid systems offer new aesthetic expressions. These 
+can be analyzed by examining several elemen ts, including scale, inclination, material, 
+form, structural details, façade design, color, and lighting systems. Indeed, diagrid struc-
+tures have the flexibility to be configured in varied ways; for example, the diagonals can 
+be placed at uniform or variable angles and are suited to complex building shapes [21,22]. 
+The unit size of the diagrid generates differ ent expressions. Larger units convey bolder 
+expressions; see, for example, the Bow Tower in Calgary, Canada (Figure 12). As such, 
+large-scale diagrid systems are likely to suit taller buildings. Interestingly, the smaller unit 
+diagrid allows for generating sculptural form s. For instance, the 35-story Capital Gate 
+Building uses smaller diagrid units to achieve a twisting form that leans 18 degrees (more 
+than the Leaning Tower of Pisa in Italy) (Figure 13). 
+ 
+Figure 12. The Bow Tower (2012) in Calgary, Canada by Norman Foster. (Sketch by K. Al-
+Kodmany). 
+Figure 11. The Hearst Tower (2003) in New York City. (Photo by K. Al-Kodmany).
+
+--- PAGE 14 ---
+Encyclopedia 2022, 2 1273
+Besides structural capabilities, diagrid systems offer new aesthetic expressions. These
+can be analyzed by examining several elements, including scale, inclination, material, form,
+structural details, façade design, color, and lighting systems. Indeed, diagrid structures
+have the ﬂexibility to be conﬁgured in varied ways; for example, the diagonals can be
+placed at uniform or variable angles and are suited to complex building shapes [ 21,22].
+The unit size of the diagrid generates different expressions. Larger units convey bolder
+expressions; see, for example, the Bow Tower in Calgary, Canada (Figure 12). As such,
+large-scale diagrid systems are likely to suit taller buildings. Interestingly, the smaller unit
+diagrid allows for generating sculptural forms. For instance, the 35-story Capital Gate
+Building uses smaller diagrid units to achieve a twisting form that leans 18 degrees (more
+than the Leaning Tower of Pisa in Italy) (Figure 13).
+Encyclopedia 2022, 2, FOR PEER REVIEW 15 
+ 
+ 
+ 
+Figure 11. The Hearst Tower (2003) in New York City. (Photo by K. Al-Kodmany). 
+Besides structural capabilities, diagrid systems offer new aesthetic expressions. These 
+can be analyzed by examining several elemen ts, including scale, inclination, material, 
+form, structural details, façade design, color, and lighting systems. Indeed, diagrid struc-
+tures have the flexibility to be configured in varied ways; for example, the diagonals can 
+be placed at uniform or variable angles and are suited to complex building shapes [21,22]. 
+The unit size of the diagrid generates differ ent expressions. Larger units convey bolder 
+expressions; see, for example, the Bow Tower in Calgary, Canada (Figure 12). As such, 
+large-scale diagrid systems are likely to suit taller buildings. Interestingly, the smaller unit 
+diagrid allows for generating sculptural form s. For instance, the 35-story Capital Gate 
+Building uses smaller diagrid units to achieve a twisting form that leans 18 degrees (more 
+than the Leaning Tower of Pisa in Italy) (Figure 13). 
+ 
+Figure 12. The Bow Tower (2012) in Calgary, Canada by Norman Foster. (Sketch by K. Al-
+Kodmany). 
+Figure 12. The Bow Tower (2012) in Calgary, Canada by Norman Foster. (Sketch by K. Al-Kodmany).
+Encyclopedia 2022, 2, FOR PEER REVIEW 16 
+ 
+ 
+ 
+Figure 13. The Capital Gate Building (2011) in Abu Dhabi, UAE. (Photo by K. Al-Kodmany). 
+Different diagonal inclinations generate varying expressions. Overall, shallower an-
+gles generate denser diagrids that convey he avier systems and vice versa; steeper slopes 
+yield spread-out diagrids that give lighter systems (Figure 14). Different materials for the 
+diagrid system lead to different visual expressions. For example, steel diagrids are likely 
+to communicate high-tech expressions. Steel is  expected to suit taller buildings [20]. In 
+some cases, progressively denser diagrids ca n be employed towards the base of the tall 
+buildings where the loads imposed by the lateral wind forces are the greatest. 
+ 
+Figure 14. Variation in the bracing angles leads to different structural performance and diagrid ex-
+pressions. (Sketch by K. Al-Kodmany; adapted from [23]). 
+Applying diagrids to different building forms leads to various aesthetic expressions. 
+For example, the diagrid system in the Gherkin (30 St Mary Axe) Building in London, UK, 
+generates a dynamic form (Figure 15). Simila rly, the diagrid employed in Al Dar Head-
+quarters in Abu Dhabi, UAE, generates exciting and novel aesthetics (Figure 16). Further, 
+using different colors leads to a variety of visual expressions. Fo r example, the diagrid 
+system of Calgary’s Bow uses a lighter color that contrasts nicely with the darker curtain 
+wall. The NEO Bankside Complex employs warmer  colors that convey an inviting resi-
+dential function. Interestingly, dimmer-color structural systems used in the past century 
+reflected industrial expressions [20]. Examples include One Maritime Plaza (1964) in San 
+Francisco, California, the John Hancock Center  (1970) in Chicago, Illinois, and One US 
+Bank Plaza (1976) in Saint Louis, Missouri. 
+Figure 13. The Capital Gate Building (2011) in Abu Dhabi, UAE. (Photo by K. Al-Kodmany).
+
+--- PAGE 15 ---
+Encyclopedia 2022, 2 1274
+Different diagonal inclinations generate varying expressions. Overall, shallower
+angles generate denser diagrids that convey heavier systems and vice versa; steeper slopes
+yield spread-out diagrids that give lighter systems (Figure 14). Different materials for the
+diagrid system lead to different visual expressions. For example, steel diagrids are likely to
+communicate high-tech expressions. Steel is expected to suit taller buildings [20]. In some
+cases, progressively denser diagrids can be employed towards the base of the tall buildings
+where the loads imposed by the lateral wind forces are the greatest.
+Encyclopedia 2022, 2, FOR PEER REVIEW 16 
+ 
+ 
+ 
+Figure 13. The Capital Gate Building (2011) in Abu Dhabi, UAE. (Photo by K. Al-Kodmany). 
+Different diagonal inclinations generate varying expressions. Overall, shallower an-
+gles generate denser diagrids that convey he avier systems and vice versa; steeper slopes 
+yield spread-out diagrids that give lighter systems (Figure 14). Different materials for the 
+diagrid system lead to different visual expressions. For example, steel diagrids are likely 
+to communicate high-tech expressions. Steel is  expected to suit taller buildings [20]. In 
+some cases, progressively denser diagrids ca n be employed towards the base of the tall 
+buildings where the loads imposed by the lateral wind forces are the greatest. 
+ 
+Figure 14. Variation in the bracing angles leads to different structural performance and diagrid ex-
+pressions. (Sketch by K. Al-Kodmany; adapted from [23]). 
+Applying diagrids to different building forms leads to various aesthetic expressions. 
+For example, the diagrid system in the Gherkin (30 St Mary Axe) Building in London, UK, 
+generates a dynamic form (Figure 15). Simila rly, the diagrid employed in Al Dar Head-
+quarters in Abu Dhabi, UAE, generates exciting and novel aesthetics (Figure 16). Further, 
+using different colors leads to a variety of visual expressions. Fo r example, the diagrid 
+system of Calgary’s Bow uses a lighter color that contrasts nicely with the darker curtain 
+wall. The NEO Bankside Complex employs warmer  colors that convey an inviting resi-
+dential function. Interestingly, dimmer-color structural systems used in the past century 
+reflected industrial expressions [20]. Examples include One Maritime Plaza (1964) in San 
+Francisco, California, the John Hancock Center  (1970) in Chicago, Illinois, and One US 
+Bank Plaza (1976) in Saint Louis, Missouri. 
+Figure 14. Variation in the bracing angles leads to different structural performance and diagrid
+expressions. (Sketch by K. Al-Kodmany; adapted from [23]).
+Applying diagrids to different building forms leads to various aesthetic expressions.
+For example, the diagrid system in the Gherkin (30 St Mary Axe) Building in London,
+UK, generates a dynamic form (Figure 15). Similarly, the diagrid employed in Al Dar
+Headquarters in Abu Dhabi, UAE, generates exciting and novel aesthetics (Figure 16).
+Further, using different colors leads to a variety of visual expressions. For example, the
+diagrid system of Calgary’s Bow uses a lighter color that contrasts nicely with the darker
+curtain wall. The NEO Bankside Complex employs warmer colors that convey an inviting
+residential function. Interestingly, dimmer-color structural systems used in the past century
+reﬂected industrial expressions [ 20]. Examples include One Maritime Plaza (1964) in San
+Francisco, California, the John Hancock Center (1970) in Chicago, Illinois, and One US Bank
+Plaza (1976) in Saint Louis, Missouri.
+Encyclopedia 2022, 2, FOR PEER REVIEW 17 
+ 
+ 
+ 
+Figure 15. Swiss Re (or Gherkin) Building (2004) in London, UK. (Photo by K. Al-Kodmany). 
+ 
+Figure 16. Al Dar Headquarters (2010) in Abu Dhabi, UAE. (Photo by K. Al-Kodmany). 
+3.7.3. Braced Megatube 
+Among the basic tubular systems described in  Section 3.6, the braced tube system 
+with large diagonals is the most efficient one.  Taking the braced tube as a basis, Fazlur 
+Khan envisioned that much improved structural efficiency could be achieved in an “ulti-
+mate structure,” in which large megacolumns are in the four corners of the building with 
+massive X-braces between two corner megacolumns on the same side of the building are 
+provided [14,15], p. 423. This structural concept has been implemented in supertall build-
+ings. For example, the 597-m tall Goldin Finance 117 building in Tianjin achieves struc-
+tural efficiency by integrating four corner megacolumns with large belt trusses (placed 
+every 15 stories) while mega X-braces connect the entire structure at the exterior (Figure 
+17). Such a structure offers stability against lateral forces. It also transfers gravity loads 
+from the belt trusses to the megacolumns efficiently [19]. 
+Figure 15. Swiss Re (or Gherkin) Building (2004) in London, UK. (Photo by K. Al-Kodmany).
+
+--- PAGE 16 ---
+Encyclopedia 2022, 2 1275
+Encyclopedia 2022, 2, FOR PEER REVIEW 17 
+ 
+ 
+ 
+Figure 15. Swiss Re (or Gherkin) Building (2004) in London, UK. (Photo by K. Al-Kodmany). 
+ 
+Figure 16. Al Dar Headquarters (2010) in Abu Dhabi, UAE. (Photo by K. Al-Kodmany). 
+3.7.3. Braced Megatube 
+Among the basic tubular systems described in  Section 3.6, the braced tube system 
+with large diagonals is the most efficient one.  Taking the braced tube as a basis, Fazlur 
+Khan envisioned that much improved structural efficiency could be achieved in an “ulti-
+mate structure,” in which large megacolumns are in the four corners of the building with 
+massive X-braces between two corner megacolumns on the same side of the building are 
+provided [14,15], p. 423. This structural concept has been implemented in supertall build-
+ings. For example, the 597-m tall Goldin Finance 117 building in Tianjin achieves struc-
+tural efficiency by integrating four corner megacolumns with large belt trusses (placed 
+every 15 stories) while mega X-braces connect the entire structure at the exterior (Figure 
+17). Such a structure offers stability against lateral forces. It also transfers gravity loads 
+from the belt trusses to the megacolumns efficiently [19]. 
+Figure 16. Al Dar Headquarters (2010) in Abu Dhabi, UAE. (Photo by K. Al-Kodmany).
+3.7.3. Braced Megatube
+Among the basic tubular systems described in Section 3.6, the braced tube system
+with large diagonals is the most efﬁcient one. Taking the braced tube as a basis, Fazlur
+Khan envisioned that much improved structural efﬁciency could be achieved in an “ul-
+timate structure,” in which large megacolumns are in the four corners of the building
+with massive X-braces between two corner megacolumns on the same side of the building
+are provided [14,15], p. 423. This structural concept has been implemented in supertall
+buildings. For example, the 597-m tall Goldin Finance 117 building in Tianjin achieves
+structural efﬁciency by integrating four corner megacolumns with large belt trusses (placed
+every 15 stories) while mega X-braces connect the entire structure at the exterior (Figure 17).
+Such a structure offers stability against lateral forces. It also transfers gravity loads from
+the belt trusses to the megacolumns efﬁciently [19].
+3.8. Composite Building Structure
+This system was conceived for modern tall buildings by Fazlur R. Khan for the 36-story
+Gateway III Building (renamed 222 South Riverside Plaza) of 1972 in Chicago, employing a
+composite tube system. However, its construction was completed after the 20-story Control
+Data Center, another mixed tube building in Houston, Texas, completed in 1971. Khan
+also employed it in a taller 52-story One Shell Square Building of 1972 in New Orleans,
+Louisiana. In this system, concrete is poured around the light, closely spaced exterior steel
+columns of the tube, allowing their speedy erection. The interior gravity steel columns and
+ﬂoor framing are executed like typical steel tube buildings. The system thus allows fast
+construction as the steel perimeter columns already erected are strengthened and stiffened
+by the concrete poured around them, which introduces ﬁreprooﬁng and damping to the
+building. The interior steel columns save ﬂoor space by avoiding large concrete columns
+there. The system is thus a combination of structural steel and concrete that complement
+the qualities of each other while eliminating the drawbacks.
+
+--- PAGE 17 ---
+Encyclopedia 2022, 2 1276
+Encyclopedia 2022, 2, FOR PEER REVIEW 18 
+ 
+ 
+ 
+Figure 17. Goldin Finance 117 (unfinished) in Tianjin, China. (Source: Wikipedia). 
+3.8. Composite Building Structure 
+This system was conceived for modern tall buildings by Fazlur R. Khan for the 36-
+story Gateway III Building (renamed 222 South Ri verside Plaza) of 1972 in Chicago, em-
+ploying a composite tube system. However, it s construction was completed after the 20-
+story Control Data Center, another mixed tube building in Houston, Texas, completed in 
+1971. Khan also employed it in a taller 52-story One Shell Square Building of 1972 in New 
+Orleans, Louisiana. In this system, concrete  i s  p o u r e d  ar o u n d  t h e  l i g h t ,  c l o s e l y  s p ac e d  
+exterior steel columns of the tube, allowing their speedy erection. The interior gravity steel 
+columns and floor framing are executed like typical steel tube buildings. The system thus 
+allows fast construction as the steel perime ter columns already erected are strengthened 
+and stiffened by the concrete poured around  them, which introduces fireproofing and 
+damping to the building. The interior steel columns save floor space by avoiding large 
+concrete columns there. The system is thus a combination of structural steel and concrete 
+that complement the qualities of each other while eliminating the drawbacks. 
+Composite building systems can now be of  other forms than composite tubes. Con-
+crete cores containing building services are very popular for lateral load-resistance and 
+for allowing the building to have fewer columns, thereby creating openness of facades. It 
+is also possible to make the core itself composite by adding steel plates to the core walls 
+on their faces. Composite construction can be conveniently used for core-outrigger sys-
+tems. Since many possibilities exist for a composite structure, it has become a popular 
+method of construction [24], pp. 534–536. 
+3.9. Combined and Shared Systems 
+Although combined systems are not new and can be present in tall buildings in many 
+forms, an early such system mainly occurred in the shear wall-frame interaction model. A 
+towering structure results in excellent strength and stability when the prime components 
+of the combined lateral load-resisting systems share loads with one another. When the 
+core interacts with the exterior frames, th e shared components perform dual functions. 
+The tube-in-tube system is one example of a combined system. An example of a shared 
+system is a core-outrigger system combined with a megatube in which the megacolumns 
+are shared by both systems, i.e., by the core-outrigger and megatube systems. The 492-m 
+tall 101-story Shanghai World Financial Center in Shanghai, completed in 2008, exempli-
+fies the shared system [16]. 
+  
+Figure 17. Goldin Finance 117 (unﬁnished) in Tianjin, China. (Source: Wikipedia).
+Composite building systems can now be of other forms than composite tubes. Concrete
+cores containing building services are very popular for lateral load-resistance and for
+allowing the building to have fewer columns, thereby creating openness of facades. It is
+also possible to make the core itself composite by adding steel plates to the core walls on
+their faces. Composite construction can be conveniently used for core-outrigger systems.
+Since many possibilities exist for a composite structure, it has become a popular method of
+construction [24], pp. 534–536.
+3.9. Combined and Shared Systems
+Although combined systems are not new and can be present in tall buildings in many
+forms, an early such system mainly occurred in the shear wall-frame interaction model. A
+towering structure results in excellent strength and stability when the prime components
+of the combined lateral load-resisting systems share loads with one another. When the
+core interacts with the exterior frames, the shared components perform dual functions.
+The tube-in-tube system is one example of a combined system. An example of a shared
+system is a core-outrigger system combined with a megatube in which the megacolumns
+are shared by both systems, i.e., by the core-outrigger and megatube systems. The 492-m
+tall 101-story Shanghai World Financial Center in Shanghai, completed in 2008, exempliﬁes
+the shared system [16].
+
+--- PAGE 18 ---
+Encyclopedia 2022, 2 1277
+3.10. Concrete Core System
+Because of the rapid advancement of concrete technology, concrete as a structural ma-
+terial has become popular for supertall and megatall structures for residential tall buildings
+and for use in composite tall buildings. Besides concrete advancement, a signiﬁcant trigger
+for using concrete, particularly for the cores, was the collapse of the World Trade Center
+Towers in New York City (2001), since the steel-framed core failed to withstand ﬁre [25,26].
+A core made of advanced, strong concrete could allow tenants to run down the stairway,
+escaping a ﬁre. In addition to ﬁre resistance, the concrete core offers resistance to lateral
+loads. Consequently, prominent recent supertall buildings have been using concrete cores.
+Examples include the Citic Tower in Beijing, Shanghai World Financial Center in Shanghai,
+Lotte World Tower in Seoul, and Goldin Finance 117 in Tianjin.
+Buttressed Core
+The prominence of cores in current practice is exempliﬁed by the Y-shaped 828-m tall
+Burj Khalifa of 2010 in Dubai, UAE, where a buttressed concrete central core acts as a tube.
+Because Burj Khalifa is exceptionally high, the central core was extended into corridor
+concrete walls of the three wings, offering structural stability to the entire tower (Figure 18).
+Bill Baker served as the chief structural engineer on this project.
+Encyclopedia 2022, 2, FOR PEER REVIEW 19 
+ 
+ 
+3.10. Concrete Core System 
+Because of the rapid advancement of concre te technology, concrete as a structural 
+material has become popular for supertall and megatall structures for residential tall 
+buildings and for use in composite tall buildings. Besides concrete advancement, a signif-
+icant trigger for using concrete, particularly for the cores, was the collapse of the World 
+Trade Center Towers in New York City (2001), since the steel-framed core failed to with-
+stand fire [25,26]. A core made of advanced, strong concrete could allow tenants to run 
+down the stairway, escaping a fire. In addition to fire resistance, the concrete core offers 
+resistance to lateral loads. Consequently, prominent recent supertall buildings have been 
+using concrete cores. Examples include the Citic Tower in Beijing, Shanghai World Finan-
+cial Center in Shanghai, Lotte World Tower in Seoul, and Goldin Finance 117 in Tianjin. 
+Buttressed Core 
+The prominence of cores in current practice is exemplified by the Y-shaped 828-m tall 
+Burj Khalifa of 2010 in Dubai, UAE, where a buttressed concrete central core acts as a tube. 
+Because Burj Khalifa is exceptionally high, the central core was extended into corridor 
+concrete walls of the three wings, offering st ructural stability to the entire tower (Figure 
+18). Bill Baker served as the chief structural engineer on this project. 
+ 
+Figure 18. Buttressed Core seen in the floor plan of Burj Khalifa in Dubai, UAE. (Source: Wikipedia). 
+The Y-shaped profile inherently offers structural stability. It has been used previ-
+ously for tall structures, including the 553-m tall CN Tower in Toronto (1976), the 197-m 
+tall Lake Point Tower in Chicago (1968), and the 264-m tall Tower Palace Three in Seoul 
+(2004). Earlier, Frank Lloyd Wright proposed the same tripod concept for his visionary 
+Mile-High ILLINOIS tower (1956). Colaco and his associates studied in 1986 a Mile-High 
+megatall building and concluded that such a structure is technologically feasible [27]. 
+Most recently, the 1-km Jeddah Tower in Jeddah, Saudi Arabia (on hold) embraces the 
+same profile. 
+4. Classification of Structural Systems 
+For structural efficiency and minimum material consumption, tall buildings should 
+require upgraded structural systems beyond th e conventional rigid frame system for in-
+creasing height conditions. As the structure becomes taller than about ten stories, the lat-
+eral sway due to lateral forces begins to rise, and hence the lateral stiffness rather than the 
+strength of the building controls the design. This resulted in the classification of the struc-
+tural systems for tall building s for the first time, illustrated by “Heights for Structural 
+Systems” diagrams [6]. 
+Figure 18. Buttressed Core seen in the ﬂoor plan of Burj Khalifa in Dubai, UAE. (Source: Wikipedia).
+The Y-shaped proﬁle inherently offers structural stability. It has been used previously
+for tall structures, including the 553-m tall CN Tower in Toronto (1976), the 197-m tall
+Lake Point Tower in Chicago (1968), and the 264-m tall Tower Palace Three in Seoul (2004).
+Earlier, Frank Lloyd Wright proposed the same tripod concept for his visionary Mile-High
+ILLINOIS tower (1956). Colaco and his associates studied in 1986 a Mile-High megatall
+building and concluded that such a structure is technologically feasible [27]. Most recently,
+the 1-km Jeddah Tower in Jeddah, Saudi Arabia (on hold) embraces the same proﬁle.
+
+--- PAGE 19 ---
+Encyclopedia 2022, 2 1278
+4. Classiﬁcation of Structural Systems
+For structural efﬁciency and minimum material consumption, tall buildings should
+require upgraded structural systems beyond the conventional rigid frame system for
+increasing height conditions. As the structure becomes taller than about ten stories, the
+lateral sway due to lateral forces begins to rise, and hence the lateral stiffness rather than
+the strength of the building controls the design. This resulted in the classiﬁcation of the
+structural systems for tall buildings for the ﬁrst time, illustrated by “Heights for Structural
+Systems” diagrams [6].
+4.1. Height-Based Structural Systems
+Khan proposed a hierarchy of structural systems for ofﬁce buildings of ordinary pro-
+portions and forms that are ﬁtting for certain heights [6,7]. He developed structural systems
+charts based on his intensive research aided by computer simulation for both steel and
+concrete [5], p. 55; [28], p. 117. According to Khan, other than the rigid frame, the feasible
+structural systems for high-rise buildings are shear walls, shear wall-frame interaction, belt
+trusses, and several tubular systems. This template of structural systems was intended
+to be a guideline and should be considered a rule of thumb. In fact, each system has a
+wide range of height applications depending upon other design and service criteria re-
+lated to several factors, including building form, height-to-width aspect ratio, architectural
+function, exterior load condition, the environment, and site constraints. However, there
+is an optimal structural system for every factor or combination of factors, which may not
+necessarily match one of the proposed schemes due to the prominent inﬂuence of other
+factors on a building. Developing these revolutionary structural systems charts is a critical
+milestone in growing and expanding tall buildings’ structural systems. They acted as a
+powerful catalyst in the rapid development and use of them in the construction of tall
+buildings in the 1970s and 1980s and onward. They also paved the way for more innovative
+and hybrid future structures. Later, Elnimeiri [ 29], pp. 102, 106 proposed two modiﬁed
+height-based structural systems for steel and concrete structures.
+4.2. System-Based Structural Systems
+Khan’s height-based charts for steel and concrete have fostered the development
+of new structural systems for supertall buildings [ 6,7]. Ali and Moon examined these
+developments and published in 2007 their ﬁndings in the form of expanded charts with
+a broad classiﬁcation based on height and interior and exterior locations of lateral-load
+resistance structural systems [ 16]. Subsequently, in 2018, Ali and Moon updated these
+charts, including newer structural developments [19]. While Khan’s charts offered separate
+steel and concrete structures, these updated system-based charts integrate steel, concrete,
+and composite structures. Based on the project-speciﬁc design requirements, the height-to-
+width aspect ratios of the buildings allowed for a variation of up to 10 for the charts. The
+indicated number of ﬂoors in the charts is approximate, and the structural engineers will
+determine the ﬁnal heights of the buildings [19].
+5. Structural Systems and Aesthetics
+Tall buildings are built to fulﬁll human needs. Commercial tall buildings allow
+the concentration of ofﬁce spaces in smaller urban cores, creating business synergy and
+fostering close interaction among masses of people. Residential tall buildings satisfy
+different needs of concentrating many people living in smaller areas, creating vibrant
+neighborhoods. Similarly, towering hotels enable hosting many visitors and holding
+large conventions and meetings. They are often located strategically to take advantage
+of transportation hubs or scenic views. Today, we also see the proliferation of mixed-
+use tall buildings to enhance economic success by having at least parts of the building
+always occupied. Of course, as explained in this study, offering structural safety is also an
+essential need.
+
+--- PAGE 20 ---
+Encyclopedia 2022, 2 1279
+However, an essential role of tall buildings is to improve the city’s aesthetics. High-
+rises are large “objects” and exert a profound visual impact on their surroundings. Archi-
+tects and engineers see them as opportunities to express innovative aesthetics and beauty.
+They are often dissatisﬁed with the widespread unattractive cookie-cutter projects that are
+manifested in prevailing public housing or the widespread use of the modernists’ template,
+i.e., the “refrigerator box”. Consequently, they collaborate to generate buildings with
+unique aesthetics whenever opportunities arise.
+An exciting opportunity to reinforce innovative and logical aesthetics is structural
+expressionism. Structural expressions allow displaying the structural rationales that enable
+reaching greater heights while ensuring stability. Tall buildings can express their structural
+systems, offering powerful expressions in which the structure deﬁnes the architectural
+expression. Due to their massive scales, these expressions are ampliﬁed and could exert
+profound visual impacts on their surrounding environments. In this case, the resulting
+aesthetics are not subjective or based on the whims and artistic visions of the architects.
+Instead, they express scientiﬁc logic and rationalism that follow laws of gravity and wind
+resistance principles while meeting essential human needs, increasing structural efﬁciencies,
+and reducing construction costs. The outcome is that by looking at the building, the viewer
+will likely visualize its overall structural system, load path, and stress ﬂow. The building
+would visually illustrate how physical loads are transferred from high altitudes to the
+ground. In this framework, Louis Sullivan’s architectural principle that “form must follow
+function” could be modiﬁed as the form must follow the structural system and respect
+its natural forces. In other words, “form controls the forces . . . this means that function
+follows form and not the reverse” [ 30], p. 378. The interplay of structural laws and artistic
+expression has generated Structural Expressionism. Speciﬁcally, the proliferation of new
+structural systems and advanced technologies, combined with Modernism’s principles of
+structural clarity, gave birth to the Structural Expressionism movement [19].
+Structural Expressionism ﬂourished in the 1960s and 1970s. It became popular partially
+because it was compatible with the prevailing structural principles and architectural tenets
+of the International Style. As mentioned earlier, a typical example is the John Hancock Build-
+ing in Chicago. Other examples include One US Bank Plaza (1976) in Saint Louis, Missouri,
+which employs K-bracing, displayed vividly in the building’s corners (Figure 19). Interest-
+ingly, the Bank of China in Hong Kong (1990) innovatively expresses its structural system
+by interfacing with the changing form of the building “three-dimensionally” (Figure 20).
+Encyclopedia 2022, 2, FOR PEER REVIEW 21 
+ 
+ 
+structural systems, offering powerful expressions in which the structure defines the archi-
+tectural expression. Due to their massive scales, these expressions are amplified and could 
+exert profound visual impacts on their surrounding environments. In this case, the result-
+ing aesthetics are not subjective or based on  the whims and artistic visions of the archi-
+tects. Instead, they express scientific logic and rationalism that follow laws of gravity and 
+wind resistance principles while meeting essential human needs, increasing structural ef-
+ficiencies, and reducing construction costs. The outcome is that by looking at the building, 
+the viewer will likely visualize its overall structural system, load path, and stress flow. 
+The building would visually illustrate how physical loads are transferred from high alti-
+tudes to the ground. In this framework, Louis Sullivan’s architectural principle that “form 
+must follow function” could be modified as the form must follow the structural system 
+and respect its natural forces. In other words, “form controls the forces … this means that 
+function follows form and not the reverse” [3 0], p. 378. The interplay of structural laws 
+and artistic expression has generated Structural Expressionism. Specifically, the prolifer-
+ation of new structural systems and advanced technologies, combined with Modernism’s 
+principles of structural clarity, gave birth to the Structural Expressionism movement [19]. 
+Structural Expressionism flourished in th e 1960s and 1970s. It became popular par-
+tially because it was compatible with the prevailing structural principles and architectural 
+tenets of the International Style. As mentioned earlier, a typical example is the John Han-
+cock Building in Chicago. Other examples include One US Bank Plaza (1976) in Saint 
+Louis, Missouri, which employs K-bracing, displayed vividly in the building’s corners 
+(Figure 19). Interestingly, the Bank of China in Hong Kong (1990) innovatively expresses 
+its structural system by interfacing with the changing form of the building “three-dimen-
+sionally” (Figure 20). 
+ 
+Figure 19. One US Bank Plaza (1976) in Saint Louis, Missouri. (Photo by K. Al-Kodmany). 
+Figure 19. One US Bank Plaza (1976) in Saint Louis, Missouri. (Photo by K. Al-Kodmany).

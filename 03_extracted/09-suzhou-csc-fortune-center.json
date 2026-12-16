@@ -1,0 +1,74 @@
+{
+  "id": 9,
+  "slug": "09-suzhou-csc-fortune-center",
+  "tier": "full",
+  "name": "Suzhou CSC Fortune Center",
+  "city": "Suzhou",
+  "country": "China",
+  "status": "Under Construction",
+  "height_architectural_m": 460.0,
+  "height_tip_m": 460.0,
+  "height_occupied_m": null,
+  "floors_above": 100,
+  "floors_below": 4,
+  "tower_gfa_m2": 314010,
+  "num_elevators": 34,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Composite",
+  "functions": "Residential / Office",
+  "completion_year": 2028,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/suzhou-csc-fortune-center/41311",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Suzhou Industrial Park lakeside podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Tri-Volume Bundled / Clustered",
+    "primary_aero_tactic": "Clustered Stepped Volumes + Skybridge Voids",
+    "corner_treatment": "Rounded / Softened",
+    "taper_ratio_top_to_base": 0.55,
+    "setback_count": 3,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Three slender interlocking shafts terminate at staggered heights"
+  },
+  "structural_system": {
+    "typology_family": "Composite Core + Outriggers + Bundled Megaframe",
+    "lateral_system": "Triple-volume bundled composite megaframe + central RC core + outrigger trusses",
+    "structural_material": "Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.24,
+    "target_lease_span_m": 12.5,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 25,
+    "num_elevators": 34,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Triple slender vertical shafts with high-transparency unitized IGUs",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Linked skybridge coupling + outrigger trusses"
+  },
+  "sustainability_mep": {
+    "highlights": "Weight-optimized structure targeting embodied carbon reduction"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 8.4,
+    "slenderness_occ_est": null,
+    "base_width_est_m": 54.8,
+    "top_width_est_m": 30.1,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 100
+  }
+}

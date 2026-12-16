@@ -1,0 +1,648 @@
+--- PAGE 1 ---
+Buildings 2015, 5, 814-833; doi:10.3390/buildings5030814 
+ 
+buildings 
+ISSN 2075-5309 
+www.mdpi.com/journal/buildings/ 
+Article 
+Supertall Asia/Middle East: Technological Responses and 
+Contextual Impacts 
+Kyoung Sun Moon 
+School of Architecture, Yale University, P.O. Box 208242, New Haven, CT 06520, USA;  
+E-Mail: kyoung.moon@yale.edu; Tel: +1-203-436-8983; Fax: +1-203-432-7175 
+Academic Editor: Kheir Al-Kodmany 
+Received: 3 June 2015 / Accepted: 24 July 2015 / Published: 31 July 2015 
+ 
+Abstract: Supported by rapid economic growth, majo r cities in Asia and the Middle East 
+have been rising as new centers for tall buildings. This article reviews the state of tall building 
+developments in Asian and Middle Eastern countries with an emphasis on supertall buildings, 
+with their greater urban and global impacts. Focusing primarily on physical construction, this 
+article examines technological responses for building tall in Asian and Middle Eastern 
+contexts. The architectural transformation a nd globalization of what  was once called the 
+“American Building Type” in As ian and Middle Eastern countri es is studied. Sustainable 
+design technology transfer and adjustment in Asian and Mi ddle Eastern climates are 
+presented. Further, future pr ospects on supertall design in  Asian and Middle Eastern 
+contexts are discussed. 
+Keywords: supertall buildings; tall building technology; sustainable design 
+ 
+1. Introduction 
+Tall buildings emerged in the United States in the late nineteenth century as a way of using dense 
+urban land more efficiently. Br eakthrough technology made this new architectural phenomenon 
+possible. Traditional load-bearing masonry wall struct ures, due to their great thickness, were seriously 
+limited in their functionality for tall buildings. It  was not until the new tec hnological concept of steel 
+skeletal structures and curtain walls emerged that this limitation was overcome, opening up the history 
+of so-called skyscrapers and leading to the present state of supertall buildings. 
+In the initial decades after their emergence, most tall buildings were developed in the United States, 
+producing a term, “American Building Type.” For th is unprecedented new building type based on new 
+OPEN ACCESS
+
+--- PAGE 2 ---
+Buildings 2015, 5 815 
+ 
+technology, architects tried many different architectural design approaches, as evidenced by the variety 
+of tall building styles from the late nineteen th to the mid-twentieth century. More than 200 
+international entries for the Chicago Tribune Towe r competition held in 1922 demonstrated architects’ 
+great interest in tall building de sign through a broad range of contem porary design approaches [1]. 
+Proposed tall building styles for the competition varied from Gothic to eclectic to modern. Starting in 
+the mid-twentieth century, however, tall building design  began to coalesce into the International Style, 
+widely adopted for its foregrounding of technological innovation. 
+Today, tall buildings are no longer an American build ing type. In fact, the most active tall building 
+development region has shifted in recent decades from the United States to Asian and Middle Eastern 
+countries, such as China, Korea, Malaysia, and th e United Arab Emirates ( UAE), in conjunction with 
+their rapid economic growth. Tall buildings have also  shifted in function; originally developed as 
+office towers, they now serve as hotels, condominiums, shopping centers,  etc. Moreover, over the past 
+couple of decades tall buildings have become mu ch taller, resulting in many so-called supertall 
+buildings. With the relocation of the most dynamic  tall building development region to Asia and the 
+Middle East, most of today’s supertall buildings are also developed there [2]. 
+This article reviews the current state of tall bu ilding developments in Asian and Middle Eastern 
+countries with an emphasis on su pertall buildings, and in vestigates their respons es to technological 
+evolution. There are many factors influencing ta ll building design, such as economics, technology, 
+architectural style, soci al/cultural issues, muni cipal regulations, and po litics. Though in general 
+economy has been the primary factor governing ta ll building developments, without supporting 
+technologies, tall buildings are physically unachievable. Focusing mo re on the physical construct of 
+tall buildings, this article presents how tall buildi ng technologies, originated in the United States and 
+evolving globally, are transformed in Asian and Middle Eastern contexts. 
+2. Supertall and Economy 
+Tall buildings have become much taller in recent years.  The height of 300 m, which is generally 
+considered the threshold height of  the supertall building, was, in fa ct, already reache d in the early 
+1930s with the Chrysler Building and the Empire State Building. However, the heights of the buildings 
+at that time were not driven by economic equations, but rather by a strong desi re to build the world’s 
+tallest building. As Carol Willis noted in her Form Follows Finance, “at some point in the construction 
+of every skyscraper, the law of diminishing returns se ts in, and rents for the ad ditional stories do not 
+cover costs [3].” This sets the most economical heig ht at a certain level. According to the study by 
+Clark and Kingston before the construction of th e Empire State Building, among several schemes of 
+different story heights, 63 stories was the most economical choice  [4]. However, the result was the 
+Empire State Building, with over 100 stories. 
+After the completion of the Empire State Buildi ng in 1931, no other supertall buildings were built 
+until the late 1960s and early 1970s. The John Hancock Center of 1969, Aon Center of 1973, and Willis 
+Tower (formerly known as Sears Tower) of 1974, all in Chicago, and the demolished World Trade Center 
+Twin Towers of 1973 in New York City announced the reemergence of supertall buildings, in conjunction 
+with structural innovations such as tubular structures, after the Great Depression and World War II [5].
+
+--- PAGE 3 ---
+Buildings 2015, 5 816 
+ 
+However, except for these supertall buildings, most other tall buildings were within the range of 
+economic building height—still about 60 stories—despite the technological evolution, until recent times. 
+Today, supertall buildings have been emerging agai n in unprecedented scales, especially in Asia 
+and the Middle East. Rapid economic growth, oi l wealth, and government-supported development are 
+among the primary driving forces of this phenomenon. At present, among the 112 completed or topped 
+out supertall buildings with height s over 300 m, only 17 buildings are in the United States; 60 are in 
+Asia, 32 in the Middle East, 1 in Australia, 1 in Europe, and 1 in South America. Among the 17 U.S. 
+supertall buildings, only six have been built within  the past couple of decades, while all 95 supertall 
+buildings outside the United States have been built since 1990 (http://ctbuh.org). 
+Though the supertall heights are still considered e go heights, it is also tr ue that advances in 
+materials science and tall building technology have  been pushing up the economical building height 
+continuously. Moreover, the extreme heights of supert alls, in association with  signature designs by  
+so-called “starchitects”, draw great advertisem ent power, which makes the developments more 
+profitable. While the global economic downturn has halted quite a few supe rtall projects throughout 
+the world, some of them, especially in Asian and Middle Eastern countries, are still actively progressing. 
+3. Supertall Design in Asia and the Middle East: Regional vs. Global 
+Only a few tall buildings, such as the Bank of China in Shanghai and the Hong Kong and Shanghai 
+Bank in Hong Kong, were built in Asia in the early  20th century [6]. Major tall buildings in Asia 
+emerged in the late 1960s and early 1970s. Most Asian tall buildings in this period were built in the 
+International Style then prevalen t, as in the cases of the Kasumigaseki Building of 1968 and the 
+Shinjuku Mitsui Building of 1974, both in Tokyo, and the Jardine House of 1973 in Hong Kong. Since 
+then, tall building developments in Asian countries have increased steadily, primarily in densely 
+populated major cities. 
+Although the world’s current talles t building is in the Middle Ea st, tall buildings were not 
+developed in that region until very  recent times. Previously lacking the dense urban areas prevalent in 
+the United States and Asia, Middle Eastern countries  today are rapidly cultivating new cities and city 
+centers around tall buildings. 
+3.1. Vernacular Architecture 
+One of the most significant trends for recent tall buildings constructed in Asian countries concerns 
+the growth of vernacular architectural traditions in  design motives. This tre nd is clearly visible in 
+notable recent tall buildings such as the Jin Mao Building in Shanghai (Figure 1), Petronas Towers in 
+Kuala Lumpur (Figure 2), Landmark Tower in Yokohama, and Taipei 101 in Taipei. These buildings 
+have the more traditional looks of old pagodas or temples. Behind these traditional-looking images, 
+however, are very contemporary technologies, from struct ural systems such as outrigger structures and 
+tube systems to the glass curtain wall façades, widely  used for tall buildings worldwide. Like the U.S. 
+postmodern tall building design, these regional desi gn approaches react to the technology-oriented 
+building aesthetics epitomized by the International Style. However, unlike the postmodern buildings, 
+which often irrelevantly adopt various exotic architectural la nguages, these buildings’ regional 
+expressions actively engage traditional vernacular architecture through building forms and detailing.
+
+--- PAGE 4 ---
+Buildings 2015, 5 817 
+ 
+Thus, this marriage of the image of a particular  region and modern technol ogy is, at least, more 
+contextual than postmodern architecture in general [7]. 
+ 
+Figure 1. Shanghai Financial Center (left), Jin Mao Building (center), and Shanghai Tower 
+(right) under construction (photo by Kyoung Sun Moon). 
+ 
+Figure 2. Petronas Towers (courtesy of Abbas Aminmansour).
+
+--- PAGE 5 ---
+Buildings 2015, 5 818 
+ 
+Unlike the Asian countries that have  a history of tall buildings from  the International Style period, 
+Middle Eastern countries are fairly  new participants in tall building developments. With no previous 
+tall building design to react to, the strong regional design trend remains relatively rare. 
+At the time of the International Style, many arch itects viewed regional architecture with great 
+skepticism. In the conference “What is happening in modern architecture?” held at MoMA in 1948, noted 
+architecture scholar Lewis Mumford made a presentation advocating regionalism. Mumford argued: 
+“Regionalism has to help people come to grips w ith the actual conditions of life that make 
+them feel at home. Regional insight has to be used to defend us from the international style, 
+the absurdities of present technology and the despotism of the mechanical order.” 
+Certainly, his remark did not convince architects  to abandon the International Style. We have 
+witnessed many Asian cities losing their traditiona l identities amid forests of similar-looking  
+Miesian skyscrapers. Although the regional design approach may alr eady be on the wane, along with 
+other recent -isms of short longev ity [8], its emphasis on searching for traditional identity through 
+design foregrounds important issues for tall build ing designs in countries  with long and unique 
+architectural histories. 
+It is interesting to notice how often the vernacular styles of Asian supertalls are the product of architects 
+from the United States or other Western countri es. The aforementioned Jin Mao Tower, Petronas 
+Towers, and Landmark Tower, for ex ample, were designed by Skid more, Owings and Merrill (SOM), 
+Cesar Pelli, and the Stubbins Associates, respectiv ely. Among the 92 supertall buildings completed or 
+topped-out in Asia or the Middle East, 48 buildings were designed by Western architects, predominantly 
+U.S. architects, and 44 by local architects (http: //ctbuh.org). Most of the buildings—including those 
+designed by local architects—were engineered by American or European firms such as SOM, 
+Thornton Tomasetti, and Arup. This phenomenon refl ects the strong influence of Western technology, 
+both in design and engineering, for the successful execution of tall building projects in Asia and the 
+Middle East through close international collaboration. 
+3.2. Abstract Regional Motives 
+Unlike the direct application of regional images, some supertall designs in Asia and the Middle East 
+employ abstract regional motives. The design motiv e of the Lotte Super To wer project in Seoul by 
+SOM (Figure 3) comes from the shape of Chum sungdae—a celestial observatory built in 647 in 
+Kyung-Joo, Korea. The current design of the Lo tte Tower by Kohn Pederson Fox (KPF) took design 
+inspiration from traditional Korean art forms (http://www.kpf.com). The original design of the 
+Shanghai World Financial Center by KPF reflects Ch inese mythology. The square floor plans at lower 
+levels represent the earth, while the circular aperture at the top symbolizes the sky, though this circular 
+shape has been redesigned to a trapezoid (Figure 1, The New York Times , Arthur Lubow, 21 May 
+2006). The design of the Burj Khalifa (formerly known as Burj Dubai, Figure 4) in Dubai was inspired 
+by the harmonious structure of a regional flower, Hymenocallis (http://www.burjkhalifa.ae). 
+Though the local identities reflecte d in the supertall buildings de scribed above are not obvious, 
+architectural and structural design solutions are integrated; behind abst ract regional expression is solid 
+technological reasoning. Tapering and morphing in the Lotte Super Tower, a large opening in the
+
+--- PAGE 6 ---
+Buildings 2015, 5 819 
+ 
+Shanghai Financial Center, and irregular setbacks in the Burj Khalifa significantly mitigate the  
+wind-induced structural motion of these supertall buildings. At the same time, through these manipulations 
+of building forms, architects and engineers collaborate very closely to reflect local culture. 
+ 
+Figure 3. Lotte Super Tower (courtesy of SOM). 
+ 
+Figure 4. Burj Khalifa (photo by Kyoung Sun Moon).
+
+--- PAGE 7 ---
+Buildings 2015, 5 820 
+ 
+3.3. Complex Form Design 
+Another distinguished architectural design approach for today’s tall buildings is sculptural complex 
+form design. Early examples of this approach in clude Peter Eisenman’s Max Reinhardt Haus and 
+Frank Gehry’s New York Times Building, both designed in the late twentieth century but not built [9]. 
+Today, however, many complex-shaped tall buildings are designed and actually built worldwide. As 
+the main ground for today’s tall building developments , Asia and the Middle East  are at the forefront 
+of complex form design. Gensler’s Shanghai Tower (Fi gure 5), with its twisted curvilinear form and a 
+height of over 600 m, is one of the tallest buildings in China. With its two supertall neighbors, the Jin 
+Mao Building and the Shanghai World Financial Cent er, the Shanghai Tower dominates the skyline of 
+the Lujiazui financial district of Pudong, Shanghai. Contrary to the Jin Mao Building and the Shanghai 
+Financial Center, which directly and indirectly represent regional ident ities, the sculptural form of the 
+Shanghai Tower is, in a sense, a complete stranger to the traditional city of Shanghai. Perhaps, with its 
+up-to-date green technology employing double-layered f açades, this building is more tuned to the life 
+of a global city. Superta ll buildings of enormous scale and mixed uses may be better understood as 
+self-contained cities in a global context instead of buildings in an urban context. 
+Other compelling complex-shaped tall buildings in  Asian and Middle Eastern countries include the 
+twisted Cayan Tower in Dubai designed by SOM,  the continuously morphing Jiangxi Nanchang 
+Greenland Central Plaza in Nanchang, also by SOM, a nd the flame-shaped tapering Flame Towers in 
+Baku by Dia Holdings, to name but a few. Unlike mo re engineering-oriented form-finding approaches 
+prevalent in the 1970s, many of toda y’s sculpted complex-shaped tall buildings primarily follow a 
+form-making approach. Engineering solutions, with the advance of structural analysis techniques using 
+computers, are provided in conjunction with complex building forms. Though certain forms can still be 
+quite challenging to engineer, comp lex forms, such as twisted, tapered, free forms, and their 
+combinations, are generally more effective than prismatic regular forms to preserve a tall building 
+from the dynamic wind-induced resonance conditions  as they can mitigate wind-induced vibrations by 
+disturbing the formation of orga nized alternating vortexes. Cons idering the fact that the  
+vortex-shedding-induced re sonance condition often produces the most critical structural design 
+condition for tall buildings, st ructural contribution of comp lex forms can be significant.  Constructive 
+collaboration between architects  and engineers can produce more creative sculpted forms having 
+greater structural performance. 
+Design of some sculpted form ta ll buildings, especially in the Mi ddle East and southern part of 
+Asia, is driven by environmental performance. For example, the Al Hamra Tower in Kuwait City by 
+SOM (Figure 6) is one of the most sculpted form  tall buildings. The unique form and façade material 
+selection and design were developed to shade the south façade of this building from the sun so 
+desirable indoor environment can be  achieved more economically [10]. At the same time, through this 
+unique form, this building holds a strong iconic power. A similar design approach of  
+performance-based sculpted self-shading form wa s employed for the Nati onal Commercial Bank 
+Headquarters in Jeddah and the proposed Mashreq Bank Tower in Dubai, both also by SOM. 
+Today, in the era of pluralism, cities in Asia and the Middle East try to establish global identities 
+with large-scale tall buildings having unique forms designed by st architects. The international 
+character of renowned tall building design firms, however, may create  similar looking tall buildings in
+
+--- PAGE 8 ---
+Buildings 2015, 5 821 
+ 
+different countries with different tr aditions and contexts. For example, Adrian Smith explains that he 
+drew design inspiration from regional elements fo r the design of the Burj Khalifa in Dubai [11]. 
+Nonetheless, comparing the Burj Khalifa with one of his earlier projects in Seoul, the Samsung Tower 
+Palace, one can find the similarity between these tw o tall buildings. Both buildings are composed of 
+three petal-like wings stretched out from their triangul ar cores at the center of the buildings, as can be 
+observed from Figure 7. It is not too difficult to notice the influen ce of the Samsung Tower Palace on 
+the Burj Khalifa. As such, supertall buildings, which have significant global addresses, are sometimes 
+designed based on the evolution of architects’ design ideas to a large degree. 
+ 
+Figure 5. Shanghai Tower model (photo by Kyoung Sun Moon). 
+ 
+Figure 6. Al Hamra Tower (source: Wikipedia).
+
+--- PAGE 9 ---
+Buildings 2015, 5 822 
+ 
+ 
+Figure 7. Typical Floor Plans of the Burj Khalifa (left) and Samsung Tower Palace (right). 
+3.4. Diagrids 
+In addition to the various architecture-orient ed design approaches, a technology-oriented new 
+strategy has also emerged as a new supertall design tr end these days. So-called diagrid structures have 
+been inspiring many architects and engineers designing tall buildings. Tired of orthogonal composition 
+of building elements and recognizing the potential of diagonal arrangements of major structural 
+members to resist lateral loads, architects and e ngineers alike seek design solutions from diagrid 
+structures [12]. 
+The 13-story IBM Building of 1964 in Pittsburgh dem onstrates an early application of diagrids for 
+multi-story buildings. Diagrids began to be used for recent major tall buildings such as the 30 St. Mary 
+Axe of 2004 in London and the Hearst Tower of  2006 in New York, both by Norman Foster. Since 
+then, this relatively new technology-driven design strategy has become prevalent for tall buildings 
+worldwide, with Asia and the Middle East again leading this design approach for supertall buildings. 
+The Guangzhou International Finance Center in Gu angzhou (Figure 8), with a height of 437.5 m, is 
+one of the tallest diagrid structures in the world. Designed by Wilkinson Eyre, this mixed-use supertall 
+expresses its bold diagrid structures  behind its glass façades. Another su pertall example of diagrids is 
+the design project of the Lotte Super Tower in Se oul, Korea, by SOM (Figure 3). This tower even 
+further maximizes the structural potential of diagrids . Unlike other diagrid ta ll structures in which 
+diagrid members are usually placed at uniform a ngles, the diagonals at the Lotte Supper Tower are 
+placed at different angles over the tower’s height . The diagrid angles become steeper toward the 
+ground in order to resist overturni ng moments more efficiently ther e and shallower toward the top, 
+where the impact of lateral shear for ces is larger [13]. The diagrid an gles gradually change from about 
+79° at the bottom to 60° at the top [14]. This stru ctural arrangement also makes visual expression of 
+the diagrids much more dynamic. 
+While most diagrid tall buildings are designed with  steel, some of them in the Middle East are 
+designed with reinforced concrete, such as the Ta meer Towers in Abu Dhabi by Gensler and the O-14 
+in Dubai by Reiser + Umemoto. Concrete diagrid de sign reflects the easier acquisition of material and 
+relatively inexpensive local labor in Asia and the Middl e East. In addition, due to the characteristics of 
+the material, building forms can be designed much more  fluidly with concrete, as is the case with the 
+O-14 [15].
+
+--- PAGE 10 ---
+Buildings 2015, 5 823 
+ 
+Diagrids have also been used effectively to stru cture freeform tall buildings. The Capital Gate in 
+Abu Dhabi, designed by RMJM, has a leaning curvil inear free form. It would be very difficult to 
+engineer this unique building form with a conventi onal orthogonal structural system. A perimeter steel 
+diagrid structure in combination with a reinforced co ncrete core carry the load of this leaning tower 
+efficiently [16]. In addition, the diag rid’s triangular pattern allows the construc tion of this free form 
+without distortion from the original  design. A similar application of di agrid structures can be found in 
+the Phare Tower in Paris, designed by Thom Mayne of Morphosis. 
+Due to increasing interest in the form, some tall buildings’ structures empl oy diagrid structures in 
+combination with conventional orthogonal systems, and express only diagrids on the façades. A good 
+example is the China Central Television (CCTV) H eadquarters Tower in Beijing (Figure 9), designed 
+by Rem Koolhaas and Ole Scheeren of the Office for Metropolitan Ar chitecture (OMA). In order to 
+carry the load of this unique form  tall building with a large cantilever, diagona l bracings are used 
+extensively in combination with th e conventional orthogonal frame struct ure. Therefore, the structural 
+system for this building can be categorized as the braced tube system. On  the building façades, 
+however, only the diagonal bracings are strongly  expressed, which makes the building look like a 
+diagrid structure. 
+The steel skeletal structure, with its very functional orthogonal composition, created a new building 
+type in the late nineteenth century  and flourished globally in conjuncti on with the International Style. 
+It took several decades for the new building design with its exemplary architectural style to be 
+transplanted to Asia. Today, howev er, technology moves from one regi on to another within a fraction 
+of that time. Many tall buildings in Asia and the Mi ddle East have been built with tubular or outrigger 
+structures that originated in North America, and ha ve been formed and clad to have representational 
+qualities ranging from highly regional to emphatically global. The diagrid structural system, which was 
+initially employed for a multistory building in the United States and used by Norman Foster of the 
+United Kingdom for major tall buil dings, now stands as a strong ac centuating element with unique 
+compositional characteristics in any existing orthogonal urban contexts worldwide. 
+ 
+Figure 8. Guangzhou International Finance Center (source: Wikipedia).
+
+--- PAGE 11 ---
+Buildings 2015, 5 824 
+ 
+ 
+Figure 9. CCTV Headquarters (courtesy of Jakob Montrasio, Wikipedia). 
+4. Supertall Design in Asia and Middle East: A Sustainable Approach 
+Sustainable design is one of the most important issues facing toda y’s architecture. By their very 
+nature, tall buildings have great potential to create  sustainable built environments. Compared to cities 
+with low-rise buildings, those with tall buildings  use land more efficien tly. Tall buildings provide 
+denser occupiable spaces on smaller areas of ground. More land can be saved, therefore, for 
+environmentally friendly green spaces. A tall building with many vertical layers of space has less of its 
+exterior envelope in direct contact with harsh out door environments than multiple low-rise buildings 
+containing the same total floor area. Thus, energy us age for environmental control can be less in tall 
+buildings than in low-rise complexes. Power in tall buildings can be served with shorter-length 
+distribution lines than in low-rise complexes, when identical total sp ace served is considered. Hence, 
+electricity can be delivered more efficiently in tall buildings. There are many other inherent sustainable 
+features tall buildings can provide, due to their compactness and higher density [17]. 
+4.1. Energy Generation 
+In addition to the inherent, passive sustainable feat ures of tall buildings, there is great potential to 
+actively make tall buildings even more sustainable.  Tall buildings can be designed to generate energy 
+using free natural resources such as wind or sunlight . Quite a few recent tall buildings in Asia and the 
+Middle East, such as the Pearl River Tower in  Guangzhou (Figure 10), utilize wind turbines. 
+Generally, a tall building’s broader face is oriented  not to face prevailing wi nd directly if possible. 
+However, the Pearl River Tower’s orientation was strategically determined so that the building’s 
+broader façade can face the site’s prevailing wi nd to maximize wind energy collection using wind 
+turbines. According to the design er, this building, with other en ergy generation mechanisms, is 
+expected to use a substantially reduced amount of energy [18].
+
+--- PAGE 12 ---
+Buildings 2015, 5 825 
+ 
+ 
+Figure 10. Pearl River Tower (courtesy of Terri Meyer Boake). 
+Other buildings equipped with wind turbines include the twin towers of the Bahrain World Trade 
+Center in Manama. In this case, wind turbines ar e installed between the tw in towers in order to 
+increase the speed of the wind when it passes thr ough the gap. Generati ng energy through wind 
+turbines is not always highly efficient, but greater  wind speeds at higher altit udes increase the benefits 
+of this inexpensive form of energy for tall buildings. 
+Photovoltaic panels, which convert s unlight directly into electricit y, are increasingly used for tall 
+buildings such as the Pearl River Tower and the Federations of Korean Industries (FKI) Headquarters in 
+Seoul. In the Pearl River Tower, photovoltaic cells ar e installed on the glass roof s so that they can be 
+used to generate energy as well as to shade the floor  area below. In the FKI Headquarters, PV cells are 
+integrated with the spandrel panel of the curtain wall system. In order to maximize the efficiency of the 
+system, the spandrel panels with PV cells are tilted by 30° to face the sun and the vision panels are tilted 
+downwards by 15° to minimize the solar heat gain and glare (Figure 11, http://www.smithgill.com). 
+Geothermal power, effectively a nd sustainably generated by geothe rmal energy, can potentially be 
+incorporated into the de sign of tall buildings  that consume a lot of ener gy. However, only in limited 
+volcanic regions, this energy is relatively easily accessible from the earth’s crust [19]. Some Asian 
+countries, such as the Philippines and Indonesia, ha ve already installed larg e geothermal electric 
+capacities, and these countries have great potential to incorporate ge othermal electricity into tall 
+building design. The Pertamina Tower in Jakarta, de signed by SOM, is one of the most sustainable 
+energy-driven supertall buildings. According to th e designer, the building w ill have its own power 
+facility and utilize geothermal energy to supplem ent the electricity generated by the wind and solar 
+systems (http://www.som.com).
+
+--- PAGE 13 ---
+Buildings 2015, 5 826 
+ 
+ 
+Figure 11. FKI Headquarters (courtesy of Adrian Smith + Gordon Gill Architecture). 
+Geothermal resources are limited in the Middle East  [20]. In the regions with limited geothermal 
+resources, the ground soil energy that is absorbed fr om the sun can alternativ ely be used for heating 
+and cooling buildings. Though ground so il temperature is too low to generate power, heat pumps can 
+be used to heat and cool buildi ngs. Tall buildings constructed on de nse urban land have very limited 
+opportunities to use heat pumps fo r collecting and concentrating he at from the ground. However, new 
+tall buildings constructed in less dense areas in  Middle Eastern and Asian countries have greater 
+potential to use the shallow ground heat pump loops. 
+4.2. Double Skin Façades 
+Double skin façades have often be en applied to tall buildings in Europe, such as the Commerzbank 
+Building in Frankfurt, Deutsche Post Building in Bonn, and Rhine-Westphalia Electricity (RWE) 
+Building in Essen. The Shanghai Tower in Shangha i is now the tallest bui lding with double skin 
+façades in the world. With two layers of glass a nd consequently enhanced environmental control, 
+double skin façades help reduce buildings’ energy c onsumption, though the initial construction cost is 
+generally higher compared to the conventional single skin façades [ 21]. In the Shanghai Tower, the 
+double skin façade system also helps reduce wind load s applied to the tower. Further, the atrium space 
+between the inner and outer skins is designed to house indoor sky gardens [22]. 
+4.3. Vertical Landscaping 
+Incorporating sky gardens and ve rtical landscaping in tall build ings is becoming more common. 
+Since Ken Yeang’s pioneering wo rk, Menara Mesiniaga of 1992 in  Kuala Lumpur, he and other 
+architects later designed a numbe r of tall buildings landscaped ve rtically. Typical tall buildings 
+disconnect occupants from greenery and trees on the ground due to their extreme height. By 
+incorporating these missing elements, tall buildings can provide more nature -friendly environments.
+
+--- PAGE 14 ---
+Buildings 2015, 5 827 
+ 
+Furthermore, vertical greenery he lps cool tall building by reducing th e heat island effect [23]. Ken 
+Yeang has designed quite a few tall buildings of this kind in Asia and the Middle East such as the 
+Ecological Design in The Tropics (EDITT) Tower in Singapore, Chongqing Tower in Chongqing, and 
+Eco Bay Complex in Abu Dhabi. Adrian Smith + Gordon Gill (AS + GG) Architecture, led by Adrian 
+Smith and Gordon Gill, is also one of the most green technology-oriented design firms today. Tall 
+buildings designed by AS + GG Ar chitecture with vertical sky gard ens include the Elphinstone Mills 
+(Figure 12) and Jupiter Mills in Mumbai. 
+ 
+Figure 12. Elphinstone Mills (courtesy of Adrian Smith + Gordon Gill Architecture). 
+4.4. Reversed Stack Effect 
+In the climate conditions of the southern part of  Asia and the Middle East, there are some unique 
+challenges such as the reversed stack effect, not f ound traditionally in tall buildings in North America. 
+In tropical climates, cooler and denser air from the top flows downward in summertime to exit from 
+the tall building, as opposed to the normal stack e ffect, where warmer and li ghter air moves upward. 
+As the building height becomes talle r in regions of hot c limate, this reversed stack effect becomes a 
+more serious design consideration. In the Elphinstone Mills in Mumbai by AS + GG Architecture, the 
+multi-story garden atria over the building height are c onnected to a central atrium into which air flows 
+from the exterior. The cooled air flows down through the central atrium. Series of wind turbines are 
+designed to generate power using this reversed stack effect. T houghtful design w ith scientific 
+considerations can convert any factual challenges into better integrated sustainable design solutions. 
+4.5. Sun Shading 
+Reducing solar heat gain through appropriate system design is also  an important issue to save 
+energy required for air conditioning in the southern part of Asia and the Middle East. Passive systems
+
+--- PAGE 15 ---
+Buildings 2015, 5 828 
+ 
+have fixed properties, and, in or der to be performed as intended, they do not require energy, while 
+active systems do need an energy source to modify the system properties against ever-changing solar 
+conditions. Thus, active systems are typically more effective than passive systems. However, due to their 
+economy and reliability, passive systems are more commonly used than active systems [24]. 
+Passive shading can be accomplished by shaping the buildings to shade themselves or designing 
+passive shading devices on the façades. As was di scussed earlier, self-sha ding building forms were 
+developed for the Al Hamra Tower in Kuwait Ci ty, National Commercial  Bank Headquarters in 
+Jeddah, and the proposed Mashreq Bank Tower in Dubai.  Examples of passive shading façade design 
+can be found from the O-14 Building in Dubai and th e Doha Tower in Doha. In the O-14 Building, the 
+reinforced concrete exoskeleton, which is set about 1 m outside the glass façade, substantially shades 
+the indoor space. Furthermore, the gap between the e xoskeleton and the glass façade is used to remove 
+heat through natural ventilation [15] . In the Doha Tower, steel latti cework sunscreens, inspired by the 
+traditional mashrabiya, are placed over the glass façades. Different densities of sunscreens are used in 
+this building for different areas of façades depending on the levels of exposures to the sun. 
+Active sun shading devices can more effectively mitigate the solar heat gain in response to the level 
+of sun exposure. In the Al Bahr Towers (Figure 13) in Abu Dhabi, the origami-shaped sun shading 
+devices, which are also inspired by the traditional mashrabiya and installed with about 2-m gaps from 
+the glass façades, automatically respond to the moveme nt of the sun to reduce th e solar heat gain [25]. 
+In the proposed Equator Tower at Kuala Lumpur, re tractable sun shading sheathes are installed to 
+shade the entire building fr om the sun. The tower is located on the equator and, consequently, the 
+entire building façade is subjecte d to direct sun exposure. The re tractable, Polytetrafluoroethylene 
+(PTFE)–coated, glass fiber-reinforced sunshade protects the indoor sp ace from the direct sun and still 
+provides great views of the city. The sunshade can be partially or  entirely removed depending on the 
+outdoor sun conditions. 
+ 
+Figure 13. Al Bahr Towers (courtesy of Terri Meyer Boake).
+
+--- PAGE 16 ---
+Buildings 2015, 5 829 
+ 
+5. Future Supertalls in Asia and the Middle East 
+Tall buildings, which began with 30-m office towers in the U. S. more than a century ago, have 
+grown into mixed-use supertall megastructures such as the Burj Khalifa in Dubai, over 800 m tall. An 
+even taller supertall building, the Kingdom Tower, which is expected to be over 1000 m tall, is already 
+under construction in Jeddah [26]. Moreover, among the 111 supertal l buildings under construction 
+(but not topped out yet) at this time, almost all of them are also in Asian and Middle Eastern countries, 
+with the exception of six in the United States. It is  expected that Asia and the Middle East will remain 
+the most dynamic supertall development regions for so me time, and the heights of tall build ings will 
+continuously increase. 
+The structural configuration of the Kingdom Tower is very similar to that of the Burj Khalifa, and 
+has a great potential to produce an  even taller tower, t hough its application may be somewhat limited 
+for residential functions due to its unique form. Ther e is a triangular central core, and three wings of 
+shear walls are extended from the cen tral core to maximize the structural depth of the tower against 
+wind loads (Figure 15a). The tower is tapered to wards the top to reduce the possibilities of  
+vortex-shedding induced lock-in conditions. 
+Another recently emerging design strategy is conjoi ning two or more tall buildings functionally and 
+structurally. Quite a few competition entries for rebuilding the World Trade Center in New York 
+employed this approach, though the winning entry did not. In fact, the concept of conjoined towers 
+dates back to the King’s View of New York publis hed by Moses King in the early 20th century. The 
+King’s Dream of New York in th is publication shows New York’s skyscrapers connected by sky 
+bridges. Today, interconnected tall buildings are no longer a dream. 
+The Petronas Towers in Kuala Lumpur are twin co mmercial office towers connected by a two-story 
+sky bridge on the 41st and 42nd floors. In the Pinn acle at Duxton in Singapore, seven residential 
+towers are connected on the 26th and 50th floors by sky bridges. The same strategy is used in the 
+proposed Sky Terrace at Dawson in Singapore, which connects four residentia l towers on two levels. 
+While connecting structures in these examples are simple bridges between the buildings, some other 
+connecting structures are designed to hold substantial programmed spaces. In the Marina Bay Sands in 
+Singapore (Figure 14), three hotel towers are connected at the top by the sky park that brings together 
+many hotel amenity facilitie s, such as swimming pool s, restaurants, and gard ens [27]. A very similar 
+design approach is used in the Gate Towers at Shams Abu Dhabi on Reem Island. 
+A new conjoined towers typology has also been in troduced in some projec ts. For example, the 
+CCTV Tower in Beijing (Figure 9) can be better conceived as a closed loop type tall building designed 
+to produce unique and enhanced functional performan ce, instead of two towers connected by bridging 
+programmed spaces. The concept of closed loop type tall buildings can be found also in the proposed 
+Infinity by Crown Mixed Use Tower in Sydney a nd City of Dreams Hotel Tower in Macau. By 
+interconnecting towers with vari ous new design concepts, tall bui ldings are no longer isolated 
+individual towers. They are growing into organically interconnected, more dynamic megacities. 
+The concept of conjoined towers also has a great structural potential to produce very tall buildings. 
+One of the tallest proposed conjoined towers was the Nakheel Tower for Dubai. The proposed height 
+of the tower was over 1000 m, though the project wa s canceled due to financial problems of the 
+developer [28]. The Nakheel Tower can be conceived as four supertall buildi ngs structurally belted
+
+--- PAGE 17 ---
+Buildings 2015, 5 830 
+ 
+together every 25 stories. This c onfiguration can provide excellent structural performance for supertall 
+buildings. The large openings between the four towe rs significantly reduce wind loads, and the large 
+footprint of the conjoined towers produces a great structural depth against lateral loads (Figure 15a). 
+Though it is very difficult to foresee what is comi ng next in the field of  supertall design, the 
+structurally conjoined towers concept employed for the Nakheel Towe r project and the buttressed core 
+concept used for the Burj Khalifa and the Kingdo m Tower are expected to serve as two powerful 
+prototypes for upcoming supertall towers over 1000 m. For very ta ll buildings, it is crucial to 
+maximize their structural depths to efficiently provid e lateral stiffness against wind loads. At the same 
+time, it is very important to keep reasonable lease depths—about 8–15 m [29,30]—for the comfort of 
+occupants. The structural concepts develope d for the Nakheel Tower and Kingdom Tower in 
+conjunction with building forms can satisfy th ese fundamental structural and architectural 
+requirements successfully. 
+For extremely tall buildings, st ructural systems cannot be conf igured independently without 
+considering building forms. If a st ructural depth of about 100 m is used for a 1000 m tall conventional 
+rectangular box form building with a central core to maintain its sl enderness of about 10:1, the lease 
+depth between the façade and core wall will be very  deep. This depth will be about 25 m when the 
+square floor plan and square central  core are considered, with a core to gross floor area ratio of about 
+25% (Figure 15a). Slenderness, whic h is usually defined as the height  to width (smallest width on the 
+ground) aspect ratio, is one of the most important factors for the structural design of very tall buildings. 
+With the same slenderness and core area ratio, if th e height of the rectangular box form building is 
+increased to 1200 m, the lease depth should also be  increased to about 30 m (Figure 15b). Extremely 
+large lease depths for supertall buildings of unprecedented heights will produce many serious 
+problems, such as occupant discomfort, interior columns within the lease depth to avoid floor beams of 
+very long spans, and too large gross floor area, to list but a few. 
+ 
+Figure 14. Marina Bay Sands (courtesy of Philip Oldfield, Council on Tall Buildings and 
+Urban Habitat).
+
+--- PAGE 18 ---
+Buildings 2015, 5 831 
+ 
+ 
+Figure 15.  (a) Simplified structural plans for th e Nakheel Tower (left), Kingdom Tower 
+(middle), and a Rectangular Box Form To wer (right), about 1000 m tall and 100 m wide, 
+with a slenderness of 10:1. ( b) Simplified structural plans fo r the taller version of the 
+Nakheel Tower (left), Kingdom Tower (middle), and Rectangular Box Form Tower (right), 
+about 1200 m tall and 120 m wide, to keep the slenderness of 10:1. 
+In order to maintain the slenderness of about 10:1, the plan dimensions of the about 1000 m tall 
+Nakheel Tower and Kingdom Tower on the ground ar e very large, about 100 m. However, the 
+structurally conjoined tower and bu ttressed core concepts allow thes e buildings to keep reasonable 
+lease depths. Furthermore, unlike the conventional recta ngular box form tall building with a central 
+core, towers of these two configurations can be designed even taller to a certain height without 
+increasing lease depths, because increasing the overall plan dimensions to keep the slenderness and 
+keeping the desired lease depth can be done indepe ndently to a large degree. Figure 15 comparatively 
+shows the simplified structural plans of the structurally conjoined towers, buttressed core, and conventional 
+rectangular box form concepts employed for 1000 and 1200 m tall buildings, respectively. 
+Despite their characteristics being very much appropriate for extremely tall buildings, these 
+architecture-integrated structural concepts may not be easily empl oyed for existing dense urban land 
+because very large building sites are required for them. These design concepts, however, could be 
+more easily employed for newly deve loping cities with large amounts of  available land, such as those 
+in the Middle Eastern and Asian countries. 
+6. Conclusions 
+Despite a global economic downturn and the consequent halting of many supertall projects, some of 
+the buildings in Asia and the Middle East are still  actively progressing. When the economic situation 
+abates, more supertall buildings, including those already planned but on hold, will soar up to the Asian
+
+--- PAGE 19 ---
+Buildings 2015, 5 832 
+ 
+and Middle Eastern skies. Though there has always  been skepticism regarding tall building 
+development, they are an inevitable architectural phenomenon of the modern world. 
+Today’s architecture can be be st understood only through plura lism. Many different design 
+approaches, from regional to global, are prevalent fo r tall buildings in Asia and the Middle East. Once 
+the design direction is selected based on the collective decision of the project participants, design 
+should be carried out in an integr ative way among architects, engineer s, and contractors. Integrative 
+design is more important for tall buildings than a ny other building type due to their enormous heights 
+and scales, which require the most advanced buildi ng technologies and have a greater impact on urban 
+and even global contexts. 
+Today more than ever, achieving su stainability is one of the most  important building design issues. 
+Tall buildings can be one of the most effective su stainable architectural a pproaches. European tall 
+buildings have traditionally led sustainable desig n. Even though green technology is very sensitive to 
+the climate conditions of partic ular regions, through internationa l collaboration, any of the most 
+advanced building technologies can be  transferred easily to any part of the world.  In the climates of 
+Asia and the Middle East, careful adjustments should be made for successful design solutions before 
+incorporating sustainable technologies developed originally for different climates. 
+The history of tall buildings is re latively short in Asia and especia lly in the Middle East. However, 
+no other cities draw more attention than Shanghai in China or Dubai in the UAE, for example, as cities 
+of tall buildings. Intern ational design collaborati on, which brings the best design practices from the 
+reputable tall building design firms,  often creates the most successful tall buildings. The zeitgeist 
+welcomes the tall building as the quintessential build ing type of today and the future, creating a higher 
+quality supertall environment through thoughtful design. 
+Conflicts of Interest 
+The author declares no conflict of interest. 
+References 
+1. Katherine, K. The Chicago Tribune Tower Competition:  Skyscraper Design and Cultural Change 
+in the 1920; Cambridge University Press: New York, NY, USA, 2001. 
+2. Ali, M.M.; Moon, K. Structural Developments in  Tall Buildings: Currents Trends and Future 
+Prospects. Archit. Sci. Rev. 2007, 50, 205–223. 
+3. Willis, C. Form Follows Finance: Skyscrapers and Skylines in New York and Chicago ; Princeton 
+Architectural Press: New York, NY, USA, 1995. 
+4. Clark, W.; Kingston, J. The Skyscraper: A Study in the Economic Height of Modern Office 
+Buildings; American Institute of Steel Construction: New York, NY, USA, 1930. 
+5. Ali, M.M. Art of the Skyscraper: The Genius of Fazlur Khan; Rizzoli: New York, NY, USA, 2001. 
+6. Binder, G. Tall Buildings of Asia & Australia ; The Images Publishing Group: Mulgrave, 
+Australia, 2001. 
+7. Moon, K. Dynamic Interaction between Technol ogy and Architectural Aesthetics in Tall 
+Buildings. J. Urban Technol. 2013, 20, 3–24. 
+8. Steele, J. Architecture Today; Phaidon: London, UK, 2001.
+
+--- PAGE 20 ---
+Buildings 2015, 5 833 
+ 
+9. Nordenson, G.; Riley, T. Tall Buildings; The Museum of Modern Art: New York, NY, USA, 2003. 
+10. Asci, A.; Sarkisian, M. The Al Hamra Firdous Tower. In Proceedings of the CTBUH 2011 Seoul 
+Conference, Seoul, Korea, 10–12 October 2011. 
+11. Smith, A. Burj Dubai: Designing the World’s Ta llest. In Proceedings of the CTBUH 2008 8th 
+World Congress, Dubai, United Arab Emirates, 3–5 March 2008. 
+12. Moon, K.; Connor, J.J.; Fernandez, J.E. Diagrid Structural Systems for Tall Buildings: Characteristics 
+and Methodology for Preliminary Design. Struct. Des. Tall Spec. Build. 2007, 16, 205–230. 
+13. Moon, K. Optimal Grid Geometry of Diagrid Structures for Tall Buildings. Archit. Sci. Rev. 2008, 
+51, 239–251. 
+14. Boake, T.M. Diagrid Structures: Systems, Connections, Details; Birkhauser: Basel, Swizerland, 2014. 
+15. Reiser, J.; Umemoto, N.; Ocampo, J. Case Study: O-14 Folded Exoskeleton. CTBUH J.  2010,  
+2010, 14–19. 
+16. Schofield, J. Case Study, Capital Gate, Abu Dhabi. CTBUH J. 2012, 2012, 12–17. 
+17. Beedle, L.S.; Ali, M.M.; Armstrong, P.J. The Skyscraper and the Ci ty: Design, Technology and 
+Innovation; The Edwin Mellen Press: Lewiston, UK, 2007. 
+18. Tomlinson, R.; Baker, W.; Leung, L.; Chien, S. ; Zhu, Y. Pearl River Tower, Guangzhou.  
+CTBUH J. 2014, 2014, 12–17. 
+19. Parker, D.; Wood, A. The Tall Buildings Reference Book; Routledge: New York, NY, USA, 2013. 
+20. Al-Karaghouli, A.; Al-Yousfi, B.; Zitzewitz, E. Current Status of Renewable Energies in the 
+Middle East-North African Region. Available online: h ttp://www.unep.org/pdf/rowa/ 
+Renewable_Energy.pdf (accessed on 28 July 2015). 
+21. Oesterle, E.; Lieb, R.D.; Lutz, M.; Heusler, W. Double Skin Facdes: Integrated Planning; Prestel: 
+Munich, Germany, 2001. 
+22. Xia, J.; Poon, D.; Mass, D.C. Case Study: Shanghai Tower. CTBUH J. 2010, 2010, 12–18. 
+23. Al-Kodmany, K.; Ali, M.M. The Future of the City: Tall Buildings and Urban Design ; WIT 
+Press: Southampton, UK, 2013. 
+24. Connor, J.J. Introduction to Structural Motion Control; Prentice Hall: New York, NY, USA, 2003. 
+25. Wood, A. Best Tall Buildings 2012: CTBUH In ternational Award Winning Projects ; Routledge: 
+New York, NY, USA, 2012. 
+26. Weismantle, P.; Stochetti, A.Case Study: Kingdom Tower, Jeddah: Meeti ng the Challenges of a 
+One-Kilometer Tower. CTBUH J. 2013, 2013, 12–19. 
+27. Safdie, M. Case Study, Marina Bay Sands, Singapore. CTBUH J. 2011, 2011, 12–17. 
+28. Mitcheson-Low, M.; Rahimian, A.; O’Brian, D. Case Study: Nakheel Tower—The Vertical City. 
+CTBUH J. 2009, 2009, 16–24. 
+29. Ali, M.M.; Armstrong, P.J. Architecture of Tall Buildings ; Council on Tall Buildings and Urban 
+Habitat, McGraw-Hill, Inc.: New York, NY, USA, 1995. 
+30. Sev, A.; Ozgen, A. Space Efficiency in High-Rise Office Buildings. Middle East Tech. Univ. J. 
+Fac. Archit. 2009, 26, 69–89. 
+© 2015 by the author; licensee MDPI, Basel, Switzer land. This article is an open access article 
+distributed under the terms and conditions of  the Creative Commons Attribution license 
+(http://creativecommons.org/licenses/by/4.0/).

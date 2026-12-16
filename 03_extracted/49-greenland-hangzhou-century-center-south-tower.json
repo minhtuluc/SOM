@@ -1,0 +1,74 @@
+{
+  "id": 49,
+  "slug": "49-greenland-hangzhou-century-center-south-tower",
+  "tier": "full",
+  "name": "Greenland Hangzhou Century Center South Tower",
+  "city": "Hangzhou",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 303.69,
+  "height_tip_m": 303.7,
+  "height_occupied_m": 276.9,
+  "floors_above": 64,
+  "floors_below": 3,
+  "tower_gfa_m2": null,
+  "num_elevators": 28,
+  "top_elevator_speed_ms": 6,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Office",
+  "completion_year": 2023,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-hangzhou-century-center-south-tower/20119",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Qianjiang Century City H-gateway civic podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Sinuous Twin-Tower Linked Arch",
+    "primary_aero_tactic": "Curved Tapering + Twin-Tower Skybridge Coupling",
+    "corner_treatment": "Rounded / Sinuous",
+    "taper_ratio_top_to_base": 0.72,
+    "setback_count": 1,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Mid-level skybridge couples twin towers laterally"
+  },
+  "structural_system": {
+    "typology_family": "8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge",
+    "lateral_system": "RC core (octagon-to-rectangle) + 8 outward-sloping megacolumns + Vierendeel transfer truss + skybridge arch",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 28,
+    "top_elevator_speed_ms": 6
+  },
+  "facade_tectonics": {
+    "expression": "Branching perimeter mullions maintain uniform bay widths as corners flare",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Coupled twin-tower skybridge + Vierendeel transfer"
+  },
+  "sustainability_mep": {
+    "highlights": "Balanced daylighting & coupled structural efficiency"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.8,
+    "slenderness_occ_est": 6.19,
+    "base_width_est_m": 44.7,
+    "top_width_est_m": 32.2,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 64
+  }
+}

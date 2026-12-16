@@ -1,0 +1,1484 @@
+--- PAGE 1 ---
+buildings
+Review
+Advances in Structural Systems for Tall Buildings:
+Emerging Developments for Contemporary
+Urban Giants
+Mir M. Ali 1 and Kyoung Sun Moon 2,*
+1 School of Architecture, University of Illinois at Urbana-Champaign, Champaign, IL 61820, USA;
+mirali1@illinois.edu
+2 School of Architecture, Yale University, New Haven, CT 06511, USA
+* Correspondence: kyoung.moon@yale.edu; Tel.: +1-203-436-8983; Fax: +1-203-432-7175
+Received: 2 July 2018; Accepted: 30 July 2018; Published: 10 August 2018
+/gid00030/gid00035/gid00032/gid00030/gid00038/gid00001/gid00033/gid00042/gid00045/gid00001
+/gid00048/gid00043/gid00031/gid00028/gid00047/gid00032/gid00046
+Abstract: New developments of tall buildings of ever-growing heights have been continuously taking
+place worldwide. Consequently, many innovations in structural systems have emerged. This paper
+presents a retrospective survey of the main structural systems for tall buildings with emphasis on
+the advancements of recent, emerging, and potentially emerging systems. A structural systems
+chart that was previously developed by the authors has been updated in this paper to recognize,
+categorize and add the more recent structural systems. Recent trends of tubular structural systems
+in modiﬁed forms including the braced megatubes and diagrids are presented. Core-outrigger
+structural systems are discussed with emphasis on their adaptability. The potential of employing
+superframes for stand-alone and conjoined megatall buildings is predicted. As a means to solve
+today’s various project-speciﬁc complex design requirements, different mixed structural systems for
+supertall and megatall buildings are presented. This paper also discusses the widespread application
+of composite structural systems and recent trends of concrete cores for contemporary tall buildings.
+Finally, the future of tall buildings is predicted as the race for height continues.
+Keywords: tall buildings; supertalls; megatalls; structural systems charts; interior structures;
+exterior structures; core-outriggers; tubular systems; braced megatubes; diagrids; superframes;
+conjoined towers; buttressed cores; combined and mixed systems; composite structures; concrete
+cores; height races
+1. Introduction
+Following the catastrophic event of 11 September 2001 that brought down the World Trade
+Center buildings in New York, naysayers hastily predicted that it marked the end of future skyscraper
+construction. Engineers and architects who knew the history of tall buildings in cities, however,
+knew that these urban ediﬁces did not surface fortuitously, but rather were essential to address the
+problems of increased human habitation as the world population continued to grow and people were
+moving from rural areas to cities [1]. During the presentations of papers on tall buildings in different
+settings, both authors faced critics of tall buildings and tried to get across to them the logic behind the
+unrelenting development of tall buildings in the absence of alternate viable solutions to the problem of
+increasing high density in cities. Admittedly, tall buildings have a few shortcomings. Yet, there is no
+reason urban sprawl should be created or encouraged horizontally with its many associated drawbacks
+when the vast and empty sky is available to generate a vertical scale of cities [2]. Many tall buildings
+including supertall (greater than 300 m) and megatall (greater than 600 m) have been built in the
+ﬁrst two decades of the 21st century. According to the Council on Tall Buildings and Urban Habitat
+Buildings 2018, 8, 104; doi:10.3390/buildings8080104 www.mdpi.com/journal/buildings
+
+--- PAGE 2 ---
+Buildings 2018, 8, 104 2 of 34
+(CTBUH) and the 25 December 2017/1 January 2018 issue of Time magazine, 144 skyscrapers in cities
+measuring 200 m and over were built in 2017, more than any other year in history. Tall building
+construction has been a global phenomenon for the last few decades and the race for height continues.
+An earlier paper by the authors reviewed the structural systems for tall buildings and developed a
+height-based structural systems chart under the broad classiﬁcation of interior and exterior systems [3].
+Many innovative structural systems have emerged since then. Keeping this in mind, the present
+paper updates the foregoing structural systems chart and also provides a retrospective survey of main
+structural systems for tall buildings including the recent ones with special emphasis on the emerging
+systems. To fully understand the progression of these systems, it is important to trace back to their
+origin. Structural systems for tall buildings have undergone intense transformations in the second
+half of the 20th century. These changes in the structural form and organization of tall buildings were
+necessitated as well as facilitated by the incipient architectural trends in design, economic demands,
+and technological developments in the realms of rational structural analysis and design made possible
+by the advent of high-speed digital computers. As discussed later, the development of a variety of
+efﬁcient structural systems for tall and supertall buildings was possible because of a groundbreaking
+principle, called the “premium for height”, ﬁrst envisioned by Fazlur Khan [ 4]. With his height-based
+structural systems charts that included his signature tubular system, he instigated a departure from
+the conventional rigid frame system suited to rectilinear, repetitious, prismatic vertical conﬁgurations
+and ﬂat “topless” roofs deﬁning the International Style and modernist architecture prevalent until
+the advent of postmodernism. During this era of modernism, the façade was generally designed
+with a constant or smoothly varying proﬁle following rigorous discipline that exhibited austere
+structural regimentation. Beginning in the early 1980s, these forms were largely replaced by the
+highly articulated modulations of the building’s façade and the top, characteristic of postmodern,
+regional, and deconstructive expressions, which eventually morphed into the pluralistic styles and
+iconic features in the architectural expression [ 5]. This new generation of tall buildings broke the
+monotony of the box-type tower form and led to novel high-rise expressions. Nevertheless, beginning
+in the 1960s, different types of forms and structural systems cropped up such as: tubes, diagrids,
+superframes, core-outrigger systems, mixed steel-concrete systems and a few other improvements
+since the gradual demise of the conventional rigid frames when the principle called the “premium for
+height” was conceived.
+2. Premium for Height and Other Considerations
+Interestingly, for structures, the scale is really an age-old concept since the days of Aristotle,
+who thought of it and emphasized that beauty of an object is a matter of size, proportion, and order.
+Galileo Galilei proclaimed that the size of organism or artifact has a decisive inﬂuence on its structure
+and function and validated his theory by accurate observations on both animate and inanimate
+structures and forms [6]. It can be inferred that as any structural system is scaled up, the load effect will
+eventually be greater than the strength of the structure. Architects and structural engineers know that
+for increasing horizontal spans different structural elements are required for efﬁciency in the order of
+beams, trusses, arches, cables, etc. Khan applied this reasoning to vertical structures and asserted that
+for increasing heights of structures different structural systems are necessary. This realization stemmed
+from the fact that, as the buildings become taller, a premium for height due to lateral loads caused by
+lateral wind loads has to be paid, and the demand on the structural system dramatically increases.
+Based on his investigations, Khan argued that as the height increases beyond 10 stories, the lateral
+sway starts controlling the design and stiffness rather than strength starts becoming the dominant
+factor, and the premium for height increases exponentially with the number of stories. What creates
+this condition is that the total lateral deﬂection due to shear racking and cantilever action due to
+lateral loads is greatly magniﬁed with height and hence the stiffness demand of the building increases
+dramatically. The straight line in Figure 1 represents the steel consumption with regard to height if,
+hypothetically speaking, the building is not subjected to lateral loads at all, i.e., gravity loads alone are
+
+--- PAGE 3 ---
+Buildings 2018, 8, 104 3 of 34
+carried by the building. For practical design, the goal is to minimize the consumption of structural
+material by reducing the shaded area with the selection of a more appropriate structural system.
+Such a system can be accomplished by recognizing that the better carrying capacity of a building
+comes from the synergistic arrangement of its structural members, i.e., by providing enhanced strength
+and stiffness by design through more effectively counteracting the internal forces and deformations
+generated in the members caused by external loads. This leads to the notion of variability of structural
+systems to meet the requirements of different loadings and the building’s dimensional parameters.
+Buildings 2018, 8, x FOR PEER REVIEW  3 of 34 
+recognizing that the better carrying capacity of a bu ilding comes from the synergistic arrangement of its 
+structural members, i.e., by providing enhanced strength and stiffness by design through more effectively 
+counteracting the internal forces an d deformations generated in the members caused by external loads. 
+This leads to the notion of variability of structural systems to meet the requirements of different loadings 
+and the building’s dimensional parameters. 
+ 
+Figure 1. Premium for height by Fazlur Khan [4]. 
+The lateral load effect due to wind increases with increasing height for which the pressure on the 
+windward side of the building in creases upward nonlinearly following power law thereby making the 
+premium for height intensified. Although the second-order effect of wind loading was not explicitly 
+presented by Khan in describing the basic premise of the premium for height, it is important to note that it 
+makes matters worse as lateral sway becomes more pronounced for a tall building, which is relatively 
+much slenderer with a higher height-to-width aspect ratio than a typical low-rise or mid-rise building, due 
+to this phenomenon. The second-order effect is caused by the additional overturning effect as a result of the 
+building’s vertical gravity loads acting on the progressively augmented deflected profile due to sway. Even 
+in seismic zones, for very tall buildings that have low natural frequencies, lateral sways due to wind 
+related to occupant comfort and avoidance of damage to nonstructural components rather than earthquake 
+forces generally control the design. However, adequate  ductility and energy-dissipation capacity of the 
+building must be ensured for seismic loads by appropriate detailing of structural components and 
+connections to ensure continuity and accommodate in elastic behavior at these locations where plastic 
+hinges may form at the ultimate load level. As many supertall buildings have been built in major seismic 
+zones in recent years, the consideration of earthquakes has become an important structural design criterion 
+in addition to wind. Nonetheless, the primary focus in  structural design of lateral load-resisting systems 
+for supertall and megatall buildings often remains on wind. 
+Generally, a dynamic analysis of tall and slender buildings for wind is warranted to determine the 
+lateral acceleration of the upper floors so that occu pant comfort is assured against excessive building 
+vibration by managing the accelerati on either by changing the building ’s mass and stiffness parameters, 
+where possible, and/or by introducing auxiliary active or passive control systems. For supertall and 
+megatall buildings, special consideration of vortex-shedding-induced across-wind response is necessary as 
+it could cause disastrous resonance. Another practi cal way to control wind-induced responses of such 
+buildings is through providing the building globally with non-prismatic forms to disrupt the organized 
+vortex shedding over the building height and/or locall y by creating special plan forms that are notched, 
+chamfered, rounded, etc. in the corners and irregular exterior surfaces to reduce the aerodynamic effects 
+[3,5,7–9]. 
+  
+Figure 1. Premium for height by Fazlur Khan [4].
+The lateral load effect due to wind increases with increasing height for which the pressure on the
+windward side of the building increases upward nonlinearly following power law thereby making the
+premium for height intensiﬁed. Although the second-order effect of wind loading was not explicitly
+presented by Khan in describing the basic premise of the premium for height, it is important to note
+that it makes matters worse as lateral sway becomes more pronounced for a tall building, which is
+relatively much slenderer with a higher height-to-width aspect ratio than a typical low-rise or mid-rise
+building, due to this phenomenon. The second-order effect is caused by the additional overturning
+effect as a result of the building’s vertical gravity loads acting on the progressively augmented deﬂected
+proﬁle due to sway. Even in seismic zones, for very tall buildings that have low natural frequencies,
+lateral sways due to wind related to occupant comfort and avoidance of damage to nonstructural
+components rather than earthquake forces generally control the design. However, adequate ductility
+and energy-dissipation capacity of the building must be ensured for seismic loads by appropriate
+detailing of structural components and connections to ensure continuity and accommodate inelastic
+behavior at these locations where plastic hinges may form at the ultimate load level. As many supertall
+buildings have been built in major seismic zones in recent years, the consideration of earthquakes has
+become an important structural design criterion in addition to wind. Nonetheless, the primary focus
+in structural design of lateral load-resisting systems for supertall and megatall buildings often remains
+on wind.
+Generally, a dynamic analysis of tall and slender buildings for wind is warranted to determine the
+lateral acceleration of the upper ﬂoors so that occupant comfort is assured against excessive building
+vibration by managing the acceleration either by changing the building’s mass and stiffness parameters,
+where possible, and/or by introducing auxiliary active or passive control systems. For supertall
+and megatall buildings, special consideration of vortex-shedding-induced across-wind response is
+necessary as it could cause disastrous resonance. Another practical way to control wind-induced
+responses of such buildings is through providing the building globally with non-prismatic forms to
+disrupt the organized vortex shedding over the building height and/or locally by creating special
+
+--- PAGE 4 ---
+Buildings 2018, 8, 104 4 of 34
+plan forms that are notched, chamfered, rounded, etc. in the corners and irregular exterior surfaces to
+reduce the aerodynamic effects [3,5,7–9].
+3. Hierarchy of Structural Systems
+Following the line of reasoning based on the premium for height concept as described above,
+Khan recognized that a hierarchy of structural systems could be categorized with respect to relative
+effectiveness in resisting lateral loads for buildings beyond the 20-to-30-story range that are suitable
+candidates for rigid frame system. For the ﬁrst time, he classiﬁed structural systems for tall buildings
+relating to their heights with considerations for efﬁciency in the form of “Heights for Structural
+Systems” charts [ 10–12] as shown in Figure 2. He developed these charts for both steel and concrete.
+These charts were logically based on height, as tall buildings are identiﬁed by their distinctive and
+striking feature of height that also affects the building’s structural performance. He argued that the
+rigid frame that dominated tall building design and construction until then was not the only system
+ﬁtting for tall buildings. He made the case that the structure could be treated in a comprehensive
+manner in which the three-dimensional building’s structural behavior could be rightly viewed in three
+dimensions as in a tubular system rather than as a series of planar systems in each principal direction
+of the building.
+Buildings 2018, 8, x FOR PEER REVIEW 4 of 34 
+3. Hierarchy of Structural Systems
+Follow
+ing the line of reasoning based on the premium for height concept as described above, Khan 
+recognized that a hierarchy of structural systems could be categorized with respect to relative effectiveness 
+in resisting lateral loads for buildings beyond the 20-to-30-story range that are suitable candidates for rigid 
+frame system. For the first time, he classified structural  systems for tall buildings relating to their heights 
+with considerations for efficiency in the form of “Heights for Structural Systems” charts [10 –12] as shown 
+in Figure 2. He developed these charts for both steel and concrete. These charts were logically based on 
+height, as tall buildings are identified by their distinctive and striking feature of height that also affects the 
+building’s structural performance. He argued that the rigid frame that dominated tall building design and 
+construction until then was not the only system fitti ng for tall buildings. He made the case that the 
+structure could be treated in a comprehensive manner in which the three-dimensional building’s structural 
+behavior could be rightly viewed in three dimensions as in a tubular system rather than as a series of 
+planar systems in each principal direction of the building. 
+(a) Steel (b) Concrete
+Figure 2. Class
+ification of tall building structural systems by Fazlur Khan [5,11,12]. 
+Before developing the structural systems chart, in  1961 Khan conceived the idea of the “hollow thin 
+tube” and designed the 43-story DeWitt-Chestnut Ap artments (now called the Plaza on Dewitt) using 
+peripheral framed tube in Chicago, which was completed in 1966 [4]. Other variations of the tubular 
+structure are tube-in-tube, braced tube, bundled tube, an d partial tube in which the tube is placed as end 
+channels with interior shear wall/s hear truss. In addition, Khan an d his associate first conceived and 
+published a paper on the idea of shear wall-frame interaction in 1964 in which the previously held notion 
+of shear walls and frames acting independently was dispelled [13]. As a result, these charts primarily 
+included his own known devised systems which have been widely discussed in  the literature [4,5,14 –17]. 
+These revolutionary charts opened up the possibilities of other viable structur al systems for tall and 
+supertall buildings. In the 1960s, the notion of aero dynamics, finite element analysis, computational fluid 
+dynamics, etc. of the aircraft industry was still in an  up-and-coming stage for tall buildings. Moreover, it 
+was also the high point of modernism. As a result, the structural systems charts were conceived in terms of 
+basic forms that were rectilinear in plan. 
+Since the first development of Khan’s charts in 1969 followed by his modification of the charts later in 
+1973 and 1974, some new structural systems for su pertall buildings appeared on the scene and were 
+applied in practice. However, no new classification of height-based structural systems was made for many 
+years. It, therefore, became necessary to develop stat e-of-the-art charts. Keeping this in mind, the authors 
+carried out research and published the results in the form of an expanded chart [3]. All structural systems 
+in these charts were height-based and broadly classi fied into interior and exterior systems considering 
+whether the lateral-load-resisting elements are located primarily in the interior or in the perimeter of the 
+building. The present paper presents updated and expand ed charts to reflect additional recent structural 
+developments in tall buildings as shown in Figure 3a,b. Although buildings of greater height than those 
+Figure 2. Classiﬁcation of tall building structural systems by Fazlur Khan [5,11,12].
+Before developing the structural systems chart, in 1961 Khan conceived the idea of the “hollow
+thin tube” and designed the 43-story DeWitt-Chestnut Apartments (now called the Plaza on Dewitt)
+using peripheral framed tube in Chicago, which was completed in 1966 [4]. Other variations of the
+tubular structure are tube-in-tube, braced tube, bundled tube, and partial tube in which the tube
+is placed as end channels with interior shear wall/shear truss. In addition, Khan and his associate
+ﬁrst conceived and published a paper on the idea of shear wall-frame interaction in 1964 in which
+the previously held notion of shear walls and frames acting independently was dispelled [13]. As a
+result, these charts primarily included his own known devised systems which have been widely
+discussed in the literature [4,5,14–17]. These revolutionary charts opened up the possibilities of other
+viable structural systems for tall and supertall buildings. In the 1960s, the notion of aerodynamics,
+ﬁnite element analysis, computational ﬂuid dynamics, etc. of the aircraft industry was still in an
+up-and-coming stage for tall buildings. Moreover, it was also the high point of modernism. As a result,
+the structural systems charts were conceived in terms of basic forms that were rectilinear in plan.
+Since the ﬁrst development of Khan’s charts in 1969 followed by his modiﬁcation of the charts
+later in 1973 and 1974, some new structural systems for supertall buildings appeared on the scene
+and were applied in practice. However, no new classiﬁcation of height-based structural systems was
+made for many years. It, therefore, became necessary to develop state-of-the-art charts. Keeping
+this in mind, the authors carried out research and published the results in the form of an expanded
+chart [3]. All structural systems in these charts were height-based and broadly classiﬁed into interior
+
+--- PAGE 5 ---
+Buildings 2018, 8, 104 5 of 34
+and exterior systems considering whether the lateral-load-resisting elements are located primarily in
+the interior or in the perimeter of the building. The present paper presents updated and expanded
+charts to reﬂect additional recent structural developments in tall buildings as shown in Figure 3a,b.
+Although buildings of greater height than those shown in the charts may be built, the purpose of the
+charts is to demonstrate efﬁcient and feasible height limits of structural systems for tall buildings.
+The corresponding height-to-width aspect ratios may be up to, but not limited to, about 10, as they often
+vary widely depending on project-speciﬁc design conditions. These story heights are presumptive and
+should be taken as guidelines only as the actual height will be determined by the structural engineer
+considering many factors governing the design of a particular tall building.
+Unlike Khan’s charts where steel and concrete structures are separately presented, these new
+charts include both steel and concrete, and composite structures within the context of exterior and
+interior structures. Tables accompanying the charts for different categories and subcategories of
+structural systems, giving the details of material and conﬁguration, as well as their advantages and
+disadvantages are presented in Tables 1 and 2. Examples of each category of structural systems are
+also included in the last column of these tables.
+Buildings 2018, 8, x FOR PEER REVIEW  6 of 35 
+in tall buildings as shown in Figure 3 a,b. Although buildings of greater height than those shown in the 
+charts may be built, the purpose of the charts is to demonstrate efficient and feasible height limits of 
+structural systems for tall buildings. The corresponding height-to-width aspect ratios may be up to, but not 
+limited to, about 10, as they often vary widely depending on project-specific design conditions. These story 
+heights are presumptive and should be taken as guidelines only as the actual height will be determined by 
+the structural engineer considering many factors governing the design of a particular tall building.  
+Unlike Khan’s charts where steel an d concrete structures are separately presented, these new charts 
+include both steel  and concrete, and composite structures within the context of exterior and interior 
+structures. Tables accompanying the charts for different categories and subcategories of structural systems, 
+giving the details of material and configuration, as well as their advantages and disadvantages are 
+presented in Tables 1 and 2. Examples of each category of structural systems are also included in the last 
+column of these tables. 
+ 
+(a) Interior Structures 
+Figure 3. Cont.
+
+--- PAGE 6 ---
+Buildings 2018, 8, 104 6 of 34
+Buildings 2018, 8, x FOR PEER REVIEW  7 of 35 
+(b) Exterior Structures 
+Figure 3. Classification of tall building structural systems by authors. 
+  
+Figure 3. Classiﬁcation of tall building structural systems by authors.
+
+--- PAGE 7 ---
+Buildings 2018, 8, 104 7 of 34
+Table 1. Interior Structures.
+Category Sub-
+Category
+Material/
+Conﬁguration
+Efﬁcient
+Height Limit Advantages Disadvantages Building Examples
+Rigid Frame
+_ Steel 30
+Provides ﬂexibility
+in ﬂoor planning.
+Fast construction.
+Expensive moment
+connections.
+Expensive ﬁre
+prooﬁng.
+860 & 880 Lake Shore
+Drive Apartments (1951,
+Chicago, 26 stories, 82
+m), BMA Tower (1961,
+Kansas City, 19 stories,
+85 m), One Woodward
+Avenue (1963, Detroit,
+28 stories, 131 m),
+Tokyo Marine Building
+(1990, Osaka, 27 stories,
+118 m)
+Concrete 20
+Provides ﬂexibility
+in ﬂoor planning.
+Easily moldable.
+Expensive
+formwork.
+Slow construction.
+Ingalls Building (1903,
+Cincinnati, 16 stories, 65
+m); Numerous
+buildings under 20
+stories.
+Braced
+Hinged
+Frame
+_
+Steel Shear
+Trusses +
+Steel Hinged
+Frames
+20
+Efﬁciently resist
+lateral loads by axial
+forces in the shear
+truss members.
+Allows shallower
+beams compared
+with the rigid
+frames without
+diagonals.
+Interior planning
+limitations due to
+diagonals in the
+shear trusses.
+Expensive diagonal
+connections.
+Numerous buildings
+under 20 stories.
+Shear Wall-
+Hinged
+Frame
+_
+Concrete Shear
+Wall + Steel
+Hinged
+Frames
+40
+Effectively resists
+lateral shear by
+concrete shear
+walls.
+Interior planning
+limitations due to
+shear walls.
+77 West Wacker Drive
+(1992, Chicago, 49
+stories, 204 m),
+Casselden Place (1992,
+Melbourne, 43 stories,
+166 m)
+Staggered
+Truss _ Steel 40
+Efﬁciently resists
+lateral loads
+typically with
+column-free ground
+ﬂoor.
+Fast construction.
+Low ﬂoor-to-ﬂoor
+height reducing the
+total height of the
+building and hence
+reducing unit cost of
+steel.
+Signiﬁcant interior
+planning limitation
+caused by
+story-height trusses.
+Weak in the long
+direction.
+Taj Mahal Hotel (1990,
+Atlantic City, 42 stories,
+131 m), Planet
+Hollywood Las Vegas
+(2000, Las Vegas, 39
+stories, 119 m), The
+Godfrey (2014, Chicago,
+16 stories, 56 m)
+Shear Wall
+(Shear
+Truss)-
+Frame
+Interaction
+Braced Rigid
+Frame
+Steel Shear
+Trusses +
+Steel Rigid
+Frames
+50
+Effectively resists
+lateral loads by
+producing shear
+truss - frame
+interaction system.
+Interior planning
+limitations due to
+shear trusses
+Sanwa Bank (1973,
+Tokyo, 25 stories, 100
+m), Osaka World Trade
+Center (1995, Osaka, 55
+stories, 256 m)
+Shear Wall/
+Rigid Frame
+Concrete (or
+Composite)
+Shear
+Wall/Core +
+Steel Rigid
+Frames
+70
+Effectively resists
+lateral loads by
+producing shear
+wall-frame
+interaction system.
+Interior planning
+limitations due to
+shear walls
+First City Tower (1984,
+Houston, 47 stories, 202
+m)
+Concrete Shear
+Wall/Core +
+Concrete
+Frames
+70 “ “
+Cook County
+Administration
+Building (1964, Chicago,
+38 stories, 145 m), 311
+South Wacker Drive
+(1990, Chicago, 65
+stories, 293 m)
+
+--- PAGE 8 ---
+Buildings 2018, 8, 104 8 of 34
+Table 1. Cont.
+Category Sub-
+Category
+Material/
+Conﬁguration
+Efﬁcient
+Height Limit Advantages Disadvantages Building Examples
+Core-
+Outrigger
+w/Belt
+Trusses or
+Belt Wall (w/
+Occasional
+Virtual
+Outriggers)
+Concrete or
+Steel or
+Composite;
+Core +
+Outriggers (or
+Virtual
+Outrigger) +
+Belt Trusses or
+Belt Walls +
+Perimeter
+Columns
+80
+Effectively resists
+overturning
+moments by
+perimeter columns
+connected to the
+core with outriggers
+through belt trusses
+or belt walls.
+Could be modiﬁed
+to virtual outrigger
+system by
+eliminating
+outriggers and
+stiffening ﬂoors
+instead to prevent
+the outrigger-
+interfered ﬂoors.
+Outriggers are
+obstructive inside
+the ﬂoor interfering
+with occupiable or
+rentable space
+thereby usually
+limiting their
+placement in
+mechanical and/or
+refuge ﬂoors.
+140 William Street,
+formerly known as BHP
+House (1972,
+Melbourne, 41 stories,
+153 m),
+U.S. Bank Center,
+formerly known as First
+Wisconsin Center (1973,
+Milwaukee, 42 stories,
+183 m), Tower Palace
+Three (Virtual outrigger
+system, 1994, Seoul, 73
+stories, 264 m)
+w/Mega-
+columns
+(w/ or w/o
+Belt Trusses
+or Belt
+Walls)
+Concrete or
+Steel or
+Composite;
+Core +
+Outrigger +
+(Belt Trusses
+or Belt Wall) +
+Perimeter
+Megacolumns
+150
+Effectively resists
+overturning
+moments by
+perimeter
+megacolumns
+connected to the
+core with outriggers.
+Offers the architect
+more ﬂexibility to
+articulate the
+unobstructive
+façade compared to
+tube type structures
+of similar height
+range.
+“
+Jin Mao Tower (1999,
+Shanghai, 88 stories, 421
+m), Taipei 101 (2004,
+Taipei, 101 stories, 508
+m), Shanghai Tower
+(2015, Shanghai, 128
+stories, 632 m),
+Guangzhou CTF
+Finance Centre (2016,
+Guangzhou, 111 stories,
+530 m), Lotte World
+Tower (2017, Seoul, 123
+stories, 555 m)
+Buttressed
+Core _
+Concrete Core
++ Shear Walls
+Extending
+from and
+Bolstering the
+Core (+Fin
+Walls and/or
+Outriggers to
+further Stiffen
+the System)
+200
+Effectively resist
+lateral loads.
+Resolves the
+potential problem of
+too deep interior
+spaces for extremely
+tall buildings with
+large structural
+depths required
+against lateral loads.
+Substantial
+limitations in space
+use due to the
+difﬁculty in creating
+large open space.
+Burj Khalifa (2010,
+Dubai, 163 stories, 828
+m), Wuhan Greenland
+Center, under
+construction (Wuhan,
+126 stories, 636 m),
+Jeddah Tower, under
+construction (Jeddah,
+167 stories, 1000+ m)
+Note: “ indicates Same as above.
+
+--- PAGE 9 ---
+Buildings 2018, 8, 104 9 of 34
+Table 2. Exterior Structures.
+Category Sub-
+Category
+Material/
+Conﬁguration
+Efﬁcient
+Height Limit Advantages Disadvantages Building Examples
+Framed Tube
+_ Steel 80
+Efﬁciently resists lateral
+loads by locating lateral
+load resisting systems
+at the building
+perimeter. Creates least
+interference with
+interior space planning.
+Shear lag
+hinders efﬁcient
+tubular behavior.
+Narrow column
+spacing
+obstructs the
+view.
+One & Two World Trade
+Centers, demolished
+(1972 & 1973, New York,
+110 stories, 417 m & 415
+m, respectively), Aon
+Center (1973, Chicago,
+83 stories, 346 m)
+Concrete 70 “ “
+The Plaza on Dewitt,
+formerly known as
+Dewitt-Chestnut
+Apartments (1966,
+Chicago, 43 stories, 116
+m), Water Tower Place
+(1976, Chicago, 74
+stories, 262 m)
+Braced
+Tube
+w/Interior
+Columns
+Steel 110
+Efﬁciently resists lateral
+loads by axial forces in
+the braced tube
+members.
+Wider column spacing
+compared with framed
+tubes.
+Reduced shear lag.
+Bracings
+obstruct the
+view.
+875 North Michigan
+Ave, formerly known as
+John Hancock Center
+(1969, Chicago, 100
+stories, 344 m), First
+International Building
+(1974, Dallas, 56 stories,
+216 m)
+Concrete 100 “ “
+780 Third Avenue (1983,
+New York, 49 stories,
+174 m), Onterie Center
+(1986, Chicago, 58
+stories, 174 m)
+w/o Interior
+Columns
+Steel or
+Composite 150
+Can be taller than
+conventional braced
+tubes with interior
+columns due to reduced
+uplift forces.
+Requires very
+long span ﬂoor
+structures which
+must span the
+entire building
+width.
+No built example yet.
+Braced
+Megatube Composite 170
+More efﬁciently resist
+overturning moment by
+corner megacolumns
+than conventional
+braced tubes.
+Perimeter gravity
+columns between the
+corner megacolumns
+can easily be designed
+with progressive
+collapse- preventing
+mechanism.
+Bracings
+obstruct the
+view.
+Goldin Finance 117,
+under construction
+(Tianjin, 128 stories, 597
+m), Citic Tower,
+formerly known as
+China Zun Tower,
+under construction
+(Beijing, 108 stories, 528
+m), Erewhon Center,
+unbuilt (Chicago, 207
+stories, 841 m)
+Bundled
+Tube
+_ Steel 110
+Reduces shear lag
+compared to framed
+tubes.
+May cause
+overall interior
+planning
+limitations due
+to intermediate
+interior column
+lines.
+Willis Tower, formerly
+known as Sears Tower
+(1974, Chicago, 108
+stories, 442 m)
+Concrete 110 “ “
+One Magniﬁcent Mile
+(1983, Chicago, 57
+stories, 205 m),
+Carnegie Hall Tower
+(1991, New York, 60
+stories, 231 m)
+
+--- PAGE 10 ---
+Buildings 2018, 8, 104 10 of 34
+Table 2. Cont.
+Category Sub-
+Category
+Material/
+Conﬁguration
+Efﬁcient
+Height Limit Advantages Disadvantages Building Examples
+Diagrid
+Uniform-
+Angle
+Diagrid
+Steel 100
+Efﬁciently resists lateral
+loads by axial forces in
+the diagrid members.
+Complicated
+joints.
+Many diagonals
+could be
+obstructive.
+30 St. Mary Axe (2004,
+London, 41 stories, 180
+m), Hearst Tower (2006,
+New York, 46 stories,
+182 m), Tornado Tower
+(2008, Doha, 51 stories,
+195 m)
+Concrete 80 “
+Expensive
+formwork.
+Slow
+construction.
+O-14 Building (2010,
+Dubai, 24 stories, 106
+m), Doha Tower (2012,
+Doha, 46 Stories, 238 m)
+Composite 110 “ Slow
+construction.
+Guangzhou
+International Finance
+Center (2010,
+Guangzhou, 103 stories,
+439 m)
+Varying-
+Angle
+Diagrid
+Steel or
+Composite 130
+More efﬁciently carry
+lateral loads than the
+uniform angle diagrids
+for taller and slenderer
+buildings.
+Construction
+can be more
+costly than
+uniform-angle
+diagrids.
+Lotte Super Tower,
+unbuilt (Seoul, 112
+stories, 555 m)
+Tube-in-Tube _
+Ext. Tube
+(Steel,
+Concrete or
+Composite) +
+Int. Core Tube
+(Steel,
+Concrete or
+Composite)
+90–150
+per different
+tube combo
+Effectively resists lateral
+loads by two layers of
+tubes.
+Interior
+planning
+limitations due
+to interior core
+tube.
+One Shell Plaza (1970,
+Houston, 52 stories, 218
+m), 181 West Madison
+(1990, Chicago, 50
+stories, 207 m), 432 Park
+Avenue (2015, New
+York, 85 stories, 426 m)
+Space Truss _ Composite 150
+Efﬁciently resists lateral
+loads by axial forces in
+the space truss
+members.
+Bracings
+obstruct the
+view.
+Bank of China (1990,
+Hong Kong, 72 stories,
+367 m)
+Superframe
+Stand-alone
+Steel 170
+Efﬁciently resists lateral
+loads by the versatile
+superframe
+conﬁgurations.
+Building form
+depends to a
+great degree on
+the structural
+system.
+Chicago World Trade
+Center, unbuilt
+(Chicago, 168 stories,
+690 m estimated.)
+Concrete 100 “ “
+Parque Central Towers I
+& II (Caracas, 56 stories,
+225 m)
+Conjoined
+Towers Composite 250+
+Could efﬁciently
+produce extremely tall
+building complex.
+Multiple emergency
+egress alternatives.
+Requires very
+large sites. No built example yet.
+Note: “ indicates Same as above.
+3.1. Narrative of Interior Structures
+Studies on rigid frames and braced frames have widely been published including the earlier paper
+by the authors [3].
+The staggered truss is added to the categories of the interior structures. The system was developed
+at Massachusetts Institute of Technology as a very efﬁcient steel structural system for tall buildings in
+the mid-1960s, but not included in Khan’s and the previously developed chart of 2007 by the authors.
+The system is composed of story-deep trusses spanning full width of the building and typically placed
+at a regular interval on a given ﬂoor. These trusses are arranged in a staggered fashion on the vertically
+adjacent ﬂoors and supported by columns on the perimeter. Typically, no trusses are placed on the
+ground ﬂoor. The unique compositional characteristics of the staggered truss system impose functional
+limitations to the building. The most appropriate functions the system can accommodate are those
+requiring regularly placed walls such as hotels. The system is efﬁcient up to about 40 stories and more
+appropriate for buildings with rectangular ﬂoor plans.
+
+--- PAGE 11 ---
+Buildings 2018, 8, 104 11 of 34
+Concrete shear wall as a stand-alone lateral load-resisting system was excluded from the present
+chart as this system has become uncommon for tall buildings once the mechanics of shear wall-frame
+interaction included in Figure 3a was formulated to exploit their increased lateral-load resistance.
+Occasionally, however, concrete shear walls are solely used as lateral load resisting systems. In concrete
+core-suspended buildings, such as the 28-story tall Aviva Tower of 1969 in London, ﬂoors are hung
+from the core, and, therefore, both gravity and lateral loads are carried only by the concrete core. These
+structures can be efﬁciently used up to about 40 stories, comparable to the recommended height limit
+of the concrete shear wall system with hinged steel frames in the chart as the lateral participation of
+the hinged frames is negligible in the system. Similarly, concrete cores can be used solely to carry
+both gravity and lateral loads by cantilevering ﬂoors from the core as is the case with the 52-story tall
+Singapore Treasury Building of 1986 in Singapore.
+In Khan’s steel system charts, the belt truss system which implies core-outriggers with belt trusses is
+recommended for tall buildings up to only about 60 stories as the outriggers stretching from the core
+to the megacolumns as an alternate to belt trusses were not yet fully investigated and applied since
+their use in the reinforced concrete Place Victoria building in Montreal in 1964. In the authors’ chart in
+their earlier publication they recommended the outrigger system for tall buildings up to 150 stories
+considering the advent of megacolumns for exceptionally tall buildings in the perimeter structure [3].
+The present chart adds the core-outriggers with megacolumns as a separate subcategory. The efﬁciency
+and economy of the system can be augmented by using core-outriggers with megacolumns employing
+composite construction mixing both steel and concrete. Moreover, the application of structural
+optimization procedure in terms of the number and location of outriggers, etc., using currently
+available specialized engineering software further increases the system’s efﬁciency [18]. Nonetheless,
+the structural efﬁciency of the core-outrigger system as an interior structure cannot exceed that of some
+of the most efﬁcient exterior structures such as those with large perimeter diagonals [19]. However,
+another reason the core-outrigger system is suggested for tall buildings up to about 150 stories, which is
+in fact taller than the suggested story heights for many exterior systems, and actually used for many
+supertall buildings today, is that it is architecturally more ﬂexible for façade design.
+Buttressed core is added as a new type in the interior system. Though this system is essentially
+an extension of the concrete shear wall core system, its signiﬁcance as structural systems for some of
+today’s tallest buildings in the world is recognized as a new system in the chart. For extremely tall
+buildings, structural systems cannot be conﬁgured independently without considering building forms.
+To maintain structural efﬁciency, it is important to keep reasonable aspect ratios for extremely tall
+buildings such as those whose heights are close to or over 1 km. Therefore, the width of the building has
+to become larger as it becomes taller and this condition makes very deep interior space uncomfortable
+for users, especially due to the lack of natural daylight away from the perimeter, when common
+squarish plans are used. To resolve this issue, building plans can be conﬁgured to have multiple wing
+spaces of reasonable spatial depths branched from the central area which has a central structural core
+that extends as shear walls into the wing spaces to better structure the overall plan conﬁguration. Tall
+buildings of this conﬁguration typically have three wings copying a tripod representing the basic stable
+system in combination with tapered forms for better structural and architectural performance. Concrete
+core shear walls extended to the wing spaces of the building are further stiffened by additional shear
+walls perpendicular to them as in the Burj Khalifa and Jeddah Tower or outrigger systems as in the
+Wuhan Greenland Center [20,21]. Though these architecture-integrated structural conﬁgurations are
+very efﬁcient for exceedingly tall buildings, ﬂexibility in space use is limited to a large degree due to
+the speciﬁc forms required.
+Different from all the other system diagrams, the buttressed core system is applied with a
+Y-shaped or triangular plan with three wings. In fact, similar forms are one of the recognizable trends
+in today’s supertall building design. Among the 50 tallest buildings in the world including those
+under construction such as the Jeddah Tower, eight of them (16%) have triangular form plans. All of
+these eight buildings are over 400 m tall and are already built or under construction since 2010.
+
+--- PAGE 12 ---
+Buildings 2018, 8, 104 12 of 34
+3.2. Narrative of Exterior Structures
+A tubular system employs a perimeter structural conﬁguration responding to lateral loads as a
+three-dimensional frame that acts as a hollow tube cantilevering out from the ground. In a framed tube
+the perimeter columns are very closely spaced and connected by deep spandrels at ﬂoor levels. It is
+a powerful structural system as it is highly efﬁcient in maximizing the overturning capacity of the
+building and allows ﬂexibility in interior planning.
+Braced tube systems in the authors’ previous chart of 2007 are further categorized into conventional
+braced tubes, braced tubes without interior columns and braced megatubes.Braced tubes without interior
+columns are an extension of the conventional braced tube that has interior columns. While this system
+exists in both the original Khan’s and the revised charts in this paper, it has not been applied yet to any
+major tall building. In this system, the perimeter braced tube carries not only lateral but also the entire
+gravity loads, which apply compression on the windward side thereby reducing uplift forces and
+reduce the overturning effect on the building. Consequently, the system can be taller than a regular
+braced tube building with interior columns, and recommended up to about 150 stories. However, the
+system requires very long span ﬂoor structures which must span the entire building width. This may
+be very challenging for practical application. In addition, while the system is suitable for supertall
+buildings, it precludes the provision for a second line of defense against any structural danger triggered
+by the damage in the perimeter braced tube caused by deliberate or accidental external impact.
+Braced megatubes are primarily composed of corner megacolumns and large diagonal braces
+between them. This system is more efﬁcient than the traditional braced tubes and consequently
+recommended for taller buildings up to about 170 stories because it provides substantially greater
+bending rigidity against overturning moments. Though the enhanced structural efﬁciency of the
+braced megatubes was already conceived by Khan decades ago [22], their actual applications are only
+to recent tall buildings of extreme heights.
+For very tall structures, a single framed tube is not adequate since the width of the building should
+be large to maintain a reasonable height-to-width aspect ratio. The wider the structure becomes, its
+shear lag property increases, and consequently the efﬁciency of the system is considerably diminished.
+This problem can be resolved by bundling a few single tubes that was conceived as an improvisation
+of the single tube for the design of Sears Tower (now called Willis Tower) of 1974 in Chicago and the
+new system came to be known as a bundled tube system.
+Diagrids, which have their origin in Sukhov Tower of 1922 in Moscow and IBM Building (now
+called United Steelworkers Building) of 1963 in Pittsburgh, PA, gained popularity during the last two
+decades [23]. Performance characteristics of diagrids are similar to those of the braced tubes although
+they are visually two different systems. Diagrids are categorized into two different types of uniform
+and varying-angle diagrids. A uniform-angle diagrid structure designed with an optimal angle is
+efﬁcient for tall buildings up to about 110 stories with their height-to-width aspect ratio of about 7,
+while varying angle diagrids with diagonals placed at gradually steeper angles toward the base could
+be more efﬁcient than uniform angle diagrids for even taller buildings with their aspect ratios greater
+than about 7 and suitable for tall buildings up to about 130 stories [24].
+While the tube-in-tube system is shown only for reinforced concrete structures in original Khan’s
+charts, many different combinations are possible with different tubular structures employing different
+structural materials. Framed tube, braced tube and diagrids can be used to constitute exterior tubes
+and they, in addition to the reinforced concrete core, can also be used for interior tubes. In the
+expanded charts, the tube-in-tube system incorporating the perimeter steel framed tube and concrete
+core represents many different possible combinations. The tube-in-tube system is a combination of the
+interior and exterior structures, though the structural efﬁciency of the exterior tube is typically much
+greater, especially when it is either braced tube or diagrids, than that of the interior tube. Therefore, this
+type of structural system can be categorized as an exterior structure as shown in the expanded chart.
+In space trusses the principal load-carrying system comprises three-dimensional trussed structures.
+A well-known example is Hong Kong’s 72-story Bank of China Building in which both gravity
+
+--- PAGE 13 ---
+Buildings 2018, 8, 104 13 of 34
+and lateral loads ﬂow through the trusses and are transferred to the composite corner columns of
+substantial sizes.
+Superframes are typically large interconnected boxes, each of the boxes several stories high, set
+over one another. Each box comprises large beams and columns that are internally strengthened
+with lattices or trusswork. Superframes can have different forms. The superframe in the authors’
+previous chart of 2007 is further categorized in this paper into stand-alone superframe and superframed
+conjoined tower structure which is a conceptual expansion and modiﬁcation of stand-alone superframe.
+Conjoined supertall towers are a relatively new architectural phenomenon [25]. When the superframe
+idea is applied to conjoined towers composed of multiple towers, their heights can be increased
+very efﬁciently by structurally connecting the towers. In this way, structural depths of the conjoined
+towers are not deﬁned by the depths of the individual towers but can be deﬁned by the depths of the
+group of the conjoined buildings. This architecture-integrated structural concept can be suggested
+for conjoined towers up to about 250 stories and even more. Such systems can be placed in several
+city blocks interconnected by bridges thereby creating a lively self-contained vertical city-in-a-city for
+work, commerce, living, and recreation.
+Relationship of structural systems with the aesthetic expression of tall buildings is of crucial
+importance. This is where the architect and the structural engineer need collaborative effort. Among
+other attributes, a tall building’s aesthetic quality is a critical one about how the tall building declares
+itself by demonstrating how it was built, how it remains stable, how it functions, how it reﬂects culture
+and tradition, and how it responds to urban and even global contexts. The building’s appearance
+is inﬂuenced by the architect’s selection of the building form and façade, whether it will be more
+of a decorative covering over the architecture-driven form or the honest expression of the structure
+showing its logical form and load path or will include some deconstructive or rare high-tech features.
+With exterior systems the structure can be disclosed on the façade in a logical manner in the spirit of
+an artist; structural expression then becomes the architectural expression of the building. With interior
+systems, this notion of structural expressionism takes a back seat, but present-day architects generally
+prefer this approach as it provides them more freedom to articulate the unobstructed façade in a way
+they choose.
+4. Extreme Engineering of Structural Systems
+Buildings of extreme height demand extreme engineering measures. Extreme engineering for tall
+buildings is characterized by the technical challenges related to constructing megascale and highly
+innovative skyscrapers that aspire to reach for the sky defying the ﬁerce natural forces of gravity, wind
+and earthquake. To meet the demands imposed by their extreme height as well as the challenges
+associated with excessive gravity and lateral loads applied on them, creativity in their structural design
+becomes a necessity. Many of the structural systems of contemporary supertalls and megatalls having
+their origin in basic structural systems devised earlier are therefore modiﬁed with improvements
+and reﬁnements incorporating the latest design and technological advancements. In the following,
+signiﬁcant recent trends of some of these structural systems are discussed with example buildings.
+4.1. Resurgence of T ubular Structures
+Major tubular or modiﬁed tubular buildings like the Sears Tower (now called Willis Tower) and
+the John Hancock Center (now called 875 North Michigan Avenue) in Chicago and demolished World
+Trade Center in New York were built prior to 1980s; they all have rectilinear plans [26]. During this
+time, tall building architecture began featuring nonrectangular plans, multiple stepbacks, distinctive
+tops, tall and open entry lobbies, and underground parking. These features often place a cost premium
+on closely spaced columns employed in tubular systems or become incompatible with the tubular
+concept. As a result, structural engineers began to experiment with new ideas to devise other solutions
+for structural schemes of tall buildings. Nonetheless, the tubular systems have yet continued to evolve
+to better meet today’s diverse structural and architectural requirements. This section presents the
+
+--- PAGE 14 ---
+Buildings 2018, 8, 104 14 of 34
+most recent applications of tubular structures which evolved after the high point of tubular tall and
+supertall buildings in the late 1960s and 1970s. The original development of the various tubular
+systems by Khan has lately reopened the era of supertall buildings with greater structural efﬁciency.
+Other structural systems for supertall and megatall buildings of today and those poised for the future
+are also presented in the subsequent sections.
+Among the framed, braced and bundled tube systems, the braced tube system with large perimeter
+diagonals is the most efﬁcient one in general [ 27]. As envisioned by Fazlur Khan as “the ultimate
+possible improvement of the structural efﬁciency” [22], and proposed also by William LeMessurier
+for his theoretical study of the 207-story tall Erewhon Center [28], the best column arrangement in a
+square ﬂoor plan of a tall building is four large corner columns with X bracings between two corner
+columns on the same side to provide maximum lateral stiffness. Compared to the typical braced tube
+composed of equally spaced multiple columns on each façade plane, this four-corner megacolumn
+arrangement provides about 25% greater lateral stiffness for a 100-story building with an aspect ratio
+of about 7 [ 19]. However, one important issue of this case with only corner megacolumns on the
+perimeter is that it requires a more sophisticated system to carry gravity loads which must be carried
+also by the four megacolumns.
+This idea of a modiﬁed braced tube with corner megacolumns and a reasonably good solution
+for transferring gravity loads has been employed for recent supertall buildings and they are classiﬁed
+as braced megatubes in this paper. In the 597-m tall 128-story Goldin Finance 117 building currently
+under construction in Tianjin, four corner megacolumns in conjunction with large perimeter braces
+carry lateral loads very efﬁciently (Figure 4). The cross-sectional area of the hexagonal composite
+megacolumns varies from enormously large 45 m 2 at the base to 5.4 m 2 at the top. Large X-braces
+composed of welded steel box sections are placed between the megacolumns over the entire building
+height to form a braced megatube. The 34 m × 32 m composite core also participates in providing
+lateral stiffness, resulting in a tube-in-tube system [29]. As is common in the tube-in-tube system, the
+exterior braced megatube provides greater lateral stiffness in this building. In terms of carrying gravity
+loads, there are additional small gravity columns between the corner megacolumns. The gravity loads
+in these gravity columns are transferred to the megacolumns through the belt trusses installed between
+the megacolumns at every about 15 stories in relation to the module height of the perimeter X bracings.
+The connections between the gravity columns and transfer belt trusses are made in such a way that
+the progressive collapse can be prevented when some of the gravity columns within the module are
+seriously damaged. The gravity columns between the transfer belt trusses are provided with vertically
+slotted connections with the top trusses. Therefore, these columns supported by the bottom trusses
+carry the ﬂoor loads entirely by compression in normal cases, but some of the columns toward the top
+trusses change to tension columns when any column failure occurs within the module.
+While the arrangement of corner megacolumns establishes one of the most efﬁcient lateral load-
+resisting systems, it is obstructive for viewing, particularly impacting the coveted interior corner spaces
+of the building. In fact, this was a concern when the Goldin Finance 117 was engineered. In the 528-m
+tall 108-story Citic Tower (formerly known as China Zun Tower), also currently under construction in
+Beijing, a very similar structural concept was used [30,31]. However, the corner megacolumns of the
+Citic Tower are split into two following the rounded square-shaped ﬂoor plans, to provide column-free
+corner space. Though this conﬁguration with paired megacolumns around the corners does not
+provide the same level of stiffness provided by single corner megacolumns when the same amounts
+of structural materials are used, it produces more desirable architectural result. The conﬁguration of
+the gravity columns and transfer belt trusses in the Citic Tower is very similar to that in the Goldin
+Finance 117.
+
+--- PAGE 15 ---
+Buildings 2018, 8, 104 15 of 34
+Buildings 2018, 8, x FOR PEER REVIEW  15 of 34 
+ 
+Figure 4. Goldin Finance 117 in Tianjin (Source: Wikipedia). 
+While the arrangement of corner megacolumns establishes one of the most efficient lateral load- 
+resisting systems, it is obstruct ive for viewing, particularly impacting the coveted interior corner 
+spaces of the building. In fact, this was a concer n when the Goldin Finance 117 was engineered. In 
+the 528-m tall 108-story Citic Tower (formerly kn own as China Zun Tower), also currently under 
+construction in Beijing, a very similar structur al concept was used [30,31]. However, the corner 
+megacolumns of the Citic Tower are split into two following the rounded square-shaped floor plans, 
+to provide column-free corner space. Though this configuration with paired megacolumns around 
+the corners does not provide the same level of st iffness provided by single corner megacolumns 
+when the same amounts of structural materials are used, it produces more desirable architectural 
+result. The configuration of the gravity columns and transfer belt trusses in the Citic Tower is very 
+similar to that in the Goldin Finance 117. 
+Though framed tubes developed in the 1960s were used as a very efficient structural system for 
+many tall buildings of the 1970s and 1980s, they were not widely used during the following decades 
+because of the closely spaced perimeter columns in terfering with the façade design significantly. 
+However, framed tubes are employed again for some of the recent supertall residential towers, such 
+as the 426-m tall 432 Park Avenue in New York (Figure 5) and 445-m tall Marina 106 in Dubai [32]. 
+While tall buildings were predominantly commercial office towers until even the late 20th century, 
+beginning from the 21st century the number of re sidential towers has been greatly increasing. For 
+residential tall buildings whose floors are typicall y composed of many separate rooms, smaller 
+perimeter openings of the framed tube system co u l d  b e  w e l l  i n t e g r a t e d  w i t h  t h e  f l o o r  p l a n s  a n d  
+corresponding façade design. 
+In fact, the abovementioned revival of framed  tubes in conjunction with ever-increasing 
+residential supertall buildings in recent years ty pically produces tube-in- tube structures because 
+these buildings usually have reinforced concrete co res which structurally perform as inner tubes. If 
+well integrated with residential plan layouts composed of multiple small spaces, the tube-in-tube 
+structural system could even further be develope d into more efficient bu ndled tubes. The bundled 
+tube system used for the Sears Tower is a very ef ficient structural system for supertall buildings. 
+However, the bundled tube system ends up with interior columns which diminish flexibility in 
+interior space layouts and consequently the system is not that desirable for most of today’s office 
+Figure 4. Goldin Finance 117 in Tianjin (Source: Wikipedia).
+Though framed tubes developed in the 1960s were used as a very efﬁcient structural system for
+many tall buildings of the 1970s and 1980s, they were not widely used during the following decades
+because of the closely spaced perimeter columns interfering with the façade design signiﬁcantly.
+However, framed tubes are employed again for some of the recent supertall residential towers,
+such as the 426-m tall 432 Park Avenue in New York (Figure 5) and 445-m tall Marina 106 in
+Dubai [32]. While tall buildings were predominantly commercial ofﬁce towers until even the late 20th
+century, beginning from the 21st century the number of residential towers has been greatly increasing.
+Fo residential tall buildings whose ﬂoors are typically composed of many separate rooms, smaller
+perimeter openings of the framed tube system could be well integrated with the ﬂoor plans and
+corresponding façade design.
+In fact, the abovementioned revival of framed tubes in conjunction with ever-increasing residential
+supertall buildings in recent years typically produces tube-in-tube structures because these buildings
+usually have reinforced concrete cores which structurally perform as inner tubes. If well integrated
+with residential plan layouts composed of multiple small spaces, the tube-in-tube structural system
+could even further be developed into more efﬁcient bundled tubes. The bundled tube system used for
+the Sears Tower is a very efﬁcient structural system for supertall buildings. However, the bundled
+tube system ends up with interior columns which diminish ﬂexibility in interior space layouts and
+consequently the system is not that desirable for most of today’s ofﬁce spaces. In residential towers,
+however, the bundled tube system with interior columns and/or walls could potentially be articulated
+and well integrated with various types of residential function.
+The tube system gradually went out of favor from around the advent of postmodern style of tall
+buildings in the early 1980s. Khan lamented just before his death in a paper that was posthumously
+published, but predicted the return of this and other systems based on structural logic [33]. It has lately
+made new inroads validating Khan’s prediction. While many other systems are also widely used for
+tall buildings today, the tubular system still provides one of the most efﬁcient structural concepts with
+its powerful structural rationale.
+
+--- PAGE 16 ---
+Buildings 2018, 8, 104 16 of 34
+Buildings 2018, 8, x FOR PEER REVIEW  16 of 34 
+spaces. In residential towers, however, the bundled tube system with interior columns and/or walls 
+could potentially be articulated and well integrated with various types of residential function. 
+The tube system gradually went out of favor from around the advent of postmodern style of tall 
+buildings in the early 1980s. Khan lamented just before his death in a paper that was posthumously 
+published, but predicted the return  of this and other systems based on structural logic [33]. It has 
+lately made new inroads validating Khan’s predic tion. While many other systems are also widely 
+used for tall buildings today, the tubular system st ill provides one of the most efficient structural 
+concepts with its powerful structural rationale. 
+ 
+Figure 5. 432 Park Avenue in New York (photograph by Kyoung Sun Moon). 
+4.2. Adaptability of Core-Outrigger Structures 
+The core-outrigger system, being an interior stru cture, has been adaptable to a great range of 
+heights. The earliest known pioneering tall building in reinforced concrete that was structured with 
+the core-outrigger system was by Pierre Luigi Nerv i and Luigi Moretti [4]. It is the 190-m tall 
+47-story Place Victoria Building (now called the Stock Exchange Building) of 1964 in Montreal. The 
+core-outrigger system was later employed by Fazlur  Khan in the structural system of the 41-story 
+BHP House (now called 140 William Street) of 197 2 in Melbourne and the 42 -story First Wisconsin 
+Center (now called U.S. Bank Center) of 1973 in Milwaukee [34]. Khan used belt trusses connected to 
+the core with outriggers, although  megacolumns in the perimeter ca n also be used to connect the 
+outriggers to the core as was done in the Place Victoria Building. He included the belt truss system 
+that implied a core-outrigger concept in his chart wi th a proposed height limi t of 60 stories but did 
+not include core-outriggers with megacolumns (Figure 2). 
+The main structural advantages of core-outrigger system are that the perimeter framing system 
+may consist of simple beam-column connections wi thout the need for expensive rigid-frame-type 
+framing joints [35]. It is also amenable to steel, concrete and composite (i.e., mixed steel-concrete) 
+construction, which is so pervasive for contempora ry tall, supertall, and megatall buildings. When 
+provided with belt trusses, differential column shortening is reduced by these horizontal trusses. Its 
+disadvantages are that the outriggers interface with occupiable or rental space and cause some 
+disruption in the erection process. Usually, the outrigger floors are used for mechanical levels or 
+refuge floors and careful structural planning is carried out by developing clear erection guidelines. 
+It, however, gives the architect the flexibility of selecting exterior column spacing thereby allowing 
+Figure 5. 432 Park Avenue in New York (photograph by Kyoung Sun Moon).
+4.2. Adaptability of Core-Outrigger Structures
+The core-outrigger system, being an interior structure, has been adaptable to a great range of
+heights. The earliest known pioneering tall building in reinforced concrete that was structured with the
+core-outrigger system was by Pierre Luigi Nervi and Luigi Moretti [4]. It is the 190-m tall 47-story Place
+Victoria Building (now called the Stock Exchange Building) of 1964 in Montreal. The core-outrigger
+system was later employed by Fazlur Khan in the structural system of the 41-story BHP House (now
+called 140 William Street) of 1972 in Melbourne and the 42-story First Wisconsin Center (now called U.S.
+Bank Center) of 1973 in Milwaukee [34]. Khan used belt trusses connected to the core with outriggers,
+although megacolumns in the perimeter can also be used to connect the outriggers to the core as was
+done in the Place Victoria Building. He included the belt truss system that implied a core-outrigger
+concept in his chart with a proposed height limit of 60 stories but did not include core-outriggers with
+megacolumns (Figure 2).
+The main structural advantages of core-outrigger system are that the perimeter framing system
+may consist of simple beam-column connections without the need for expensive rigid-frame-type
+framing joints [35]. It is also amenable to steel, concrete and composite (i.e., mixed steel-concrete)
+construction, which is so pervasive for contemporary tall, supertall, and megatall buildings.
+When provided with belt trusses, differential column shortening is reduced by these horizontal
+trusses. Its disadvantages are that the outriggers interface with occupiable or rental space and cause
+some disruption in the erection process. Usually, the outrigger ﬂoors are used for mechanical levels or
+refuge ﬂoors and careful structural planning is carried out by developing clear erection guidelines.
+It, however, gives the architect the ﬂexibility of selecting exterior column spacing thereby allowing
+for a relatively unhindered façade and varied aesthetic patterns. This system has lately been very
+popular and its use is widespread. The clear reasons for this are that the architects can experiment with
+various options for the façade, as the outriggers can be accommodated in the buildings in varied forms
+such as trusses, Vierendeels, walls, virtual outriggers, etc. and fashions in terms of layout, spacing,
+relationship with the core, etc.
+
+--- PAGE 17 ---
+Buildings 2018, 8, 104 17 of 34
+The tallest building structurally designed primarily with the core-outrigger system is the 729-m
+tall 137-story Suzhou Zhongnan Center in Suzhou, China. The project is currently on hold, but when
+completed it will become the tallest building in the country and third tallest building in the world
+only after the Jeddah Tower currently under construction and Burj Khalifa [36]. The square-shaped
+composite core at lower levels with its side dimension of 35 m is designed to carry most of the lateral
+shear forces and partial overturning moments for this vertically stretched slender pyramidal shape
+building. Five sets of two-story tall steel outrigger trusses are extended from the core and connected to
+the eight concrete megacolumns, which carry most of the overturning moments. The megacolumns
+on each side and additional four large corner columns are connected by two-story tall double layer
+belt trusses at the ﬁve outrigger levels, which are integrated with mechanical and refuge ﬂoors,
+and four other levels mostly between the outrigger levels to form an exterior mega-frame altogether,
+which provides supplementary lateral stiffness. To control wind-induced acceleration, this building
+will also have a 750-ton tuned mass damper and 600-ton tuned sloshing damper integrated with its
+ﬁre water tank near the top [37,38]. Viscous dampers are also planned to be installed in this building
+to dissipate seismic energy during earthquakes.
+While various damping mechanisms can be incorporated in tall buildings structured with
+core-outrigger systems, damping mechanisms have also been directly integrated with the outriggers in
+some of the recent supertall buildings [39,40]. In the 393-m tall 67-story China Resources Headquarters
+which is originally designed with reinforced concrete core and perimeter steel framed tube, it was
+found that the building needs either stiffer primary structure or supplementary damping during the
+construction. Since it was very difﬁcult to stiffen the building under construction, a total of eight
+outriggers were placed between levels 47 and 49 [41]. Customized viscous dampers are installed in
+the connections between the tips of the outrigger and perimeter columns in a vertical direction so the
+wind-induced vibrations and accelerations can be signiﬁcantly reduced to acceptable levels (Figure 6).
+Buildings 2018, 8, x FOR PEER REVIEW  17 of 34 
+for a relatively unhindered façade and varied aest hetic patterns. This system  has lately been very 
+popular and its use is widespread. The clear reasons for this are that the architects can experiment 
+with various options for the façade, as the outr iggers can be accommodated in the buildings in 
+varied forms such as trusses, Vierendeels, walls, virtual outriggers, etc. and fashions in terms of 
+layout, spacing, relationship with the core, etc. 
+The tallest building structurally designed primarily with the core-outrigger system is the 729-m 
+tall 137-story Suzhou Zhongnan Center in Suzhou, China. The project is currently on hold, but when 
+completed it will become the tallest building in the country and third tallest building in the world 
+only after the Jeddah Tower currently under constr uction and Burj Khalifa [36]. The square-shaped 
+composite core at lower levels with its side dimension of 35 m is designed to carry most of the lateral 
+shear forces and partial overturning moments for th is vertically stretched slender pyramidal shape 
+building. Five sets of two-story tall steel outrigger trusses are extended from the core and connected 
+to the eight concrete megacolumns, which carry most of the overturning moments. The 
+megacolumns on each side and additional four large corner columns are connected by two-story tall 
+double layer belt trusses at the five outrigger levels, which are integrated with mechanical and 
+refuge floors, and four other levels mostly betw een the outrigger levels to form an exterior 
+mega-frame altogether, which provides supplementary  lateral stiffness. To control wind-induced 
+acceleration, this building will also have a 750-t on tuned mass damper and 600-ton tuned sloshing 
+damper integrated with its fire water tank near the top [37,38]. Viscous dampers are also planned to 
+be installed in this building to dissipate seismic energy during earthquakes. 
+While various damping mechanisms can be incorporated in tall buildings structured with 
+core-outrigger systems, damping mechanisms have also been directly integrated with the outriggers 
+in some of the recent supertall buildings [39,40 ]. In the 393-m tall 67-story China Resources 
+Headquarters which is originally designed with reinforced concrete core and perimeter steel framed 
+tube, it was found that the building needs eith er stiffer primary structure or supplementary 
+damping during the construction. Since it was very difficult to stiffen the building under 
+construction, a total of eight outr iggers were placed between levels 47 and 49 [41]. Customized 
+viscous dampers are installed in the connections between the tips of the outrigger and perimeter 
+columns in a vertical direction so the wind-induced vibrations and accelerations can be significantly 
+reduced to acceptable levels (Figure 6). 
+ 
+Figure 6. Damped outrigger (© Arup). 
+The 355-m tall 79-story Raffles City Chongqin T3N and T4N in Chongqin, China are very 
+slender buildings currently under construction in a high seismic region wi th their height-to-width 
+aspect ratio of 9.4. The structural system for this  building consists of concrete core-outriggers with 
+steel corner megacolumns and secondary frames be tween them. To effectively carry both the wind 
+and seismic loads, composite outriggers are used at four levels in this building. Concrete outriggers 
+are extended out from the concrete core to diagonally connect them to the steel corner megacolumns. 
+Figure 6. Damped outrigger (© Arup).
+The 355-m tall 79-story Rafﬂes City Chongqin T3N and T4N in Chongqin, China are very slender
+buildings currently under construction in a high seismic region with their height-to-width aspect ratio
+of 9.4. The structural system for this building consists of concrete core-outriggers with steel corner
+megacolumns and secondary frames between them. To effectively carry both the wind and seismic
+loads, composite outriggers are used at four levels in this building. Concrete outriggers are extended
+out from the concrete core to diagonally connect them to the steel corner megacolumns. There are steel
+plate shear links where the concrete outriggers and steel megacolumns are connected [ 42]. During
+normal wind and low seismic activities, the composite joined outrigger system provides the required
+stiffness to carry the applied loads. In the events of moderate or severe earthquakes, however, these
+shear links act as fuses dissipating the seismic energy thereby saving other structural components.
+
+--- PAGE 18 ---
+Buildings 2018, 8, 104 18 of 34
+Once the earthquake is over, any damaged shear links can be replaced. Another example with a
+similar design approach in a high seismic region can be found in the proposed 638-m tall 113-story
+Signature Tower in Jakarta. The structural conﬁguration of the building originally proposed was
+very similar to that of the previously discussed Suzhou Zhongnan Center with steel outrigger trusses.
+As a design alternative, however, concrete outrigger walls with viscoelastic coupling dampers (VCDs)
+between the outriggers and megacolumns are proposed for enhanced seismic performance [ 43,44].
+The steel connecting elements of the VCDs act as fuses in this case. VCDs are also proposed in the
+coupled concrete core walls of this building in place of the conventional diagonally reinforced concrete
+coupling beams. A similar design principle was used for the 335-m 73-story Wilshire Grand Center
+in Los Angles, another supertall building in a high seismic zone. Instead of steel-plate fuse links or
+VCDs, buckling restrained braces were used for diagonal members of the steel outrigger trusses in this
+building [45]. Buckling-restrained braces are designed to remain elastic under service loads and yield
+to absorb seismic energy during severe earthquakes.
+To satisfy both wind and seismic design requirements, the core-outrigger system is also used as
+a main component of dual systems as in the case with the 508-m tall 101-story Taipei 101 in Taiwan
+well known for both winds and earthquakes. The building was designed based on the stiffness
+requirements against winds ﬁrst and the design was reﬁned for seismic ductility and strength [46].
+Eventually, a project-speciﬁc dual system approach was developed. The primary system is the stiff
+braced-core supported outrigger system. Within and adjacent to the stiff outrigger system, steel girders
+including some of the dog bone sections were fully moment-connected to the columns to develop
+special moment frame action as the secondary system if needed in a major seismic event. For these
+special moment-resisting frames within the core, some of the lateral bracings were omitted.
+Another variation in the core-outrigger system is the so-called “virtual outrigger”,
+which overcomes the conventional system’s disadvantageous construction delay at outrigger levels [47].
+The term was ﬁrst coined by Nair [48]. This system works with belt trusses or belt walls connected
+to the core through stiff diaphragm ﬂoor slabs with no conventional outrigger elements [ 49]. Early
+examples include the never-completed 77-story Plaza Rakyat Ofﬁce Tower in Kuala Lumpur and
+the Tower Palace Three of 2004 in Seoul. The Tower Palace was originally designed as a 93-story
+building with a conventional core-outrigger system. However, the building was eventually reduced
+to a 73-story tower and the decision was made to remove outrigger walls and only retain belt walls.
+By doing so, the desired structural performance was met, construction was expedited, and no interior
+space was occupied by outrigger walls. More recent examples designed with the virtual outrigger
+concept include the 279-m tall 69-story Tore KOI of 2017 in San Pedro Garza García in Mexico. Since
+the virtual outrigger system in this building engages the perimeter columns with only belt walls
+through the ﬂoor slabs at the top and bottom of the belt structures without outriggers, these slabs were
+designed as thicker and stiffer slabs than those on typical ﬂoors [ 49]. Nonetheless, the conventional
+outrigger system with outrigger trusses or outrigger walls provides superior structural performance
+than the virtual outriggers. With their advantageous aspects over the conventional outriggers, however,
+the number of virtual outriggers can be more easily increased if desired to enhance their structural
+performances [47].
+There is also a potential advantageous use of core-outriggers for tall buildings in relation to
+contemporary architectural design trends including the current trend of complex-shaped tall buildings,
+including tilted ones such as the proposed Signature Towers in Dubai by the late architect Zaha Hadid.
+It is really difﬁcult, if not impossible, to ﬁnd any other structural systems which can provide greater
+lateral stiffness in tilted tall buildings compared to the conventional vertical ones other than the
+core-outrigger system (Figure 7). When appropriately designed and employed, lateral stiffness of the
+core-outrigger system can be greater in tilted tall buildings than in an equivalent straight tower because
+of the triangulation of the major system components, i.e., vertical core, horizontal outrigger trusses
+and tilted megacolumns [50,51]. As the number of complex-shaped tall buildings keeps increasing
+
+--- PAGE 19 ---
+Buildings 2018, 8, 104 19 of 34
+throughout the world in this age of pluralistic architectural style, it is important to ﬁnd efﬁcient
+structural solutions for these tall buildings.
+Buildings 2018, 8, x FOR PEER REVIEW  19 of 34 
+stiffness of the core-outrigger system can be greater in tilted tall buildings than in an equivalent 
+straight tower because of the triangulation of th e major system components, i.e., vertical core, 
+horizontal outrigger trusses and tilted megacolumns [50,51]. As the number of complex-shaped tall 
+buildings keeps increasing throughout the world in this age of pluralistic architectural style, it is 
+important to find efficient structural solutions for these tall buildings. 
+ 
+Figure 7. Tilted core-outrigger structure. 
+While perimeter megacolumns of core-outrigger structures are typically not explicitly 
+expressed on the building facades, those in the 20 6-m tall Pabellon M in Monterrey, Mexico, are 
+exceptions. Unlike typical megacolumns placed behind the curtainwalls, the reinforced concrete 
+megacolumns in the Pabellon M are placed in such a way that about 50% of each megacolumn is 
+inside the glass curtainwall façade planes and another 50%, outside [52,53]. Therefore, the structural 
+depth of the building against lateral loads becomes even greater and at the same time the exposed 
+concrete-finished megacolumns perform as an important façade design component. While one of the 
+main motivations of the widespread use of outrigger structures in recent years was their ability to 
+hide the major lateral load resisting components on the building facades thereby wittingly or 
+unwittingly inhibiting the building’s structural expression, the systems’ potential expressive power 
+as an aesthetic feature has also been explored through some of the recent tall and supertall buildings. 
+4.3. Uniform-Angle vs. Varying-Angle Diagrids 
+The diagrid of the present time which has also ga ined acceptance is an exterior system with a 
+large number of diagonal elements crisscrossing at nodes creating a lattice-like appearance in which 
+the columns are eliminated. The close diagrid arra ngement creates an in-plane stiff shell-like 
+structural shear membrane in the perimeter. It was extensively studied and discussed from different 
+perspectives [3,23,54–56]. Both gravity and lateral loads can be carried by the diagrid system. 
+Although structural analysis could be readily done for these structures with many slanted members 
+and more complicated nodes due to the availability of sophisticated analysis software, detailing and 
+fabrication of the nodal connections initially posed a significant challenge for the structural 
+Figure 7. Tilted core-outrigger structure.
+While perimeter megacolumns of core-outrigger structures are typically not explicitly expressed
+on the building facades, those in the 206-m tall Pabellon M in Monterrey, Mexico, are exceptions.
+Unlike typical megacolumns placed behind the curtainwalls, the reinforced concrete megacolumns
+in the Pabellon M are placed in such a way that about 50% of each megacolumn is inside the glass
+curtainwall façade planes and another 50%, outside [ 52,53]. Therefore, the structural depth of the
+building against lateral loads becomes even greater and at the same time the exposed concrete-ﬁnished
+megacolumns perform as an important façade design component. While one of the main motivations
+of the widespread use of outrigger structures in recent years was their ability to hide the major lateral
+load resisting components on the building facades thereby wittingly or unwittingly inhibiting the
+building’s structural expression, the systems’ potential expressive power as an aesthetic feature has
+also been explored through some of the recent tall and supertall buildings.
+4.3. Uniform-Angle vs. Varying-Angle Diagrids
+The diagrid of the present time which has also gained acceptance is an exterior system with
+a large number of diagonal elements crisscrossing at nodes creating a lattice-like appearance in
+which the columns are eliminated. The close diagrid arrangement creates an in-plane stiff shell-like
+structural shear membrane in the perimeter. It was extensively studied and discussed from different
+perspectives [3,23,54–56]. Both gravity and lateral loads can be carried by the diagrid system. Although
+structural analysis could be readily done for these structures with many slanted members and more
+complicated nodes due to the availability of sophisticated analysis software, detailing and fabrication of
+the nodal connections initially posed a signiﬁcant challenge for the structural engineers. This constraint
+has now been largely overcome. Some major advantages of this system are that it is well suited to recent
+complex-shaped tall buildings especially for freeform towers because the geometry of such towers
+can better be deﬁned with triangular planes naturally produced by diagrids without distortions [57],
+and being an exterior system, it is also cost-effective. The main disadvantage is that, unlike the
+core-outrigger system, the diagonals could be obstructive on the façade, although their slenderness
+
+--- PAGE 20 ---
+Buildings 2018, 8, 104 20 of 34
+largely minimizes this problem. Aesthetically speaking, the diagonals create an identiﬁable landmark
+quality of the building against the backdrop of the sky.
+Many diagrid buildings have been built throughout the world since the most expressive 46-story
+Hearst Tower of 2006 in New York. Vertical megacolumns and superdiagonals were used as the
+structural system of the building up to the ninth ﬂoor and its structural system changes to the diagrids
+from the 10th ﬂoor to the top. A diagrid angle of about 70 degrees was consistently used throughout
+the diagrid portion of the structure, and these uniform angle diagrids are boldly expressed on the
+building façade. The height-to-width aspect ratio of the Hearst Tower is about 5 and this diagrid angle
+is close to the optimal for diagrid tall buildings of this height and height-to-width aspect ratio range.
+The Hearst Tower worked as a prototype of many successors of uniform angle diagrids. The 439-m tall
+103-story Guangzhou International Finance Center is the tallest diagrid structure at this time and it
+can be considered as a uniform angle diagrids though there are some slight angle changes over the
+height due to the gently tapered form of the building (Figure 8).
+Buildings 2018, 8, x FOR PEER REVIEW  20 of 34 
+engineers. This constraint has now been largely overcome. Some major advantages of this system are 
+that it is well suited to recent complex-shaped tall buildings especially for freeform towers because 
+the geometry of such towers can better be define d with triangular planes naturally produced by 
+diagrids without distortions [57], and being an exte rior system, it is also cost-effective. The main 
+disadvantage is that, unlike the core-outrigger sy stem, the diagonals could be obstructive on the 
+façade, although their slenderness largely minimi zes this problem. Aesthetically speaking, the 
+diagonals create an identifiable landmark quality of the building against the backdrop of the sky.  
+Many diagrid buildings have been built thro ughout the world since the most expressive 
+46-story Hearst Tower of 2006 in New York. Vertical megacolumns and superdiagonals were used as 
+the structural system of the building up to the ni nth floor and its structural system changes to the 
+diagrids from the 10th floor to the top. A diagri d angle of about 70 degrees was consistently used 
+throughout the diagrid portion of the structure,  and these uniform angle diagrids are boldly 
+expressed on the building façade. The height-to-wi dth aspect ratio of the Hearst Tower is about 5 
+and this diagrid angle is close to the optimal for diagrid tall buildings of this height and 
+height-to-width aspect ratio range. The Hearst To wer worked as a prototype of many successors of 
+uniform angle diagrids. The 439-m tall 103-story Guangzhou International Finance Center is the 
+tallest diagrid structure at this time and it can be considered as a uniform angle diagrids though 
+there are some slight angle changes over the height  due to the gently tapered form of the building 
+(Figure 8). 
+ 
+Figure 8. Guangzhou International Finance Center (Source: Wikipedia). 
+As a major tall building lateral load resisting system with large perimeter diagonals, the 
+structural performance of the diagri ds is similar to that of the braced tubes. Both the systems carry 
+the lateral loads very efficiently by axial actions of their primary structural members. The main 
+compositional difference is that the conventional br aced tube is composed of vertical columns and 
+diagonals while the diagrids are composed of only  diagonals. Therefore, in the braced tubes, 
+overturning moments and lateral shear forces ar e primarily carried by verticals and diagonals 
+respectively, while the both as well as gravity loads are carried by only diagonals in diagrids. These 
+Figure 8. Guangzhou International Finance Center (Source: Wikipedia).
+As a major tall building lateral load resisting system with large perimeter diagonals, the structural
+performance of the diagrids is similar to that of the braced tubes. Both the systems carry the lateral
+loads very efﬁciently by axial actions of their primary structural members. The main compositional
+difference is that the conventional braced tube is composed of vertical columns and diagonals while
+the diagrids are composed of only diagonals. Therefore, in the braced tubes, overturning moments and
+lateral shear forces are primarily carried by verticals and diagonals respectively, while the both as well
+as gravity loads are carried by only diagonals in diagrids. These compositional and corresponding
+structural characteristics can lead to system speciﬁc optimizations.
+Like the braced tubes, if the diagrid tall buildings with a square or rectangular ﬂoor plan are
+designed with large corner vertical columns, the efﬁciency of the system could be further increased.
+However, this type of conﬁguration obstructs the valuable corner views from the interior, and is not
+considered as a pure diagrids in this paper because the system with corner columns and diagonal
+grids between them can still be considered as a braced tube. Alternatively, the diagrid angles could
+gradually be steeper toward the corners to accomplish similar structural advantage [58]. The 312-m
+tall CITIC Financial Center Tower 1 which is under construction in Shenzhen at this time is in a sense

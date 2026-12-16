@@ -1,0 +1,1019 @@
+--- PAGE 1 ---
+Academic Editor: Raffaele Barretta
+Received: 10 February 2025
+Revised: 21 March 2025
+Accepted: 17 April 2025
+Published: 21 April 2025
+Citation: Al-Kodmany, K.; Ali, M.M.
+High-Performance Tall Buildings: An
+Overview of Recent Developments.
+Encyclopedia 2025, 5, 53. https://
+doi.org/10.3390/
+encyclopedia5020053
+Copyright: © 2025 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license
+(https://creativecommons.org/
+licenses/by/4.0/).
+Review
+High-Performance Tall Buildings: An Overview of
+Recent Developments
+Kheir Al-Kodmany 1
+ and Mir M. Ali 2,*
+1 Department of Urban Planning, University of Illinois Chicago, Chicago, IL 60607, USA; kheir@uic.edu
+2 School of Architecture, University of Illinois Urbana-Champaign, Champaign, IL 61820, USA
+* Correspondence: mirali1@illinois.edu
+Abstract: The evolution of tall buildings has been shaped by distinct architectural styles,
+beginning around 1875 and progressing through various stylistic architectural movements.
+These changes were driven by advancements in structural engineering and digital design
+technologies, leading to greater experimentation with form and function. Energy and
+resource conservation of the late 20th century instigated a noteworthy focus on sustain-
+ability. Beyond that, the early 21st century saw a significant shift toward a new breed of
+tall buildings, a suitable architectural vocabulary for “high-performance” tall buildings,
+in which sustainability with a focus on energy efficiency is joined with the performance
+of other active and passive functional systems. This paper presents an overview of high-
+performance tall buildings by exploring key technologies, materials, innovations, safety,
+durability, and indoor environmental quality. Strategies that have emerged to address
+skyscrapers’ environmental and economic challenges are also crucial in such a building.
+It highlights the importance of optimizing and integrating building systems, improving
+energy efficiency, minimizing resource consumption, and ensuring long-term occupant
+health and productivity. Furthermore, this study identifies five key dimensions—structural
+materials and systems, energy-efficient design, high-performance façades, performance
+monitoring, and integrating building services systems—demonstrating how these factors
+contribute to environment-conscious urban development and resilient architectural and
+engineering design. It is concluded that these buildings are poised to redefine urban
+environments by leveraging advanced technologies, AI-driven management, IoT intercon-
+nectivity, health-focused elements, and climate resilience. Also, tall, high-performance
+buildings will be increasingly automated to an unknown limit, and AI will play a prominent
+role in the future.
+Keywords: high-performance tall buildings; structural systems; energy-efficient design;
+smart façade technologies; building performance monitoring; vertical transportation;
+building services systems
+1. Introduction
+Since the late 19th century, skyscrapers have symbolized architectural and engineering
+innovation, reflecting evolving styles, structural advancements, and urban development
+trends. Early skyscrapers, such as those in Chicago and New York, emerged at the inter-
+section of economic growth, urbanization, and technological breakthroughs, including the
+introduction of steel framing, elevators, and curtain wall systems [ 1]. Over time, these
+tall structures transitioned from monuments of economic power to symbols of stylistic
+and technological icons. The Modernist movement, led by architects such as Mies van der
+Encyclopedia 2025, 5, 53 https://doi.org/10.3390/encyclopedia5020053
+
+--- PAGE 2 ---
+Encyclopedia 2025, 5, 53 2 of 38
+Rohe, emphasized simplicity, minimalism, and functionality [ 2]. At the same time, the
+Postmodern era reintroduced ornamentation, historical references, and cultural narratives
+in skyscraper design [3].
+By the late 20th century, digital modeling and computational design advancements
+allowed architects to explore complex parametric forms, aerodynamic optimizations, and
+high-tech material innovations. This period saw the introduction of environmental sustain-
+ability principles, resulting in early green skyscrapers, such as the Commerzbank Tower
+(1997) in Frankfurt, 4 Times Square (1999) in New York, and Swiss Re (2003) in London.
+The ecological tall buildings of Ken Yeang further highlighted the role of bioclimatic design
+and vegetation-based sustainability in shaping high-rise architecture [4,5]. These and other
+early sustainable towers primarily focused on energy efficiency and environmental systems.
+Notably absent in these was a holistic, high-performance approach that integrates all critical
+building systems into a single, optimized framework [6].
+1.1. Recent Advancements and Research Gaps
+In the early 21st century, skyscraper design has shifted from a purely stylistic focus
+to a performance-driven paradigm, where energy efficiency, intelligent building systems,
+occupant well-being, and environmental impact define the success of a tall building. The
+emergence of Building Information Modeling (BIM), artificial intelligence (AI), innovative
+façade technologies, and advanced material science has enabled skyscrapers to achieve
+unprecedented levels of efficiency, sustainability, and resilience [7]. Notable examples of
+this shift include The Hearst Tower (2006) in New York, Burj Khalifa (2010) in Dubai, and
+Pearl River Tower (2013) in Guangzhou, all of which integrate cutting-edge structural,
+environmental, and technological innovations.
+However, despite these advancements, existing research remains fragmented and lacks
+a unified framework for appraising high-performance tall buildings. While some studies
+focus on structural systems and others emphasize sustainability and energy efficiency, there
+is a need for a comprehensive analysis that examines all key performance factors in an
+integrated manner [8]. This study seeks to bridge this knowledge gap by systematically
+evaluating high-performance skyscraper design, identifying key technological trends, and
+providing case study insights from contemporary towers. This paper does not address
+acoustics, siting, design, or construction.
+1.2. Objectives and Contributions of This Study
+This paper aims to define, analyze, and evaluate the key dimensions that characterize
+high-performance tall buildings. It identifies five critical factors that contribute to the
+efficiency, sustainability, and functionality of skyscrapers:
+• Structural Materials and Systems—optimizing materials and structural frameworks to
+enhance resilience, efficient load-sharing, and sustainability.
+• Energy-Efficient Design—integrating passive and active systems to reduce energy
+consumption and improve operational performance.
+• High-Performance Façades—developing intelligent, adaptive building envelopes that
+optimize occupant comfort, daylighting, and ventilation.
+• Monitoring of Performance—implementing real-time tracking systems, AI-driven
+diagnostics, and predictive maintenance technologies.
+• Integration of Building Services Systems—coordinating HVAC, vertical transportation,
+smart grids, and automation systems for seamless functionality.
+This study contributes to the growing knowledge of high-performance skyscraper
+design by synthesizing these dimensions into a cohesive framework. The research also
+examines notable case studies, including One World Trade Center (2014), Shanghai Tower
+
+--- PAGE 3 ---
+Encyclopedia 2025, 5, 53 3 of 38
+(2016), and the Spiral (2023), among others, to demonstrate how contemporary high-rises
+are evolving to meet urban, environmental, and technological demands. The findings aim
+to inform architects, engineers, urban planners, and policymakers on the best practices,
+challenges, and future directions in high-performance tall buildings.
+1.3. Methodology
+This exploratory study aims to understand the relationship between tall buildings
+and their overall performance, focusing on the role of advanced technologies in enhancing
+energy efficiency and other functional features. This research investigates the recent
+prevalence of high-performance tall building typology to accomplish this. This study
+relies heavily on dispersed knowledge gathered from available pre-existing publications
+and alternative sources. Notably, information from architectural magazines, conference
+proceedings, and industry reports has been utilized due to the scarcity of peer-reviewed
+academic journal articles.
+The authors undertook considerable effort to synthesize and summarize available
+critical information. The collected data were meticulously analyzed to identify recurring
+patterns, emerging trends, and underlying themes and ideals that holistically inform the
+design and performance of tall buildings. To contextualize these findings, illustrative
+case studies of selected projects are developed, highlighting best practices, innovative
+technologies, and their real-world implications. To achieve this, the research systematically
+explores the multi-dimensional aspects of tall buildings, encompassing data-driven design,
+operation, functionality, and sustainability. This approach facilitated the derivation of
+meaningful and insightful conclusions.
+2. Influence of the “Green Movement” on High-Performance
+Tall Buildings
+The “green movement” began from the notion of sustainability. Sustainability or
+sustainable development originated from an international political process emphasizing
+the environment around the human habitat and its future. Sustainability was brought
+up internationally at the 1972 UN Conference on the Human Environment. The Arab
+oil embargo of 1973 precipitated the energy shortage crisis and acted as a stimulus to do
+something about energy conservation. In 1989, the World Commission on Environment
+and Development (WCED), established by the UN, published “Our Common Future” [9].
+This movement thus became a global response to pressing environmental issues and has
+profoundly influenced how we design and construct tall buildings [6].
+Early skyscrapers were often symbols of resource-intensive urbanization, but today’s
+tall buildings strive to balance environmental responsibility with architectural ambition.
+The push for sustainable architecture has catalyzed a transformation in high-rise design,
+making sustainability a cornerstone rather than an afterthought. Global warming caused by
+carbon emissions, resulting in the threat of climate change, has added urgency about how
+tall buildings should be designed to be as sustainable as possible. An influential book by Al
+Gore in 2006 spurred the green movement, further underscoring the importance of consid-
+ering the global warming crisis [10]. In a detailed paper, Antony Wood discusses the pros
+and cons of sustainable tall buildings and emphasizes our environmental challenges [11].
+Green building certifications like LEED (Leadership in Energy and Environmental De-
+sign) and BREEAM (Building Research Establishment Environmental Assessment Method)
+are pivotal in this shift. These certification frameworks provide clear guidelines priori-
+tizing energy conservation, water efficiency, waste reduction, and indoor environmental
+quality, thereby incentivizing architects, developers, and investors to adopt greener prac-
+tices. A LEED-certified building, for instance, is recognized for meeting specific sustain-
+
+--- PAGE 4 ---
+Encyclopedia 2025, 5, 53 4 of 38
+ability criteria, enhancing its appeal to tenants and investors who value environmental
+stewardship [12].
+The green movement has redefined skyscrapers as platforms for environmental inno-
+vation, pushing architects to balance aesthetics and sustainability in high-rise design. These
+buildings integrate energy-efficient technologies, sustainable materials, and green design
+strategies, proving that skyscrapers can transcend traditional roles to become symbols of
+ecological responsibility [8,13].
+Paradigm Shift Toward Performance
+Lately, skyscraper design has evolved from focusing solely on aesthetics and style
+to prioritizing sustainability and functional performance. To mitigate environmen-
+tal challenges due to climate change, contemporary high-rises reflect a performance-
+driven approach that prioritizes reducing carbon footprints, enhancing energy efficiency,
+and integrating seamlessly with thermal comfort and indoor air quality in urban set-
+tings. These modern skyscrapers are designed with cutting-edge technology and sus-
+tainable materials, aiming to minimize their environmental impact throughout their life
+cycle—from construction and operation to eventual deconstruction. By incorporating
+energy-efficient systems, renewable energy sources, and eco-friendly materials, high-
+performance skyscrapers foster healthier, more balanced cities that provide enduring
+benefits to their communities. This shift supports urban sustainability and long-term eco-
+nomic stability, transforming skyscrapers into valuable contributors to urban environments
+rather than mere symbols of architectural aspiration [14].
+3. Fundamentals of High-Performance Skyscrapers
+The fundamental elements of high-performance tall buildings depend upon state-
+of-the-art technologies, sustainable materials, integrated building systems, indoor air
+quality, and energy-efficient strategies. High-performance skyscrapers strive to effectively
+balance environmental, social, and economic impacts by harnessing these advancements.
+Cutting-edge technologies, such as intelligent Building Management Systems (BMS), renew-
+able energy integration, sensors, and advanced façade materials, help reduce operational
+emissions and enhance occupant well-being. Sustainable materials and building design
+strategies, like green roofs and vegetative facades, mitigate urban heat and improve city air
+quality [6]. Together, these elements form a model for sustainable urban growth, allowing
+tall buildings to adapt to the needs of dense urban settings while promoting resilience,
+environmental stewardship, and economic vitality in cities.
+Advances in skyscraper technology and integration have progressed from stylistic
+benchmarks to performance-based criteria. With a focus on designing more energy-efficient,
+environmentally conscious, and compliant with the needs of occupant comfort skyscrapers,
+designers have entered a new era of tall building design. This requires more significant
+and sophisticated collaboration methods among professionals and the integration of multi-
+faceted and trendier building physical systems and technologies. Zero-energy buildings
+have attempted to theoretically decrease their carbon footprints to almost zero by integrat-
+ing renewable energy technologies, such as solar panels, wind turbines, and fuel cells, with
+innovative and “green” materials and environmentally efficient forms [12].
+Architects and engineers had always envisaged articulated and non-traditional high-
+rise forms. Still, they were hindered by a lack of algorithms and analytical methods to
+calculate intricate variables imposed by natural forces of wind, earthquakes, and gravity.
+Finite Element Analysis (FEA) and Computational Fluid Dynamics (CFDs), in conjunction
+with advances in parametric kits like Building Information Modeling (BIM), allow engineers
+to precisely compute externally applied loads, reactive internal forces, and deformations
+
+--- PAGE 5 ---
+Encyclopedia 2025, 5, 53 5 of 38
+across the building structure, shape towers into streamlined aerodynamic forms and create
+virtual models that simulate wind loads and environmental effects. These developments
+and advanced structural systems and composite materials have opened up new and exciting
+design possibilities for well-fashioned skyscrapers, dynamic and rotating towers, and
+supertall and mega-tall buildings [15].
+This paper identifies five key dimensions critical to the design and operation of high-
+performance high-rise buildings:
+• Structural Materials and Systems;
+• Energy-Efficient Design;
+• High-Performance Facades;
+• Performance Monitoring;
+• Integration of Building Services Systems.
+The subsequent sections explore each dimension in-depth, highlighting their roles and
+interconnections in creating sustainable, efficient, and resilient tall buildings.
+4. Structural Materials and Systems
+Beyond ensuring the strength and stability of a structure, the choice of materials and
+construction techniques directly influences the building’s environmental footprint and
+capacity to support innovative architectural forms. Sustainable structures prioritize both
+resilience and ecological responsibility, driving the modern design of high-performance
+tall buildings.
+4.1. Structural Materials
+The most widely used materials in high-rise construction have traditionally been steel
+and concrete, valued for their structural efficiency, durability, and adaptability. With its
+high strength-to-weight ratio, steel allows for the creation of tall, slender forms, optimizing
+material efficiency while maintaining structural stability. Additionally, steel is highly
+recyclable, with about 85–90% of structural steel in buildings coming from recycled sources,
+significantly reducing waste and carbon footprint [16]. However, steel production remains
+energy-intensive, with high embodied carbon emissions due to extraction, processing, and
+transportation. Innovations in manufacturing, such as electric arc furnaces (EAFs) and
+recycled steel processes, have helped mitigate environmental concerns, making steel a more
+sustainable choice [17].
+Concrete is another dominant material in tall building construction, valued for its
+fire resistance, thermal mass, and versatility. However, traditional cement production
+releases significant CO2 emissions, contributing to climate change. Advancements such
+as High-Performance Concrete (HPC), which incorporates supplementary cementitious
+materials (SCMs) like fly ash, slag, and silica fume, help reduce cement content while
+maintaining structural strength [18,19]. Additionally, carbon-sequestering concrete, which
+absorbs CO2 during curing, presents a promising innovation to lower the carbon footprint
+of high-rise buildings further. Moreover, the thermal mass property of concrete can be
+exploited to yield energy-saving and provide thermal comfort [20].
+Timber is emerging as a sustainable alternative for moderate-height tall buildings,
+driven by innovations in mass timber systems such as cross-laminated timber (CLT) and
+glue-laminated timber (Glulam). These engineered wood products provide high structural
+strength, fire resistance, and reduced embodied carbon, making them an attractive option
+for eco-friendly construction [ 21,22]. Timber also naturally sequesters carbon, storing
+CO2 throughout its lifecycle, significantly reducing greenhouse gas emissions in the built
+environment. As building codes evolve, mass timber becomes increasingly viable for
+high-rise applications, aligning with the growing emphasis on carbon-neutral construction.
+
+--- PAGE 6 ---
+Encyclopedia 2025, 5, 53 6 of 38
+Integrating composite (or hybrid) structural systems, combining steel, concrete, and
+timber, presents new opportunities for sustainable high-rise design. By leveraging each
+material’s strengths—the ductility of steel, the mass and thermal properties of concrete,
+and the renewability of timber—designers can develop more efficient, structurally resilient,
+and environmentally responsible tall buildings [17]. These hybrid approaches reflect the
+ongoing shift toward performance-driven and low-carbon construction, shaping the future
+of high-performance skyscrapers.
+4.2. Structural Systems
+Structural systems are fundamental in shaping the sustainability and performance
+of tall buildings. As tall buildings become taller, the material consumption increases
+exponentially, a concept known as “premium for height” that led to the development of
+height-based structural systems charts [ 23–25]. This suggests that from a sustainability
+perspective, the structural system must be optimized to minimize material consumption.
+The choice of structural materials, organization, and member-sizing directly influences the
+outcome characteristics of high-performance tall buildings. In other words, tall buildings
+develop their strength and other structural and high-performance attributes by design.
+Optimization of structural frame topology can be used to reduce material mass in
+building structures. Moreover, the choice of frame and floor slab materials can substantially
+impact the whole-life embodied carbon (WLEC) of structural frames and, therefore, the
+buildings themselves [17]. While timber frames show much lower impacts in the product
+and construction stages, they can produce higher emissions at the end-of-life stage, which
+erodes their overall advantage, without, however, coming close to eliminating it. Neverthe-
+less, there are still questions about how to compare the life cycle assessment of biogenic and
+non-biogenic materials. The difference in WLEC between the concrete and steel structures
+is insufficient to dictate the choice between them, and the focus should be on optimizing
+the design to meet relevant criteria [17].
+4.2.1. Steel Structures
+Steel has long been the material of choice for tall buildings, primarily due to its excep-
+tional strength-to-weight ratio and ductility, making it ideal for the structural demands of
+high-rise construction. Its ability to be fabricated into various shapes and configurations
+allows for innovative architectural designs and adaptable structural solutions. Additionally,
+steel is highly recyclable, making it an environmentally responsible material for construc-
+tion. Industry estimates suggest that 85–90% of structural steel used in buildings is recycled,
+and the material can be continuously repurposed without losing its strength or durability.
+This closed-loop recycling process significantly reduces the environmental impact of steel
+production. Furthermore, advancements in steel manufacturing techniques, such as electric
+arc furnaces (EAFs), have contributed to lowering the carbon footprint of steel. Unlike
+traditional blast furnace methods, which rely on fossil fuels like coal, EAFs use electricity
+to melt scrap steel, reducing energy consumption and greenhouse gas emissions [6].
+Despite its environmental benefits, steel production remains energy-intensive, con-
+tributing to high embodied carbon emissions due to material extraction, processing, and
+transportation. To mitigate this, lightweight structural systems and composite construction
+methods that integrate steel with lower-carbon materials like concrete are increasingly
+being adopted. Steel’s ductility and ability to “bend without breaking” make it highly
+suitable for deformable high-rise buildings, especially in seismic zones where structures
+must absorb and dissipate energy to prevent catastrophic failure. However, excessive struc-
+tural flexibility must be controlled in skyscrapers to minimize lateral displacements and
+dynamic effects. This is typically achieved through bracing systems, connection detailing,
+
+--- PAGE 7 ---
+Encyclopedia 2025, 5, 53 7 of 38
+and other energy-absorption devices and systems as needed, which enhance structural
+performance while maintaining the benefits of steel’s adaptability and resilience [12].
+4.2.2. Concrete Structures
+Reinforced concrete has become one of the most popular materials for constructing
+tall buildings due to its durability, fire resistance, damping properties, and moldability for
+complex architectural forms. A critical development in recent decades is the development of
+High-Performance Concrete (HPC), specifically designed to improve traditional concrete’s
+structural performance and other properties while minimizing material consumption. This
+results in a more efficient design that enhances durability, lowers embodied carbon, and
+makes HPC cost-effective and environmentally friendly [19].
+In addition, concrete’s thermal mass property plays a crucial role in enhancing a build-
+ing’s energy efficiency and thermal comfort [20,26]. Concrete’s ability to absorb and store
+heat helps to moderate indoor temperatures, reducing the demand for heating and cooling
+systems. This results in improved energy performance, essential for high-performance
+tall buildings that meet sustainability targets such as LEED certification or other environ-
+mental benchmarks. In sum, reinforced concrete, especially in its high-performance forms,
+continues to be an indispensable and popular material in the construction of tall buildings.
+4.2.3. Timber Structures
+Timber, once confined to low-rise buildings due to concerns about fire safety and
+structural limitations, is now undergoing a renaissance in high-rise construction. This shift
+is driven by advancements in engineered wood products, particularly cross-laminated
+timber (CLT) and glue-laminated timber (Glulam), which have fundamentally transformed
+the role of wood in mid- and high-rise buildings [22,27]. The increasing use of mass timber
+in tall structures directly responds to the growing demand for carbon-neutral construc-
+tion and the need to mitigate the environmental impact of traditional concrete and steel
+building materials.
+A primary advantage of timber is its renewability, provided it is sourced from sustain-
+ably managed forests. Compared to steel and concrete, which involve energy-intensive
+production processes, timber has significantly lower embodied carbon [21]. Manufactur-
+ing engineered timber products, particularly CLT, optimizes sustainability by utilizing
+small, fast-growing trees, maximizing material efficiency. Additionally, timber naturally
+sequesters carbon, storing it within the building’s structure throughout its lifecycle, further
+contributing to carbon neutrality [15,28].
+Traditionally, fire safety concerns have restricted the use of timber in tall buildings.
+However, modern engineered timber products have been rigorously tested and shown
+to perform exceptionally well under fire conditions. Mass timber elements, such as CLT
+panels, exhibit charring behavior, which protects the inner layers from combustion and
+maintains structural integrity [22]. These fire-resistant properties allow timber structures to
+meet international safety standards and enhance their viability in high-rise applications.
+Beyond sustainability and fire resistance, timber construction offers aesthetic and
+biophilic advantages. Its organic texture and warmth create a human-centered design that
+enhances occupant well-being. The biophilic design philosophy, which seeks to connect
+people with nature, has gained popularity in urban environments, and timber aligns well
+with this trend, providing psychological and health benefits for occupants [28].
+Timber’s growing acceptance in high-rise construction is evident in pioneering projects
+worldwide. For example, Mjøstårnet in Norway, currently the world’s tallest timber
+building at 18 stories, demonstrates mass timber’s structural feasibility and sustainability
+potential [27]. With the continued advancement of engineered wood products, timber
+
+--- PAGE 8 ---
+Encyclopedia 2025, 5, 53 8 of 38
+skyscrapers are expected to play a more significant role in sustainable urban development,
+offering an environmentally friendly alternative to traditional construction materials.
+5. Energy-Efficient Design
+As cities expand vertically and become increasingly dense, the vertical density in-
+creases, which reduces horizontal urban sprawl, and energy-efficient tall buildings be-
+come essential to sustainable urban development. High-rise structures typically require
+substantial energy for daily operations and are now embracing innovative strategies to
+minimize energy consumption, enhance comfort, and reduce environmental impact. High-
+performance buildings can significantly lower their carbon footprint and operational costs
+by blending passive and active design approaches, integrating renewable energy, and
+maximizing operational efficiency.
+5.1. Passive Design Approaches
+Passive design is a cornerstone of energy-efficient architecture, leveraging natural
+forces such as sunlight, wind, and the thermal mass of concrete buildings to regulate
+building temperature with minimal energy input. Orienting a building to optimize solar
+gain during the winter while limiting it in the summer reduces demand for heating and
+cooling systems. High-performance glazing and advanced insulation further enhance
+energy efficiency by minimizing heat transfer. Integrating shading devices like louvers or
+vertical fins in warm climates reduces solar radiation on façades, lessening the need for
+air conditioning. These design strategies, which rely on natural environmental interaction
+rather than artificial intervention, can considerably lower a building’s energy use [29].
+5.2. Intelligent Systems to Save Energy
+Innovative technology adds another dimension to energy-efficient design by using
+real-time data to manage a building’s energy consumption. Intelligent thermostats, sensors,
+and automated systems can detect occupancy, adjusting HVAC, lighting, and water systems
+accordingly. For instance, smart thermostats modulate temperatures based on occupancy
+patterns and weather conditions, while motion-sensor lights reduce electricity usage in
+unoccupied spaces. The transition to LED lighting has further optimized energy use, as
+LEDs are more energy-efficient, durable, and low-maintenance than traditional lighting,
+reducing overall operational costs.
+5.3. Renewable Energy Integration
+On-site renewable energy generation has become a key feature of high-performance
+tall buildings, helping reduce reliance on non-renewable sources such as fossil fuels. Solar
+energy is a leading choice; PV panels or building-integrated photovoltaics (BIPV) can
+be installed on rooftops or façades to harness sunlight and produce clean energy. These
+advanced PV systems blend with architectural design, turning façades into functional and
+aesthetic energy generators.
+Additionally, some skyscrapers incorporate wind turbines, particularly in areas with
+consistent, high-altitude winds. For example, the Bahrain World Trade Center uses wind
+turbines between its twin towers to generate renewable energy, showcasing how even
+populated urban environments can support renewable energy production. Geothermal
+systems, which use the Earth’s stable underground temperature for heating and cooling,
+are also gaining traction in energy-efficient design. These systems are particularly effective
+in climates with extreme seasonal variations, providing a continuous and renewable energy
+source for climate control [30].
+
+--- PAGE 9 ---
+Encyclopedia 2025, 5, 53 9 of 38
+5.4. Energy Recovery Systems
+Many high-performance buildings integrate energy recovery systems to maximize
+efficiency, capturing and reusing waste energy. For instance, Heat Recovery Ventilation
+(HRV) systems transfer heat from exhaust air to incoming fresh air, reducing the load
+on heating and cooling systems. Heat exchangers, another energy recovery technology,
+can repurpose waste heat from HVAC and water systems, minimizing energy loss and
+enhancing overall building efficiency [6].
+5.5. Green Roofs and Vertical Gardens
+Green roofs and vertical gardens add aesthetic value and enhance energy efficiency
+by enhancing insulation. These features help maintain stable indoor temperatures by
+absorbing heat during the day and releasing it at night, reducing the need for mechanical
+heating and cooling. They also mitigate the urban heat island effect, improve stormwater
+management, and contribute to a building’s energy performance by adding a natural,
+insulating layer to its structure [31].
+5.6. Balancing Non-Renewable and Renewable Energy
+High-performance buildings aim to reduce dependence on non-renewable energy
+sources while integrating renewable solutions for a sustainable future.
+5.6.1. Reducing Non-Renewable Energy Use
+Non-renewable energy sources, such as coal and natural gas, have historically powered
+tall buildings, but their use contributes significantly to greenhouse gas emissions. Energy-
+efficient buildings mitigate this impact by combining advanced management systems with
+passive design strategies, which lower the demand for non-renewable energy by reducing
+the need for heating, cooling, and lighting.
+5.6.2. Maximizing Renewable Energy
+Renewable energy systems, especially solar panels on façades and rooftops, have
+become common in modern tall buildings. BIPVs allow buildings to generate energy while
+maintaining architectural coherence. Though less common, wind turbines provide a viable
+energy source in specific environments, like the high-altitude wind corridors utilized by
+the Bahrain World Trade Center. Geothermal systems also offer a stable and renewable
+heating and cooling source, which is particularly valuable in regions with extreme climate
+shifts [32].
+6. High-Performance Facades
+The façade of a tall building plays a fundamental role in shaping its energy efficiency,
+environmental impact, and occupant comfort. As the outermost layer, the façade serves as
+the first line of defense against weather conditions, thermal fluctuations, and external noise.
+A high-performance façade not only contributes to the aesthetic appeal of the building
+but also plays a pivotal role in optimizing thermal performance, maximizing natural
+daylight, improving ventilation, and integrating renewable energy technologies. Through
+innovations such as dynamic shading systems and energy-generating glass, modern façades
+have become vital to high-rise buildings’ sustainability and operational efficiency [29].
+6.1. Double-Skin Façades
+One of the most prominent innovations in high-performance façades is the Double-
+Skin Façade (DSF). A DSF is a multi-layered façade system consisting of two façade layers
+(inner and outer) separated by a ventilated cavity. This intermediate airspace functions as
+
+--- PAGE 10 ---
+Encyclopedia 2025, 5, 53 10 of 38
+a buffer zone, enhancing insulation and regulating indoor temperatures while reducing
+energy demand for heating and cooling [ 13,33]. In winter, the air trapped within the
+façade cavity acts as a thermal insulator, minimizing heat loss and lowering heating energy
+consumption. In summer, controlled ventilation within the cavity dissipates excess heat,
+reducing cooling loads and improving thermal comfort. DSFs have become an integral
+feature of modern sustainable architecture, effectively balancing aesthetics, functionality,
+and energy efficiency.
+DSFs are particularly effective in temperate climates, where external temperatures
+fluctuate significantly between day and night or across seasons. These façades provide
+passive heating and cooling, significantly reducing the reliance on mechanical HVAC
+systems and improving overall building energy performance. A key example is One Angel
+Square in Manchester, which integrates a Double-Skin Façade to enhance thermal efficiency,
+contributing to its BREEAM “Outstanding” sustainability rating [30]. Additionally, DSFs
+contribute to acoustic insulation, making them ideal for dense urban environments or
+buildings located near high-traffic areas. The buffering effect of the ventilated cavity
+minimizes external noise pollution, creating a more comfortable indoor environment for
+occupants [34].
+A notable case study is the Pearl River Tower in Guangzhou, China (2013), designed by
+Adrian Smith and SOM, which integrates a high-performance DSF alongside wind turbines,
+PV cells, raised-floor ventilation, and radiant heating and cooling systems. This aerodynam-
+ically optimized tower harnesses wind energy by directing air into large mechanical-floor
+turbines, generating a portion of the building’s electricity. The DSF in Pearl River Tower
+acts as a thermal envelope, minimizing heat loss and solar heat gain while incorporating
+Low-E glass, recyclable materials, and advanced sustainability features [35]. The LEED-
+certified design of the tower highlights how DSFs can be integrated into high-performance
+skyscrapers, providing energy efficiency, occupant comfort, and long-term sustainability
+throughout the building’s life cycle.
+6.2. Dynamic Shading Systems
+High-performance façades often incorporate dynamic shading systems that adjust to
+changing environmental conditions in real time. These systems include automated louvers,
+blinds, perforated screens, or other movable façade elements that respond to sunlight, tem-
+perature, and wind conditions, optimizing daylight penetration and thermal regulation [33].
+By dynamically modulating solar heat gain, these systems improve energy efficiency while
+enhancing occupant comfort by minimizing glare and preventing overheating.
+Dynamic shading systems offer multiple benefits, such as reducing solar heat gain
+during hot summer months while allowing natural light to enter, thereby reducing reliance
+on artificial lighting. In winter, these shading systems can retract, enabling more significant
+solar heat gain to reduce the need for mechanical heating [ 13]. The Al Bahr Towers in
+Abu Dhabi are a prominent example of dynamic shading integration. The towers feature
+a responsive façade system inspired by traditional Islamic “mashrabiya” designs, which
+automatically opens and closes based on sunlight intensity, significantly lowering cooling
+energy demand and improving indoor environmental quality.
+Additionally, photochromic and electrochromic glass technologies further enhance
+the adaptability of dynamic façades. These advanced materials automatically adjust their
+opacity based on light exposure, offering an innovative solution for controlling solar
+radiation [34]. Electrochromic glass, for example, darkens in response to bright sunlight,
+reducing glare and solar heat gain, and returns to transparency when sunlight diminishes,
+ensuring optimal visual comfort and energy savings. These technologies make dynamic
+
+--- PAGE 11 ---
+Encyclopedia 2025, 5, 53 11 of 38
+shading systems crucial in high-performance skyscraper design, allowing buildings to
+maintain thermal efficiency while adapting to diverse climate conditions.
+6.3. Energy-Generating Façades
+The façade of a tall building is no longer a passive barrier against environmental con-
+ditions; instead, it is increasingly serving as an active energy-generating system. Building-
+integrated photovoltaics (BIPVs) allow PV panels to be seamlessly integrated into façades,
+transforming vertical surfaces into renewable energy assets. By harnessing solar energy,
+these façades reduce the building’s reliance on non-renewable energy sources, advancing
+efforts toward net-zero energy consumption [6,36]. Research has shown that BIPV systems
+can offset up to 30–50% of a building’s total energy consumption, making them a crucial
+component of high-performance, sustainable buildings [13].
+BIPV systems are particularly advantageous because they maintain the aesthetic
+integrity of the building’s design while maximizing renewable energy generation.
+Nanotechnology-driven thin-film solar coatings further enhance the functionality of façades,
+allowing for light harvesting and selective energy transfer. These coatings redirect and
+diffuse natural light while converting a portion into usable electricity, helping to regulate
+indoor lighting and temperature conditions [35]. Studies have also explored how interior
+light shelves and solar-reflective glass can improve the efficiency of energy-generating
+façades by optimizing daylight penetration and reducing glare.
+An exemplary model of energy-generating façades is The Edge in Amsterdam, rec-
+ognized as one of the most sustainable office buildings in the world. The Edge’s façade
+is equipped with BIPV panels, enabling the building to generate a significant portion of
+its energy needs on-site, reducing its reliance on external power grids and lowering its
+carbon footprint [31]. In addition to traditional PV panels, transparent solar glass is emerg-
+ing as a cutting-edge innovation in energy-generating façades. This technology allows
+sunlight to pass through while converting a portion into electricity, ensuring that building
+envelopes function as active energy contributors without compromising daylight access
+or transparency [37]. These advancements reinforce the role of façade-integrated solar
+technologies in enhancing sustainability and energy efficiency for high-rise buildings.
+6.4. High-Performance Materials
+At the heart of high-performance façades are advanced materials designed to enhance
+insulation, durability, and energy efficiency. Among these, high-performance glazing
+systems are crucial in optimizing thermal performance and daylight penetration. Low-
+emissivity (low-E) coatings, commonly applied to glass surfaces, reduce heat transfer by
+reflecting infrared radiation while allowing visible light to pass through, thereby maintain-
+ing indoor temperature stability [33]. Studies have demonstrated that low-E glazing can
+reduce solar heat gain by up to 50%, significantly decreasing reliance on artificial cooling
+and heating systems [34].
+Insulated Glass Units (IGUs), composed of two or more glass layers separated by air-
+filled or gas-filled spaces, are another critical innovation for improving thermal efficiency.
+These units minimize the U-value (a measure of heat transfer), reducing heat loss in winter
+and excessive heat gain in summer [13]. Argon-filled IGUs further enhance insulation, as
+argon gas has lower thermal conductivity than air, slowing heat transfer more effectively
+and improving overall building envelope performance [35]. In addition, emerging façade
+technologies, such as vacuum-insulated glazing (VIG) and electrochromic glass, provide
+dynamic control over heat and light transmission, offering adaptive energy-saving solutions
+for tall buildings.
+
+--- PAGE 12 ---
+Encyclopedia 2025, 5, 53 12 of 38
+Beyond glazing, recycled and eco-friendly materials are increasingly utilized in high-
+performance façade construction, helping to reduce embodied carbon and improve sus-
+tainability. Recycled aluminum, low-carbon concrete, and bio-based composite materials
+have become integral to façade systems, lowering the environmental footprint of construc-
+tion while maintaining structural integrity and energy efficiency [37]. Research has also
+highlighted the benefits of fiber-reinforced polymers (FRPs) in façade applications, as they
+offer high strength-to-weight ratios, corrosion resistance, and enhanced thermal insulation.
+Integrating sustainable and high-performance materials ensures modern tall buildings
+meet stringent energy efficiency targets while maintaining aesthetic appeal and durability
+in various climatic conditions.
+6.5. Natural Ventilation and Breathability
+High-performance façades are designed to enhance occupant comfort by improving
+indoor air quality and allowing for natural ventilation. Breathable façades, which integrate
+operable windows or air-permeable materials, enable natural airflow through the building.
+This can significantly reduce the need for mechanical ventilation, especially in moderate
+climates [38].
+By allowing fresh air to enter the building, breathable façades improve indoor air
+quality and reduce the concentration of pollutants, leading to better health outcomes for
+occupants. Moreover, natural ventilation can provide passive cooling during certain times
+of the year, reducing energy consumption for air conditioning. For instance, the Torre
+Reforma in Mexico City features a façade system allowing controlled natural ventilation,
+enhancing energy efficiency and occupant well-being [39].
+Integrating natural ventilation systems is particularly effective when combined with
+atrium spaces or ventilation shafts, which can facilitate airflow through the building in a
+controlled manner. This design strategy, known as stack ventilation, relies on differences in
+air pressure to draw fresh air into the building and expel stale air, contributing to energy
+savings and improved indoor comfort [40].
+6.6. Thermal Performance and Energy Savings
+The primary function of high-performance façades is to enhance a building’s thermal
+performance, reducing reliance on active heating and cooling systems. By incorporating
+advanced insulation materials and technologies, these façades minimize heat transfer
+between interior and exterior environments, helping to maintain stable indoor temperatures
+year-round [32]. Double-Skin Façades (DSFs), dynamic glazing systems, and phase-change
+materials (PCMs) further improve thermal efficiency, ensuring optimal energy conservation.
+Studies indicate that high-performance façades can reduce annual energy consumption by
+up to 40% by optimizing daylight utilization and heat retention while mitigating excessive
+solar heat gain.
+Thermally efficient façades significantly reduce a building’s heating, ventilation, and
+air conditioning (HVAC) loads, lowering operational costs and reducing environmental
+impact. In cold climates, a high-performance façade minimizes heat loss, reducing the
+need for space heating, while in hot climates, it prevents excessive heat gain, lowering air
+conditioning demand [14]. The integration of low-emissivity (low-E) coatings, argon-filled
+insulated glazing units (IGUs), and solar control films helps optimize seasonal energy
+performance and occupant comfort [ 13]. Furthermore, studies on building-integrated
+photovoltaics (BIPVs) show that energy-generating façades reduce thermal loads and
+contribute to on-site renewable energy production, reinforcing the sustainability of high-
+performance skyscrapers [31].
+
+--- PAGE 13 ---
+Encyclopedia 2025, 5, 53 13 of 38
+Thermal bridging, a significant inefficiency in façade design, occurs when heat by-
+passes insulation layers and transfers through more conductive materials, such as metal
+framing and fasteners. In poorly designed façades, this phenomenon can lead to heat
+loss in winter and heat gain in summer, undermining overall energy efficiency [35]. High-
+performance façades mitigate thermal bridging by integrating thermal breaks and non-
+conductive materials like fiber-reinforced polymers (FRPs), aerogels, and thermally insulat-
+ing spacers, significantly reducing unintended heat leakage. The application of vacuum-
+insulated panels (VIPs) and aerogel-based insulation further enhances the thermal efficiency
+of façade assemblies, making them essential components of sustainable and energy-efficient
+tall buildings [17].
+High-performance façades are a critical component of high-performance tall buildings,
+integrating advanced materials, innovative technologies, and intelligent design strategies
+to enhance energy efficiency, occupant comfort, and environmental performance. Using
+DSFs, dynamic shading systems, energy-generating glass, and natural ventilation systems,
+these façades help reduce energy consumption and lower the building’s carbon footprint.
+Additionally, using high-performance materials and design techniques, such as low-E
+glass and insulated glazing units, ensures optimal thermal performance, improving the
+building’s overall sustainability. As the demand for environmentally friendly and energy-
+efficient skyscrapers continues to grow, high-performance façades will play an increasingly
+important role in shaping the future of tall building design.
+7. Monitoring of Performance
+Continuous monitoring is essential to ensure that high-performance tall buildings
+function at their peak efficiency and deliver on their sustainability promises. As these
+buildings are designed to minimize energy use, enhance occupant comfort, and ensure
+long-term structural integrity, the ability to track their performance in real time becomes
+increasingly critical. Monitoring enables building managers to verify that systems are
+working as intended and anticipate potential issues before they escalate. Modern technol-
+ogy offers powerful tools such as BIM, intelligent sensors, and automated control systems,
+which provide real-time data to optimize building performance. This section will explore
+the importance of performance monitoring, the technologies used, and how they contribute
+to high-rise buildings’ operational efficiency and sustainability [32].
+7.1. Importance of Continuous Monitoring
+High-performance buildings function as integrated ecosystems, where multiple
+systems—including HVAC, lighting, water use, structural health, and renewable energy
+generation—operate synergistically to optimize resource efficiency and occupant comfort.
+However, achieving peak performance requires continuous monitoring to track energy
+consumption, air quality, temperature regulation, and overall system functionality. By
+utilizing real-time data analytics, building managers can fine-tune operations, ensuring
+that the building maintains optimal energy efficiency and environmental conditions.
+Advanced BMS and Energy Management Systems (EMS) are crucial in identifying in-
+efficiencies, allowing for proactive maintenance and preventing system failures before they
+escalate. Continuous monitoring minimizes operational downtime, extends the lifespan
+of building components, and improves long-term cost savings by reducing unnecessary
+energy expenditures. Additionally, Structural Health Monitoring (SHM) systems equipped
+with smart sensors can detect subtle material stress changes, helping to prevent safety risks
+in high-rise buildings, particularly in seismic-prone or wind-exposed environments.
+Moreover, compliance with green building standards such as LEED, BREEAM, and
+WELL requires periodic performance assessments, making continuous monitoring essential
+
+--- PAGE 14 ---
+Encyclopedia 2025, 5, 53 14 of 38
+for maintaining certifications and sustainability benchmarks. By integrating AI-driven
+analytics and IoT-based automation, modern monitoring systems enhance building adapt-
+ability, ensuring that high-performance buildings meet current and future environmental
+and regulatory challenges [34].
+7.2. Use of BIM for Monitoring
+BIM has revolutionized architecture and construction, enabling digital integration
+of design, construction, and operational processes. While traditionally used for design
+coordination and clash detection, BIM is increasingly leveraged in the operational phase
+to monitor building performance, ensure sustainability compliance, and optimize energy
+efficiency [30].
+A key feature of BIM is the ability to create a 3D digital twin—a real-time virtual
+model that integrates structural, mechanical, electrical, and plumbing (MEP) systems. This
+dynamic representation allows for continuous monitoring, where IoT-enabled sensors
+collect real-time data on energy consumption, HVAC efficiency, lighting performance, and
+material wear. If a building component—such as a HVAC unit—begins to underperform,
+BIM-based predictive analytics can identify inefficiencies, prompting proactive maintenance
+before significant failures occur.
+Beyond monitoring and maintenance, BIM facilitates scenario planning. Before im-
+plementing energy-saving strategies, BIM simulations can predict the impact of design
+modifications, ensuring that adjustments lead to improved efficiency and operational cost
+savings. This data-driven decision-making significantly enhances sustainability goals while
+minimizing risks associated with performance changes.
+By integrating BIM with AI-driven analytics and digital twins, high-performance
+buildings can optimize energy use, enhance occupant comfort, and extend infrastructure
+longevity, solidifying BIM’s role as an essential tool for future smart buildings.
+7.3. Smart Sensors and IoT Integration
+The Internet of Things (IoT) has revolutionized building monitoring and control,
+enabling real-time data collection and automation to optimize energy use, enhance occupant
+comfort, and improve operational efficiency [41]. Smart sensors, a fundamental component
+of IoT, continuously track temperature, humidity, air quality, lighting levels, and occupancy,
+feeding these data into an intelligent Building Management System (BMS) to dynamically
+adjust building performance.
+Intelligent HVAC systems leverage sensor networks to monitor external weather
+conditions and indoor occupancy levels, automatically adjusting heating, cooling, and
+ventilation based on real-time data. If fewer occupants are present in a specific area, the
+system reduces energy consumption, ensuring efficiency without compromising thermal
+comfort. CO2 and volatile organic compound (VOC) sensors also detect airborne pollutants,
+triggering automated ventilation adjustments to maintain healthy indoor air quality [31].
+Intelligent lighting systems use daylight sensors to optimize artificial lighting, ensuring
+energy is only used when necessary. Motion detectors further improve efficiency by
+switching off lights in unoccupied areas. Meanwhile, elevator systems, a significant energy
+consumer in tall buildings, employ predictive AI-driven algorithms to anticipate traffic
+flow and adjust operations, reducing idle energy consumption and minimizing wait times.
+Beyond immediate efficiency gains, integrating IoT with predictive analytics allows
+building managers to foresee maintenance needs before failures occur. Machine learning
+algorithms analyze sensor data to detect patterns of wear and inefficiency, enabling proac-
+tive maintenance scheduling. This approach reduces downtime, extends system lifespan,
+
+--- PAGE 15 ---
+Encyclopedia 2025, 5, 53 15 of 38
+and prevents costly unexpected failures, making smart sensors and IoT-driven automation
+essential for high-performance tall buildings.
+7.4. Monitoring Energy Efficiency and Renewable Energy Systems
+Energy efficiency is a cornerstone of high-performance buildings, and continuous
+monitoring plays a crucial role in ensuring that energy-saving measures and renewable
+energy integration function as intended [6]. Energy Management Systems (EMS) provide
+real-time data on energy consumption patterns, allowing building managers to detect
+inefficiencies and optimize performance. These systems track energy usage across different
+components, pinpointing areas of excess consumption or underperformance, enabling
+proactive adjustments to maintain efficiency.
+In tall buildings, HVAC systems account for the highest energy consumption, followed
+by lighting and water heating. An EMS continuously monitors these systems, allowing
+for fine-tuned control to balance energy distribution across different floors. For instance,
+if one section of a building consumes disproportionately high energy, the EMS can trig-
+ger automated adjustments to optimize heating, cooling, and lighting loads, improving
+building-wide proficiency.
+Real-time monitoring ensures optimal performance and system reliability for buildings
+incorporating on-site renewable energy, such as solar panels or wind turbines. EMS detects
+inefficiencies, such as shading on solar panels or mechanical issues in turbines, which could
+impact energy generation. Additionally, tracking renewable energy output helps in carbon
+footprint calculations, supporting compliance with green building certifications like LEED
+and BREEAM [13].
+Furthermore, energy storage systems, such as battery arrays, are increasingly in-
+tegrated into EMS frameworks. These systems store surplus energy from renewables,
+ensuring availability during peak demand periods or grid outages. Continuous monitoring
+ensures that energy storage is efficiently utilized, reducing dependency on external energy
+sources while enhancing building resilience in case of power disruptions [14].
+7.5. Indoor Environmental Quality Monitoring
+A key aspect of building performance monitoring is maintaining a high level of
+indoor environmental quality (IEQ), which includes factors such as air quality, temperature,
+humidity, and lighting. Poor IEQ can lead to occupant discomfort, reduced productivity,
+and even health problems, making it a crucial aspect of building performance.
+Continuous air quality monitoring ensures that pollutants such as CO2, particulate
+matter (PM2.5), and volatile organic compounds (VOCs) are kept within safe levels. In
+high-performance buildings, sensors continuously measure these parameters and adjust
+ventilation systems to introduce fresh air as needed [ 29]. Monitoring systems can also
+detect changes in temperature and humidity, adjusting the HVAC system to maintain
+optimal indoor conditions.
+The growing emphasis on health and wellness in building design, particularly during
+the COVID-19 pandemic, has highlighted the importance of maintaining clean air and
+optimal environmental conditions [ 42]. Some advanced monitoring systems also track
+pathogen levels and use ultraviolet (UV) or HEPA filtration systems to purify the air,
+ensuring the indoor environment remains healthy and safe for occupants.
+In addition to improving air quality, monitoring systems can enhance thermal comfort
+by continuously adjusting temperatures based on real-time occupancy and external weather
+conditions. This is particularly important in high-rise buildings, where varying solar
+exposure on different sides of the building can lead to temperature imbalances [22].
+
+--- PAGE 16 ---
+Encyclopedia 2025, 5, 53 16 of 38
+7.6. Structural Health Monitoring
+Monitoring is not limited to energy systems and indoor environmental quality; it
+also extends to the structural health of tall buildings [ 43]. Structural Health Monitoring
+(SHM) systems track the condition of a building’s load-bearing components, such as beams,
+columns, and foundations, in real time. These systems use a combination of strain gauges,
+accelerometers, and vibration sensors to detect potential issues such as cracking, settling,
+or deformation.
+For tall buildings subjected to significant gravity, wind, and seismic loads, SHM
+systems are essential for ensuring structural safety and longevity. In regions prone to
+earthquakes, embedded sensors can detect even minor shifts in the foundation or structural
+frame, allowing engineers to intervene before small issues escalate into catastrophic failures.
+Wind-induced vibrations are another critical challenge in supertall and mega-tall struc-
+tures. SHM systems monitor how buildings respond to dynamic wind loads, providing
+data-driven insights into whether additional damping systems or structural reinforce-
+ments are necessary [ 44]. Continuous structural monitoring ensures that tall buildings
+remain resilient, even under extreme environmental conditions such as hurricanes and
+seismic events.
+7.7. Data-Driven Decision-Making and Role of AI
+The real-time data collected through monitoring systems are pivotal in making well-
+informed, data-driven decisions that enhance building operations. These data help facility
+managers optimize various aspects of a building’s performance, including reducing energy
+consumption, maintaining occupant comfort, and ensuring structural integrity [45]. Con-
+tinuously monitoring these factors allows for immediate intervention when inefficiencies
+or risks arise, preventing minor issues from escalating into costly repairs or hazardous
+conditions [46].
+As building systems become increasingly integrated with cutting-edge technologies
+like artificial intelligence (AI) and machine learning (ML), the future of building moni-
+toring is evolving toward a new era of automation. AI-powered algorithms can analyze
+vast amounts of historical and real-time data, identifying patterns that human operators
+might overlook [45]. These advanced systems can predict potential equipment failures,
+recommend preventive maintenance schedules, and even optimize energy use in real time
+by learning from past performance.
+For example, by analyzing data from previous seasons, AI-powered HVAC systems
+can anticipate and adjust climate control settings based on weather conditions to minimize
+energy consumption while maintaining occupant comfort [36]. Furthermore, AI can au-
+tonomously adapt to real-time sensor feedback, reducing operational inefficiencies and
+minimizing human error risks.
+Another emerging trend is the integration of smart buildings into larger urban ecosys-
+tems. Buildings will no longer function as isolated units within an innovative city frame-
+work. Still, they will share data with transportation, power grids, and utility systems to
+optimize resource usage across urban environments. For instance, an intelligent building
+could communicate with local power grids to shift energy-intensive operations to off-peak
+hours, reducing demand when there is high electricity consumption. This data-sharing
+enhances building performance and contributes to sustainability and energy efficiency in
+urban settings [47].
+Additionally, the rise of “digital twins”—virtual models of buildings continuously
+updated with real-time data from their physical counterparts—will further revolutionize
+decision-making in high-performance building management. Architects, engineers, and
+
+--- PAGE 17 ---
+Encyclopedia 2025, 5, 53 17 of 38
+facility managers can simulate modifications and analyze their long-term impact before
+implementation, ensuring informed decision-making and minimizing risk.
+Ultimately, data-driven decision-making, powered by AI, ML, and real-time analytics,
+will transform high-performance buildings, making them more innovative, more efficient,
+and more sustainable. These advancements will improve individual buildings and reshape
+the future of urban environments, driving the evolution of resilient, intelligent cities.
+8. Integration of Building Services Systems
+A genuinely high-performance tall building depends on seamlessly integrating var-
+ious building services systems [ 8,36]. These systems, including mechanical, electrical,
+and plumbing (MEP) and renewable energy technologies, must work harmoniously to
+maximize the building’s overall performance. The challenge of integration in high-rise
+structures is magnified due to the complexity of their systems and the growing emphasis
+on sustainability and energy efficiency.
+8.1. Role of Systems Integration
+The integration of different building service systems is essential for achieving the
+goal of a high-performance tall building. All MEP systems must work together, ensuring
+optimal energy use and the efficient delivery of services to all parts of the building. Tall
+buildings often feature vast and intricate networks of systems distributed over many floors,
+which makes their coordination both a technical and logistical challenge. Integrating
+systems, especially with intelligent controls and automation, enhances the building’s
+functionality by providing precise control over environmental conditions and energy use.
+Modern-day tall buildings exploit many intelligent, refined, and state-of-the-art building
+systems and technologies, including high-performance facades that regulate daylight
+and ventilation and high-efficiency HVAC systems offering indoor thermal comfort in
+conjunction with renewable energy systems. All these systems form a web of building
+systems integration [48].
+High-performance tall buildings designed, among other things, to maximize energy
+efficiency depend on integrated systems that allow real-time responses to changing internal
+and external conditions. For example, HVAC systems, defining the primary mechanical
+system in high-performance buildings, are increasingly linked to advanced Energy Man-
+agement Systems (EMS). These EMS platforms utilize sensors and predictive algorithms
+to adjust heating, cooling, and ventilation based on occupancy levels, time of day, and
+weather conditions. Automated systems can respond to peak energy demands by reducing
+load during specific periods, thus contributing to the building’s overall sustainability and
+energy efficiency [36].
+8.1.1. HVAC Systems
+One of the most critical components of building services in tall buildings is the HVAC
+system, which ensures a comfortable indoor climate for occupants while consuming a
+significant portion of the building’s energy. In high-performance tall buildings, HVAC
+systems must be optimized to deliver thermal comfort while minimizing energy waste. This
+optimization is typically achieved through advanced integration with Building Manage-
+ment Systems (BMS) or Energy Management Systems (EMS), enabling intelligent control
+over temperature, humidity, and air quality.
+Integration becomes even more critical in tall buildings, where HVAC systems must
+serve thousands of occupants across dozens of floors. High-efficiency chillers, variable
+air volume (VAV) systems, and Energy Recovery Ventilators (ERVs) are key technologies
+that, when properly integrated with automated controls, reduce energy consumption
+
+--- PAGE 18 ---
+Encyclopedia 2025, 5, 53 18 of 38
+while maintaining indoor comfort [8,42]. Real-time monitoring of occupancy levels, CO2
+concentrations, and temperature variations allows for more precise HVAC operations,
+ensuring optimal ventilation and cooling based on actual demand rather than pre-set
+schedules [30].
+Additionally, District Energy Systems (DES) in dense urban areas offer an innovative
+HVAC integration strategy for tall buildings. A DES connects multiple buildings to a
+centralized energy source, providing shared heating and cooling through an efficient
+distribution network. By integrating with district energy networks, tall buildings can tap
+into shared energy resources, reducing their HVAC loads and benefiting from economies
+of scale. This integration strategy not only improves energy efficiency but also lowers
+operational costs and enhances the sustainability profile of urban high-rises [22].
+8.1.2. Electrical Systems
+Integrating electrical systems in high-performance tall buildings is vital for optimizing
+energy use and managing the power needs of a large, complex structure. Electrical systems
+in tall buildings include lighting, power distribution, emergency systems, and renewable
+energy generation. As high-performance buildings aim to reduce their environmental
+footprint, integrating traditional electrical systems with renewable energy sources, such as
+solar panels, wind turbines, or geothermal systems, has become a key trend.
+Advanced electrical systems integration also involves intelligent lighting controls,
+such as daylight sensors and occupancy-based lighting adjustments. Intelligent lighting
+systems adjust artificial lighting levels based on the availability of natural light, reducing
+energy consumption while ensuring that selected spaces remain well-lit. In some high-
+performance buildings, lights are programmed to dim or turn off automatically when
+rooms are unoccupied, further enhancing energy efficiency [36].
+A high-performance tall building’s electrical system often incorporates energy storage
+solutions such as batteries or flywheels, allowing the building to store excess energy
+generated during off-peak hours for later use. This helps balance energy consumption
+and mitigate peak demand charges from the utility grid. The increasing use of microgrids
+in tall buildings is also a growing trend. Microgrids provide localized energy generation
+and storage, enhancing the building’s resilience in the event of grid outages while offering
+better control over energy use.
+8.1.3. Plumbing and Water Systems
+Plumbing systems in high-performance tall buildings must be designed to optimize
+water usage, minimize waste, and support sustainability goals. Integrated water manage-
+ment strategies typically include graywater recycling systems, rainwater harvesting, and
+low-flow fixtures, which help reduce potable water consumption and enhance resource effi-
+ciency [13,32]. For example, integrated plumbing systems can capture and treat graywater
+from sinks and showers for reuse in irrigation and toilet flushing, reducing overall water
+demand and supporting sustainable water conservation.
+Water-efficient systems are often connected to centralized Building Management
+Systems (BMS), allowing facility managers to track and optimize water usage in real time.
+This data-driven approach enhances predictive maintenance, enables early leak detection,
+and improves resource allocation, ensuring the building’s water systems operate at peak
+efficiency [48].
+Another critical aspect of water system integration in tall buildings is the implementa-
+tion of smart meters and sensors. These devices precisely monitor water usage, detecting
+leaks, inefficiencies, and abnormal consumption patterns early to reduce water waste
+and operational costs. In addition, some high-performance buildings incorporate on-site
+
+--- PAGE 19 ---
+Encyclopedia 2025, 5, 53 19 of 38
+wastewater treatment systems, allowing for complete water cycle management within the
+building and reducing reliance on municipal water supplies.
+By integrating advanced plumbing technologies, high-performance tall buildings can
+significantly reduce environmental impact while ensuring efficient, sustainable water use
+in dense urban environments.
+8.1.4. Renewable Energy Systems
+The push for sustainability in high-performance tall buildings has led to the increasing
+integration of renewable energy systems into building design. As mentioned earlier, solar
+PV panels, wind turbines, and geothermal energy systems are becoming more prevalent
+in skyscrapers as designers strive to reduce reliance on fossil fuels and lower carbon
+emissions [13]. However, incorporating renewable energy sources in tall buildings presents
+unique challenges, particularly in dense urban environments, where limited space, shading
+from surrounding structures, and wind turbulence may impact energy generation efficiency.
+To address these issues, intelligent grid technology is increasingly used to manage
+the fluctuating energy supply from renewable sources while balancing it with building
+demand. These advanced Energy Management Systems are integrated into the building’s
+EMS, enabling real-time optimization of energy consumption, load balancing, and efficient
+storage of surplus energy for future use [6,8,48].
+Additionally, some tall buildings participate in energy-sharing networks, where one
+building generates excess energy for neighboring structures through localized micro-
+grids [ 26,47]. This distributed energy approach improves resilience, reduces grid de-
+pendence, and enhances sustainability by fostering synergistic energy-sharing strategies.
+By leveraging state-of-the-art renewable energy technologies and intelligent energy
+systems, high-performance tall buildings contribute significantly to net-zero energy targets,
+climate resilience, and the future of sustainable urbanization [8].
+8.1.5. Automation and Smart Building
+Automation is at the heart of systems integration in high-performance tall buildings.
+Automated control systems, enabled by the Internet of Things (IoT), intelligent sensors, and
+AI, allow continuous monitoring and optimization of all building systems. In an intelligent
+building, HVAC, lighting, water, and energy systems can communicate with each other to
+dynamically adjust their operations based on real-time data [49].
+For example, an intelligent Building Management System can monitor occupancy
+levels, outdoor weather conditions, and energy prices to adjust HVAC settings, lighting
+levels, and energy use, optimizing for comfort and cost efficiency. This kind of automation
+reduces the need for manual intervention, improving overall operational efficiency and
+reducing energy waste.
+Advanced BMS platforms integrate data from multiple systems into a centralized
+dashboard, providing building operators with real-time insights into the building’s perfor-
+mance. AI algorithms can analyze these data to detect inefficiencies, predict maintenance
+needs, and adjust system settings for optimal performance. Generative AI is a powerful
+tool, but it will likely grow as it lacks emotion and cannot replace an engineer’s intuition,
+creativity, and critical and ethical thinking [50].
+Integrating building services systems is a cornerstone of achieving sustainability,
+energy efficiency, and occupant comfort in high-performance tall buildings. By seamlessly
+coordinating HVAC, electrical, plumbing, and renewable energy systems, these buildings
+can operate efficiently and adapt to changing conditions in real time. The growing role of
+automation, AI, and intelligent technologies further enhances the ability of these buildings
+to optimize performance, minimize resource consumption, and ensure long-term resilience.
+
+--- PAGE 20 ---
+Encyclopedia 2025, 5, 53 20 of 38
+Through intelligent systems integration, high-performance tall buildings are setting new
+standards for efficiency and sustainability in urban environments, driving the future of
+sustainable architecture [8].
+An automated and integrated tall building development and operating system is
+within our reach. Problems of communication and coordination that in the past have
+beleaguered the manual process of designing tall buildings can be minimized in the future
+through automated systems that are integrated across the disciplines. The automated
+and integrated systems approach will improve design efficiency and reduce the cost of
+operating tall buildings [50].
+9. Case Studies
+The following section summarizes selected case studies of several high-performance
+tall buildings worldwide. It breaks down some of the varied features of cutting-edge
+technologies, advanced materials, and integrated systems addressing vertical architecture’s
+unique challenges while promoting environmental stewardship and occupant well-being.
+Each example highlights the creative solutions and engineering breakthroughs that enable
+these skyscrapers to achieve optimal energy efficiency, structural safety, and other func-
+tionalities. Each case study is summarized by a table that captures all the key aspects for
+easy reference and is placed in categories that align with the five dimensions detailed in
+the aforementioned sections. The case studies are organized chronologically to trace the
+evolution of high-performance tall buildings.
+9.1. The Hearst Tower, New York City, 2006
+The Hearst Tower in New York City, completed in 2006, exemplifies a harmonious
+blend of historic preservation, architectural innovation, and sustainability. Designed
+by renowned architect Norman Foster, the 46-story commercial skyscraper rises nearly
+182 m (600 feet) above a preserved six-story Art Deco base, originally designed by Joseph
+Urban in 1928 and recognized as a New York City Landmark. The tower’s distinctive
+diagrid structure enhances its modern aesthetic and reduces steel usage by 20%, providing
+a framework for unobstructed views and structural efficiency. As the first building in New
+York City to achieve Gold and Platinum LEED certifications, the Hearst Tower integrates
+cutting-edge eco-friendly features, including rainwater harvesting, energy-efficient lighting,
+and over 90% recycled steel in its construction. Beyond its environmental achievements,
+the tower is a cultural and functional hub, housing Hearst’s media and communication
+brands, public-facing art exhibitions, and state-of-the-art facilities. It is a remarkable and
+trend-setting building that combines Foster’s technology-based design using steel and glass
+with eco-friendly design, signaling a new direction for performance-based design (Figure 1).
+A model for adaptive reuse and sustainability, the Hearst Tower solidifies its legacy as
+a modern icon, seamlessly integrating a historic base with forward-thinking design and
+technology [51]. The following table (Table 1) highlights the prime features of the tower.
+Table 1. Hearst Tower, New York, 2006.
+Dimension Features
+Engineering and Aesthetic Systems
+- Diagrid Structure: Diamond-pattern structural steel framework and
+glass reducing steel usage by 20%, providing iconic aesthetics and
+unobstructed external views from inside.
+- Historic Base: Preserves the six-story Art Deco base designed by
+Joseph Urban (1928), integrating it into the modern tower.
+- Over 90% recycled steel used in construction.

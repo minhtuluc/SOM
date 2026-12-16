@@ -1,0 +1,74 @@
+{
+  "id": 16,
+  "slug": "16-al-hamra-tower",
+  "tier": "canon",
+  "name": "Al Hamra Tower",
+  "city": "Kuwait City",
+  "country": "Kuwait",
+  "status": "Completed",
+  "height_architectural_m": 412.6,
+  "height_tip_m": 412.6,
+  "height_occupied_m": 351.2,
+  "floors_above": 80,
+  "floors_below": 3,
+  "tower_gfa_m2": 178061,
+  "num_elevators": 43,
+  "top_elevator_speed_ms": 10,
+  "structural_material": "All-Concrete",
+  "functions": "Office",
+  "completion_year": 2011,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/al-hamra-tower/208",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "24m column-free concrete lamella atrium lobby + luxury retail podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Carved Quarter-Circle C-Plan (Rotating 130 deg)",
+    "primary_aero_tactic": "Asymmetric Carving + Continuous Helical Void",
+    "corner_treatment": "Carved Flared Wings",
+    "taper_ratio_top_to_base": 0.62,
+    "setback_count": 0,
+    "helical_twist_deg": 130.0,
+    "wind_notes": "Asymmetric rotating void disrupts vortex shedding while cutting south solar load"
+  },
+  "structural_system": {
+    "typology_family": "Carved Flared RC Shear-Wall Core + Perimeter MRF + Base Lamella",
+    "lateral_system": "Sculptural carved RC core + 80m south concrete flare walls + perimeter MRF + 24m base lamella ribs",
+    "structural_material": "All-Concrete",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.23,
+    "target_lease_span_m": 12.5,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 43,
+    "top_elevator_speed_ms": 10
+  },
+  "facade_tectonics": {
+    "expression": "Transparent low-E glazing on N/E/W vs solid Jura limestone-clad south structural shield",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Massive monolithic RC shear walls"
+  },
+  "sustainability_mep": {
+    "highlights": "Solid stone south wall eliminates direct desert solar heat gain"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.6,
+    "slenderness_occ_est": 6.47,
+    "base_width_est_m": 54.3,
+    "top_width_est_m": 33.7,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 8.5,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 80
+  }
+}

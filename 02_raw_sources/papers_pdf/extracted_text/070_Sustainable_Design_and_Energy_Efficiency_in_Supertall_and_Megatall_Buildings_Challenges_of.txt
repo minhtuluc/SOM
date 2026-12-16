@@ -1,0 +1,1326 @@
+--- PAGE 1 ---
+Academic Editor: Francesco Nocera
+Received: 5 December 2025
+Revised: 17 December 2025
+Accepted: 20 December 2025
+Published: 26 December 2025
+Copyright: © 2025 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license.
+Article
+Sustainable Design and Energy Efficiency in Supertall and
+Megatall Buildings: Challenges of Multi-Criteria
+Certification Implementation
+Anna Pi˛ etocha1,*
+ and Eugeniusz Koda 2,*
+1 Department of Architecture, Institute of Civil Engineering, Warsaw University of Life Sciences,
+Nowoursynowska 159, 02-776 Warsaw, Poland
+2 Department of Sustainable Construction and Geodesy, Institute of Civil Engineering,
+Warsaw University of Life Sciences, Nowoursynowska 159, 02-776 Warsaw, Poland
+* Correspondence: anna_pietocha@sggw.edu.pl (A.P .); eugeniusz_koda@sggw.edu.pl (E.K.)
+Abstract
+Rapid urbanization, rising energy consumption, and the environmental pressures of the
+21st century have led the construction sector to focus on sustainable design solutions to
+protect the natural environment and combat climate change. Technological advances are
+leading to an increasing number of ultratall buildings. However, due to the complex issues
+involved, these structures currently serve primarily as symbols and serve as testing grounds
+for technological innovation. Therefore, there is a clear need to analyze the issues involved
+in designing high-rise buildings sustainably in the context of contemporary environmental
+challenges. Global multi-criteria certifications exist to establish parameters verifying a
+building’s impact on its surroundings. This study systematically assessed the sustainable
+strategies of the world’s twenty tallest buildings using a four-category model: A—passive
+design, B—active mechanical systems, C—renewable energy integration, and D—materials,
+water, and circularity strategies. The quantitative assessment (0–60) was supplemented
+with qualitative analysis and correlational research, including LEED certification. A novel
+element of the study is a multi-criteria comparative analysis, culminating in an assessment
+of the degree of implementation of sustainable development strategies in the world’s
+tallest buildings and linking the results to LEED certification levels. The results identify
+categories requiring further improvement. The results indicate that Merdeka 118 (46.7%),
+followed One World Trade Center (43.3%) and Shanghai Tower (41.7%) received the highest
+scores. Category B dominated all buildings, categories A and D demonstrated moderate
+implementation, and category C demonstrated the lowest performance due to economic and
+technical constraints at extreme heights. LEED Platinum-certified buildings demonstrated
+significantly higher levels of technology integration than Gold or non-certified buildings.
+The study results emphasize the need for integrating passive design strategies early in
+the design process, improving renewable energy solutions, and long-term operational
+monitoring supported by digital tools (such as IoT and digital twins).
+Keywords: architecture; sustainable energy; skyscrapers; renewable energy; sustainable
+megatall buildings; architectural design; LEED
+1. Introduction
+The 21st century is characterized by enormous technological progress, as well as the
+challenges of growing consumerism and, consequently, increasing energy demand. At
+Energies 2026, 19, 133 https://doi.org/10.3390/en19010133
+
+--- PAGE 2 ---
+Energies 2026, 19, 133 2 of 57
+the same time, efforts are being made to address the growing problems and visible con-
+sequences of environmental pollution and global warming. The environmental footprint,
+derived from the EF concept (dating back to the 1990s), is a tool for measuring the pressures
+exerted by humans on the environment. It is expressed in carbon dioxide equivalents [1].
+Sustainable design is a crucial element of all actions undertaken in the modern world. The
+circular economy is increasingly recognized as a key political and economic element in
+promoting sustainable urban development [2]. Buildings are among the leading energy
+consumers. Renewable energy is being promoted worldwide for its sustainability and
+decarbonization potential. Utilizing renewable energy in buildings is essential for a modern,
+sustainable construction industry. Electricity storage technologies are being integrated
+into buildings [3]. Multi-criteria building certification systems are becoming increasingly
+common and often even constitute a market requirement. This is related to corporate
+social responsibility (CSR), in which companies are among the most influential drivers of
+socio-economic change worldwide [4]. In the 21st century, characterized by rapid economic
+development, a global trend towards designing high-rise buildings is visible. This is often
+related to the competition for international dominance, and such projects become iconic
+elements of a given country [5,6]. The Global Status Report for Building and Construction
+(Buildings–GSR), conducted by UNEP , provides an annual review of the progress of the
+construction sector globally. It analyzes the state of financial policy and technology and
+monitors the sector’s compliance with the goals of the Paris Agreement. According to the
+2024–2025 Report, significant progress in the use of renewable energy and electrification
+was observed in 2024. The number of green building certificates also increased. By 2023,
+20% of new commercial buildings in OECD countries will have been certified [7]. The most
+popular certifications worldwide are BREEAM, LEED, and DGNB [ 8]. In China, which
+leads the world in terms of the number of tallest buildings, a local system is also used:
+the China Green Building Evaluation Label (China Three Star), developed in 2006 by the
+Ministry of Housing and Urban–Rural Development of the People’s Republic of China [9].
+Previous research conducted by many scientists indicates that technological innovations
+can improve energy efficiency and thus reduce energy consumption [10].
+Existing literature extensively discusses sustainable development strategies in mid-
+rise and high-rise buildings, but there is a lack of systematic comparative analyses for
+supertall buildings. These projects are associated with specific structural, climatic, and
+energy conditions. Existing studies rarely integrate structural engineering knowledge
+with sustainability frameworks and certification. Available publications are fragmented,
+examining separate issues such as structural engineering, environmental performance, or
+certification. These studies analyze single strategies, such as PV , structural and wind impact
+analysis, SHM, prefabrication, or studies on the circular economy. Existing studies do not
+integrate these aspects while also addressing the world’s tallest buildings. Furthermore,
+the existing literature does not sufficiently consider the diversity of sustainability strategies
+or examine how structural innovations intersect with environmentally friendly design
+strategies in ultratall buildings. Previous analyses have indicated a discrepancy between
+the predicted and actual performance of certified buildings. However, there is a lack of
+research assessing how certification frameworks address the design issues and complexities
+involved in designing sustainable buildings of extreme height. This study addresses the
+identified research gap regarding the lack of an integrated, comparative, and multidimen-
+sional assessment of sustainable design strategies in the world’s tallest buildings. These
+structures combine pro-environmental technologies, state-of-the-art construction, material
+strategies, and certification schemes. The article posed the following research questions:
+1. What sustainable design strategies are implemented in the world’s tallest buildings?
+2. What structural innovations, aerodynamic shapes, and optimization solutions support
+https://doi.org/10.3390/en19010133
+
+--- PAGE 3 ---
+Energies 2026, 19, 133 3 of 57
+the environmental performance of supertall buildings? 3. What are the regional patterns
+of implementing sustainable certification systems in Asian countries (these countries are
+leading the world in tallest buildings)? The study also formulated the following research
+hypotheses: 1. Supertall buildings utilize multi-criteria certifications, with LEED being
+the dominant one. 2. Asian megacities are leading the implementation of sustainable
+solutions in supertall buildings. This is related to rapid urbanization, legal regulations,
+and investments in green technologies. 3. Advanced construction strategies are linked to
+the implementation of pro-environmental solutions—aerodynamic shapes and optimized
+foundations enable reduced material consumption and energy-efficient operation.
+The construction industry, responsible for approximately 25% of global waste, faces
+numerous challenges related to the design of increasingly complex structures and building
+operations, including significant energy consumption and environmental degradation.
+High-rise buildings were selected due to the current trend toward vertical design and as
+the most representative sector in which technological advances are linked to environmental
+challenges. The aim of the study is to analyze and compare sustainable design strategies
+in the world’s tallest buildings, taking into account pro-environmental technologies, con-
+struction innovations and the use of multi-criteria certification systems. The study critically
+examines the applicability of Sustainability Assessment Systems (SAS) in the context of very
+tall buildings, pointing out the potential challenges of implementing North American or
+European assessment frameworks in Asian megacities. This study contributes to expanding
+the state of knowledge on sustainable high-rise buildings and continues the analysis of the
+vertical city paradigm.
+2. Materials and Methods
+To achieve this goal, a multi-stage research approach was adopted to ensure trans-
+parency, repeatability, and analytical reliability. After identifying the lack of research on
+megatall and supertall buildings, a comparative analysis was conducted to assess the mul-
+tidimensional sustainability strategies of the world’s tallest buildings, including structural
+and environmental optimization issues. The methods used are shown in Figure 1.
+PROBLEM 
+IDENTIFICATION
+DEFINE RESEARCH 
+SCOPE, SCIENTIFIC 
+QUESTIONS 
+&HYPOTHESES
+KEY WORDS
+TERMINOLOGICAL 
+ANALYSIS.
+DATA COLLECTION. 
+DATABASES: SCOPUS
+DATA PROCESSING & 
+QUALITY ASSURANCE
+DATA ANALYSIS
+SELECTION OF 
+BUILDINGS. 
+DATA EXTRACTION & 
+VALIDATION
+(EXTRACTION SHEET 
+AND CROSS - CHECK)
+SYNTHESIS & 
+INTERPRETATION
+CONCLUSION, 
+RECOMENDATIONS & 
+RESEARCH 
+PERSPECTIVE
+Figure 1. Methodological Workflow of the Study.
+The first method employed was a terminology analysis, adopted to clarify key terms
+related to the design of tall buildings and environmentally friendly buildings. Sustainability
+and multi-criteria certification systems were discussed, followed by the lack of a uniform
+https://doi.org/10.3390/en19010133
+
+--- PAGE 4 ---
+Energies 2026, 19, 133 4 of 57
+definition of tall and high-rise buildings worldwide. In the literature analysis, using a search
+engine, the topic trends and the number of publications published in the years 2000–2025
+were examined, containing the following keywords: megatall (filters used: engineering,
+environmental science, energy, materials science, multidisciplinary), supertall buildings
+(filters used: engineering, materials science, environmental science, multidisciplinary),
+sustainable tall buildings (filters used: engineering, energy, materials science), renewable
+energy integration (filters used: engineering, environmental science, energy, materials
+science, multidisciplinary), vertical city (filters used: engineering, environmental science,
+energy, material science, multidisciplinary), LEED (filters used: materials science, engi-
+neeering, environmental science, energy, multidisciplinary), renewable integration (filters
+used: engineering, energy, environmental science, materials science, multidisciplinary).
+According to the CTBUH definition, the term “megatall” refers to buildings over
+600 m tall, and “supertall” refers to buildings over 300 m tall. Since there are currently
+only four buildings in the world taller than 600 m, it was decided to expand the study
+to include buildings over 450 m tall—constituting a representative group while ensuring
+diversity in technologies and regions. Therefore, the selection criterion was supertall
+buildings exceeding 450 m tall and completed by 2025. This selection is based on the logic
+of extreme case studies. These projects represent critical cases where energy efficiency,
+structural performance, and multi-criteria certification criteria reach their highest levels of
+complexity. The goal of this approach is an analytical analysis that identifies constraints,
+trade-offs, and design strategies that arise particularly under extreme altitude conditions.
+The world’s tallest buildings often serve as experimental studies for advanced technologies
+and certification, providing boundary data for high-rise building design. Height was
+measured to the architectural peak. The list presented in this article was based on the
+Council on Tall Buildings and Urban Habitat (CTBUH) Reports and official architectural
+reports. Buildings in the design or construction phase were excluded. Methodological
+limitations include the exclusion of buildings under 450 m (belonging to the supertall > 300 m
+group), which may limit the generalizability of the results; dependence on the availability
+of reports and publications; and a lack of data on actual energy consumption. The focus on
+extremely high buildings over 450 m in height limits the external validity of the results. The
+results should be interpreted as specific to the context of buildings with extreme heights.
+However, this limitation is inherent to the research objective, which is to investigate the
+challenges of sustainable development in the most extreme architectural, structural, and
+engineering design conditions, also taking into account the effects of wind and seismic
+activity. Due to their iconic and record-breaking nature, the buildings analyzed may
+represent best-case scenarios for sustainable development rather than average practices in
+the supertall building sector.
+Case studies were then analyzed, discussing the structural and environmental aspects
+of individual buildings. The buildings were examined in terms of energy efficiency, in-
+tegration of renewable energy sources (BMSs, photovoltaic panels, small wind turbines,
+rainwater and greywater collection and management systems), sustainable materials and
+prefabrication, and construction and design issues (including the impact of wind on the
+building, type of structure, and foundation). The study was limited by differences in
+certification criteria and the lack of comprehensive data for some buildings. Data was
+sourced from official LEED reports, CTBUH publications, investor websites, and academic
+articles. Additionally, the authors conducted direct visual observations of selected build-
+ings during research visits to several Chinese megacities (Shanghai, Shenzhen, Beijing, and
+Guangzhou), enabling visual observations and assessment of elements such as shading so-
+lutions, façade orientation, building relationships with the surroundings, scale, proportion,
+and the actual impact of architectural form on context. The authors observed the following
+https://doi.org/10.3390/en19010133
+
+--- PAGE 5 ---
+Energies 2026, 19, 133 5 of 57
+buildings: Shanghai Tower (Shanghai), Ping An Finance Centre (Shenzhen), Guangzhou
+CTF Finance Centre (Guangzhou), and CITIC Tower (Beijing). Data were analyzed using a
+qualitative comparative approach to identify common sustainability strategies and regional
+differences. A structured data extraction procedure was used to ensure repeatability and
+eliminate subjectivity. A Data Extraction Form (DEF) was created with variables grouped
+into categories: general characteristics (height, number of floors, year, region), structural
+system, façade design, HVAC and mechanical systems, renewable energy technologies,
+water management strategies, sustainable material use, certification data (levels, categories,
+obtained points), and energy performance indicators (Appendix A.1 Sustainable Devel-
+opment Strategy Assessment Cards). All data were double-checked by two independent
+researchers. Sustainability strategies were coded using a four-category system developed
+for this study: Category A (Passive design strategies), Category B (Active systems and me-
+chanical efficiency), Category C (Renewable energy integration), and Category D (Material,
+water, and circularity strategies). Each strategy was coded as 0 = not used, 1 = conceptually
+integrated only, 2 = implemented on a measurable scale, and 3 = implemented as a primary
+design driver. This coding allows for comparative quantification. The results are presented
+in table form.
+The authors then discuss the issues in the following sections: multi-criteria certification,
+sustainable solutions in tall and high-rise buildings, building structure and economics,
+and design issues (including construction, wind impact, façade design, and foundations).
+Finally, the Theoretical and Design Conclusions and Research Perspectives are presented.
+3. Results
+3.1. Literature Analysis
+An analysis of the literature published between 2000 and 2025, conducted using the
+Scopus search engine (including the filters described in the methods) and based on key-
+words, revealed that only 33 documents were published using the keyword “megatall”
+(Figures 2 and 3). However, there is a noticeable upward trend in the use of the term
+“vertical city.” The phrase “supertall buildings” appeared in 283 cases and “sustainable tall
+buildings” in 1051 cases. The keyword “high-rise sustainability” appeared in 649 cases,
+“multi-criteria certification” in 146 cases, “LEED” in 6043 cases, and “renewable integration”
+in 43,488 cases. Next, we examined which regions of the world produced the most publica-
+tions using selected keywords related to sustainable development and high-rise buildings
+between 2021 and 2025. The table shows the top 10 search results. The following study
+clearly indicates that only 11 documents were published using the keyword “megatall
+buildings” between 2021 and 2025 (filters: engineering, environmental science, energy,
+materials science, multidisciplinary) (Figure 4). China leads the way in the number of
+publications using the keywords “megatall buildings,” “sustainable tall buildings” and
+“high—rise sustainability”. The United States is in second place (Figures 4–6).
+3.2. Sustainability and Multi-Criteria Certification
+With the growing interest in low-impact buildings, the need arose to establish pa-
+rameters to verify this impact. The first initiatives emerged at the end of the 20th century,
+followed by the development of sustainable building certificates [11]. The systems arose
+from the need to combat climate change and reduce greenhouse gases, as well as to improve
+the quality of life of users [ 12]. Environment, society, and economy constitute the three
+pillars of sustainable development. Most sustainability rating systems are developed in
+accordance with these principles. Green Building Rating Systems (GBRSs) are environmen-
+tally oriented tools that contribute to balancing the three pillars and increasing practicality.
+Sustainability rating systems consist of three stages: classification (expectations of change
+https://doi.org/10.3390/en19010133
+
+--- PAGE 6 ---
+Energies 2026, 19, 133 6 of 57
+determine the impact category based on inputs and outcomes), characterization (deter-
+mining the impact of inputs and outcomes), and value (weighting the category relative
+to others) [13]. BREEAM was the first rating system, established in 1990 in the UK, and
+is now an international standard used in 85 countries [8]. It was developed by Building
+Research Facilities Ltd, Garston, UK (BRE), a leading centre of building science in the
+United Kingdom, located in Garston. BREAAM lists recognized low- and zero-emission
+technologies, such as solar radiation, wind, geothermal and hydrothermal energy sources,
+hydropower, biomass, waste heat, and heat or electricity from waste incineration. The aim
+of the Ene 04 Low-Carbon Design category is to design buildings to reduce their energy
+needs [1]. Buildings are assessed according to benchmarks and then classified and certified
+according to a scale of approved, good, very good, excellent, and exceptional. BREEAM
+was the first rating system, established in 1990 in the United Kingdom, and is now an
+international standard used in 85 countries [ 8]. Its main goals include neutralizing the
+environmental impact of building operations and supporting innovation in the construction
+industry. LEED (Leadership in Energy and Environmental Design) was developed in 1998
+by the US Green Building Council in the United States and is currently one of the most
+popular global standards for assessing sustainable buildings. This standard promotes
+sustainable practices in energy efficiency, water management, sustainable materials, and
+indoor environmental quality. Points are awarded in nine areas related to sustainability: in-
+tegrative process (planning and assessments), location and transportation (LT), sustainable
+locations (SS), water efficiency (WE), energy and atmosphere (EA), materials and resources
+(MR), indoor environmental quality (EQ), and innovation (IN). Depending on the number
+of points earned, a silver, gold, or platinum certificate is awarded. The DGNB building
+rating system was introduced in 2007 in Stuttgart by the German Sustainable Building
+Council. The goal was to improve the overall quality of buildings throughout their entire
+life cycle and to develop sustainability aspects [14]. Certified buildings can be at one of four
+levels: certified, silver, gold, or platinum. The DGNB System, New Construction, Buildings
+Criteria Set, Version 2023 document states that the goal of sustainable design is to design
+buildings to minimize greenhouse gas emissions that impact the climate. Benefits include
+life-cycle-oriented building design and environmentally friendly decision-making. If a
+life-cycle assessment (LCA) approach (with a particular focus on greenhouse gas reduction)
+is used in planning, it is subject to assessment. The CO2 balance is often calculated for a
+building throughout its entire life cycle. The minimum requirement for platinum-certified
+buildings, even if they are not yet designed, is that they be greenhouse gas neutral upon
+completion. Currently, the construction sector has solutions to reduce environmental im-
+pact, and sustainable building certificates have become one of the tools [ 15]. There are
+dozens of systems around the world, mainly for commercial buildings. Globally recognized
+systems include DGNB (created in Germany), WELL (USA), HQE (France), and Green Star
+(Australia). There are also local systems, such as the China Green Building Evaluation
+Label (China Three Star), developed in 2006 in the People’s Republic of China [9]. Green
+building projects often receive additional financial support [ 16]. Mazur et al. point out
+that in the case of LEED and BREEAM, the most effective approach is to begin certification
+work at the same time as building planning so that the criteria can be implemented during
+the construction phase. The researchers point out that the construction industry’s focus on
+SDGs can contribute to sustainable development [17].
+https://doi.org/10.3390/en19010133
+
+--- PAGE 7 ---
+Energies 2026, 19, 133 7 of 57
+ 
+ 
+ 
+ 
+ 
+0
+100
+200
+300
+400
+500
+600
+700
+800
+megatall buildings supertall buildings sustainable tall buildings
+high-rise sustainability vertical city multi-criteria certification
+LEED
+Figure 2. Line graph illustrating the number of publications from 2000 to 2025 containing selected
+keywords, based on a Web of Science search.
+ 
+ 
+ 
+ 
+megatall
+buildings
+supertall
+buildings
+sustainable
+tall
+buildings
+high-rise
+sustainabili
+ty
+vertical city
+multi-
+criteria
+certificatio
+n
+LEED renewable
+integration
+publications
+2000–2025 33 283 1051 649 7378 146 6043 43488
+0
+5000
+10000
+15000
+20000
+25000
+30000
+35000
+40000
+45000
+50000
+Figure 3. Bar chart illustrating the number of publications from 2000 to 2025 containing selected
+keywords, based on a Web of Science search.
+ 
+ 
+ 
+5
+3
+2
+1
+1
+MEGATALL BUILDINGS 
+2021–2025. 11 
+DOCUMENT RESULTS
+China United States Undefined Finland Vietnam
+Figure 4. Analysis of the number of publications published in 2021–2025 containing the keyword
+“megatall buildings” by country, based on the Web of Science search engine.
+https://doi.org/10.3390/en19010133
+
+--- PAGE 8 ---
+Energies 2026, 19, 133 8 of 57
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+96
+68
+55
+36
+36
+34
+23
+20
+17
+15
+SUSTAINABLE TALL 
+BUILDINGS 2021–2025. 
+466 DOCUMENT RESULTS
+China United States India Canada
+Hong Kong United Kingdom Malaysia Germany
+Iran Italy
+Figure 5. Analysis of the number of publications published in 2021–2025 containing the keyword
+“sustainale tall buildings” by country, based on the Web of Science search engine.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+67
+41
+32
+27
+25
+24
+20
+17
+17
+14
+HIGH – RISE 
+SUSTAINABILITY 2021–
+2025. 350 DOCUMENTS 
+RESULTS
+China United States India Malaysia
+United Kingdom Hong Kong Australia South Korea
+Undefined Iran
+Figure 6. Analysis of the number of publications published in 2021–2025 containing the keyword
+“high-rise sustainability” by country, based on the Web of Science search engine.
+Ali, Al-Kodmany, and Armstrong emphasize that the priorities for tall and supertall
+buildings have recently focused on achieving greater energy efficiency. Architects and
+structural designers are adopting both active and passive approaches to implementing
+technological and design innovations to meet the energy needs of a growing population
+and address climate change. The researchers point to tall buildings as requiring enormous
+amounts of energy to build and operate, as well as the practical need to transition to
+renewable energy sources. They also emphasize the need for further research to address
+these challenges and improve the energy efficiency of tall buildings [18]. Rebelatto, Salvia,
+Brandli, and Filho also point out that energy is responsible for a significant portion of
+carbon dioxide emissions, and improving building energy efficiency is a mitigation strategy.
+Their study relied on a SWOT analysis of LEED, BREEAM, and DGBN certifications,
+highlighting their contribution to building energy efficiency internationally. The results
+indicated the need for continuous improvement of these systems, which should include
+consideration of economic factors and life-cycle perspectives [19]. Al-Shammari, Al-Juboori,
+and Erzaij emphasize that some systems, such as LEED and BREEAM, are considered
+international, while others, such as Pearl Rating Systems (PRS), are local in nature. The
+researchers point out that the systems share similar goals and can lead to the construction
+of green buildings and improved efficiency of existing facilities, but they also emphasize
+that each technique has its own unique structure, certification process, and weighting
+standards. These inequalities raise a number of questions about whether global rating
+systems adequately address the specific circumstances of a given country [20]. Mulya et al.
+emphasize that Green Building Rating Systems (GBRS) certifications aim to reduce carbon
+dioxide emissions from buildings and improve occupant comfort, but most studies focus
+on low-rise and mid-rise buildings, ignoring the impact of GBRS on commercial high-rise
+buildings [21]. Harris, Ryan, Marino, and Gharehbaghi discuss green building (sustainable
+construction) as one that focuses on processes implemented in an environmentally efficient
+https://doi.org/10.3390/en19010133
+
+--- PAGE 9 ---
+Energies 2026, 19, 133 9 of 57
+and responsible manner throughout the entire life cycle of buildings. This includes material
+production, on-site assembly, operation, and demolition. The researchers add that despite
+the complexity, the transition to green design is still necessary, and their study focuses on
+supporting knowledge about green high-rise buildings [22]. Na and Vi also state that the
+sustainable goal is the majority of current architectural trends, and to achieve this goal,
+energy saving in buildings should be a priority [23].
+3.3. The World’s Tallest Buildings
+Al-Kodmany points out that there is no single, universally used definition of tall
+buildings. For example, in Germany, the term refers to buildings over 22 m tall, while
+in the UK, it refers to any structure over 20 m and/or a building that dominates the
+surrounding area. The ASHRAE (American Society of Heating, Refrigerating, and Air-
+Conditioning Engineers) Technical Committee for Tall Buildings defines tall buildings as
+buildings over 091 m tall [24]. The Council on Tall Buildings and Urban Habitat (CTBUH)
+has developed international standards for measuring and defining tall buildings worldwide.
+The document does not specifically define a tall building; it considers it subjective because
+its perception depends on the context. As an example, a 14-story building might not be
+considered tall in Hong Kong or Chicago, but in a provincial European city, it might be
+significantly taller than other buildings. The document provides definitions for supertall:
+a building 300 m or taller, and megatall: a tall building 600 m or taller. The CTBUH
+distinguishes three height categories, which measure a building from the level of the lowest
+main entrance. The first measurement refers to the height of the architectural top of the
+building’s architectural structure, including the spire. This is the most commonly used
+measurement and is also used to define the world’s tallest buildings by the CTBUH. The
+second measurement is the height to the highest occupied floor (floor level), and the third
+is the height to the top of the highest point (regardless of the material or function of the
+element) [25].
+A literature review using the keyword “megatall” revealed that existing publications
+on this type of building describe structural issues, key challenges, innovations, and op-
+timization. More and more reinforced concrete supertall and megatall tower structures
+are being built due to the global demand for high-rise buildings as well as advances in
+concrete technology. Abdelrazaq discusses Merdeka 118 as an extensive mixed-use project
+that utilized high-performance concrete to optimize the size of structural elements, thereby
+improving the building’s economics by maximizing usable floor space [26]. Van discusses
+the design process for tall buildings as a three-step process: rough estimation of the size of
+foundations and supporting structure components, verification of established sizes with
+full consideration of foundation-soil integration, and design optimization using parametric
+analysis [27]. Liu et al. discuss pedestrian-level wind environment around high-rise build-
+ing exterior platforms to ensure pedestrian comfort and safety [28]. Gu, Lu, Fan and Gao
+point out that in recent years, more and more high-rise buildings have been constructed,
+but their simulation consumes huge computational resources and thus forces the need
+for fast methods of automated analysis [29]. Tang, Zheng, and Liu emphasize that most
+high-rise buildings currently employ aerodynamic solutions, such as corner modifications,
+to reduce loads and reduce the building’s response to high winds. The researchers discuss
+their analyses of aeroelastic models under twisted wind flow (TWF) [30].
+3.4. Pro-Ecological Solutions and Renewable Energy in High-Rise Buildings: Case Studies
+In order to supplement the literature review with empirical data, it was necessary to
+refer to existing buildings (in accordance with the principle adopted in the methodology).
+Table 1 lists the twenty tallest buildings in the world based on data from the CTBUH
+https://doi.org/10.3390/en19010133
+
+--- PAGE 10 ---
+Energies 2026, 19, 133 10 of 57
+measured to the architectural top of the building. The columns contain information on the
+building name, location, year of construction completion, height, number of floors, type
+of structure, building function and green building certificate status. According to the list,
+in 2025, there will be only four supertall buildings in the world. The Burj Khalifa (Dubai,
+United Arab Emirates), with a height of 828 m, completed in 2010, is the tallest building in
+the world. Malaysia’s Merdeka 118 (2023), in second place, is 679 m high. The Shanghai
+Tower, built in 2015, is 632 m high, and the Makkah Royal Clock Tower in Saudi Arabia
+(2012) is 601 m high. A slightly shorter building that does not qualify for supertall status (it
+is 1 m short) is the Ping An Finance Center (Shenzhen, China), with a height of 599 m. All
+other buildings fall into the megatall category. The comparison shows the dominant office
+function as well as the multifunctionality of the buildings.
+Table 1. The twenty tallest buildings in the world (Height to Architectural Top).
+Name City
+and Country Completion Height Floors Material Function Certifications
+1 Burj Khalifa Dubai, United
+Arab Emirates 2010 828 163 Steel over
+concrete Office/Residential/Hotel
+LEED Platinum certification
+under the v4.1 Operations and
+Maintenance: Existing
+Buildings (2024)
+2 Merdeka 118
+Kuala
+Lumpur,
+Malaysia
+2023 679 118 Concrete–Steel
+Composite
+Hotel/Serviced
+Apartments/Office
+LEED Platinum, 86/110, (LEED
+BD+C: Core and Shell)
+3 Shanghai
+Tower
+Shanghai,
+China 2015 632 128 Concrete–Steel
+Composite Hotel/Office
+LEED Platinum BD+C: Core
+and Shell, 82/100, China Green
+Building Three-Star rating for
+Energy Efficiency
+4 Makkah Royal
+Clock Tower
+Mecca, Saudi
+Arabia 2012 601 120 Steel over
+concrere
+Serviced
+Apartments/Hotel/Retail -
+5 Ping An
+Finance Centre
+Shenzen,
+China 2017 599 115 Concrete–Steel
+Composite Office
+LEED Platinum (Operations
+and Maintenance: Existing
+Buildings), LEED Gold (Core
+and Shell), BREAAM, Three Star
+6 Lotte World
+Tower
+Seoul, South
+Korea 2017 555 123 Concrete–Steel
+Composite
+Hotel/Residential/
+Office/Retail
+LEED BD+C: New
+Construction, Gold, 66/110
+7 One World
+Trade Center
+New York City,
+United States 2014 541 94 Concrete–Steel
+Composite Office LEED Gold BD+C, 37/62
+8/9
+Guangzhou
+CTF Finance
+Centre
+Guangzhou,
+China 2016 530 111 Composite Hotel/Residential/Office
+Hotel: LEED BD+C: New
+Construction, Gold 61/100
+Office/Retail: LEED BD+C:
+Core and Shell
+8/9 Tianjin CTF
+Finance Centre Tianjin, China 2019 530 97 Concrete–Steel
+Composite
+Hotel/Serviced
+Apartments/Office LEED Gold
+10 CITIC Tower Beijing, China 2018 528 109 Concrete–Steel
+Composite Office
+LEED-CS Gold Pre-certification,
+China Certificate of Green
+Building Label—Three Star
+11 TAIPEI 101 Taipei, China 2004 508 101 Composite Office
+LEED Platinum (2011)
+LEED Platinum O+M: Existing
+Buildings (2016)
+LEED Re-certification Platinum
+(2021)
+12
+Shanghai
+World
+Financial
+Center
+Shanghai,
+China 2008 492 101 Concrete–Steel
+Composite Hotel/Office -
+13
+International
+Commerce
+Centre
+Hong Kong,
+China 2010 484 108 Concrete–Steel
+Composite Hotel/Office -
+14
+Wuhan
+Greenland
+Center
+Wuhan, China 2023 476 101 Concrete–Steel
+Composite
+Hotel/Serviced
+Apartments/Office -
+15 Central Park
+Tower
+New York City,
+United States 2020 472 98 All-Concrete Residential/Retail -
+16 Lakhta Center St. Petersburg,
+Russia 2019 462 87 Concrete–Steel
+Composite Office Tower: LEED BD+C: Core and
+Shell, Platinum, 82/110
+https://doi.org/10.3390/en19010133
+
+--- PAGE 11 ---
+Energies 2026, 19, 133 11 of 57
+Table 1. Cont.
+Name City
+and Country Completion Height Floors Material Function Certifications
+17 Vincom
+Landmark 81
+Ho Chi Minh
+City, Vietnam 2018 461 81 Concrete–Steel
+Composite Hotel/Residential -
+18
+Changsha IFS
+Tower T1
+(Prada
+Changsha IFS)
+Changsha,
+China 2018 452 94 Concrete–Steel
+Composite Hotel/Office
+LEED O+M: Existing Buildings
+v4 standard—LEED v4
+Platinum, 83/110
+19/20 Petronas Twin
+Tower 1
+Kuala Lumpur,
+Malaysia 1988 452 88 Concrete–Steel
+Composite Office
+GBI Rating, Gold
+(validity date: 21 June 2019–22
+June 2022)
+19/20 Petronas Twin
+Tower 2
+Kuala Lumpur,
+Malaysia 1988 452 88 Concrete–Steel
+Composite Office
+GBI Rating, Gold
+(validity date: 21 June 2019–22
+June 2022)
+Figure 7 shows the breakdown of the world’s twenty tallest buildings by country.
+China is clearly the leader with 10 buildings, followed by Malaysia with three buildings,
+the USA with two buildings, and the remaining countries (United Arab Emirates, Saudi
+Arabia, South Korea, Vietnam, Russia), each with one building. Figure 8 shows the number
+of certified buildings. Twelve of the twenty buildings have sustainable building certifi-
+cates. China is also the clear leader here, with seven buildings. Malaysia, the USA, South
+Korea, the United Arab Emirates, and Russia each have one certified building. The only
+international certification in the table is LEED, available at Platinum and Gold levels (in
+various variants). Other international certifications are not found among the twenty tallest
+buildings in the world. The CITIC Tower has LEED-CS Gold Pre-certification but has been
+awarded the local China Certificate of Green Building Label—Three Star.
+Table 2 contains information about high-rise buildings over 450 m currently under
+construction. None of the buildings will exceed 600 m. The tallest will be Burj Binghatti
+Jacob (United Arab Emirates), at 595 m, followed by Six Senses Residences (United Arab
+Emirates), at 517 m. Both buildings will be residential. Three of the ten buildings listed
+below have or are applying for LEED certification, while information about the remaining
+buildings is unknown at this stage.
+As shown in Figure 9, the extreme verticality and articulation of very tall buildings’
+facades impose specific constraints on passive strategies and limit the feasibility of local
+renewable energy systems.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CHINA MALAYSIA UNITED
+STATES
+UNITED
+ARAB
+EMIRATES
+SAUDI
+ARABIA
+SOUTH
+KOREA VIETNAM RUSSIA
+number 1 0 3211111
+0
+2
+4
+6
+8
+10
+12
+Figure 7. Division of the twenty tallest buildings into individual countries.
+https://doi.org/10.3390/en19010133
+
+--- PAGE 12 ---
+Energies 2026, 19, 133 12 of 57
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CHINA MALAY
+SIA
+UNITED
+STATES
+UNITED
+ARAB
+EMIRAT
+ES
+SAUDI
+ARABIA
+SOUTH
+KOREA
+VIETNA
+M RUSSIA
+LEED Certification (or LEED and other) 71110101
+Other Certification 2
+0
+1
+2
+3
+4
+5
+6
+7
+8
+Figure 8. Number of buildings among the world’s twenty tallest with green building certification,
+broken down by country.
+Table 2. Buildings in the world over 450 m high that are under construction.
+Name City
+and Country Completion Height Floors Material Function Energy
+Label
+1 Burj Binghatti Jacob Dubai, United
+Arab Emirates 2026 595 105 N/A Residential no information
+2 Six Senses
+Residences
+Dubai, United
+Arab Emirates 2028 517 125 All-Concrete Residential no information
+3 China International
+Silk Road Center Xi’an, China N/A 498 101 Concrete–Steel
+Composite Hotel/Office no information
+4 Tianfu Center Chengdu,
+China 2027 489 95 N/A Office/Exhibition no information
+5 Rizghao Center Rizhao 2028 485 94 All-Concrete Residential/Hotel Office no information
+6 North Bund Tower Shanghai,
+China 2030 480 97 N/A Observation/Serviced
+Apartments/Hotel/Office
+LEED Platinum targeted,
+China Three Star targeted
+7 Torre Rise Monterrey 2026 475 88 All-Concrete Office/Residential/
+Office/Hotel no information
+8 Wuhan CTF
+Finance Center Wuhan, China 2029 475 84 Composite Office LEED Gold targeted
+9 Suzhou CSC
+Fortune Center Suzhou, China 2028 460 100 Composite Residential/Office no information
+10
+International
+Land–Sea-Center
+(Architecturally
+Topped Out)
+Chongqing,
+China 2025 458 98 Concrete–Steel
+Composite Hotel/Office LEED Gold BD+C: Core
+and Shell
+3.4.1. Burj Khalifa, Dubai, United Arab Emirates
+Construction of the multifunctional complex, with an area of approximately 460,000 m2
+and a height of 828 m, began in 2010. Its implementation was made possible by combining
+state-of-the-art structural solutions. In this type of project, the design phase requires com-
+bining architectural vision with structural capabilities, as well as selecting the appropriate
+construction strategy. For example, such a strategy could involve selecting and optimizing
+the appropriate system for additional strength and stiffness while also reducing costs and
+construction time. The tower was constructed using state-of-the-art geodetic electro-optical
+total station technology. The slab foundation rests on a 3.7 m high-strength reinforced
+concrete pile. Effective wind mitigation was a key consideration. The designers created
+a three-dimensional model to conduct analyses to assess the actual intended building
+displacements for the anticipated movements [ 31]. The building’s three-axis, Y-shaped
+plan, with each floor spiraling back upwards, results in wind vortices not connecting with
+each other [32]. At the same time, this treatment maximizes views of the Persian Gulf.
+The main construction material is concrete; the heat-resistant cladding system consists of
+vertical aluminum ribs and stainless-steel panels. The glass used in the building boasts very
+https://doi.org/10.3390/en19010133
+
+--- PAGE 13 ---
+Energies 2026, 19, 133 13 of 57
+high solar and thermal efficiency. It also helps reduce glare and reflect sunlight, preventing
+interior overheating. Conducting electricity at a higher voltage reduces energy losses, while
+an electronic metering system enables continuous monitoring and potential optimization
+of energy consumption. The building also features a building management system (BMS),
+supporting operating costs and more efficient use of building resources and services. An
+additional challenge is its resistance to extreme desert temperature fluctuations and strong
+winds. Burj Khalifa was not designed in accordance with the guidelines for multi-criteria
+green building certification, but in 2024, it received LEED Platinum certification under the
+v4.1 Operations and Maintenance: Existing Buildings.
+(a) ( b) ( c) ( d) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 9. (a) Shanghai Tower, Shanghai; (b) Ping An Finance Center, Shenzhen; (c) Guangzhou CTF
+Finance Centre, Guangzhou; (d) CITIC Tower, Beijing. Source: photos by Anna Pi˛ etocha (2024, 2025).
+3.4.2. Merdeka 118, Kuala Lumpur, Malaysia
+Merdeka 118, a 679 m tall building, was completed in 2023 atop Petaling Hill in
+Kuala Lumpur, Malaysia. The diamond-shaped building has 118 floors above ground
+and 6 underground levels. During the design phase, a series of wind tunnel analyses
+were conducted to determine the anticipated wind loads. A reinforced concrete core
+and outriggers ensured the structure’s stability under wind and earthquake forces. Steel
+intermediate columns were also used. Similar to the Burj Khalifa, the building has a slab-
+and-pile foundation [33]. In 2024, the building received the LEED BD+C: Core and Shell v3-
+LEED 2009 Platinum certification, scoring 86/110 points (in the sustainable sites category:
+24/28, water efficiency: 8/10, energy and atmosphere: 27/55, material and resources:
+7/13, indoor environmental quality: 10/12, innovation: 6/6, and regional priority credits:
+4/4). The building incorporates energy efficiency-oriented design strategies, low-emission
+materials, a rainwater harvesting system, smart metering devices, low-flow devices, and
+an intelligent building management system. It also features an electric vehicle charging
+system, good access to public transportation, and bicycle infrastructure. The building
+features amenities that support waste separation, reuse, and recycling of materials. The
+designers are also striving to obtain further GreenRE (Green Real Estate Index) and GBI
+(Green Building Index) certifications, as well as WELL Building Standard certification.
+3.4.3. Shanghai Tower, Shanghai, China
+The Shanghai Tower, at 632 m, is the tallest building in China and belongs to a group
+of very tall skyscrapers in Shanghai’s central financial district (alongside the Mao Tower
+(421 m) and the Shanghai World Financial Center (492 m)). The building, with 128 floors
+above ground and five underground levels, was completed in 2015. It was designed as
+nine cylindrical modules ranging in height from 12 to 15 stories. The building has a double-
+https://doi.org/10.3390/en19010133
+
+--- PAGE 14 ---
+Energies 2026, 19, 133 14 of 57
+layer façade, the first of which was designed to minimize wind loads. A series of wind
+tunnel tests was conducted in various possible configurations involving spiral rotation.
+The structural system consists of a reinforced concrete core, outriggers, and a megaframe.
+The foundation consists of a system of piles (the piles extend to a depth of approximately
+87 m) and foundation slabs (6 m thick) [33]. Zhang B., in his study, analyzed the effective
+implementation of LEED certification in the Shanghai Tower building by analyzing green
+building practices during the design, construction, and operation stages. The study results
+indicated that the building not only successfully achieved LEED Gold certification but
+also became an important benchmark for green buildings. Strategically located at the
+mouth of the Yangtze River in the region’s typical humid subtropical climate, China’s tallest
+building is a symbol of Shanghai’s modern urban development. It houses offices, a hotel,
+an exhibition space, and an observation deck. To meet LEED’s stringent water management
+requirements, a rainwater harvesting system was designed to harvest rainwater from the
+roof. This system is used for watering plants and flushing toilets, contributing to reduced
+potable water demand. Water-saving installations were also incorporated, along with a
+water resource monitoring system that tracks water consumption in real time. The project
+utilized double curtain walls to improve thermal insulation and reduce air conditioning
+loads, contributing to reduced energy demand according to simulation results. Furthermore,
+energy efficiency simulation tools were utilized, and the building was equipped with an
+efficient LED lighting system. Other elements designed in accordance with certification
+requirements included renewable energy devices: wind turbines on the roof and a ground-
+source heat pump system providing efficient heating and cooling. These elements were
+intended to reduce the building’s environmental impact and improve the quality of the
+indoor environment [34].
+3.4.4. Makkah Royal Clock Tower, Mecca, Saudi Arabia
+The 601 m tall Makkah Royal Clock Tower was completed in 2012 in Mecca, Saudi
+Arabia. A clock with four faces sits atop the tower. The building has 120 floors above
+ground and three underground levels. Up to a height of approximately 347 m, the structure
+is reinforced concrete, consisting of a central core and a complex of columns. Subsequent
+floors are constructed using a lighter, composite steel–concrete structural system with a
+reinforced concrete core, reaching a height of 393 m. The upper section is a megaframe
+structure of steel and concrete. A 4.85 m thick transfer slab is used at roof level. The
+foundation consists of piles and platforms. Numerous wind tunnel tests and CFD analyses
+were conducted during the design phase [33].
+3.4.5. Ping an Finance Centre, Shenzhen, China
+The 599 m tall Ping An Finance Centre is located in Shenzhen and is the iconic center of
+the developing Futian business district. It is also a symbol of modernity and innovation. Its
+shape resembles a traditional Chinese lantern, symbolizing lighting the way to the future.
+The skyscraper consists of 118 floors above ground, measuring 63 × 63 m. The tower’s
+streamlined shape brings tangible benefits in terms of improved structural properties and
+wind resistance [35]. The structural system consists of a composite concrete core and seven
+external double-layer chord trusses, steel outriggers, eight supercolumns, and diagonal
+bracing. A seismic performance assessment was also conducted [ 36]. The building is
+LEED Gold certified. A high-performance glass façade, consisting of integrated insulating
+glass units with a low-emissivity coating, reduces heat transfer while maximizing daylight
+access, which also translates into lower cooling requirements and energy consumption. An
+energy management system monitors energy consumption in real time. To ensure efficient
+passenger transportation without consuming significant amounts of energy, the building
+https://doi.org/10.3390/en19010133
+
+--- PAGE 15 ---
+Energies 2026, 19, 133 15 of 57
+features a regenerative drive system that recovers energy. The higher zones of the tower
+have lower ambient temperatures, so the HVAC system has full access to fresh air with
+limited recirculation.
+3.4.6. Lotte World Tower, Seoul, South Korea
+At 555 m, the Lotte World Tower, built in 2017, is the tallest building in Korea. The
+building has 123 floors (divided into three segments), and its base measures 70.8 × 70.8 m.
+The structure consists of a concrete core and external supercolumns connected by outriggers.
+The LWT base is a 6.5 m thick slab. In the case of supertall buildings, structural health
+monitoring (SHM) is a technology that identifies the current condition of the structure and
+assesses its safety and serviceability. In the Lotte World Tower, SHM was incorporated
+into the design, construction, and occupancy phases [37]. In 2017, the building received
+LEED BD+C: New Construction v3-LEED 2009 Gold certification, scoring 66/110 points
+(in the sustainable sites category: 20/26, water efficiency: 10/10, energy and atmosphere:
+14/53, material and resources: 6/14, indoor environmental quality: 8/15, innovation: 4/6,
+and regional priority credits: 4/4). The LWT is powered by a range of renewable energy
+sources: geothermal, photovoltaic, and wind turbines. Ventilation accessories are equipped
+with energy recovery for exhaust air extraction. Variable frequency drives ensure efficient
+HVAC system operation. Graywater reuse systems and low-flow fixtures have enabled
+30% water savings.
+3.4.7. One World Trade Center, New York City, United States
+The 541 m tall skyscraper has an octahedral shape resting on a rectangular base. The
+rectangular structure has wall corners to reduce wind impact. It was built in 2014 in Lower
+Manhattan, New York City, United States. The building has 104 floors and five underground
+levels. As the sun moves and weather conditions change, much like the crystal that inspired
+the design, the building’s form refracts sunlight, and the facades change color. A massive
+square reinforced concrete core, housing stairwells and elevators, is located in the center.
+The skyscraper is set in granite rock, and its foundation rests on strip footings and strip
+foundations. The foundation was anchored to a depth of 24 m to withstand extreme winds.
+One World Trade Center received LEED Gold BD+C, 37/62 certification. The building
+was constructed of so-called green concrete and was partially supplied with energy by
+12 hydrogen-powered batteries. Replacing 50% of the cement with industrial byproducts
+reduced the building’s carbon footprint. The building utilizes largely recycled steel, as well
+as drywall and ceiling tiles. In addition to fuel cells, it is equipped with energy-saving
+technology. It also features a “daylight” system that automatically controls the building’s
+lighting. The WTC also has rainwater storage tanks, which are used to cool the building
+and irrigate the landscape. Water drawn from the Hudson River supports the building’s
+air conditioning system [38]. 80% of the skyscraper’s waste is recycled.
+3.4.8. Guangzhou CTF Finance Centre, Guangzhou, China
+The Guangzhou CFT Finance Centre in Guangzhou, China, is a 530 m tall, mixed-use
+skyscraper. It is located east of the central axis of Zhujiang New City in the Tianhe Dis-
+trict. Zhujiang New City is a rapidly developing business district that is also becoming a
+recreational, commercial, and lifestyle center for the city. Icons such as the Opera House
+and the Canton (TV) Tower are nearby. The dynamic setbacks of the structure have been
+sculpted to accommodate the varying heights of nearby skyscrapers. The structure consists
+of a core and megacolumns, as well as steel outriggers and double-layered chord trusses.
+Wind tunnel tests achieved design wind forces and accelerations, ensuring occupant com-
+fort. Computer analysis confirmed that the CFT would meet seismic requirements. The
+façade features self-cleaning and exceptionally corrosion-resistant terracotta. Additionally,
+https://doi.org/10.3390/en19010133
+
+--- PAGE 16 ---
+Energies 2026, 19, 133 16 of 57
+this material is produced in multiple locations across China, reducing the environmental
+impact of transportation. CFTGZ was designed to meet LEED Gold standards. In 2018, it
+was awarded LEED BD+C: Core and Shell v3-LEED 2009 Gold certification with a score
+of 66/110 (in the sustainable sites category: 22/28, water efficiency: 10/10, energy and
+atmosphere: 12/55, material and resources: 5/13, indoor environmental quality: 8/12,
+innovation: 5/6, and regional priority credits: 4/4). The building has multi-level connec-
+tions to public transportation. High-efficiency chillers and heat recovery from water-cooled
+chiller condensers contribute to the building’s sustainable design.
+3.4.9. Tianjin CTF Finance Centre, Tianjin, China
+The 530 m Tianjin CFT Finance Centre was built in 2019 in Tianjin, on the axis of the
+government center and the local public transport station. The tower’s aerodynamic shape
+reduces vortex dispersion and mitigates the potential for resonant wind forces and loads
+on the structure. The structure consists of an inner core and surrounding columns. The
+tower rests on a 5.5 m thick pile cap. The building was designed in accordance with LEED
+Gold standards. In 2020, the LEED BD+C: Core and Shell v3-LEED 2009 achieved a Gold
+rating of 62/110 points (in the categories of sustainable sites: 21/28, water efficiency: 10/10,
+energy and atmosphere: 11/55, material and resources: 2/13, indoor environmental quality:
+8/12, innovation: 6/6, and regional priority credits: 4/4). The CFTTJ features energy and
+water reduction systems, as well as sustainable strategies that include a high-performance
+envelope that provides excellent daylighting and views. The exterior wall was designed
+using parametric modeling to optimize paneling and façade curvature. The curtain wall
+features a double U-shaped mullion that reduces the glazing area by up to 70%.
+3.4.10. CITIC Tower, Beijing, China
+Construction of CITIC Tower began in 2018 in the Central Business District of Beijing,
+China. The building has 108 floors and is 528 m tall and is located in a high seismic zone
+where the average ground acceleration exceeds PGA = 0.2 g for a 475-year return period [39].
+The building has LEED-CS Gold Pre-certification and China Certificate of Green Building
+Label-Three Star. The building’s shape is inspired by the ancient Chinese “zun” vessel.
+The building’s plan is a square with rounded corners (78× 78 m), which narrows in the
+central section at a height of 385 m (54 × 54 m) and then widens at the top (69 × 69 m).
+This is a special case because high-rise buildings are typically smallest at the top—this
+shape reduces wind loads and seismic mass [40]. The project used parametric design and
+BIM technology.
+3.4.11. Taipei 101, Taipei, China
+The 508 m tall Taipei 101, located in Taiwan, was built in 2004. It was designed by
+C.Y. Lee & Partners Architects/Planners. The building originally featured a graywater
+treatment system and low-emissivity glass. The skyscraper first achieved LEED Platinum
+certification in 2011. In 2016, it achieved LEED Platinum O+M: Existing Buildings certifica-
+tion (82/110 points) after undergoing three-year renovations (including electrical systems,
+mechanical heating, ventilation, and air conditioning equipment, and the introduction of
+a building management system enabling more accurate energy monitoring and analysis).
+A third LEED v4.1 Re-certification at the Platinum level was awarded in 2021. Temperature
+and humidity sensors are located on each floor, which send information to the management
+system, which determines when mechanical and lighting equipment is turned on or off [41].
+Lighting fixtures were also replaced with more energy-efficient ones. It now achieves
+significantly higher savings in electricity and water consumption. As part of the build-
+ing’s management initiatives, part of Zhong Qiang Park was also adapted to restore and
+protect habitats.
+https://doi.org/10.3390/en19010133
+
+--- PAGE 17 ---
+Energies 2026, 19, 133 17 of 57
+3.4.12. Shanghai World Financial Center, Shanghai, China
+The 492 m tall Shanghai World Financial Center is located in the Lujiazui district
+of Shanghai. The 101-story building was built in 2008 on a square base measuring
+57.95 × 57.95 m. The structure utilizes reinforced concrete, braced steel core, a megaframe,
+and cantilever trusses. To mitigate wind-induced vibrations, two mass dampers were
+installed on the 90th floor. These dampers effectively reduce building sway, ensuring
+a safe environment for office occupants [ 42,43]. Optimizing form and function was key
+to the design. The modular system, repeated every 13 floors, simplified the production
+and assembly of components, thus shortening construction time and reducing material
+waste. The foundation consists of piles that absorb increased lateral loads caused by wind
+and earthquakes.
+3.4.13. International Commerce Centre, Hong Kong, China
+The 484 m tall International Commerce Centre is located in Hong Kong, China. It was
+completed in 2010. Its height was reduced from previous plans due to regulations prohibit-
+ing buildings from being built higher than the surrounding mountains. The building was
+designed by the architectural firm Kohn Pedersen Fox Associates (KPF) in collaboration
+with Wong & Ouyang. Since the implementation of ISO 50001 [44] Energy Management
+Systems certification in 2011, significant investments have been made in improving energy
+efficiency. A computer-aided building management system monitors the building’s energy
+consumption. The International Commerce Centre features a water-cooled chiller with a
+centrifugal separator, which increases the coefficient of performance and thus contributes
+to reduced energy consumption. The building also features a low-emission curtain wall,
+natural atrium lighting, and energy-efficient lighting fixtures. The building’s waste man-
+agement program has increased the number of recyclable materials. In addition to the
+baseline audit, the International Commerce Centre offers its tenants free energy audits
+upon request.
+3.4.14. Wuhan Greenland Center, Wuhan, China
+The 476 m tall Wuhan Greenland Center is located in Wuhan, China. The skyscraper
+was originally designed to be 636 m tall but was redesigned during construction to ac-
+commodate airspace regulations. Construction began in 2012 and was completed in late
+2020. The building’s form is characterized by a three-legged base that provides an efficient
+aerodynamic profile: a conical body, gently rounded corners, and a domed top. This design
+reduces wind resistance and vortex shedding, which typically causes very tall buildings to
+sway [45]. The Wuhan Greenland Center utilizes a triangular floor plan that tapers gently
+upwards, providing additional stability and protection against strong winds and seismic
+events. The building features energy recovery using an enthalpy wheel integrated into
+the ventilation system, which captures energy from exhaust systems and then uses it to
+preheat or cool the air entering the building. Another element is the graywater system—
+water from the laundry, sinks, and showers is used for cooling. Additionally, low-flow
+fixtures conserve water. The lighting system uses energy-efficient ballasts and lamps, and
+the control system responds to daylight, automatically turning off electric lighting when
+sufficient daylight is available.
+3.4.15. Central Park Tower, New York City, United States
+Central Park Tower, standing 472 m tall, is located in New York City, United States
+of America. The building has 98 floors above ground and three underground levels.
+It was completed in 2020. Central Park Tower holds the Guinness World Record for
+being the world’s tallest cantilevered building. The façade of the upper floors is largely a
+https://doi.org/10.3390/en19010133
+
+--- PAGE 18 ---
+Energies 2026, 19, 133 18 of 57
+curtain wall composed of aluminum and glass. The building is equipped with a BMS to
+control key building systems and efficiently distribute heating and cooling throughout its
+98 floors. Central Park Tower boasts advanced mechanical systems, including pressure
+reduction, heat exchangers, pump sets, air handling units, and exhaust systems. The
+building also houses weather monitoring stations to assess the impact of wind and other
+environmental factors.
+3.4.16. Lakhta Center, St. Petersburg, Russia
+The Lakhta Center was built between 2015 and 2018 and is 462 m tall. Located in
+St. Petersburg, the building’s structure consists of a 26 m diameter reinforced concrete core,
+which carries 70% of the total vertical load, and ten main perimeter columns connected to
+the core by outriggers. The building has three underground floors and 86 above-ground
+floors, and its plan is a polygon inscribed in a circle with a diameter of 66 m. The foundation
+consists of 264 bored reinforced concrete piles, each 2 m in diameter and 55 and 65 m
+long [46]. In 2018, the building earned LEED BD+C: Core and Shell v3-LEED 2009 Platinum
+certification, scoring 82/110 points (in the sustainable sites category: 23/28, water efficiency:
+10/10, energy and atmosphere 24/55, material and resources 6/13, indoor environmental
+quality 9/12, innovation 6/6, and regional priority credits 4/4). Heat generated by the
+technical equipment is used for space heating. The building is equipped with noise-
+reducing devices such as silencers and sound-insulating curtain walls.
+3.4.17. Vincom Landmark 81, Ho Chi Minh City, Vietnam
+Vincom Landmark 81 was built in 2018 in Ho Chi Minh City, Vietnam, on a former
+shipyard site near a river. The main challenge was the very soft clay soil, which, combined
+with the very heavy weight of the 461 m building, posed a challenge for structural designers,
+geotechnical engineers, and contractors [47]. Vincom Landmark 81 has 81 floors and three
+underground levels. The structural designers designed a thick raft supported by barrette
+piles. This allowed for maximum flexibility in the project’s subsequent development.
+Fire safety was ensured based on the internationally recognized NFPA 5000 Building
+Construction and Safety standard. The building was equipped with eco-friendly windows,
+which help minimize energy consumption and maintain a comfortable interior temperature.
+Vincom Landmark 81 also features an advanced water management system.
+3.4.18. Changsha IFS Tower T1, Changsha, China
+The Changsha IFS Tower is a pair of skyscrapers located in Changsha, Hunan Province,
+China. Tower T1 (93 floors) is 452 m tall, while Tower T2 (65 floors) is 315 m tall. Con-
+struction began in 2013 and was completed in 2018. The complex features an underground
+network with a transit hub. Tower T1 has a rectangular form covered with a glass façade,
+divided by a series of metal ribs. At the top, the façade is set back several meters. The main
+structure consists of a reinforced concrete core and an external megaframe connected by
+outriggers. The foundation slab was set at a depth of 42 m. In 2025, the building was certi-
+fied under the LEED O+M: Existing Buildings v4 standard—LEED v4 Platinum, scoring
+83/110 points (in the categories of location and transportation: 15/20, sustainable sites:
+5/10, water efficiency: 11/12, energy and atmosphere: 28/56, material and resources: 6/8,
+indoor environmental quality: 8/17, regional priority credits: 4/4, innovation: 6/6). The
+building features energy-saving systems to improve efficiency, and green roofs contribute
+to the well-being of residents.
+3.4.19. Petronas Twin Tower 1 and Petronas Twin Tower 2, Kuala Lumpur, Malaysia
+Construction of the 88-story Petronas Tower in Kuala Lumpur, Malaysia, began in
+1993 and was completed in 1996. The 452 m tall buildings are founded on piles (ranging
+https://doi.org/10.3390/en19010133
+
+--- PAGE 19 ---
+Energies 2026, 19, 133 19 of 57
+in depth from 60 to 114 m) and a 4.6 m thick foundation slab. The structure is based on
+a reinforced concrete core and external columns. Rigorous testing and simulations were
+conducted during the design phase to assess the impact of wind loads on the structure. The
+towers feature a two-story bridge located on the 41st and 42nd floors [48]. In April 2025,
+the building received a provisional GBI Gold rating (expiring 21 June 2019—22 June 2022)
+in the Non-Residential Existing Building (NREB) category. Among other improvements,
+the renovation included the installation of an energy-efficient toilet flush system. The
+management company promotes the use of biodegradable and eco-friendly products,
+which have a positive impact on the environment and help reduce costs. This also includes
+promoting non-toxic recycled materials and low-VOC products in paints, adhesives, and
+fixtures such as carpets and ceiling panels. Energy-efficient lighting fixtures were also
+installed during the renovation.
+Table 3 contains a summary of pro-ecological solutions identified in the tallest build-
+ings in the world.
+Table 3. Pro-ecological solutions in tallest buildings in the world.
+Name City and Country Pro-Ecological Solutions and Renewable Energy
+1 Burj Khalifa Dubai, United Arab
+Emirates
+an anti-glare shield for the intense desert sun, water from air conditioning is collected via a condensate
+collection system and is used to irrigate the nearby park.
+2 Merdeka 118 Kuala Lumpur, Malaysia low-emission materials, rainwater harvesting systems, smart metering devices, low-flow devices and smart
+building management systems, electric vehicle charging installations
+3 Shanghai Tower Shanghai, China 270 wind turbines generate renewable energy, photovoltaics, automates environmental controls, sky
+gardens, double curtain wall, water recycling, double-skin façade to reduce energy use
+4 Makkah Royal Clock
+Tower Mecca, Saudi Arabia no information
+5 Ping An Finance
+Centre Shenzen, China
+high-performance glass façade that reduces heat gain while maximizing daylight access, External, vertical
+stone fins provide shading (on the results of a solar tracking analysis), open space and setting the ground
+floor back increases wind penetration
+6 Lotte World Tower Seoul, South Korea powered by a range of renewable energy sources: geothermal, photovoltaic, and wind turbines, graywater
+reuse systems and low-flow fixtures, variable frequency drives ensure efficient HVAC system operation
+7 One World Trade
+Center
+New York City, United
+States
+replacing 50% of cement with industrial products, steel, recycled plasterboard and ceiling tiles,
+energy-saving technologies, a “day light” system, rainwater storage tanks (for cooling the building and
+irrigation of greenery), water taken from the river to support the building’s air conditioning system
+8 Guangzhou CTF
+Finance Centre Guangzhou, China
+high-efficiency refrigeration units and heat recovery from these units, photovoltaic panels on the roof,
+environmentally, corrosion-resistant and manufactured in multiple locations in China, terracotta glazing
+bars, lush terraces
+9 Tianjin CTF Finance
+Centre Tianjin, China energy reduction and water-saving systems, sustainable strategies including high-performance cladding
+providing excellent daylight and views.
+10 CITIC Tower Beijing, China
+integrated building energy management system (Z. BEMS), free cooling system, which utilizes external
+cooling sources for air conditioning, a rooftop photovoltaic system, energy feedback system in the elevators,
+which allows a portion of the total energy consumption to be recycled directly to other equipment
+11 TAIPEI 101 Taipei, China
+graywater treatment system, low-emission glass, temperature and humidity sensors on each floor
+transmitting information to the management system, energy-efficient lighting fixtures, adaptation of the
+park to restore and protect habitats
+12 Shanghai World
+Financial Center Shanghai, China modular system, repeated every 13 floors, simplified the production and assembly of components, thus
+shortening construction time and reducing material waste
+13 International
+Commerce Centre Hong Kong, China
+a computerized building management system controls the building’s energy consumption; a water-cooled
+chiller with a centrifugal separator that increases the coefficient of performance; a low-emission curtain
+wall; energy-efficient lighting fixtures; and a building waste management program
+14 Wuhan Greenland
+Center Wuhan, China
+graywater system—water from laundry, sinks and showers is used for cooling; low-flow fittings save water,
+the lighting system uses energy-saving ballasts and lamps; the control system responds to daylight by
+automatically turning off electric lighting
+15 Central Park Tower New York City, United
+States
+BMS for efficient distribution of heating and cooling, advanced mechanical systems, including pressure
+reduction, heat exchangers, pump sets, ventilation units and exhaust systems, weather monitoring stations
+allowing for the assessment of the impact of wind and other environmental factors
+16 Lakhta Center St. Petersburg, Russia heat generated by technical devices used for heating rooms; devices with reduced noise levels, such as
+silencers and soundproof curtain walls
+17 Vincom Landmark 81 Ho Chi Minh City, Vietnam eco-friendly windows that help minimize energy consumption and maintain the appropriate interior
+temperature; advanced water management system
+https://doi.org/10.3390/en19010133
+
+--- PAGE 20 ---
+Energies 2026, 19, 133 20 of 57
+Table 3. Cont.
+Name City and Country Pro-Ecological Solutions and Renewable Energy
+18 Changsha IFS Tower
+T1 Changsha, China energy-saving systems that improve efficiency and green roofs that contribute to the well-being of residents
+19
+20
+Petronas Twin Tower 1
+and Tower 2 Kuala Lumpur, Malaysia installation of an energy-saving toilet flushing system, promoting the use of biodegradable and ecological
+products, energy-saving lighting fixtures
+Further details are presented in Appendix A, containing the Sustainable Development Strategy Assessment Cards
+developed by the authors.
+4. Discussion
+The construction industry is responsible for 25% of global solid waste generation,
+which consists of difficult-to-recycle materials [49]. Design priorities for tall and supertall
+buildings currently focus on achieving greater energy efficiency. Al-Kodmany points out
+that designing tall buildings with energy savings in mind is an evolutionary process that
+should be further explored to improve energy efficiency by developing creative solutions
+and implementing sustainable strategies [18]. Architects and engineers strive to save energy
+by implementing technological innovations [ 50]. Innovative design strategies focus on
+creating architecture that meets environmental standards but also contributes to shaping
+cultural identity.
+4.1. Multi-Criteria Certification
+Multi-criteria certification is one of the solutions used in the construction industry to
+reduce energy consumption in buildings. The dominant systems include LEED, BREEAM,
+DGNB, and WELL. Kristoffersen, Leslie Schultz, and Kamari point out that the approach
+to sustainability in these systems encompasses the following categories: thermal comfort,
+indoor air quality, acoustics, daylighting, electric lighting, and health. According to the
+researchers, these systems focus on the perspective of building users [ 51]. The most
+commonly used certification worldwide is LEED. A 2019 study by Amiri, Ottelin, and
+Sorvari, analyzing 44 articles, showed that the energy efficiency of LEED-certified buildings
+was questionable at that time [52]. The results of a 2025 review by Leite Ribeiro, Piccinini
+Scolaro and Ghisi indicate significant variability in the energy efficiency of LEED-certified
+buildings, resulting from variable factors such as geographical location, building type,
+and discrepancies between predicted and actual energy consumption. Researchers also
+emphasize that LEED is a very important element in promoting sustainable building
+practices, but its energy efficiency framework requires improvement to take into account
+the climatic and cultural context [11]. Tsirovasilis, Katafygiotou and Psathiti conducted a
+study in 2025 comparing the LEED, BREEAM, and WELL certification systems to check
+their compliance with sustainable development goals and assess their effectiveness in
+environmental, social, and economic dimensions. Fifty items, consisting of articles and
+official manuals, were analyzed. The results showed that LEED leads to optimized energy
+consumption, WELL to improved occupant health and indoor environmental quality,
+and BREEM contributes to life cycle integration. However, all systems showed gaps in
+performance after the building was commissioned. To improve overall effectiveness, the
+researchers identified improvements: adaptive performance tracking, occupant feedback
+loops, and benchmarking adapted to actual building use [53]. The study by Wong et al. [54]
+showed that BREEAM-C indicators are rooted in the principles of circular economy and
+are taken into account in the design, construction, operation and management of buildings.
+4.2. Sustainable Solutions in High-Rise Buildings
+Achieving sustainability in building design is a way to objectively reduce the nega-
+tive impacts of the construction sector. This includes reducing greenhouse gas emissions
+https://doi.org/10.3390/en19010133

@@ -1,0 +1,74 @@
+{
+  "id": 35,
+  "slug": "35-lct-the-sharp-residential-tower-b",
+  "tier": "full",
+  "name": "LCT The Sharp Residential Tower B",
+  "city": "Busan",
+  "country": "South Korea",
+  "status": "Completed",
+  "height_architectural_m": 333.1,
+  "height_tip_m": 333.1,
+  "height_occupied_m": 302.3,
+  "floors_above": 85,
+  "floors_below": 5,
+  "tower_gfa_m2": null,
+  "num_elevators": 16,
+  "top_elevator_speed_ms": 5,
+  "structural_material": "All-Concrete",
+  "functions": "Residential",
+  "completion_year": 2019,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/lct-the-sharp-residential-tower-b/12160",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Haeundae beachfront podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Curved Tapered Residential Plan",
+    "primary_aero_tactic": "Curved Tapering",
+    "corner_treatment": "Rounded",
+    "taper_ratio_top_to_base": 0.72,
+    "setback_count": 2,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Aerodynamic coastal typhoon profile (LCT complex)"
+  },
+  "structural_system": {
+    "typology_family": "Stepped Core-in-Core + Outrigger & Belt Walls",
+    "lateral_system": "High-strength RC shear-wall core + outrigger/belt walls",
+    "structural_material": "All-Concrete",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 10.5,
+    "typical_floor_to_floor_m": 3.4,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 16,
+    "top_elevator_speed_ms": 5
+  },
+  "facade_tectonics": {
+    "expression": "Wave-unitized glass curtain wall",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "High-strength RC core stiffness"
+  },
+  "sustainability_mep": {
+    "highlights": "High-performance coastal glazing"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.6,
+    "slenderness_occ_est": 6.9,
+    "base_width_est_m": 43.8,
+    "top_width_est_m": 31.5,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 8.5,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 85
+  }
+}

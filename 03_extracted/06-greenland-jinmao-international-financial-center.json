@@ -1,0 +1,74 @@
+{
+  "id": 6,
+  "slug": "06-greenland-jinmao-international-financial-center",
+  "tier": "full",
+  "name": "Greenland Jinmao International Financial Center",
+  "city": "Nanjing",
+  "country": "China",
+  "status": "Under Construction",
+  "height_architectural_m": 499.8,
+  "height_tip_m": 499.8,
+  "height_occupied_m": null,
+  "floors_above": 102,
+  "floors_below": 5,
+  "tower_gfa_m2": 270500,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Unspecified (Proposed/UC/On Hold)",
+  "functions": "Hotel / Office",
+  "completion_year": 2028,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-jinmao-international-financial-center/36576",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Jiangbei New Area mixed-use transit podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Chamfered Stepped Square",
+    "primary_aero_tactic": "Stepped Setbacks + Chamfered Corners",
+    "corner_treatment": "Notched / Chamfered",
+    "taper_ratio_top_to_base": 0.65,
+    "setback_count": 4,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Stepped setbacks mitigate vortex shedding under 500m Chinese code cap"
+  },
+  "structural_system": {
+    "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
+    "lateral_system": "RC core + steel outrigger trusses + concrete-encased steel perimeter megacolumns",
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.25,
+    "target_lease_span_m": 13.5,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 25,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Vertical stone/metal pilasters echoing Nanjing city wall proportions",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Composite outrigger stiffness + seismic-ductile detailing"
+  },
+  "sustainability_mep": {
+    "highlights": "High-performance curtain wall + rainwater management"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 8.0,
+    "slenderness_occ_est": null,
+    "base_width_est_m": 62.5,
+    "top_width_est_m": 40.6,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 102
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": 8,
+  "slug": "08-175-park-avenue",
+  "tier": "canon",
+  "name": "175 Park Avenue",
+  "city": "New York City",
+  "country": "United States",
+  "status": "Proposed",
+  "height_architectural_m": 481.54,
+  "height_tip_m": 481.5,
+  "height_occupied_m": 433.6,
+  "floors_above": 83,
+  "floors_below": 3,
+  "tower_gfa_m2": 262470,
+  "num_elevators": 59,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Composite",
+  "functions": "Hotel / Office",
+  "completion_year": 2032,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/175-park-avenue/39965",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Inverted taper opens Grand Central streetscape; bridges live Metro-North rail tracks"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Stepped Rectangular / Terraced",
+    "primary_aero_tactic": "Inverted Base Taper + Multi-Tier Setbacks",
+    "corner_treatment": "Stepped / Terraced",
+    "taper_ratio_top_to_base": 0.52,
+    "setback_count": 6,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Deep stepped terraces break wind coherence aloft"
+  },
+  "structural_system": {
+    "typology_family": "External Lattice / Bundled-Column Perimeter Tube + Core",
+    "lateral_system": "External V-shaped steel lattice frame bundling into rail-avoiding touchdown piers + core",
+    "structural_material": "Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.24,
+    "target_lease_span_m": 14.0,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 25,
+    "num_elevators": 59,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Expressed V-diagrid steel lattice base transitioning to stepped unitized curtain wall",
+    "curtain_wall_module_m": 1.52
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Steel perimeter lattice + core damping"
+  },
+  "sustainability_mep": {
+    "highlights": "All-electric target, landscaped terraces, transit-integrated urbanism"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.6,
+    "slenderness_occ_est": 6.84,
+    "base_width_est_m": 63.4,
+    "top_width_est_m": 33.0,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.14,
+    "mullion_pitch_m": 1.52,
+    "estimated_floors_for_3d": 83
+  }
+}

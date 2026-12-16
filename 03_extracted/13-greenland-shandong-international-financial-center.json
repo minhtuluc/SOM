@@ -1,0 +1,76 @@
+{
+  "id": 13,
+  "slug": "13-greenland-shandong-international-financial-center",
+  "tier": "full",
+  "name": "Greenland Shandong International Financial Center",
+  "city": "Jinan",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 428.0,
+  "height_tip_m": 428.0,
+  "height_occupied_m": 413.7,
+  "floors_above": 88,
+  "floors_below": 4,
+  "tower_gfa_m2": 42308,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Hotel / SOHO / Office",
+  "completion_year": 2026,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-shandong-international-financial-center/30121",
+  "source_note": "",
+  "data_quality_flags": [
+    "CTBUH tower_gfa_m2 outlier (<700 m2/floor; excluded from empirical floor-plate benchmarks)"
+  ],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Jinan CBD multi-tower cultural & transit podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Faceted Tapering Square",
+    "primary_aero_tactic": "East-West Stepped Setbacks + Faceted Taper",
+    "corner_treatment": "Faceted / Stepped",
+    "taper_ratio_top_to_base": 0.6,
+    "setback_count": 5,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Crystalline tapering geometry breaks cross-wind flow"
+  },
+  "structural_system": {
+    "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
+    "lateral_system": "Composite RC core + outrigger trusses + perimeter megaframe",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.24,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Faceted curtain wall with vertical mullions echoing Mount Tai peaks",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Composite outrigger stiffness"
+  },
+  "sustainability_mep": {
+    "highlights": "High-performance IGU curtain wall"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.8,
+    "slenderness_occ_est": 7.54,
+    "base_width_est_m": 54.9,
+    "top_width_est_m": 32.9,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 88
+  }
+}

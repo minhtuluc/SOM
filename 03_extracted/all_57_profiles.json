@@ -1,0 +1,4240 @@
+[
+  {
+    "id": 1,
+    "slug": "01-burj-khalifa",
+    "tier": "canon",
+    "name": "Burj Khalifa",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "status": "Completed",
+    "height_architectural_m": 828.0,
+    "height_tip_m": 829.8,
+    "height_occupied_m": 584.5,
+    "floors_above": 163,
+    "floors_below": 1,
+    "tower_gfa_m2": 309473,
+    "num_elevators": 58,
+    "top_elevator_speed_ms": 10,
+    "structural_material": "Steel Over Concrete",
+    "functions": "Office / Residential / Hotel",
+    "completion_year": 2010,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/burj-khalifa/3",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated stepped lakeside park & retail podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Y-Shaped Tri-Wing",
+      "primary_aero_tactic": "Helical Setbacks + Tapering",
+      "corner_treatment": "Rounded / Bullnose Wing Tips",
+      "taper_ratio_top_to_base": 0.18,
+      "setback_count": 26,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "~30% force reduction vs straight prism (40+ wind tunnel tests)"
+    },
+    "structural_system": {
+      "typology_family": "Buttressed Core",
+      "lateral_system": "Hexagonal RC core + 3 Y-wing buttress shear walls + outriggers + steel spire (>585m)",
+      "structural_material": "Steel Over Concrete",
+      "ctbuh_structural_details": {
+        "Bottom of Building": {
+          "Core": "Reinforced Concrete",
+          "Columns": "Reinforced Concrete",
+          "Floor Spanning": "Reinforced Concrete Floorplate"
+        },
+        "Top of Building": {
+          "Columns": "Steel",
+          "Floor Spanning": "Steel Beam"
+        }
+      }
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.24,
+      "target_lease_span_m": 10.5,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 25,
+      "num_elevators": 58,
+      "top_elevator_speed_ms": 10
+    },
+    "facade_tectonics": {
+      "expression": "Curtain wall with vertical tubular stainless steel mullions/fins emphasizing wing steps",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Aerodynamic shaping + inherent concrete damping (no auxiliary TMD)"
+    },
+    "sustainability_mep": {
+      "highlights": "Condensate recovery (~15M gal/yr), high-performance reflective glazing"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 10.5,
+      "slenderness_occ_est": 7.41,
+      "base_width_est_m": 78.9,
+      "top_width_est_m": 14.2,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 163
+    }
+  },
+  {
+    "id": 2,
+    "slug": "02-hanoi-finance-tower",
+    "tier": "canon",
+    "name": "Hanoi Finance Tower",
+    "city": "Hanoi",
+    "country": "Vietnam",
+    "status": "Proposed",
+    "height_architectural_m": 555.0,
+    "height_tip_m": null,
+    "height_occupied_m": 488.8,
+    "floors_above": 108,
+    "floors_below": 4,
+    "tower_gfa_m2": 328195,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "functions": "Residential / SOHO / Hotel / Office",
+    "completion_year": 2035,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/hanoi-finance-tower/50844",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "North Hanoi Smart City transit-oriented TOD plaza"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Split / Twin-Leg Rectangular",
+      "primary_aero_tactic": "Wind-Channeling Portal + Sky Gardens",
+      "corner_treatment": "Chamfered / Softened",
+      "taper_ratio_top_to_base": 0.55,
+      "setback_count": 4,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Split-core vertical voids bleed cross-wind pressure and funnel turbines"
+    },
+    "structural_system": {
+      "typology_family": "Split-Core Aerodynamic Portal",
+      "lateral_system": "Split reinforced concrete/composite core + perimeter megaframe + wind-portal bridge trusses",
+      "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 25,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Biophilic multi-story sky-garden cutouts + double-skin shading",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Aerodynamic split-core + passive/wind-turbine portal flow"
+    },
+    "sustainability_mep": {
+      "highlights": "Integrated wind turbines, passive cooling, sky gardens"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 8.5,
+      "slenderness_occ_est": 7.49,
+      "base_width_est_m": 65.3,
+      "top_width_est_m": 35.9,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 108
+    }
+  },
+  {
+    "id": 3,
+    "slug": "03-burj-jumeira",
+    "tier": "full",
+    "name": "Burj Jumeira",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "status": "Proposed",
+    "height_architectural_m": 550.0,
+    "height_tip_m": 550.0,
+    "height_occupied_m": null,
+    "floors_above": null,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "functions": "Residential / Hotel",
+    "completion_year": null,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/burj-jumeira/34811",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Fingerprint-patterned stepped water basin & amphitheater podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Bifurcated Oval / Split-Leg",
+      "primary_aero_tactic": "Central Wind Void + Tapering",
+      "corner_treatment": "Elliptical / Curved",
+      "taper_ratio_top_to_base": 0.5,
+      "setback_count": 3,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Central void reduces cross-wind vortex organization"
+    },
+    "structural_system": {
+      "typology_family": "Perimeter Diagrid Exoskeleton",
+      "lateral_system": "Bifurcated split-form exterior diagrid / braced exoskeleton",
+      "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 12.0,
+      "typical_floor_to_floor_m": 3.4,
+      "mech_outrigger_interval_floors": 25,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Panelized metal cladding directly integrated with exterior diagrid",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Aerodynamic split-void + structural diagrid stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "Solar-reflective metal skin tuned for desert irradiance"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 8.2,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 67.1,
+      "top_width_est_m": 33.5,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 162
+    }
+  },
+  {
+    "id": 4,
+    "slug": "04-one-world-trade-center",
+    "tier": "canon",
+    "name": "One World Trade Center",
+    "city": "New York City",
+    "country": "United States",
+    "status": "Completed",
+    "height_architectural_m": 541.3,
+    "height_tip_m": 546.2,
+    "height_occupied_m": 386.5,
+    "floors_above": 94,
+    "floors_below": 5,
+    "tower_gfa_m2": 325279,
+    "num_elevators": 73,
+    "top_elevator_speed_ms": 10.16,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 2014,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/one-world-trade-center/98",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "61m x 61m (200x200 ft) blast-resilient concrete podium matching historic Twin Towers footprint"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Square-to-Octagon Chamfered Prism",
+      "primary_aero_tactic": "Tapered Chamfered Corners (45-deg Rotation)",
+      "corner_treatment": "45-deg Chamfered Triangles",
+      "taper_ratio_top_to_base": 0.71,
+      "setback_count": 1,
+      "helical_twist_deg": 45.0,
+      "wind_notes": "8 alternating isosceles triangular facets break vortex shedding along height"
+    },
+    "structural_system": {
+      "typology_family": "Hybrid RC Core + Perimeter Steel Moment Frame",
+      "lateral_system": "High-strength RC shear-wall core (up to 96 MPa) + redundant perimeter steel moment frame",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.25,
+      "target_lease_span_m": 13.7,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 25,
+      "num_elevators": 73,
+      "top_elevator_speed_ms": 10.16
+    },
+    "facade_tectonics": {
+      "expression": "Full floor-to-floor (4.06m x 1.52m) spandrel-free low-iron laminated glass IGUs + stainless steel cable-net podium",
+      "curtain_wall_module_m": 1.52
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "High-mass concrete core + redundant ductile steel frame"
+    },
+    "sustainability_mep": {
+      "highlights": "LEED Gold; recycled steel/concrete, fuel cells, rainwater harvesting"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 8.9,
+      "slenderness_occ_est": 6.36,
+      "base_width_est_m": 60.8,
+      "top_width_est_m": 43.2,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.14,
+      "mullion_pitch_m": 1.52,
+      "estimated_floors_for_3d": 94
+    }
+  },
+  {
+    "id": 5,
+    "slug": "05-tianjin-ctf-finance-centre",
+    "tier": "canon",
+    "name": "Tianjin CTF Finance Centre",
+    "city": "Tianjin",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 530.0,
+    "height_tip_m": 530.4,
+    "height_occupied_m": 439.4,
+    "floors_above": 97,
+    "floors_below": 4,
+    "tower_gfa_m2": 291610,
+    "num_elevators": 81,
+    "top_elevator_speed_ms": 10,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / Serviced Apartments / Office",
+    "completion_year": 2019,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/tianjin-ctf-finance-centre/310",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Retail podium + sunken transit plaza"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Rounded-Corner Soft Square (Undulating)",
+      "primary_aero_tactic": "Curved Tapering + Rounded Corners + Open Lattice Crown",
+      "corner_treatment": "Large-Radius Fillet + Undulating Hips",
+      "taper_ratio_top_to_base": 0.45,
+      "setback_count": 3,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "18 wind-tunnel iterations eliminated auxiliary TMD requirement"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Sloping Perimeter Megaframe + Outriggers",
+      "lateral_system": "RC core + 8 sloping CFT megacolumns + outrigger/belt trusses + steel plate shear walls",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.24,
+      "target_lease_span_m": 14.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 25,
+      "num_elevators": 81,
+      "top_elevator_speed_ms": 10
+    },
+    "facade_tectonics": {
+      "expression": "Curved unitized low-iron glass tracking sloping CFT columns; perforated crown",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Aerodynamic shape + porous lattice crown (no TMD needed)"
+    },
+    "sustainability_mep": {
+      "highlights": "LEED Gold; daylight-optimized tapering plates (~3,800 m2 base)"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 8.8,
+      "slenderness_occ_est": 7.3,
+      "base_width_est_m": 60.2,
+      "top_width_est_m": 27.1,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 97
+    }
+  },
+  {
+    "id": 6,
+    "slug": "06-greenland-jinmao-international-financial-center",
+    "tier": "full",
+    "name": "Greenland Jinmao International Financial Center",
+    "city": "Nanjing",
+    "country": "China",
+    "status": "Under Construction",
+    "height_architectural_m": 499.8,
+    "height_tip_m": 499.8,
+    "height_occupied_m": null,
+    "floors_above": 102,
+    "floors_below": 5,
+    "tower_gfa_m2": 270500,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "functions": "Hotel / Office",
+    "completion_year": 2028,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-jinmao-international-financial-center/36576",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Jiangbei New Area mixed-use transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered Stepped Square",
+      "primary_aero_tactic": "Stepped Setbacks + Chamfered Corners",
+      "corner_treatment": "Notched / Chamfered",
+      "taper_ratio_top_to_base": 0.65,
+      "setback_count": 4,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Stepped setbacks mitigate vortex shedding under 500m Chinese code cap"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
+      "lateral_system": "RC core + steel outrigger trusses + concrete-encased steel perimeter megacolumns",
+      "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.25,
+      "target_lease_span_m": 13.5,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 25,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Vertical stone/metal pilasters echoing Nanjing city wall proportions",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite outrigger stiffness + seismic-ductile detailing"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance curtain wall + rainwater management"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 8.0,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 62.5,
+      "top_width_est_m": 40.6,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 102
+    }
+  },
+  {
+    "id": 7,
+    "slug": "07-china-international-silk-road-center",
+    "tier": "full",
+    "name": "China International Silk Road Center",
+    "city": "Xi’an",
+    "country": "China",
+    "status": "On Hold",
+    "height_architectural_m": 498.0,
+    "height_tip_m": 498.0,
+    "height_occupied_m": 460.0,
+    "floors_above": 101,
+    "floors_below": 5,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 2027,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/china-international-silk-road-center/29370",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Xi'an Fengdong commercial plaza podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Tapering Chamfered Square",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.68,
+      "setback_count": 3,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Tapered pagoda-proportioned massing calibrated to 498m height cap"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
+      "lateral_system": "RC core + composite perimeter megaframe + outrigger trusses",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.25,
+      "target_lease_span_m": 13.5,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 25,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Crisp vertical mullions with tiered setback reliefs",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite core-outrigger stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance low-E glazing"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 8.1,
+      "slenderness_occ_est": 7.48,
+      "base_width_est_m": 61.5,
+      "top_width_est_m": 41.8,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 101
+    }
+  },
+  {
+    "id": 8,
+    "slug": "08-175-park-avenue",
+    "tier": "canon",
+    "name": "175 Park Avenue",
+    "city": "New York City",
+    "country": "United States",
+    "status": "Proposed",
+    "height_architectural_m": 481.54,
+    "height_tip_m": 481.5,
+    "height_occupied_m": 433.6,
+    "floors_above": 83,
+    "floors_below": 3,
+    "tower_gfa_m2": 262470,
+    "num_elevators": 59,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 2032,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/175-park-avenue/39965",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Inverted taper opens Grand Central streetscape; bridges live Metro-North rail tracks"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Stepped Rectangular / Terraced",
+      "primary_aero_tactic": "Inverted Base Taper + Multi-Tier Setbacks",
+      "corner_treatment": "Stepped / Terraced",
+      "taper_ratio_top_to_base": 0.52,
+      "setback_count": 6,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Deep stepped terraces break wind coherence aloft"
+    },
+    "structural_system": {
+      "typology_family": "External Lattice / Bundled-Column Perimeter Tube + Core",
+      "lateral_system": "External V-shaped steel lattice frame bundling into rail-avoiding touchdown piers + core",
+      "structural_material": "Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.24,
+      "target_lease_span_m": 14.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 25,
+      "num_elevators": 59,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Expressed V-diagrid steel lattice base transitioning to stepped unitized curtain wall",
+      "curtain_wall_module_m": 1.52
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Steel perimeter lattice + core damping"
+    },
+    "sustainability_mep": {
+      "highlights": "All-electric target, landscaped terraces, transit-integrated urbanism"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.6,
+      "slenderness_occ_est": 6.84,
+      "base_width_est_m": 63.4,
+      "top_width_est_m": 33.0,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.14,
+      "mullion_pitch_m": 1.52,
+      "estimated_floors_for_3d": 83
+    }
+  },
+  {
+    "id": 9,
+    "slug": "09-suzhou-csc-fortune-center",
+    "tier": "full",
+    "name": "Suzhou CSC Fortune Center",
+    "city": "Suzhou",
+    "country": "China",
+    "status": "Under Construction",
+    "height_architectural_m": 460.0,
+    "height_tip_m": 460.0,
+    "height_occupied_m": null,
+    "floors_above": 100,
+    "floors_below": 4,
+    "tower_gfa_m2": 314010,
+    "num_elevators": 34,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Composite",
+    "functions": "Residential / Office",
+    "completion_year": 2028,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/suzhou-csc-fortune-center/41311",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Suzhou Industrial Park lakeside podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Tri-Volume Bundled / Clustered",
+      "primary_aero_tactic": "Clustered Stepped Volumes + Skybridge Voids",
+      "corner_treatment": "Rounded / Softened",
+      "taper_ratio_top_to_base": 0.55,
+      "setback_count": 3,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Three slender interlocking shafts terminate at staggered heights"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Outriggers + Bundled Megaframe",
+      "lateral_system": "Triple-volume bundled composite megaframe + central RC core + outrigger trusses",
+      "structural_material": "Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.24,
+      "target_lease_span_m": 12.5,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 25,
+      "num_elevators": 34,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Triple slender vertical shafts with high-transparency unitized IGUs",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Linked skybridge coupling + outrigger trusses"
+    },
+    "sustainability_mep": {
+      "highlights": "Weight-optimized structure targeting embodied carbon reduction"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 8.4,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 54.8,
+      "top_width_est_m": 30.1,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 100
+    }
+  },
+  {
+    "id": 10,
+    "slug": "10-zifeng-tower",
+    "tier": "canon",
+    "name": "Zifeng Tower",
+    "city": "Nanjing",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 450.0,
+    "height_tip_m": 450.0,
+    "height_occupied_m": 316.6,
+    "floors_above": 66,
+    "floors_below": 5,
+    "tower_gfa_m2": 137529,
+    "num_elevators": 54,
+    "top_elevator_speed_ms": 7,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 2010,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/zifeng-tower/165",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Gulou intersection stepped plaza podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Triangular / Stepped Prism",
+      "primary_aero_tactic": "Triangular Plan + Stepped Setbacks",
+      "corner_treatment": "Faceted / Sharp Triangle Tips",
+      "taper_ratio_top_to_base": 0.55,
+      "setback_count": 3,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Triangular cross-section + stepped program setbacks mitigate vortex shedding"
+    },
+    "structural_system": {
+      "typology_family": "RC Core + Steel Outriggers & Belt Trusses + Perimeter Megacolumns",
+      "lateral_system": "RC core + steel outrigger/belt trusses + composite perimeter columns",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 25,
+      "num_elevators": 54,
+      "top_elevator_speed_ms": 7
+    },
+    "facade_tectonics": {
+      "expression": "Diagonal faceted glass shingle curtain wall providing self-shading & reflection",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite outrigger + triangular aerodynamic stability"
+    },
+    "sustainability_mep": {
+      "highlights": "Shaded faceted curtain wall reduces solar heat gain"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.8,
+      "slenderness_occ_est": 5.49,
+      "base_width_est_m": 57.7,
+      "top_width_est_m": 31.7,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 66
+    }
+  },
+  {
+    "id": 11,
+    "slug": "11-willis-tower",
+    "tier": "canon",
+    "name": "Willis Tower",
+    "city": "Chicago",
+    "country": "United States",
+    "status": "Completed",
+    "height_architectural_m": 442.14,
+    "height_tip_m": 527.0,
+    "height_occupied_m": 412.7,
+    "floors_above": 108,
+    "floors_below": 3,
+    "tower_gfa_m2": 423638,
+    "num_elevators": 104,
+    "top_elevator_speed_ms": 8.1,
+    "structural_material": "All-Steel",
+    "functions": "Office",
+    "completion_year": 1974,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/willis-tower/169",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Granite-paved Chicago Loop plaza + multi-level retail atrium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "3x3 Modular Square Grid (Stepped)",
+      "primary_aero_tactic": "Asymmetric Bundled-Tube Step-Backs (Floors 50, 66, 90, 108)",
+      "corner_treatment": "Sharp Orthogonal Grid",
+      "taper_ratio_top_to_base": 0.33,
+      "setback_count": 3,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Asymmetric tube terminations break vortex coherence; ~33 psf steel weight"
+    },
+    "structural_system": {
+      "typology_family": "Bundled Steel Framed Tube",
+      "lateral_system": "3x3 matrix of 22.9x22.9m (75x75 ft) steel framed tubes; columns at 4.57m (15 ft) OC",
+      "structural_material": "All-Steel",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 13.5,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 104,
+      "top_elevator_speed_ms": 8.1
+    },
+    "facade_tectonics": {
+      "expression": "Black anodized aluminum cladding expressing structural tube grid + mechanical band grilles",
+      "curtain_wall_module_m": 1.52
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "High bundled-tube stiffness (twin TMDs proposed/retrofitted studies)"
+    },
+    "sustainability_mep": {
+      "highlights": "Structural steel efficiency (~33 psf vs ~50 psf conventional frame)"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.45,
+      "slenderness_occ_est": 6.02,
+      "base_width_est_m": 68.5,
+      "top_width_est_m": 22.6,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 4.57,
+      "mullion_pitch_m": 1.52,
+      "estimated_floors_for_3d": 108
+    }
+  },
+  {
+    "id": 12,
+    "slug": "12-one-bangkok-o4h4",
+    "tier": "full",
+    "name": "One Bangkok O4H4",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "status": "On Hold",
+    "height_architectural_m": 436.13,
+    "height_tip_m": 436.1,
+    "height_occupied_m": null,
+    "floors_above": 92,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "functions": "Hotel / Office",
+    "completion_year": 2030,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/one-bangkok-o4h4/29323",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "16-hectare One Bangkok LEED-ND Platinum vertical village podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Stepped Tapered Rectangle",
+      "primary_aero_tactic": "Setbacks + Chamfered Corners",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.65,
+      "setback_count": 4,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Stepped profile reduces overturning moments on Bangkok soft clay"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Outriggers",
+      "lateral_system": "RC core + outrigger trusses + composite perimeter frame on deep piled raft",
+      "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.24,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Horizontal/vertical shading fins tuned for tropical sun",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Outrigger frame + supplemental damping as needed"
+    },
+    "sustainability_mep": {
+      "highlights": "District cooling, greywater recycling, solar shading"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.9,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 55.2,
+      "top_width_est_m": 35.9,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 92
+    }
+  },
+  {
+    "id": 13,
+    "slug": "13-greenland-shandong-international-financial-center",
+    "tier": "full",
+    "name": "Greenland Shandong International Financial Center",
+    "city": "Jinan",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 428.0,
+    "height_tip_m": 428.0,
+    "height_occupied_m": 413.7,
+    "floors_above": 88,
+    "floors_below": 4,
+    "tower_gfa_m2": 42308,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / SOHO / Office",
+    "completion_year": 2026,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-shandong-international-financial-center/30121",
+    "source_note": "",
+    "data_quality_flags": [
+      "CTBUH tower_gfa_m2 outlier (<700 m2/floor; excluded from empirical floor-plate benchmarks)"
+    ],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Jinan CBD multi-tower cultural & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Faceted Tapering Square",
+      "primary_aero_tactic": "East-West Stepped Setbacks + Faceted Taper",
+      "corner_treatment": "Faceted / Stepped",
+      "taper_ratio_top_to_base": 0.6,
+      "setback_count": 5,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Crystalline tapering geometry breaks cross-wind flow"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
+      "lateral_system": "Composite RC core + outrigger trusses + perimeter megaframe",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.24,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Faceted curtain wall with vertical mullions echoing Mount Tai peaks",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite outrigger stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance IGU curtain wall"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.8,
+      "slenderness_occ_est": 7.54,
+      "base_width_est_m": 54.9,
+      "top_width_est_m": 32.9,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 88
+    }
+  },
+  {
+    "id": 14,
+    "slug": "14-trump-international-hotel-and-tower",
+    "tier": "canon",
+    "name": "Trump International Hotel & Tower",
+    "city": "Chicago",
+    "country": "United States",
+    "status": "Completed",
+    "height_architectural_m": 423.22,
+    "height_tip_m": 423.2,
+    "height_occupied_m": 340.1,
+    "floors_above": 98,
+    "floors_below": 2,
+    "tower_gfa_m2": 241548,
+    "num_elevators": 27,
+    "top_elevator_speed_ms": 8,
+    "structural_material": "All-Concrete",
+    "functions": "Residential / Hotel",
+    "completion_year": 2009,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/trump-international-hotel-tower/203",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Stepped Chicago Riverwalk plaza parallel to riverbank"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Slender Rectangular with Asymmetric Setbacks",
+      "primary_aero_tactic": "3 Asymmetric Setbacks (F16, F29, F51) + Rounded Corners",
+      "corner_treatment": "Filleted / Rounded",
+      "taper_ratio_top_to_base": 0.45,
+      "setback_count": 3,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Setbacks + rounded corners eliminate auxiliary TMD despite high slenderness"
+    },
+    "structural_system": {
+      "typology_family": "All-Concrete Core + Outrigger & Belt Walls",
+      "lateral_system": "All-cast-in-place high-strength RC core (up to 110 MPa) + concrete outriggers & belt walls",
+      "structural_material": "All-Concrete",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.24,
+      "target_lease_span_m": 10.5,
+      "typical_floor_to_floor_m": 3.4,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 27,
+      "top_elevator_speed_ms": 8
+    },
+    "facade_tectonics": {
+      "expression": "Clear anodized aluminum & stainless-steel vertical fins + reflective low-E glass",
+      "curtain_wall_module_m": 1.52
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Inherent high concrete mass & damping (no TMD required)"
+    },
+    "sustainability_mep": {
+      "highlights": "High-durability concrete mix + river-water cooling integration"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 10.2,
+      "slenderness_occ_est": 8.2,
+      "base_width_est_m": 41.5,
+      "top_width_est_m": 18.7,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.14,
+      "mullion_pitch_m": 1.52,
+      "estimated_floors_for_3d": 98
+    }
+  },
+  {
+    "id": 15,
+    "slug": "15-jin-mao-tower",
+    "tier": "canon",
+    "name": "Jin Mao Tower",
+    "city": "Shanghai",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 420.53,
+    "height_tip_m": 420.5,
+    "height_occupied_m": 348.4,
+    "floors_above": 88,
+    "floors_below": 3,
+    "tower_gfa_m2": 289500,
+    "num_elevators": 61,
+    "top_elevator_speed_ms": 9,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 1999,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/jin-mao-tower/189",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Pudong Lujiazui 6-story banquet/retail podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Stepped Pagoda Cruciform / Square-Octagon",
+      "primary_aero_tactic": "13 Harmonic Setbacks (Base-8 Rhythm)",
+      "corner_treatment": "Notched / Re-entrant Stepped Corners",
+      "taper_ratio_top_to_base": 0.42,
+      "setback_count": 13,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Tiered pagoda setbacks disrupt typhoon vortices up to 200 km/h"
+    },
+    "structural_system": {
+      "typology_family": "Octagonal RC Core + 8 Composite Supercolumns + Steel Outriggers",
+      "lateral_system": "Octagonal RC shear core + 2-story steel outriggers (F24-26, 51-53, 85-87) + 8 composite supercolumns",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.24,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 61,
+      "top_elevator_speed_ms": 9
+    },
+    "facade_tectonics": {
+      "expression": "Stainless steel, aluminum lattice & glass expressing structural supercolumn grid",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite outriggers + upper hotel pool mass effect"
+    },
+    "sustainability_mep": {
+      "highlights": "35-story central hotel atrium brings daylight to interior core"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.5,
+      "slenderness_occ_est": 6.21,
+      "base_width_est_m": 56.1,
+      "top_width_est_m": 23.6,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 88
+    }
+  },
+  {
+    "id": 16,
+    "slug": "16-al-hamra-tower",
+    "tier": "canon",
+    "name": "Al Hamra Tower",
+    "city": "Kuwait City",
+    "country": "Kuwait",
+    "status": "Completed",
+    "height_architectural_m": 412.6,
+    "height_tip_m": 412.6,
+    "height_occupied_m": 351.2,
+    "floors_above": 80,
+    "floors_below": 3,
+    "tower_gfa_m2": 178061,
+    "num_elevators": 43,
+    "top_elevator_speed_ms": 10,
+    "structural_material": "All-Concrete",
+    "functions": "Office",
+    "completion_year": 2011,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/al-hamra-tower/208",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "24m column-free concrete lamella atrium lobby + luxury retail podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Carved Quarter-Circle C-Plan (Rotating 130 deg)",
+      "primary_aero_tactic": "Asymmetric Carving + Continuous Helical Void",
+      "corner_treatment": "Carved Flared Wings",
+      "taper_ratio_top_to_base": 0.62,
+      "setback_count": 0,
+      "helical_twist_deg": 130.0,
+      "wind_notes": "Asymmetric rotating void disrupts vortex shedding while cutting south solar load"
+    },
+    "structural_system": {
+      "typology_family": "Carved Flared RC Shear-Wall Core + Perimeter MRF + Base Lamella",
+      "lateral_system": "Sculptural carved RC core + 80m south concrete flare walls + perimeter MRF + 24m base lamella ribs",
+      "structural_material": "All-Concrete",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 12.5,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 43,
+      "top_elevator_speed_ms": 10
+    },
+    "facade_tectonics": {
+      "expression": "Transparent low-E glazing on N/E/W vs solid Jura limestone-clad south structural shield",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Massive monolithic RC shear walls"
+    },
+    "sustainability_mep": {
+      "highlights": "Solid stone south wall eliminates direct desert solar heat gain"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.6,
+      "slenderness_occ_est": 6.47,
+      "base_width_est_m": 54.3,
+      "top_width_est_m": 33.7,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 8.5,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 80
+    }
+  },
+  {
+    "id": 17,
+    "slug": "17-lct-the-sharp-landmark-tower",
+    "tier": "full",
+    "name": "LCT The Sharp Landmark Tower",
+    "city": "Busan",
+    "country": "South Korea",
+    "status": "Completed",
+    "height_architectural_m": 411.6,
+    "height_tip_m": 411.6,
+    "height_occupied_m": 384.0,
+    "floors_above": 101,
+    "floors_below": 5,
+    "tower_gfa_m2": null,
+    "num_elevators": 46,
+    "top_elevator_speed_ms": 10,
+    "structural_material": "All-Concrete",
+    "functions": "Hotel / Residential",
+    "completion_year": 2019,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/lct-the-sharp-landmark-tower/108",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Haeundae beachfront podium connecting 3 towers"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Soft Curved Tri-Wing / Y-Influenced",
+      "primary_aero_tactic": "Curved Tapering + Soft Y-Footprint",
+      "corner_treatment": "Rounded / Wave-Curved",
+      "taper_ratio_top_to_base": 0.55,
+      "setback_count": 4,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Coastal Haeundae typhoon mitigation via curved tapering & soft wings"
+    },
+    "structural_system": {
+      "typology_family": "Stepped Core-in-Core + Outrigger & Belt Walls",
+      "lateral_system": "High-strength RC stepped core-in-core (>1m thick base walls) + concrete outrigger/belt walls",
+      "structural_material": "All-Concrete",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.24,
+      "target_lease_span_m": 11.5,
+      "typical_floor_to_floor_m": 3.4,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 46,
+      "top_elevator_speed_ms": 10
+    },
+    "facade_tectonics": {
+      "expression": "Continuous curved wave-unitized glass panels resisting marine wind suction",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-in-core outrigger stiffness + concrete damping"
+    },
+    "sustainability_mep": {
+      "highlights": "Marine-grade durable curtain wall & energy recovery"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 8.0,
+      "slenderness_occ_est": 7.46,
+      "base_width_est_m": 51.5,
+      "top_width_est_m": 28.3,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 8.5,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 101
+    }
+  },
+  {
+    "id": 18,
+    "slug": "18-ningbo-center-tower-1",
+    "tier": "canon",
+    "name": "Ningbo Center Tower 1",
+    "city": "Ningbo",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 409.0,
+    "height_tip_m": 409.0,
+    "height_occupied_m": 370.5,
+    "floors_above": 80,
+    "floors_below": null,
+    "tower_gfa_m2": 113800,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / Residential / Office",
+    "completion_year": 2025,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/ningbo-center-tower-1/13153",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Ningbo Eastern New Town transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Scalloped Lotus / Petaled Square",
+      "primary_aero_tactic": "Scalloped Tapering Profile",
+      "corner_treatment": "Scalloped / Curved",
+      "taper_ratio_top_to_base": 0.58,
+      "setback_count": 5,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Tapering petal plan sheds typhoon wind and shrinks upper hotel plates"
+    },
+    "structural_system": {
+      "typology_family": "Hybrid RC Core + Perimeter Frame with Base Diagonal Columns",
+      "lateral_system": "RC core + sloping/diagonal perimeter columns at lower tiers + perimeter moment frame",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.5,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Scalloped fluted curtain wall panels stepping inward gracefully",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Base diagonal column stiffening reduces core overturning tension"
+    },
+    "sustainability_mep": {
+      "highlights": "Column-free office floor plates + daylight-optimized depth"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.6,
+      "slenderness_occ_est": 6.89,
+      "base_width_est_m": 53.8,
+      "top_width_est_m": 31.2,
+      "podium_height_ratio": 0.08,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 80
+    }
+  },
+  {
+    "id": 19,
+    "slug": "19-cofco-landmark-tower",
+    "tier": "full",
+    "name": "COFCO Landmark Tower",
+    "city": "Tianjin",
+    "country": "China",
+    "status": "Proposed",
+    "height_architectural_m": 390.0,
+    "height_tip_m": 390.0,
+    "height_occupied_m": null,
+    "floors_above": 76,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "functions": "Residential / Hotel / Office",
+    "completion_year": null,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/cofco-landmark-tower/10764",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Typology-Inferred Baseline",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated urban retail & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered / Tapered Rectangle",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
+      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite (Inferred))",
+      "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Unitized curtain wall with vertical mullions/shading fins",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-outrigger lateral stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing & structural material optimization"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.0,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 55.7,
+      "top_width_est_m": 41.8,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 76
+    }
+  },
+  {
+    "id": 20,
+    "slug": "20-lucheng-square",
+    "tier": "full",
+    "name": "Lucheng Square",
+    "city": "Wenzhou",
+    "country": "China",
+    "status": "Structurally Topped Out",
+    "height_architectural_m": 388.8,
+    "height_tip_m": 388.8,
+    "height_occupied_m": null,
+    "floors_above": 79,
+    "floors_below": 4,
+    "tower_gfa_m2": 181000,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 2028,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/lucheng-square/41976",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Oujiang waterfront plaza podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Tapered Rectangle with Porous Crown",
+      "primary_aero_tactic": "Porous Crown Wind-Bleed Opening ('Eye of Ou River')",
+      "corner_treatment": "Softly Chamfered",
+      "taper_ratio_top_to_base": 0.68,
+      "setback_count": 1,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Upper sloping crown portal bleeds vortex pressure at roof level"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Perimeter Frame + Porous Crown",
+      "lateral_system": "Composite RC core + perimeter megaframe + porous structural crown portal",
+      "structural_material": "Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Woven textured glass N/S elevations + vertical steel shading fins E/W",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Porous crown aerodynamic damping + composite core"
+    },
+    "sustainability_mep": {
+      "highlights": "East-West vertical shading fins cut cooling loads"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.8,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 49.8,
+      "top_width_est_m": 33.9,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 79
+    }
+  },
+  {
+    "id": 21,
+    "slug": "21-shum-yip-upperhills-tower-1",
+    "tier": "canon",
+    "name": "Shum Yip Upperhills Tower 1",
+    "city": "Shenzhen",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 388.05,
+    "height_tip_m": 388.1,
+    "height_occupied_m": 379.1,
+    "floors_above": 80,
+    "floors_below": 3,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 2020,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/shum-yip-upperhills-tower-1/16001",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Elevated pedestrian park bridge linking two urban parks"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Slender Rectangular",
+      "primary_aero_tactic": "Slender Beveled Corners + Micro-Tapering",
+      "corner_treatment": "Beveled / Softened",
+      "taper_ratio_top_to_base": 0.85,
+      "setback_count": 1,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Continuous floor-by-floor Ladder-Core tames 9.5:1 slenderness with 28.5m spans"
+    },
+    "structural_system": {
+      "typology_family": "Ladder-Core System (SOM Patented)",
+      "lateral_system": "RC core + 8 perimeter megacolumns tied every floor via composite coupling beams (no discrete outriggers)",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 14.2,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Clean taut curtain wall revealing 8 perimeter megacolumns and deep office bays",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite coupling-beam ductility + Ladder-Core stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "Elimination of bulky outrigger trusses saves material & maximizes leasable space"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 9.5,
+      "slenderness_occ_est": 9.29,
+      "base_width_est_m": 40.8,
+      "top_width_est_m": 34.7,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.5,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 80
+    }
+  },
+  {
+    "id": 22,
+    "slug": "22-guohua-financial-center-tower-1",
+    "tier": "full",
+    "name": "Guohua Financial Center Tower 1",
+    "city": "Wuhan",
+    "country": "China",
+    "status": "Proposed",
+    "height_architectural_m": 388.0,
+    "height_tip_m": 388.0,
+    "height_occupied_m": null,
+    "floors_above": 67,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "functions": "Hotel / Office",
+    "completion_year": null,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/guohua-financial-center-tower-1/34993",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Typology-Inferred Baseline",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated urban retail & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered / Tapered Rectangle",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
+      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite (Inferred))",
+      "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Unitized curtain wall with vertical mullions/shading fins",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-outrigger lateral stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing & structural material optimization"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.0,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 55.4,
+      "top_width_est_m": 41.5,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 67
+    }
+  },
+  {
+    "id": 23,
+    "slug": "23-guiyang-world-trade-center-landmark-tower",
+    "tier": "full",
+    "name": "Guiyang World Trade Center Landmark Tower",
+    "city": "Guiyang",
+    "country": "China",
+    "status": "On Hold",
+    "height_architectural_m": 380.0,
+    "height_tip_m": 380.0,
+    "height_occupied_m": null,
+    "floors_above": 92,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Serviced Apartments / Hotel / Office",
+    "completion_year": null,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/guiyang-world-trade-center-landmark-tower/19128",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "21-building hillside riverfront mixed-use podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Tapered Rectangular",
+      "primary_aero_tactic": "Tapering + Exterior Bracing",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.65,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Tapered braced tube provides high lateral stiffness with reduced steel"
+    },
+    "structural_system": {
+      "typology_family": "Tapered Diagonal Braced Tube / Stepped Superframe",
+      "lateral_system": "Tapered diagonal braced megaframe + RC core",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Expressed diagonal braced superframe across curtain wall",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Braced tube axial stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "Pedestrian-oriented terraced hillside masterplan"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.6,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 50.0,
+      "top_width_est_m": 32.5,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 92
+    }
+  },
+  {
+    "id": 24,
+    "slug": "24-guangdong-business-center",
+    "tier": "full",
+    "name": "Guangdong Business Center",
+    "city": "Guangzhou",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 375.5,
+    "height_tip_m": 375.5,
+    "height_occupied_m": null,
+    "floors_above": 60,
+    "floors_below": 5,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "All-Steel",
+    "functions": "Office",
+    "completion_year": 2025,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/guangdong-business-center/30032",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Pazhou CBD transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Offset-Core Rectangle",
+      "primary_aero_tactic": "Chamfered Corners + Recessed Terraces",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.85,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "3-side mega-brace + EBF counteracts torsional eccentricity from offset core"
+    },
+    "structural_system": {
+      "typology_family": "Offset Steel-Gravity Core + EBF + 3-Side Mega-Braced Frame",
+      "lateral_system": "West-offset steel/concrete core + steel EBF links + 3-side perimeter mega-braced frame",
+      "structural_material": "All-Steel",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.21,
+      "target_lease_span_m": 16.5,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Expressed perimeter mega-bracing with expansive uninterrupted eastern glass wall",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Eccentrically braced frame (EBF) ductile shear links"
+    },
+    "sustainability_mep": {
+      "highlights": "Daylit column-free eastern office floors"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.5,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 50.1,
+      "top_width_est_m": 42.6,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 60
+    }
+  },
+  {
+    "id": 25,
+    "slug": "25-transit-terminal-tower",
+    "tier": "full",
+    "name": "Transit Terminal Tower",
+    "city": "Philadelphia",
+    "country": "United States",
+    "status": "Proposed",
+    "height_architectural_m": 365.76,
+    "height_tip_m": 365.8,
+    "height_occupied_m": null,
+    "floors_above": 85,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "All-Steel",
+    "functions": "Office",
+    "completion_year": null,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/transit-terminal-tower/26937",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Typology-Inferred Baseline",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated urban retail & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered / Tapered Rectangle",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
+      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (All-Steel)",
+      "structural_material": "All-Steel",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.5,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Unitized curtain wall with vertical mullions/shading fins",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-outrigger lateral stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing & structural material optimization"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.8,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 53.8,
+      "top_width_est_m": 40.3,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 85
+    }
+  },
+  {
+    "id": 26,
+    "slug": "26-taipei-twins-stars-tower-d1",
+    "tier": "full",
+    "name": "Taipei Twins Stars Tower D1",
+    "city": "Taipei",
+    "country": "Taiwan",
+    "status": "Under Construction",
+    "height_architectural_m": 360.0,
+    "height_tip_m": 360.0,
+    "height_occupied_m": null,
+    "floors_above": 70,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "All-Steel",
+    "functions": "Office",
+    "completion_year": 2027,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/taipei-twins-stars-tower-d1/47880",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Spans active Taipei Main Station MRT & rail tracks"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Elliptical / Lenticular Tapered",
+      "primary_aero_tactic": "Elliptical Plan + Tapering + Stacked Sky Terraces",
+      "corner_treatment": "Fully Elliptical / Rounded",
+      "taper_ratio_top_to_base": 0.65,
+      "setback_count": 4,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Elliptical aerodynamic footprint suppresses typhoon vortex shedding"
+    },
+    "structural_system": {
+      "typology_family": "Composite CFT Shear Walls + Outriggers + EBF + TSD",
+      "lateral_system": "Composite CFT shear walls + transverse outriggers + longitudinal EBFs + rail-spanning transfer",
+      "structural_material": "All-Steel",
+      "ctbuh_structural_details": {
+        "General": {
+          "Columns": "Steel",
+          "Core": "Steel",
+          "Floor Spanning": "Non-Structural Floor Topping"
+        }
+      }
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.24,
+      "target_lease_span_m": 13.5,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Curved unitized glazing with stepped landscaped sky terraces",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Tuned Sloshing Dampers (TSD) + longitudinal EBF seismic links"
+    },
+    "sustainability_mep": {
+      "highlights": "Transit-oriented development, TSD water tank dual-use"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.4,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 48.6,
+      "top_width_est_m": 31.6,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 70
+    }
+  },
+  {
+    "id": 27,
+    "slug": "27-greenland-group-suzhou-center",
+    "tier": "full",
+    "name": "Greenland Group Suzhou Center",
+    "city": "Suzhou",
+    "country": "China",
+    "status": "On Hold",
+    "height_architectural_m": 358.0,
+    "height_tip_m": 358.0,
+    "height_occupied_m": 328.8,
+    "floors_above": 77,
+    "floors_below": 3,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 2027,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-group-suzhou-center/12572",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Taihu Lake waterfront podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Sculpted Curved / Tapered",
+      "primary_aero_tactic": "Curved Tapering + Operable Atrium Lung",
+      "corner_treatment": "Rounded",
+      "taper_ratio_top_to_base": 0.65,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Aerodynamically tapered cross-section reduces lateral wind pressure"
+    },
+    "structural_system": {
+      "typology_family": "Split-Core Upper Atrium + Composite Outrigger Frame",
+      "lateral_system": "RC core splitting around 30-story central atrium + composite outriggers",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.24,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "30-story operable glass atrium facade facilitating stack-effect ventilation",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite outrigger stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "Natural mixed-mode stack ventilation + daylight penetration"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.4,
+      "slenderness_occ_est": 6.79,
+      "base_width_est_m": 48.4,
+      "top_width_est_m": 31.5,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 77
+    }
+  },
+  {
+    "id": 28,
+    "slug": "28-naga-3-tower-a",
+    "tier": "full",
+    "name": "Naga 3 Tower A",
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "status": "On Hold",
+    "height_architectural_m": 358.0,
+    "height_tip_m": 358.0,
+    "height_occupied_m": null,
+    "floors_above": 75,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "functions": "Hotel / Casino",
+    "completion_year": null,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/naga-3-tower-a/44992",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Typology-Inferred Baseline",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated urban retail & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered / Tapered Rectangle",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
+      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite (Inferred))",
+      "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 10.5,
+      "typical_floor_to_floor_m": 3.7,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Unitized curtain wall with vertical mullions/shading fins",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-outrigger lateral stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing & structural material optimization"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.8,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 45.9,
+      "top_width_est_m": 34.4,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 75
+    }
+  },
+  {
+    "id": 29,
+    "slug": "29-guohong-center",
+    "tier": "full",
+    "name": "Guohong Center",
+    "city": "Wenzhou",
+    "country": "China",
+    "status": "Under Construction",
+    "height_architectural_m": 356.0,
+    "height_tip_m": 356.0,
+    "height_occupied_m": null,
+    "floors_above": 71,
+    "floors_below": null,
+    "tower_gfa_m2": 199429,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 2028,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/guohong-center/330",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Typology-Inferred Baseline",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated urban retail & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered / Tapered Rectangle",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
+      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite)",
+      "structural_material": "Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Unitized curtain wall with vertical mullions/shading fins",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-outrigger lateral stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing & structural material optimization"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.0,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 50.9,
+      "top_width_est_m": 38.2,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 71
+    }
+  },
+  {
+    "id": 30,
+    "slug": "30-oko-residential-tower",
+    "tier": "full",
+    "name": "OKO - Residential Tower",
+    "city": "Moscow",
+    "country": "Russia",
+    "status": "Completed",
+    "height_architectural_m": 354.18,
+    "height_tip_m": 354.2,
+    "height_occupied_m": 321.8,
+    "floors_above": 90,
+    "floors_below": 2,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": 8.3,
+    "structural_material": "All-Concrete",
+    "functions": "Residential / Serviced Apartments / Hotel",
+    "completion_year": 2015,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/oko-residential-tower/363",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Crystalline multi-level Moscow-City base podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Faceted Crystalline Prism",
+      "primary_aero_tactic": "Faceted Angular Setbacks",
+      "corner_treatment": "Faceted / Chamfered",
+      "taper_ratio_top_to_base": 0.72,
+      "setback_count": 4,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Crystalline stepped facets mitigate Moscow-City wind shear"
+    },
+    "structural_system": {
+      "typology_family": "High-Strength RC Core + Perimeter Frame",
+      "lateral_system": "Rigid high-strength reinforced concrete core + perimeter concrete columns",
+      "structural_material": "All-Concrete",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 10.5,
+      "typical_floor_to_floor_m": 3.4,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": 8.3
+    },
+    "facade_tectonics": {
+      "expression": "Randomly faceted unitized curtain wall strips with angled daylighting/vent slots",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "High-mass concrete core damping"
+    },
+    "sustainability_mep": {
+      "highlights": "Natural ventilation slots integrated into faceted glazing"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 8.0,
+      "slenderness_occ_est": 7.26,
+      "base_width_est_m": 44.3,
+      "top_width_est_m": 31.9,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 8.5,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 90
+    }
+  },
+  {
+    "id": 31,
+    "slug": "31-875-north-michigan-avenue",
+    "tier": "canon",
+    "name": "875 North Michigan Avenue",
+    "city": "Chicago",
+    "country": "United States",
+    "status": "Completed",
+    "height_architectural_m": 343.69,
+    "height_tip_m": 456.9,
+    "height_occupied_m": 321.3,
+    "floors_above": 100,
+    "floors_below": 1,
+    "tower_gfa_m2": 260126,
+    "num_elevators": 50,
+    "top_elevator_speed_ms": 9.2,
+    "structural_material": "All-Steel",
+    "functions": "Residential / Office",
+    "completion_year": 1969,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/875-north-michigan-avenue/345",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Sunken Michigan Avenue plaza + commercial base"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Tapered Rectangle",
+      "primary_aero_tactic": "Continuous Linear Taper (6.1-deg slope)",
+      "corner_treatment": "Sharp Orthogonal Tapered",
+      "taper_ratio_top_to_base": 0.62,
+      "setback_count": 0,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Tapered trussed-tube achieves ~29.7 psf steel efficiency (historic benchmark)"
+    },
+    "structural_system": {
+      "typology_family": "Braced / Trussed Steel Tube (Exoskeleton)",
+      "lateral_system": "5-tier exterior steel X-braced tube carrying both gravity & lateral wind loads (no interior core walls needed for lateral)",
+      "structural_material": "All-Steel",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.19,
+      "target_lease_span_m": 12.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 50,
+      "top_elevator_speed_ms": 9.2
+    },
+    "facade_tectonics": {
+      "expression": "Monumental exposed black steel X-bracing + spandrels expressing structural force flow",
+      "curtain_wall_module_m": 1.52
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Exoskeletal X-braced axial stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "Vertical mixed-use co-location reduces structural steel & commuter travel"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.9,
+      "slenderness_occ_est": 6.45,
+      "base_width_est_m": 49.8,
+      "top_width_est_m": 30.9,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 7.62,
+      "mullion_pitch_m": 1.52,
+      "estimated_floors_for_3d": 100
+    }
+  },
+  {
+    "id": 32,
+    "slug": "32-lct-the-sharp-residential-tower-a",
+    "tier": "full",
+    "name": "LCT The Sharp Residential Tower A",
+    "city": "Busan",
+    "country": "South Korea",
+    "status": "Completed",
+    "height_architectural_m": 339.1,
+    "height_tip_m": 339.1,
+    "height_occupied_m": 302.3,
+    "floors_above": 85,
+    "floors_below": 5,
+    "tower_gfa_m2": null,
+    "num_elevators": 16,
+    "top_elevator_speed_ms": 5,
+    "structural_material": "All-Concrete",
+    "functions": "Residential",
+    "completion_year": 2019,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/lct-the-sharp-residential-tower-a/235",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Haeundae beachfront podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Curved Tapered Residential Plan",
+      "primary_aero_tactic": "Curved Tapering",
+      "corner_treatment": "Rounded",
+      "taper_ratio_top_to_base": 0.72,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Aerodynamic coastal typhoon profile (LCT complex)"
+    },
+    "structural_system": {
+      "typology_family": "Stepped Core-in-Core + Outrigger & Belt Walls",
+      "lateral_system": "High-strength RC shear-wall core + outrigger/belt walls",
+      "structural_material": "All-Concrete",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 10.5,
+      "typical_floor_to_floor_m": 3.4,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 16,
+      "top_elevator_speed_ms": 5
+    },
+    "facade_tectonics": {
+      "expression": "Wave-unitized glass curtain wall",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "High-strength RC core stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance coastal glazing"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.6,
+      "slenderness_occ_est": 6.78,
+      "base_width_est_m": 44.6,
+      "top_width_est_m": 32.1,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 8.5,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 85
+    }
+  },
+  {
+    "id": 33,
+    "slug": "33-tianjin-modern-city-office-tower",
+    "tier": "full",
+    "name": "Tianjin Modern City Office Tower",
+    "city": "Tianjin",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 338.0,
+    "height_tip_m": 338.0,
+    "height_occupied_m": null,
+    "floors_above": 72,
+    "floors_below": 5,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 2016,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/tianjin-modern-city-office-tower/9692",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Tianjin Heping commercial retail podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Tapered / Stepped Square",
+      "primary_aero_tactic": "Setbacks + Softened Corners",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 3,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Stepped composite megaframe reduces wind drift"
+    },
+    "structural_system": {
+      "typology_family": "Composite Megaframe + Outrigger/Belt Trusses + RC Core",
+      "lateral_system": "RC core wall + composite megacolumns + belt & outrigger trusses",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Unitized glass curtain wall with subtle vertical fin articulation",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Outrigger/belt truss stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance insulated glazing"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.2,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 46.9,
+      "top_width_est_m": 35.2,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 72
+    }
+  },
+  {
+    "id": 34,
+    "slug": "34-tianjin-world-financial-center",
+    "tier": "full",
+    "name": "Tianjin World Financial Center",
+    "city": "Tianjin",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 336.9,
+    "height_tip_m": 336.9,
+    "height_occupied_m": 313.6,
+    "floors_above": 75,
+    "floors_below": 4,
+    "tower_gfa_m2": 203953,
+    "num_elevators": 41,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 2011,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/tianjin-world-financial-center/360",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Hai River waterfront plaza podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Entasis-Curved Origami-Pleated Square",
+      "primary_aero_tactic": "Entasis Taper + Pleated Facade",
+      "corner_treatment": "Folded / Pleated Corners",
+      "taper_ratio_top_to_base": 0.65,
+      "setback_count": 0,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Entasis taper + folded origami surface breaks wind vortex formation"
+    },
+    "structural_system": {
+      "typology_family": "CFT Perimeter Frame + Steel Plate Shear Walls (SPSW)",
+      "lateral_system": "Concrete-filled steel tube (CFT) columns + prefabricated steel plate shear walls (shipbuilding tech)",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 41,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Origami-pleated low-iron glass tracking entasis curve",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Steel plate shear wall energy dissipation"
+    },
+    "sustainability_mep": {
+      "highlights": "Local shipbuilding steel fabrication reduces transport carbon"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.3,
+      "slenderness_occ_est": 6.79,
+      "base_width_est_m": 46.2,
+      "top_width_est_m": 30.0,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 75
+    }
+  },
+  {
+    "id": 35,
+    "slug": "35-lct-the-sharp-residential-tower-b",
+    "tier": "full",
+    "name": "LCT The Sharp Residential Tower B",
+    "city": "Busan",
+    "country": "South Korea",
+    "status": "Completed",
+    "height_architectural_m": 333.1,
+    "height_tip_m": 333.1,
+    "height_occupied_m": 302.3,
+    "floors_above": 85,
+    "floors_below": 5,
+    "tower_gfa_m2": null,
+    "num_elevators": 16,
+    "top_elevator_speed_ms": 5,
+    "structural_material": "All-Concrete",
+    "functions": "Residential",
+    "completion_year": 2019,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/lct-the-sharp-residential-tower-b/12160",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Haeundae beachfront podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Curved Tapered Residential Plan",
+      "primary_aero_tactic": "Curved Tapering",
+      "corner_treatment": "Rounded",
+      "taper_ratio_top_to_base": 0.72,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Aerodynamic coastal typhoon profile (LCT complex)"
+    },
+    "structural_system": {
+      "typology_family": "Stepped Core-in-Core + Outrigger & Belt Walls",
+      "lateral_system": "High-strength RC shear-wall core + outrigger/belt walls",
+      "structural_material": "All-Concrete",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 10.5,
+      "typical_floor_to_floor_m": 3.4,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 16,
+      "top_elevator_speed_ms": 5
+    },
+    "facade_tectonics": {
+      "expression": "Wave-unitized glass curtain wall",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "High-strength RC core stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance coastal glazing"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.6,
+      "slenderness_occ_est": 6.9,
+      "base_width_est_m": 43.8,
+      "top_width_est_m": 31.5,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 8.5,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 85
+    }
+  },
+  {
+    "id": 36,
+    "slug": "36-china-world-tower",
+    "tier": "full",
+    "name": "China World Tower",
+    "city": "Beijing",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 330.0,
+    "height_tip_m": 330.0,
+    "height_occupied_m": 311.8,
+    "floors_above": 74,
+    "floors_below": 5,
+    "tower_gfa_m2": 280000,
+    "num_elevators": 41,
+    "top_elevator_speed_ms": 10,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 2010,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/china-world-tower/379",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Beijing CBD China World Trade Center Phase 3A retail podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Folded / Tapered Square",
+      "primary_aero_tactic": "Subtle Taper + Folded Vertical Ribs",
+      "corner_treatment": "Stepped / Chamfered",
+      "taper_ratio_top_to_base": 0.78,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Tapered bamboo-inspired silhouette mitigates Beijing seismic & wind demands"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Composite Moment Frame & Outriggers",
+      "lateral_system": "RC/composite core + composite perimeter moment frame + outrigger trusses",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.5,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 41,
+      "top_elevator_speed_ms": 10
+    },
+    "facade_tectonics": {
+      "expression": "Vertical stepped glass ribs mimicking bamboo nodes",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite moment frame + core"
+    },
+    "sustainability_mep": {
+      "highlights": "LEED Gold; high-efficiency curtain wall & heat recovery"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.0,
+      "slenderness_occ_est": 6.62,
+      "base_width_est_m": 47.1,
+      "top_width_est_m": 36.7,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 74
+    }
+  },
+  {
+    "id": 37,
+    "slug": "37-hon-kwok-city-center",
+    "tier": "full",
+    "name": "Hon Kwok City Center",
+    "city": "Shenzhen",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 329.4,
+    "height_tip_m": 329.4,
+    "height_occupied_m": null,
+    "floors_above": 80,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Residential / Office",
+    "completion_year": 2017,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/hon-kwok-city-center/403",
+    "source_note": "Attributed to SOM via Wikipedia/SkyscraperPage; CTBUH listing omits Design Architect",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Typology-Inferred Baseline",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated urban retail & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered / Tapered Rectangle",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Perimeter Frame",
+      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Concrete-Steel Composite)",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Unitized curtain wall with vertical mullions/shading fins",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-outrigger lateral stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing & structural material optimization"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.0,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 47.1,
+      "top_width_est_m": 35.3,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 80
+    }
+  },
+  {
+    "id": 38,
+    "slug": "38-qingdao-landmark-tower-1",
+    "tier": "full",
+    "name": "Qingdao Landmark Tower 1",
+    "city": "Qingdao",
+    "country": "China",
+    "status": "Architecturally Topped Out",
+    "height_architectural_m": 328.6,
+    "height_tip_m": null,
+    "height_occupied_m": null,
+    "floors_above": 71,
+    "floors_below": null,
+    "tower_gfa_m2": 117197,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 2026,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/qingdao-landmark-tower-1/12060",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Typology-Inferred Baseline",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated urban retail & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered / Tapered Rectangle",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Perimeter Frame",
+      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Concrete-Steel Composite)",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Unitized curtain wall with vertical mullions/shading fins",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-outrigger lateral stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing & structural material optimization"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.0,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 46.9,
+      "top_width_est_m": 35.2,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 71
+    }
+  },
+  {
+    "id": 39,
+    "slug": "39-goldfinger-tower-a",
+    "tier": "full",
+    "name": "Goldfinger Tower A",
+    "city": "Hangzhou",
+    "country": "China",
+    "status": "Structurally Topped Out",
+    "height_architectural_m": 320.0,
+    "height_tip_m": 320.0,
+    "height_occupied_m": null,
+    "floors_above": 61,
+    "floors_below": null,
+    "tower_gfa_m2": 160752,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 2027,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/goldfinger-tower-a/43151",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Typology-Inferred Baseline",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated urban retail & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered / Tapered Rectangle",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Perimeter Frame",
+      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite)",
+      "structural_material": "Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Unitized curtain wall with vertical mullions/shading fins",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-outrigger lateral stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing & structural material optimization"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.0,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 45.7,
+      "top_width_est_m": 34.3,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 61
+    }
+  },
+  {
+    "id": 40,
+    "slug": "40-sinar-mas-center-1",
+    "tier": "full",
+    "name": "Sinar Mas Center 1",
+    "city": "Shanghai",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 320.0,
+    "height_tip_m": 320.0,
+    "height_occupied_m": null,
+    "floors_above": 65,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 2017,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/sinar-mas-center-1/419",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "North Bund waterfront retail & W Hotel podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Curved Triangular / Lotus-Petal",
+      "primary_aero_tactic": "Aerodynamic Curved Lotus-Petal Plan",
+      "corner_treatment": "Large-Radius Curved",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Curved triangular-petal plan minimizes cross-wind excitation along Huangpu River"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Perimeter Frame",
+      "lateral_system": "RC core + composite perimeter columns + belt trusses",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Curved curtain wall with perforated metal light shelves & sunshades",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite frame stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "Perforated light shelves & energy-recovery ventilation"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.8,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 47.1,
+      "top_width_est_m": 35.3,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 65
+    }
+  },
+  {
+    "id": 41,
+    "slug": "41-zhongtian-future-ark-city-window-office",
+    "tier": "full",
+    "name": "Zhongtian Future Ark City Window Office Tower",
+    "city": "Guiyang",
+    "country": "China",
+    "status": "On Hold",
+    "height_architectural_m": 314.0,
+    "height_tip_m": 314.0,
+    "height_occupied_m": null,
+    "floors_above": 58,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office / Retail",
+    "completion_year": null,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/zhongtian-future-ark-city-window-office-tower/36936",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Typology-Inferred Baseline",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated urban retail & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered / Tapered Rectangle",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Perimeter Frame",
+      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Concrete-Steel Composite)",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.5,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Unitized curtain wall with vertical mullions/shading fins",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-outrigger lateral stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing & structural material optimization"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.8,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 46.2,
+      "top_width_est_m": 34.7,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 58
+    }
+  },
+  {
+    "id": 42,
+    "slug": "42-citic-financial-center-tower-1",
+    "tier": "full",
+    "name": "CITIC Financial Center Tower 1",
+    "city": "Shenzhen",
+    "country": "China",
+    "status": "Structurally Topped Out",
+    "height_architectural_m": 312.0,
+    "height_tip_m": 312.0,
+    "height_occupied_m": null,
+    "floors_above": null,
+    "floors_below": null,
+    "tower_gfa_m2": null,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "functions": "Residential / Office",
+    "completion_year": 2026,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/citic-financial-center-tower-1/30882",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Shenzhen Bay Super Headquarters Base multi-tower podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Stepped / Tapered Rectangular",
+      "primary_aero_tactic": "Load-Responsive Braced Exoskeleton + Setbacks",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 3,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Morphing brace angles optimize stiffness-to-weight ratio from base to crown"
+    },
+    "structural_system": {
+      "typology_family": "Load-Responsive Exoskeleton + Patented Ductile Steel Links",
+      "lateral_system": "Morphing external braced exoskeleton + SOM-patented replaceable ductile steel seismic links + core",
+      "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.21,
+      "target_lease_span_m": 13.5,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Exposed variable-angle structural exoskeleton + deeply shaded glazing",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Patented ductile steel seismic fuse links"
+    },
+    "sustainability_mep": {
+      "highlights": "Radical steel tonnage savings via variable-angle topology"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.0,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 44.6,
+      "top_width_est_m": 33.5,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 76
+    }
+  },
+  {
+    "id": 43,
+    "slug": "43-poly-pazhou-c2",
+    "tier": "full",
+    "name": "Poly Pazhou C2",
+    "city": "Guangzhou",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 311.0,
+    "height_tip_m": 311.0,
+    "height_occupied_m": 296.0,
+    "floors_above": 65,
+    "floors_below": 4,
+    "tower_gfa_m2": 128000,
+    "num_elevators": 57,
+    "top_elevator_speed_ms": 6,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 2017,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/poly-pazhou-c2/16565",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Pazhou Island exhibition/commercial podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Faceted Rectangular",
+      "primary_aero_tactic": "Chamfered / Faceted Profile",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.85,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Faceted massing reduces subtropical typhoon pressure"
+    },
+    "structural_system": {
+      "typology_family": "RC / Composite Core + Perimeter Frame",
+      "lateral_system": "RC central core + perimeter composite moment frame",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 57,
+      "top_elevator_speed_ms": 6
+    },
+    "facade_tectonics": {
+      "expression": "Recessed spandrels + perforated aluminum sunshades for Guangzhou climate",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "RC core + moment frame"
+    },
+    "sustainability_mep": {
+      "highlights": "Subtropical passive solar shading fins"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.8,
+      "slenderness_occ_est": 6.48,
+      "base_width_est_m": 45.7,
+      "top_width_est_m": 38.8,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 65
+    }
+  },
+  {
+    "id": 44,
+    "slug": "44-pearl-river-tower",
+    "tier": "canon",
+    "name": "Pearl River Tower",
+    "city": "Guangzhou",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 309.6,
+    "height_tip_m": 309.6,
+    "height_occupied_m": 289.9,
+    "floors_above": 71,
+    "floors_below": 5,
+    "tower_gfa_m2": 165840,
+    "num_elevators": 29,
+    "top_elevator_speed_ms": 9,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 2013,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/pearl-river-tower/454",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Zhujiang New Town civic plaza podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Curved Sculpted Concave-South Rectangle",
+      "primary_aero_tactic": "Aerodynamic Concave Wind-Scoop + 4 Turbine Portals (F24, F48)",
+      "corner_treatment": "Rounded / Curved Ends",
+      "taper_ratio_top_to_base": 0.82,
+      "setback_count": 0,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "4 wind-relief portals bleed perpendicular wind pressure while driving VAWT turbines"
+    },
+    "structural_system": {
+      "typology_family": "Composite Steel-Concrete Outrigger Frame + Wind Portals",
+      "lateral_system": "Steel/composite outrigger frame + RC core interrupted cleanly around 4 elliptical wind-turbine tunnels",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 12.0,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 29,
+      "top_elevator_speed_ms": 9
+    },
+    "facade_tectonics": {
+      "expression": "Double-skin ventilated curtain wall + automated blinds + integrated PV",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Aerodynamic pressure relief portals + outrigger frame"
+    },
+    "sustainability_mep": {
+      "highlights": "Net-zero benchmark: radiant chilled ceilings, underfloor air, VAWT turbines, BIPV"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.4,
+      "slenderness_occ_est": 6.94,
+      "base_width_est_m": 41.8,
+      "top_width_est_m": 34.3,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 71
+    }
+  },
+  {
+    "id": 45,
+    "slug": "45-chengdu-poly-international-plaza",
+    "tier": "full",
+    "name": "Chengdu Poly International Plaza",
+    "city": "Chengdu",
+    "country": "China",
+    "status": "On Hold",
+    "height_architectural_m": 309.0,
+    "height_tip_m": 309.0,
+    "height_occupied_m": 279.0,
+    "floors_above": 56,
+    "floors_below": 3,
+    "tower_gfa_m2": 130000,
+    "num_elevators": 36,
+    "top_elevator_speed_ms": 8,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / Office",
+    "completion_year": null,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/chengdu-poly-international-plaza/31642",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Typology-Inferred Baseline",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated urban retail & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered / Tapered Rectangle",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Perimeter Frame",
+      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Concrete-Steel Composite)",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 36,
+      "top_elevator_speed_ms": 8
+    },
+    "facade_tectonics": {
+      "expression": "Unitized curtain wall with vertical mullions/shading fins",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-outrigger lateral stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing & structural material optimization"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.0,
+      "slenderness_occ_est": 6.33,
+      "base_width_est_m": 44.1,
+      "top_width_est_m": 33.1,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 56
+    }
+  },
+  {
+    "id": 46,
+    "slug": "46-the-franklin-north-tower",
+    "tier": "canon",
+    "name": "The Franklin - North Tower",
+    "city": "Chicago",
+    "country": "United States",
+    "status": "Completed",
+    "height_architectural_m": 306.94,
+    "height_tip_m": 306.9,
+    "height_occupied_m": 252.0,
+    "floors_above": 60,
+    "floors_below": 2,
+    "tower_gfa_m2": 157934,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 1989,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/the-franklin-north-tower/465",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Monroe St stone arcade & 30-ft structural glass lobby"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Classic Stepped Setback Rectangle",
+      "primary_aero_tactic": "Symmetrical Stepped Setbacks + Twin Spires",
+      "corner_treatment": "Notched / Re-entrant Setbacks",
+      "taper_ratio_top_to_base": 0.55,
+      "setback_count": 3,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "3 major setbacks break up Chicago wind vortex coherence"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Steel Perimeter Frame with Stepped Setbacks",
+      "lateral_system": "Composite core + steel perimeter frame transferring loads cleanly across setbacks (F15, F30, F45)",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Flame-finished granite cladding with vertical Gothic-modernist piers & recessed glazing",
+      "curtain_wall_module_m": 1.52
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite core + steel frame"
+    },
+    "sustainability_mep": {
+      "highlights": "Thermal mass granite + recessed window reveals"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.6,
+      "slenderness_occ_est": 5.42,
+      "base_width_est_m": 46.5,
+      "top_width_est_m": 25.6,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.14,
+      "mullion_pitch_m": 1.52,
+      "estimated_floors_for_3d": 60
+    }
+  },
+  {
+    "id": 47,
+    "slug": "47-cayan-tower",
+    "tier": "canon",
+    "name": "Cayan Tower",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "status": "Completed",
+    "height_architectural_m": 306.37,
+    "height_tip_m": 306.4,
+    "height_occupied_m": 263.1,
+    "floors_above": 73,
+    "floors_below": 5,
+    "tower_gfa_m2": 111000,
+    "num_elevators": 7,
+    "top_elevator_speed_ms": 8,
+    "structural_material": "All-Concrete",
+    "functions": "Residential",
+    "completion_year": 2013,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/cayan-tower/464",
+    "source_note": "",
+    "data_quality_flags": [
+      "CTBUH num_elevators outlier (<1.5 elevators/10F; likely partial bank count, excluded from vertical-transit benchmarks)"
+    ],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Dubai Marina waterfront retail podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Helically Twisting Hexagon / Rounded Rectangle (90 deg total)",
+      "primary_aero_tactic": "90-Deg Helical Twist (1.2 deg/floor)",
+      "corner_treatment": "Rounded / Twisting",
+      "taper_ratio_top_to_base": 1.0,
+      "setback_count": 0,
+      "helical_twist_deg": 90.0,
+      "wind_notes": "Continuous 90-deg twist disrupts Karman vortex shedding while keeping identical floor plates"
+    },
+    "structural_system": {
+      "typology_family": "Circular RC Core + Rotating Perimeter Frame (Helical Twist)",
+      "lateral_system": "Cylindrical high-strength RC core + identical perimeter RC columns rotating 1.2 deg/floor",
+      "structural_material": "All-Concrete",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.21,
+      "target_lease_span_m": 10.5,
+      "typical_floor_to_floor_m": 3.4,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 7,
+      "top_elevator_speed_ms": 8
+    },
+    "facade_tectonics": {
+      "expression": "Staggered titanium-colored perforated metal sunshade panels over deep column reveals",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Aerodynamic twist + rigid cylindrical concrete core"
+    },
+    "sustainability_mep": {
+      "highlights": "Deep recessed facade screen blocks harsh desert glare"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.8,
+      "slenderness_occ_est": 5.83,
+      "base_width_est_m": 45.1,
+      "top_width_est_m": 45.1,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 8.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 73
+    }
+  },
+  {
+    "id": 48,
+    "slug": "48-35-hudson-yards",
+    "tier": "full",
+    "name": "35 Hudson Yards",
+    "city": "New York City",
+    "country": "United States",
+    "status": "Completed",
+    "height_architectural_m": 304.8,
+    "height_tip_m": 304.8,
+    "height_occupied_m": 283.0,
+    "floors_above": 72,
+    "floors_below": null,
+    "tower_gfa_m2": 97547,
+    "num_elevators": 21,
+    "top_elevator_speed_ms": null,
+    "structural_material": "All-Concrete",
+    "functions": "Residential / Hotel",
+    "completion_year": 2019,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/35-hudson-yards/14698",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Decked over active Hudson Rail Yards"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Stepped Rectangular",
+      "primary_aero_tactic": "Asymmetric Stepped Setbacks",
+      "corner_treatment": "Stepped Orthogonal",
+      "taper_ratio_top_to_base": 0.65,
+      "setback_count": 4,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Setback terraces reduce wind catch on upper residential tiers"
+    },
+    "structural_system": {
+      "typology_family": "High-Strength RC Core + Perimeter Buttress Walls",
+      "lateral_system": "RC core + concrete buttress walls transferring loads onto caissons between active rail tracks",
+      "structural_material": "All-Concrete",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 10.5,
+      "typical_floor_to_floor_m": 3.4,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 21,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Bavarian Jura limestone vertical fins + high-performance IGUs",
+      "curtain_wall_module_m": 1.52
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "High-mass RC core + buttress walls"
+    },
+    "sustainability_mep": {
+      "highlights": "LEED Gold; microgrid CHP integration"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.5,
+      "slenderness_occ_est": 6.97,
+      "base_width_est_m": 40.6,
+      "top_width_est_m": 26.4,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 8.5,
+      "mullion_pitch_m": 1.52,
+      "estimated_floors_for_3d": 72
+    }
+  },
+  {
+    "id": 49,
+    "slug": "49-greenland-hangzhou-century-center-south-tower",
+    "tier": "full",
+    "name": "Greenland Hangzhou Century Center South Tower",
+    "city": "Hangzhou",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 303.69,
+    "height_tip_m": 303.7,
+    "height_occupied_m": 276.9,
+    "floors_above": 64,
+    "floors_below": 3,
+    "tower_gfa_m2": null,
+    "num_elevators": 28,
+    "top_elevator_speed_ms": 6,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 2023,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-hangzhou-century-center-south-tower/20119",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Qianjiang Century City H-gateway civic podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Sinuous Twin-Tower Linked Arch",
+      "primary_aero_tactic": "Curved Tapering + Twin-Tower Skybridge Coupling",
+      "corner_treatment": "Rounded / Sinuous",
+      "taper_ratio_top_to_base": 0.72,
+      "setback_count": 1,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Mid-level skybridge couples twin towers laterally"
+    },
+    "structural_system": {
+      "typology_family": "8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge",
+      "lateral_system": "RC core (octagon-to-rectangle) + 8 outward-sloping megacolumns + Vierendeel transfer truss + skybridge arch",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 28,
+      "top_elevator_speed_ms": 6
+    },
+    "facade_tectonics": {
+      "expression": "Branching perimeter mullions maintain uniform bay widths as corners flare",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Coupled twin-tower skybridge + Vierendeel transfer"
+    },
+    "sustainability_mep": {
+      "highlights": "Balanced daylighting & coupled structural efficiency"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.8,
+      "slenderness_occ_est": 6.19,
+      "base_width_est_m": 44.7,
+      "top_width_est_m": 32.2,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 64
+    }
+  },
+  {
+    "id": 50,
+    "slug": "50-one-manhattan-west",
+    "tier": "full",
+    "name": "One Manhattan West",
+    "city": "New York City",
+    "country": "United States",
+    "status": "Completed",
+    "height_architectural_m": 303.6,
+    "height_tip_m": 303.6,
+    "height_occupied_m": 279.2,
+    "floors_above": 67,
+    "floors_below": 2,
+    "tower_gfa_m2": 187114,
+    "num_elevators": 43,
+    "top_elevator_speed_ms": 8.1,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 2019,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/one-manhattan-west/8898",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Spans live Amtrak/LIRR Penn Station rail throat"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Rounded-Corner Rectangle",
+      "primary_aero_tactic": "Rounded Corners + Inward Base Cantilever",
+      "corner_treatment": "Curved / Rounded Glass Corners",
+      "taper_ratio_top_to_base": 0.92,
+      "setback_count": 0,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Rounded corners soften Midtown wind pressures; core-funnel eliminates trackside columns"
+    },
+    "structural_system": {
+      "typology_family": "Central RC Core + Funneling Perimeter Steel Moment Frame",
+      "lateral_system": "Central RC core carries entire base load over Penn Station tracks via inward-sloping perimeter steel columns",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 14.0,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 43,
+      "top_elevator_speed_ms": 8.1
+    },
+    "facade_tectonics": {
+      "expression": "Curved low-iron curtain wall + dramatic column-free sloped-base lobby",
+      "curtain_wall_module_m": 1.52
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "RC core + steel perimeter frame"
+    },
+    "sustainability_mep": {
+      "highlights": "LEED Gold; column-free structural efficiency over brownfield rail deck"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.4,
+      "slenderness_occ_est": 5.89,
+      "base_width_est_m": 47.4,
+      "top_width_est_m": 43.6,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.14,
+      "mullion_pitch_m": 1.52,
+      "estimated_floors_for_3d": 67
+    }
+  },
+  {
+    "id": 51,
+    "slug": "51-greenland-hangzhou-century-center-north-tower",
+    "tier": "full",
+    "name": "Greenland Hangzhou Century Center North Tower",
+    "city": "Hangzhou",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 303.32,
+    "height_tip_m": 303.3,
+    "height_occupied_m": 275.9,
+    "floors_above": 64,
+    "floors_below": 3,
+    "tower_gfa_m2": null,
+    "num_elevators": 54,
+    "top_elevator_speed_ms": 6,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Hotel / Office",
+    "completion_year": 2023,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-hangzhou-century-center-north-tower/20118",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Qianjiang Century City H-gateway civic podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Sinuous Twin-Tower Linked Arch",
+      "primary_aero_tactic": "Curved Tapering + Twin-Tower Skybridge Coupling",
+      "corner_treatment": "Rounded / Sinuous",
+      "taper_ratio_top_to_base": 0.72,
+      "setback_count": 1,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Coupled twin-tower lateral bracing via skybridge"
+    },
+    "structural_system": {
+      "typology_family": "8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge",
+      "lateral_system": "Twin counterpart to South Tower; RC core + 8 sloping megacolumns + Vierendeel transfer + skybridge arch",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 54,
+      "top_elevator_speed_ms": 6
+    },
+    "facade_tectonics": {
+      "expression": "Uniform unitized curtain wall with branching corner mullions",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Coupled twin-tower skybridge"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing + shared district MEP"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.8,
+      "slenderness_occ_est": 6.19,
+      "base_width_est_m": 44.6,
+      "top_width_est_m": 32.1,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 64
+    }
+  },
+  {
+    "id": 52,
+    "slug": "52-greenland-puli-center",
+    "tier": "full",
+    "name": "Greenland Puli Center",
+    "city": "Jinan",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 303.0,
+    "height_tip_m": 303.0,
+    "height_occupied_m": 244.2,
+    "floors_above": 61,
+    "floors_below": 3,
+    "tower_gfa_m2": 111064,
+    "num_elevators": 22,
+    "top_elevator_speed_ms": 6,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 2014,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-puli-center/10358",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Jinan historic-core mixed-use podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Rounded Triangular",
+      "primary_aero_tactic": "Triangular Plan + Full-Height Undulating Fins",
+      "corner_treatment": "Rounded Triangle Tips",
+      "taper_ratio_top_to_base": 0.88,
+      "setback_count": 1,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Triangular plan + undulating vertical fins disrupt boundary-layer flow"
+    },
+    "structural_system": {
+      "typology_family": "Triangular RC Core + Perimeter Frame",
+      "lateral_system": "RC core + composite/concrete perimeter frame",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 12.5,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 22,
+      "top_elevator_speed_ms": 6
+    },
+    "facade_tectonics": {
+      "expression": "Full-height curved aluminum shading fins evoking Jinan artesian springs",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "RC core stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "Vertical aluminum fins provide passive solar shading"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.8,
+      "slenderness_occ_est": 5.48,
+      "base_width_est_m": 44.6,
+      "top_width_est_m": 39.2,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 61
+    }
+  },
+  {
+    "id": 53,
+    "slug": "53-jiangxi-nanchang-greenland-central-plaza-parcel",
+    "tier": "full",
+    "name": "Jiangxi Nanchang Greenland Central Plaza, Parcel A",
+    "city": "Nanchang",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 303.0,
+    "height_tip_m": 303.0,
+    "height_occupied_m": 245.0,
+    "floors_above": 59,
+    "floors_below": 4,
+    "tower_gfa_m2": 110000,
+    "num_elevators": 20,
+    "top_elevator_speed_ms": 8,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 2015,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/jiangxi-nanchang-greenland-central-plaza-parcel-a/9109",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "100m-spaced twin-tower riverside plaza"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Twisting / Morphing Square-to-Diamond (45 deg)",
+      "primary_aero_tactic": "45-Deg Planar Rotation / Chamfered Morph",
+      "corner_treatment": "Morphing Chamfered",
+      "taper_ratio_top_to_base": 0.85,
+      "setback_count": 0,
+      "helical_twist_deg": 45.0,
+      "wind_notes": "45-deg geometric morphing mitigates cross-wind resonance"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Perimeter Frame (45-Deg Planar Morph)",
+      "lateral_system": "Composite RC core + perimeter frame transitioning 45 deg from square base to diamond top",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 20,
+      "top_elevator_speed_ms": 8
+    },
+    "facade_tectonics": {
+      "expression": "Cold-bent warped unitized glass panels tracking 45-deg twist",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite core + frame"
+    },
+    "sustainability_mep": {
+      "highlights": "Cold-bent glazing optimizes fabrication energy"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.7,
+      "slenderness_occ_est": 5.42,
+      "base_width_est_m": 45.2,
+      "top_width_est_m": 38.4,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 59
+    }
+  },
+  {
+    "id": 54,
+    "slug": "54-jiangxi-nanchang-greenland-central-plaza-parcel",
+    "tier": "full",
+    "name": "Jiangxi Nanchang Greenland Central Plaza, Parcel B",
+    "city": "Nanchang",
+    "country": "China",
+    "status": "Completed",
+    "height_architectural_m": 303.0,
+    "height_tip_m": 303.0,
+    "height_occupied_m": 245.0,
+    "floors_above": 59,
+    "floors_below": 4,
+    "tower_gfa_m2": 110000,
+    "num_elevators": 20,
+    "top_elevator_speed_ms": 8,
+    "structural_material": "Concrete-Steel Composite",
+    "functions": "Office",
+    "completion_year": 2015,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/jiangxi-nanchang-greenland-central-plaza-parcel-b/9110",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "100m-spaced twin-tower riverside plaza"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Twisting / Morphing Square-to-Diamond (45 deg)",
+      "primary_aero_tactic": "45-Deg Planar Rotation / Chamfered Morph",
+      "corner_treatment": "Morphing Chamfered",
+      "taper_ratio_top_to_base": 0.85,
+      "setback_count": 0,
+      "helical_twist_deg": 45.0,
+      "wind_notes": "45-deg geometric morphing mitigates cross-wind resonance"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Perimeter Frame (45-Deg Planar Morph)",
+      "lateral_system": "Twin of Parcel A: composite RC core + perimeter frame morphing 45 deg",
+      "structural_material": "Concrete-Steel Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 20,
+      "top_elevator_speed_ms": 8
+    },
+    "facade_tectonics": {
+      "expression": "Cold-bent warped unitized glass panels",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite core + frame"
+    },
+    "sustainability_mep": {
+      "highlights": "Cold-bent glazing"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.7,
+      "slenderness_occ_est": 5.42,
+      "base_width_est_m": 45.2,
+      "top_width_est_m": 38.4,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 59
+    }
+  },
+  {
+    "id": 55,
+    "slug": "55-1000-louisiana",
+    "tier": "canon",
+    "name": "1000 Louisiana",
+    "city": "Houston",
+    "country": "United States",
+    "status": "Completed",
+    "height_architectural_m": 302.37,
+    "height_tip_m": 302.4,
+    "height_occupied_m": 291.0,
+    "floors_above": 71,
+    "floors_below": 4,
+    "tower_gfa_m2": 170362,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "All-Steel",
+    "functions": "Office",
+    "completion_year": 1983,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/1000-louisiana/493",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Houston downtown glass-canopy atrium & double-deck sky lobbies"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Folded-Corner Square / Faceted",
+      "primary_aero_tactic": "Folded Corners + Sloped Top Setbacks",
+      "corner_treatment": "Folded / Notched 45-deg",
+      "taper_ratio_top_to_base": 0.72,
+      "setback_count": 3,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Folded faceted plan lowers Gulf Coast hurricane wind drag"
+    },
+    "structural_system": {
+      "typology_family": "Steel Framed Tube with Folded Corners",
+      "lateral_system": "Perimeter steel framed tube with four 45-deg folded/stepped corners + steel core bracing",
+      "structural_material": "All-Steel",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.21,
+      "target_lease_span_m": 13.5,
+      "typical_floor_to_floor_m": 4.3,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Reflective green-tinted glass + granite spandrels with stepped vertical fins",
+      "curtain_wall_module_m": 1.52
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Perimeter steel tube stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "Double-deck elevators cut core footprint"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.5,
+      "slenderness_occ_est": 6.26,
+      "base_width_est_m": 46.5,
+      "top_width_est_m": 33.5,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 4.57,
+      "mullion_pitch_m": 1.52,
+      "estimated_floors_for_3d": 71
+    }
+  },
+  {
+    "id": 56,
+    "slug": "56-goldfinger-tower-b",
+    "tier": "full",
+    "name": "Goldfinger Tower B",
+    "city": "Hangzhou",
+    "country": "China",
+    "status": "Structurally Topped Out",
+    "height_architectural_m": 300.0,
+    "height_tip_m": 300.0,
+    "height_occupied_m": null,
+    "floors_above": 68,
+    "floors_below": null,
+    "tower_gfa_m2": 178529,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Composite",
+    "functions": "Serviced Apartments / Hotel / Office",
+    "completion_year": 2027,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/goldfinger-tower-b/43150",
+    "source_note": "",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Typology-Inferred Baseline",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Integrated urban retail & transit podium"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Chamfered / Tapered Rectangle",
+      "primary_aero_tactic": "Tapering + Corner Chamfers",
+      "corner_treatment": "Chamfered",
+      "taper_ratio_top_to_base": 0.75,
+      "setback_count": 2,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+    },
+    "structural_system": {
+      "typology_family": "Composite Core + Perimeter Frame",
+      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite)",
+      "structural_material": "Composite",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.23,
+      "target_lease_span_m": 13.0,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": null,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Unitized curtain wall with vertical mullions/shading fins",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Core-outrigger lateral stiffness"
+    },
+    "sustainability_mep": {
+      "highlights": "High-performance glazing & structural material optimization"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 7.0,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 42.9,
+      "top_width_est_m": 32.2,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 68
+    }
+  },
+  {
+    "id": 57,
+    "slug": "57-8-shenton-way-redevelopment",
+    "tier": "full",
+    "name": "8 Shenton Way Redevelopment",
+    "city": "Singapore",
+    "country": "Singapore",
+    "status": "Under Construction",
+    "height_architectural_m": 299.7,
+    "height_tip_m": 299.7,
+    "height_occupied_m": null,
+    "floors_above": 63,
+    "floors_below": 4,
+    "tower_gfa_m2": 148000,
+    "num_elevators": 55,
+    "top_elevator_speed_ms": null,
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "functions": "Residential / Hotel / Office",
+    "completion_year": 2028,
+    "ctbuh_url": "https://www.skyscrapercenter.com/building/8-shenton-way-redevelopment/44843",
+    "source_note": "299.7m CTBUH / 305m SOM",
+    "data_quality_flags": [],
+    "data_provenance": {
+      "quantitative_specs": "CTBUH Skyscraper Center",
+      "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+      "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+    },
+    "urban_site": {
+      "podium_integration": "Singapore CBD Marina Bay biophilic public plaza & MRT link"
+    },
+    "massing_aerodynamics": {
+      "plan_archetype": "Clustered Bamboo-Grove Terraced",
+      "primary_aero_tactic": "Clustered Stepped Volumes + Porous Sky Terraces",
+      "corner_treatment": "Rounded / Organic Cluster",
+      "taper_ratio_top_to_base": 0.65,
+      "setback_count": 5,
+      "helical_twist_deg": 0.0,
+      "wind_notes": "Porous sky terraces and bamboo-cluster massing bleed tropical wind loads"
+    },
+    "structural_system": {
+      "typology_family": "Low-Carbon Composite Core + Reused Substructure",
+      "lateral_system": "Low-carbon composite RC core + perimeter frame resting partially on reused AXA Tower foundation piles",
+      "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "ctbuh_structural_details": {}
+    },
+    "core_floorplate_vertical": {
+      "estimated_core_to_floor_ratio": 0.22,
+      "target_lease_span_m": 12.5,
+      "typical_floor_to_floor_m": 4.1,
+      "mech_outrigger_interval_floors": 20,
+      "num_elevators": 55,
+      "top_elevator_speed_ms": null
+    },
+    "facade_tectonics": {
+      "expression": "Biophilic stepped terracotta/metal-accented curtain wall + planted sky terraces",
+      "curtain_wall_module_m": 1.5
+    },
+    "wind_seismic_damping": {
+      "damping_strategy": "Composite core + sky-terrace transfer"
+    },
+    "sustainability_mep": {
+      "highlights": "BCA Green Mark Platinum; reused foundation & recycled concrete aggregates slash embodied carbon"
+    },
+    "parametric_3d_geometry": {
+      "slenderness_hb_est": 6.6,
+      "slenderness_occ_est": null,
+      "base_width_est_m": 45.4,
+      "top_width_est_m": 29.5,
+      "podium_height_ratio": 0.1,
+      "structural_bay_grid_m": 9.0,
+      "mullion_pitch_m": 1.5,
+      "estimated_floors_for_3d": 63
+    }
+  }
+]

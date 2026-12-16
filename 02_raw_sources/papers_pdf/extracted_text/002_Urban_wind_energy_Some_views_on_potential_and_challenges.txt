@@ -1,0 +1,1081 @@
+--- PAGE 1 ---
+Urban wind energy
+Citation for published version (APA):
+Stathopoulos, T., Alrawashdeh, H., Al-Quraan, A., Blocken, B., Dilimulati, A., Paraschivoiu, M., & Pilay, P.
+(2018). Urban wind energy: some views on potential and challenges. Journal of Wind Engineering and Industrial
+Aerodynamics, 179, 146-157. https://doi.org/10.1016/j.jweia.2018.05.018
+Document license:
+TAVERNE
+DOI:
+10.1016/j.jweia.2018.05.018
+Document status and date:
+Published: 01/08/2018
+Document Version:
+Publisher’s PDF, also known as Version of Record (includes final page, issue and volume numbers)
+Please check the document version of this publication:
+• A submitted manuscript is the version of the article upon submission and before peer-review. There can be
+important differences between the submitted version and the official published version of record. People
+interested in the research are advised to contact the author for the final version of the publication, or visit the
+DOI to the publisher's website.
+• The final author version and the galley proof are versions of the publication after peer review.
+• The final published version features the final layout of the paper including the volume, issue and page
+numbers.
+Link to publication
+General rights
+Copyright and moral rights for the publications made accessible in the public portal are retained by the authors and/or other copyright owners
+and it is a condition of accessing publications that users recognise and abide by the legal requirements associated with these rights.
+            • Users may download and print one copy of any publication from the public portal for the purpose of private study or research.
+            • You may not further distribute the material or use it for any profit-making activity or commercial gain
+            • You may freely distribute the URL identifying the publication in the public portal.
+If the publication is distributed under the terms of Article 25fa of the Dutch Copyright Act, indicated by the “Taverne” license above, please
+follow below link for the End User Agreement:
+www.tue.nl/taverne
+Take down policy
+If you believe that this document breaches copyright please contact us at:
+openaccess@tue.nl
+providing details and we will investigate your claim.
+Download date: 16. Dec. 2026
+
+--- PAGE 2 ---
+Urban wind energy: Some views on potential and challenges
+Ted Stathopoulos a, Hatem Alrawashdeh a, *, Ayman Al-Quraan b, Bert Blocken c,d,
+Aierken Dilimulati e, Marius Paraschivoiu e, Pragasen Pilay f
+a Department of Building, Civil and Environmental Engineering, Concordia University, Montreal, Quebec, Canada
+b Presently, Department of Electrical Power Engineering, Yarmouk University, Irbid, Jordan
+c Department of the Built Environment, Eindhoven University of Technology, Eindhoven, the Netherlands
+d Department of Civil Engineering, KU Leuven, Leuven, Belgium
+e Department of Mechanical, Industrial & Aerospace Engineering, Concordia University, Montreal, Quebec, Canada
+f Department of Electrical and Computer Engineering, Concordia University, Montreal, Quebec, Canada
+ARTICLE INFO
+Keywords:
+Urban energy
+Urban aerodynamics
+Building aerodynamics
+Wind
+Turbines
+Designs
+ABSTRACT
+Urban wind energy consists of the utilization of wind energy technology in applications to the urban and suburban
+built environment. The paper provides some views on the progress made recently in the areas of wind resource
+assessment in the urban habitat; the utilization of suitable wind turbines for enhancing the exploitation of these
+resources; and the signi ﬁcant role of knowledge of building and urban aerodynamics for an optimal arrangement
+of interfacing augmented wind with its extraction mechanisms. The paper is not intended to be exhaustive, rather
+its purpose is to provide some views on the above-mentioned topics from the viewpoint of wind engineering and
+industrial aerodynamics in the context of buildings and cities.
+1. Introduction
+Wind has been used as an energy source since ages. The power of
+wind was used to sail ships, to mill grain and to pump water. Wind power
+is currently considered as one of the most viable alternatives to fossil
+fuels because it is renewable, widely distributed and clean with no
+greenhouse gas emissions produced during operation. In most cases, the
+energy of the wind is harnessed through large wind-power plants to
+supply economical clean power. However, in urban and suburban areas,
+the land is limited and this is considered a major restriction for the
+installation of large plants. An alternative option is to resort to building-
+integrated wind energy systems. Much less attention has been given to
+wind energy installations near buildings ( Campbell and Stankovic, 2001;
+Beller, 2009 ; Sharpe and Proven, 2010 ). The concept of on-site micro
+wind energy generation is interesting because the energy is then pro-
+duced close to the location where it is required. Campbell and Stankovic
+(2001) distinguish between three categories of possibilities for integra-
+tion of wind energy generation systems into urban environments: (1)
+siting stand-alone wind turbines in urban locations; (2) retro ﬁtting wind
+turbines onto existing buildings; and (3) full integration of wind turbines
+together with architectural form. Category 2 and 3 are often referred to as
+“building-integrated wind turbines ”.
+Most of the early actual installations of wind turbines in urban con-
+texts have been established in category 1 ( Sharpe and Proven, 2010 ).
+They were generally conventional Horizontal Axis Wind Turbines
+(HAWT), intended to be mounted on the top of masts in fairly open areas.
+The performance of these systems has been reported to be very
+site-speciﬁc( Peacock et al., 2008 ) and in many cases the proximity to
+buildings has decreased the performance (e.g. Mithraratne, 2009 ).
+Campbell and Stankovic (2001) , Mertens (2006) , Lu and Ip (2009) and
+Balduzzi et al. (2012a) , among others, investigated the potential to take
+advantage of augmented air ﬂow around buildings, addressing both
+category 2 and category 3 applications. Category 2 includes traditional or
+newly developed wind turbines that can be ﬁtted onto either existing
+buildings or new buildings, without the need for specially modifying the
+building form. Examples are the roof-mounted ducted wind turbine by
+Grant et al. (2008), the modern adaptation to the Sistan wind energy mill
+by Müller et al. (2009) , the Cross ﬂex design by Sharpe and Proven
+(2010), which is a new development of a Darrieus turbine form, and the
+3-in-1 wind –solar and rain water harvester with
+power-augmentation-guide-vane (PAGV) for a Vertical Axis Wind Tur-
+bine (VAWT) by Chong et al. (2011) . Finally, category 3 consists of
+modiﬁed building forms for full integration of wind turbines.
+Well-known examples of buildings designed for integration of large-scale
+* Corresponding author.
+E-mail address: h_alraw@encs.concordia.ca (H. Alrawashdeh).
+Contents lists available at ScienceDirect
+Journal of Wind Engineering & Industrial Aerodynamics
+journal homepage: www.elsevier.com/locate/jweia
+https://doi.org/10.1016/j.jweia.2018.05.018
+Received 31 August 2017; Received in revised form 23 May 2018; Accepted 24 May 2018
+0167-6105/© 2018 Elsevier Ltd. All rights reserved.
+Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+
+--- PAGE 3 ---
+wind turbines are the Bahrain World Trade Center (2011) , the Strata
+Tower in London (2011) and the Pearl River Tower in Guangzhou, China
+(2011). Fig. 1 shows the Bahrain World Trade Center Towers, where
+three wind turbines facing the prevailing wind direction are suspended
+on bridges between the two towers of the center.
+As it is well known, the mean wind speed in urban environments is
+lower than the wind speed in rural areas. However, the wind speed in
+urban environments at particular locations close to tall buildings is
+dramatically high. Urban wind energy generation such as that produced
+by small-scale wind turbines installed on or around buildings can be
+deﬁned as micro-generation. A key advantage of such installations is that
+the produced energy can be consumed directly at the site of installation
+and the owner of the building obtains free extra energy source. There is a
+growing interest in the use of wind power in buildings for distributed
+generation. Since the theoretically generated power is a function of the
+cube of the wind speed, a small increase in the wind speed can lead to a
+large difference in wind power generation. Therefore, it is of interest to
+properly assess the wind resource in an area and attempt to enhance it by
+various aerodynamics techniques. This is contrary to the traditional wind
+engineering approach where the focus is in reducing wind speeds and
+pressures to minimize wind-induced building loads and contribute to the
+economy of a safe building design (e.g. Isyumov and Davenport, 1975 ;
+Murakami, 1997; Stathopoulos, 1997; Baker, 2007; Solari, 2007; Franke
+et al., 2007 ; Tominaga et al., 2008 ; Blocken, 2014 , 2015; and Meroney
+and Derickson, 2014 ).
+The wind resource assessment in the urban habitat has been a topic of
+interest in the research world for many years. This paper seeks to provide
+some views on the progress made recently on different related ﬁelds.
+Initially, a brief introduction for the methods used for initial assessment
+of wind speeds in an urban location are provided with a focus on indirect
+methods such as atmospheric boundary layer wind tunnel testing and
+Computational Fluid Dynamics (CFD). Then, recent progress on some
+working mechanisms of wind turbines and the aerodynamics of the urban
+environment and their characteristics is discussed.
+2. Estimation of wind speeds in an urban location
+Several methods are used for the initial assessment of wind resources
+for a speciﬁc site based on data measured by meteorological stations. The
+most prominent and widely used are probabilistic mathematical func-
+tions such as Weibull and Rayleigh; wind atlas data; and indirect methods
+such as atmospheric boundary layer wind tunnel testing and numerical
+simulation with Computational Fluid Dynamics (CFD) ( Ishugah et al.,
+2014). It was demonstrated that Weibull and Rayleigh probability
+functions are effective in case of open areas like offshore with high mean
+speeds (Jamil et al., 1995 and Adaramola et al., 2014 ). Also, there were
+attempts to ﬁt models for wind speed distributions for energy applica-
+tions. For instance, Mathew et al. (2002) offered an analytical approach
+to study the wind energy density, the energy available in the wind
+spectra, and the energy received by a turbine by using the Rayleigh wind
+speed distribution. Moreover, Mathew et al. (2002) addressed a method
+to identify the most frequent wind speed that carries the maximum
+amount of energy associated with it.
+The prediction of the wind speed in the built environment is dif ﬁcult,
+due to the varying roughness and the drag exerted by surface-mounted
+obstacles on the ﬂ
+ow (and vice versa), which reduce the wind speed
+close to the ground. In addition, the presence of adjacent buildings in-
+ﬂuences the wind regime around a speci ﬁc building in the urban envi-
+ronment. Therefore, it is conceivable that lacking accurate approaches
+for assessment of wind speed in urban areas is a major impediment to the
+successful development of micro-scale energy generation.
+The most dependable method for the wind assessment in the urban
+environment is to directly measure the wind speed on-site (full-scale),
+ideally at the position and the height of the proposed wind turbine.
+However, measuring the wind speed at a site is both time consuming and
+expensive, let alone that it cannot work at the building design stage.
+Various approaches, including atmospheric boundary layer wind tunnels
+and Computational Fluid Dynamics (CFD), have been widely used to
+predict the wind speed in urban environment. Of these two approaches,
+Fig. 1. Wind turbines integrated in between the Bahrain World Trade Center Towers. ( http://www.skyscrapercenter.com/building/bahrain-world-trade-center-
+1/998).
+T. Stathopoulos et al. Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+147
+
+--- PAGE 4 ---
+Table 1
+Examples of recent studies for actual site locations.
+Study Data collection
+approach
+Site Model (Concerned
+building)
+Simulated Flow Prediction/Errors Key Findings
+Lu and Sun
+(2014)
+CFD Lee Shau Kee building
+(97.4 /C2 38.7 /C2 69.9 m) (L, W,
+H).
+Kowloon, Hong Kong.
+RNG k-
+ε. No validation. Minimum height 1.4 m above the roof is
+recommended for turbine installations.
+Building proximity effects can increase the
+wind power signi ﬁcantly (1.5–5.5 times) at
+4 m above building roof.
+Tabrizi et al.
+(2014)
+CFD
+Field measurements
+from one location.
+Bunnings warehouse
+H ¼ 8.4 m.
+Port-Kennedy, Western
+Australia.
+Radius of the surrounding:
+200 m
+Steady RANS with k-
+ε.
+Computational
+domain (H):
+0.2 km
+Wind speed:
+Error < 20%.
+A small HAWT is recommended to be
+installed in the middle of the roof
+.
+Al-Quraan
+et al. (2016)
+Wind tunnel
+experiments.
+Field measurements
+from two locations.
+EV Building (76 m high)
+Equiterre building (23 m
+high)
+Montreal, Quebec, Canada.
+Homogeneous
+terrain
+Nonhomogeneous
+terrain
+Wind speed:
+Error < 5%.
+Wind Energy:
+5% /C20 Error /C20 20%
+Accuracy of wind tunnel results depends on
+the upstream terrain.
+Yang et al.
+(2016)
+CFD.
+Field measurements
+from 10 locations.
+The building has dimensions
+of
+68.9 /C2 62.5 /C2 33.5 m (L, W,
+H).
+Central metropolitan Taipei,
+Taiwan.
+Standard κ-
+ε.
+RNG κ-ε.
+Realizable κ-ε.
+Computational
+domain (L, W, H)
+16 /C2 8 /C2 0.3 km
+Turbulence intensity:
+Error < 56% (RNG k-
+ε model)
+Error < 20% (realizable k- ε
+model)
+Wind speed:
+Error < 20% (realizable k-
+ε
+model)
+Wind direction:
+Prediction of realizable k-
+ε is
+more reliable than RNG k- ε and
+standard k- ε.
+Recommend increasing the hub height and
+install microturbines on the windward side
+of the building.
+Curved roof edges increase the power
+density.
+Fig. 2. Perspective View of the Considered Building Cases ( https://www.google.ca/maps) and their Models in the Wind Tunnel: (a) EV Building case (homogenous).
+(b) Equiterre Building case (nonhomogeneous) (after Al-Quraan et al., 2016 ).
+T. Stathopoulos et al. Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+148
+
+--- PAGE 5 ---
+wind tunnel experimentation is still considered to be the most practical
+and effective approach. However, there are problems associated with the
+wind tunnel testing mainly related to dynamic similarity and high
+blockage ratios. In recent years, CFD has received a great deal of atten-
+tion, and therefore, it has been widely adapted in several applications,
+mainly for the determination of mean ﬂow conditions primarily for topics
+in environmental wind engineering such as pedestrian-level wind con-
+ditions, natural ventilation of buildings and wind-driven rain. However,
+the results of CFD simulations should undergo detailed solution veri ﬁ-
+cation and validation, as they are very sensitive to the wide range of
+computational parameters.
+Most of the literature relevant to micro-energy applications consists
+of idealized parametric studies considering simple con ﬁgurations, i.e.
+standalone cubes, prismatic buildings or groups of simple buildings. A
+few of such recent studies conducted for the purpose of specifying the
+optimal location of turbines include the following: Cheng et al. (2007)
+performed wind tunnel experiments on uniform urban-type surfaces of
+two different area densities to examine the in ﬂuence of area density and
+array geometry on the aerodynamic characteristics of the considered
+surfaces. Heath et al. (2007) studied mean wind speeds at potential
+turbine mounting locations around a simple pitched-roof building and a
+matrix of similar pitched-roof houses for different wind directions using
+CFD. Lu and Ip (2009) investigated the wind ﬂows over three con ﬁgu-
+rations of two tall buildings by considering parameters such as building
+height, roof and distance using meteorological data. Wind ﬂows over
+buildings were also modeled using CFD to locate turbines over and
+around buildings. Ledo et al. (2011) examined the wind ﬂow charac-
+teristics over the roof in three suburban areas of buildings with three
+different roof pro ﬁles (pitched, pyramidal and ﬂat) using CFD. Abohela
+et al. (2013) investigated the effect of the roof shape, wind direction,
+building height and surrounding urban con ﬁgurations on the ﬂow pat-
+terns above the roof to identify their effect on specifying the optimal
+location for turbines. Wang et al. (2015) carried out CFD tests to inves-
+tigate the wind energy potential over roofs of two perpendicular build-
+ings considering different building plan dimensions, heights and corner
+separation distances. Sari (2015) performed CFD simulations to study the
+inﬂuence of the roof pitch (20
+/C14 ,3 0 /C14 ,4 0 /C14 and 50 /C14 ) on the wind power
+density based on wind climate data analysis.
+There are very few research studies on the wind power utilization
+over existing buildings in urban areas. Table 1 presents examples of
+recent actual building studies conducted by means of ﬁeld measure-
+ments, wind tunnel experimentation and CFD. Details of the considered
+models, test descriptions, errors involved, as well as key ﬁndings are
+provided. Further discussion will be made on the study of Al-Quraan et al.
+(2016).
+The study of Al-Quraan et al. (2016) has proposed a methodology for
+wind energy potential estimation by deriving wind speed data measured
+by meteorological stations, likely to be at airports, to a speci ﬁc location
+above a building roof in urban environment with resorting to atmo-
+spheric boundary layer wind tunnels. Indeed, this study has shown that
+appropriate utilization of atmospheric boundary layer wind tunnel
+technology can provide an excellent methodology to obtain realistic es-
+timates of urban wind energy potential within reasonable accuracy. Two
+actual building cases in Montreal with different upstream roughness
+homogeneity were considered. Fig. 2 (after Al-Quraan et al., 2016) shows
+these two cases along with a part of the corresponding wind tunnel
+model.
+In the ﬁrst case, ﬁeld wind speed measurements are used to evaluate
+the wind energy potential for the EV building of Concordia University, a
+building with upstream rather homogeneous urban/suburban type of
+terrain – see Fig. 2 (a). In the second case, the Equiterre building up-
+stream terrain is very rough and highly heterogeneous – see Fig. 2 (b).
+In order to compare the calculated wind energy using the ﬁeld mea-
+surements over the EV building roof and the estimated value using the
+proposed methodology, a three-cup anemometer was installed in one
+roof corner at a height of 2 m above the roof. The anemometer was
+programmed to take one measurement every 5 s. The ﬁeld measurement
+data were collected from the beginning of August 2013 to the end of
+October 2013. Also, another three-cup anemometer was installed in one
+corner above the roof of the Equiterre building, identical to the one on
+the roof of the EV building and with the same settings. The ﬁeld mea-
+surement data - magnitude of the wind speed only - were collected for a
+3-month period: November 1, 2012 to January 31, 2013. Certainly, the
+ﬁeld data are very limited, but they were never intended to characterize
+the actual wind conditions in the measurement locations (including
+seasonal trends). Field data were only used to provide a limited window
+of opportunity to place them within the steadier wind tunnel predictions.
+The obtained wind speed data were used to calculate the total
+available wind energy for the corresponding period. Fig. 3 (a) and (b)
+(Al-Quraan et al., 2016 ) shows comparisons between the ﬁeld measure-
+ments of the available wind energy and their estimation for the two
+building cases considered. It can be shown that the error in the estimated
+wind energy, evaluated by [( ﬁeld–estimated)/ﬁeld] *100%, is less than
+5% in the case of the homogeneous terrain – see Fig. 3 (a), whereas the
+obtained results show that the error between the wind energy estimated
+Fig. 3. Field Measurement Data and Estimated Total Wind Energy Potential per
+Unit Area with the Corresponding Error Bars above the Roof of (a) EV Building
+(homogeneous terrain) (b) Equiterre Building (nonhomogeneous terrain)
+(Al-Quraan et al., 2016 ).
+T. Stathopoulos et al. Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+149
+
+--- PAGE 6 ---
+by the ﬁeld measurement and that by the wind tunnel is less than 20% for
+the heterogeneous terrain – see Fig. 3 (b).
+Comparison of the wind tunnel results with corresponding ﬁeld
+measurement wind data in order to examine the validity of wind tunnel
+in providing realistic estimates of urban wind energy potential has shown
+that the suggested methodology is suf ﬁciently accurate to be used, at
+least in the case of homogeneous terrain. Thus, high correlation between
+the estimation of the wind energy using the wind tunnel approach and
+the calculation based on ﬁeld measurements above the roof of a building
+in homogeneous terrain has been noticed. On the other hand, in case of
+highly heterogeneously rough terrain, the discrepancy is higher but may
+still be acceptable for purposes of initial evaluation. In all cases the
+estimated values were lower than the measured values, so the assessment
+is on the conservative side – see Al-Quraan et al. (2016) .
+The assessment of wind speeds in an urban location at initial stages of
+efﬁcient planning and implementation of wind power development is a
+prerequisite procedure for estimating the wind energy potential. The
+assessment should not be only limited to wind speed, but it must also
+include turbulence and wind direction characteristics. However, the at-
+mospheric boundary layer wind ﬂows in urban areas are more complex
+and may differ from those simulated in atmospheric boundary layer wind
+tunnels and CFD, due to several reasons; such as heterogeneously rough
+terrain and the associated development of a multitude of internal
+boundary layers, thermal and humidity effects, and the deviation in wind
+directions with height ( Weerasuriya et al., 2018 ). The boundary layer
+wind tunnels and Computational Fluid Dynamics (CFD) are considered as
+trusted approaches for such needed assessment.
+Fig. 4. Examples of common existing (a) Horizontal axis wind turbines (HAWTs) and (b) Vertical axis wind turbines (VAWTs). (Source: different websites; see
+references). 1http://www.prweb.com/releases/2010/07/prweb4281554.htm. 2https://www.energyonthehook.com/Eclectic-Energy-D400-Wind-Generator-p/
+ecld400.htm. 3http://www.fortiswindenergy.com/montana/.4 http://www.renugen.co.uk/wind-energy-solutions-wes5-tulipo-2-5-kw-wind-turbine/.5 http://
+www.windworks.org/cms/index.php?id¼64&tx_ttnews%5Btt_news%5D¼95&cHash¼702973dca5ecf0c94d5d52e4e6094888. 6https://www.alibaba.com/product-
+detail/WindWall-3kW-Windturbine_109199832.html. 7http://www.netzeroguide.com/savonius-wind-turbine/. 8https://en.wind-turbine-models.com/turbines/93-
+dornier-darrieus-55. 9http://lifefreeenergy.com/v/vertical-wind-turbine.html/page/2/.
+T. Stathopoulos et al. Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+150
+
+--- PAGE 7 ---
+3. Wind turbine designs
+A large variety of wind turbine types and designs is available at
+present. Typically, ef ﬁcient designs with high performance are in ﬂu-
+enced by several design criteria related mainly to the application to serve
+and the location where the turbine is to be installed. In fact, knowing the
+application and the location of the turbine to be installed is a key guid-
+ance for choosing the size of the turbine and its generator type, the
+method of control, and how it is to be constructed and operated. The
+power output of a wind turbine is dependent on the ef ﬁciency of the
+blades, the match of rotor characteristics with generator characteristics,
+location and available wind power, i. e, ﬂow characteristics, density,
+mean wind speed and turbulence. As well, other constraints may play a
+signiﬁcant role in the ef ﬁciency of the designs, e.g. size constraints, noise
+limitations, visual disturbances and low start-up wind speeds. Among
+these requirements and constraints, the performance of one particular
+wind turbine may be more optimized compared to the others.
+In the wind turbine industry, there are two main design categories
+qualiﬁed for different environments to choose accordingly: horizontal
+and vertical axis wind turbines ( Paraschivoiu, 2002 ). Horizontal axis
+wind turbines (HAWTs) are the most widespread type of wind turbines.
+Fig. 4 (a) presents examples of currently used HAWTs. Fig. 4 (b) shows
+examples of typical categories of vertical axis wind turbines (VAWTs),
+namely Savonius, Darrieus and H-Darrieus turbines.
+The HAWTs are very sensitive to the direction of the wind and do not
+cope well with turbulent ﬂow and buffeting. Therefore, HAWTs are
+suited to be installed in open areas with fairly smooth horizontal air ﬂow
+and few upstream obstacles. Vertical axis wind turbines (VAWTs) are less
+inﬂuenced by changes in wind direction, evoke lower noise levels and
+tend to be more aesthetically pleasing. These characteristics make them
+more suitable for application in urban environments ( Toja-Silva et al.,
+2013). However, the use of HAWTs is increasing in urban areas, in spite
+of the highly turbulent nature and directional variability of the wind; this
+is mainly because at present, the overall power ef ﬁciency of these tur-
+bines is deemed by many researchers and practitioners to be higher than
+that of VAWTs. It should be noted that VAWTs have a relatively high
+cut-in speed compared to HAWTs, which among other reasons restricts
+their use in urban environment.
+Regarding the cost of energy (cost/kWh), the generated energy de-
+pends on the ef ﬁciency of the turbine, whereas, the cost envelopes the
+manufacturing, site preparation, installation and operation and mainte-
+nance costs. Eriksson et al. (2008) presented a comparative study be-
+tween a HAWT and two types of VAWTs (Darrieus and H-rotor). A
+summary of this turbine comparison is provided in Table 2. Clearly, the
+cost of energy is strongly dependent upon the site and project speci ﬁ-
+cations, but at present, HAWTs appear commercially more ef ﬁcient than
+VAWTs.
+The Savonius rotor is a vertical axis low speed wind turbine charac-
+terized as more inexpensive and simpler in construction. Savonius rotors
+are considered to be some of the oldest designs for wind turbines and
+they have proven to be well-suited to micro scaled urban operations due
+to their simple design and relatively low cut-in wind velocity ( Saha et al.,
+2008). However, their power coef ﬁcients are generally low to very low,
+as opposed to those of Darrieus wind turbines. The Darrieus VAWT is one
+of the most suitable for rooftop integration, not only because of its higher
+power coef ﬁcients but also because it is visually less obtrusive and pro-
+duces low-level acoustic emissions ( Balduzzi et al., 2012b ). In addition,
+recent designs of Darrieus wind turbines show good self-startup abilities
+(Batista et al., 2015 ). The differences in power coef ﬁcients between
+Savonius and Darrieus rotors are also re ﬂected in the tip speed ratio, i.e.
+the ratio of tangential speed of the tip of a blade to the actual approach
+ﬂow wind speed. For Darrieus turbines, this value can easily reach four,
+while for Savonius rotor turbines the typical value is one ( Nagare et al.,
+2015).
+Wind tunnel tests revealed that the vertical helical rotor wind tur-
+bines have power coef ﬁcients of about 0.4. Due to the strongly 3-
+dimensional nature of urban wind ﬂow, VAWTs are fairly robust in
+view of variable wind direction and are better suited for exploiting tur-
+bulent ﬂow (Ragheb, 2012). Furthermore, much work has been recently
+carried out on the effect of turbulence intensity on the aerodynamic
+behavior (power ef ﬁciency) of wind turbines, particularly VAWTs.
+Emejeamara et al. (2015) have analyzed the additional energy present in
+the gusty wind resource at two urban rooftop locations. It was found that
+signiﬁcant additional energy is present in the gusty wind resource.
+Wekesa et al. (2016) have experimentally investigated this issue on the
+aerodynamic behavior of Savonius wind turbine in a closed wind tunnel.
+It was reported that turbulence intensity has dissimilar in ﬂuences
+depending on the wind speed. Thus, the turbulence only enhances the
+performance at low wind speed and reduces the ef ﬁciency at high wind
+speed. Additional information regarding the advantages and disadvan-
+tages of the common types of urban wind turbines is available in e.g. the
+Wineur Project report ( Cace et al., 2007 ).
+Pagnini et al. (2015) presented an in situ experimental analysis for
+power performance of two small size wind turbines of identical rated
+power but realized with vertical and horizontal axis. The turbines were
+positioned in the same place exposed to two distinct regimes, low tur-
+bulence (wind blowing from the sea) and high turbulence (wind blowing
+from the land), as shown in Fig. 5. The values of power coef ﬁcients (C
+p)
+presented in Fig. 5 were evaluated based on the monthly-mean values of
+the power output gathered by Pagnini et al. (2015) from January to
+August 2012. By equation (1) and considering that the HAWT and the
+VAWT have a swept area of 78.5 m 2 and 46.5 m2, respectively, the C p is
+calculated based on the monthly-averaged velocity measured throughout
+the period considered for the power output. The density of air ( ρ)i s
+assumed to be 1.225 kg/m 3. It should be mentioned that there is some
+inconsistency in wind speeds obtained by the anemometer and what the
+wind turbine experienced ( Pagnini et al., 2015 ). Fig. 5 compares the
+performance of the VAWT and HAWT systems. It was also observed that
+the HAWT is extremely sensitive to the direction of wind while the VAWT
+is able to capture energy carried by strong gusts of wind much more
+efﬁciently (Pagnini et al., 2015 ).
+Pgenerated ¼ Cp
+/C0
+0:5ρAV3/C1
+(1)
+in which C p is the power coef ﬁcient, A is the swept area, ρ is the air
+density and V is the average approaching wind speed.
+In the past several years, urban wind power has attracted much
+attention. Therefore, research on the development of competent models
+of wind turbines for speci ﬁc applications has quickly expanded and
+introduced many new implementable wind turbine designs of maximized
+power harvesting performance. As such, building-integrated wind tur-
+bines and diffuser augmented turbines have attracted lots of interest, e.g.,
+Mertens (2002) , Müller et al. (2009) , Walker (2011) , Nishimura et al.
+(2014), Park et al. (2015) , Li et al. (2016) and Chong et al. (2017) .
+Building-integrated wind turbines (BIWT) are an alternative for
+micro-scale energy generation, i.e., building-scale in urban areas. There
+Table 2
+Differences of H-rotor, Darrieus and HAWT turbines (after Eriksson et al., 2008 ).
+H-rotor Darrieus HAWT
+Blade proﬁle Simple Complicated Complicated
+Yaw mechanism needed No No Yes
+Pitch mechanism possible Yes No Yes
+Tower Yes No Yes
+Guy wires Optional Yes No
+Noise Low Moderate High
+Blade area Moderate Large Small
+Generator position On ground On ground On top of tower
+Blade load Moderate Low High
+Self-starting No No Yes
+Tower interference Small Small Large
+Foundation Moderate Simple Extensive
+Overall structure Simple Simple Complicated
+T. Stathopoulos et al. Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+151
+
+--- PAGE 8 ---
+is a growing number of installations of BIWT systems on high-rise
+buildings around the world. Generally, the installations exist in two
+forms, as illustrated in Fig. 6: Relatively large size wind turbines attached
+to the rooftop, placed between two adjacent buildings or inside openings
+within the buildings, small size wind turbine or a system of small wind
+turbines distributed on the roof or along the building height. The
+following are factors to be considered in the design of BIWTs, after
+investigating which turbine model is the best for the building, to achieve
+the performance expectations:
+3.1. Effects of the urban surroundings on wind conditions around the
+turbines
+Turbines are preferably installed on the highest building that is
+located as far as possible from the surrounding buildings to avoid un-
+expected wind regimes. Yang et al. (2016) afﬁrm that geometric details
+Fig. 6. Possible installation of BIWT: (a) Large size wind turbines and (b) System of small size wind turbines ( Park et al., 2015 ).
+Fig. 5. Monthly-averaged power coef ﬁcients of two wind turbines based on the data from Pagnini et al. (2015) .
+T. Stathopoulos et al. Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+152
+
+--- PAGE 9 ---
+of the windward structures clearly affect the power on the roof of the
+concerned building.
+3.2. Effects of wind conditions on optimal turbine placement
+Generally, building geometry plays a signiﬁcant role in enhancing the
+power performance of wind turbines. For instance, buildings may be
+aerodynamically designed to scoop and funnel wind into turbines to take
+advantage of the wind velocity magni ﬁcation. Chaudhry et al. (2014)
+have found, through a CFD investigation on the Bahrain World Trade
+center, that the circular aerodynamic shape is optimal for wind turbines
+around high-rise buildings compared to square and triangular shapes,
+especially for regions with a prevailing wind direction. The wind turbine
+works with high performance in strong laminar wind ﬂow perpendicular
+to the HAWT rotor plane or the VAWT axis. On this basis, turbines placed
+on tall buildings with a ﬂat roof are of high energy performance provided
+if they are placed outside the separation bubble. Chamfering the roof
+edge of the prevailing wind direction may also produce positive effects
+on their performance, since the speed of the ﬂow may increase.
+Furthermore, placing the turbine within the middle zone of the roof at
+maximum attainable height may, again, enhance the turbine's perfor-
+mance. Abohela et al. (2013) found that wind turbines must be installed
+at height higher than 1.3 times the building height to avoid the region of
+high turbulence intensity inside the separation bubble. Also, an increase
+in the wind power density of 1.3 –5.4 times at height 4 m above the roof
+was reported by Lu and Sun (2014) . Toja-Silva et al. (2015) recommend,
+through their CFD investigation on a single building, minimum height
+from the roof surface of 19% and 31% of the building height if the HAWT
+is installed at upstream and downstream regions, respectively.
+Multi-rotor turbine or multiple turbines can be placed at the same
+location or on the same building if possible to increase energy yield.
+Industries have traditionally resorted to upscale single rotor wind tur-
+bines, through increasing the size of blades, for the purpose of increasing
+the power ef ﬁciency. However, upscaling always results in an unfavor-
+able weight and load increase on the turbines, as demonstrated by Sieros
+et al. (2012) . Goltenbott et al. (2017) have experimentally examined the
+aerodynamics of two conﬁgurations of diffuser-augmented wind turbines
+(DAWTs) of two and three rotors in laminar uniform ﬂow. The wind
+turbines were placed in close vicinity in the same vertical plane. It was
+found that power increases of up to 5% and 9% for the two- and
+three-rotor conﬁgurations were respectively achieved in comparison to a
+single rotor turbine.
+3.3. Accurate prediction of wind power output for BIWT
+Investigation of the wind regime where the turbine is to be placed
+should be carefully carried out by means of atmospheric boundary layer
+wind tunnels or CFD since slight differences in the wind regime may
+produce substantial effects on the power performance.
+In addition to the previous requirements, the structural integrity of
+the building on which the turbine is attached should be ensured, thus the
+structural components and elements should be able to withstand the
+static and dynamic loads induced by the wind turbines. In this respect,
+aesthetic aspects are also of importance.
+As already discussed, the theoretical maximum wind power is directly
+proportional to cube of the wind speed, and therefore, small increases on
+the wind speed lead to substantial increases in the wind power. A
+brimmed diffuser structure to envelope a rooftop VAWT can play a role in
+amplifying the wind speed approaching the turbine due to Venturi effects
+in the constricted ﬂow path. Ohya and Karasudani (2010) tested a wind
+turbine system consisting of a diffuser shroud with a broad-ring ﬂange at
+the exit periphery and a wind turbine inside it. It was found that the
+power output of the Diffuser Augmented Wind Turbine (DAWT) is
+increased by 4 –5 times compared to conventional wind turbines due to
+concentration of the wind energy. Fig. 7 (b) compares the power curve of
+a Building Integrated Wind Turbine (BIWT) (C p ¼ 0.381) deduced from
+Park et al. (2015) with a conventional Savonius wind turbine (C p ¼ 0.09)
+based on data from Saha et al. (2008) . As shown in Fig. 7 (a), the BIWT
+system directly utilizes the exterior wall façade of the building. The BIWT
+system was developed by combining a guide vane to effectively collect
+the incoming wind and increase its speed. The BIWT results, which are
+more than 4 times higher, ﬁt well the ﬁeld data measured. It should be
+mentioned that power curve of the conventional Savonius wind turbine
+was calculated based on equation (1), in which Cp is the power coefﬁcient
+(0.09), A is the swept area, ρ is the air density and V is the average
+approaching wind speed. For comparison purposes, A and ρ are consid-
+ered as those of the Building Integrated Wind Turbine (0.238 m 2 and
+1.225 kg/m3, respectively).
+Urban wind turbines are still at the initial stage of technological
+development. Lacking experimental data of wind turbines installed in
+urban settings stands as a strong drawback on the evaluation of turbine
+efﬁciencies and, consequentially, their viability. Although conventional
+wind turbines directly located in urban built-environment do not perform
+well, other wind turbines, especially VAWTs, still show good results but
+need further optimization for urban applications. Diffusers and shrouded
+brims around conventional wind turbines may lead to signi ﬁcant power
+output increases ( Dilimulati et al., 2018 ).
+4. Urban aerodynamics
+An urban environment can be deﬁned as an area with densely built-up
+settlements compared to other areas surrounding it. The aerodynamics of
+the urban environment is very complicated. Even though considerable
+progress has been reported toward understanding the aerodynamics of
+urban environment, urban wind ﬂows are still being widely investigated
+experimentally and computationally. This is due to the fact that urban
+ﬂows are in ﬂuenced by various components of urban environment that
+are not possible to be examined independently, such as complexity of
+building geometries and con ﬁgurations which play signi ﬁcant role in
+impacting the ﬂow pattern. Many review studies in the wind engineering
+literature can serve as examples of reviews which provide the reached
+level of analysis and understanding with time, e.g., Ferziger (1990) ;
+Leschziner (1990) ; Murakami (1990) and (1997); Schatzmann et al.
+(1997); Stathopoulos (1997) ; Solari (2007) ; Blocken (2014) , Meroney
+and Derickson (2014) ; and Meroney (2016).
+It is well known that mean wind speeds in urban areas are lower than
+in suburbs or rural areas. Tall buildings, which form of the majority of
+urban buildings, provide form and frictional drag to the ﬂow. This drag
+creates turbulence, which produces local rapid changes in the direction
+and the speed of the wind. Furthermore, pressure gradients across the
+buildings (between windward and leeward sides) and along their height
+induce strong wind eddies.
+Besides building geometry, spacing of the buildings can also inﬂuence
+the aerodynamics of urban environment. Apparently, closely-spaced
+buildings can create higher form drag causing winds to move quickly
+over the top and form eddies between them. Also, such building con-
+ﬁgurations may act as channels for the ﬂow, in which the wind moves at
+faster speeds, particularly near ground level, as was indicated by Blocken
+et al. (2007 and 2008a). Roadside trees may play a signi ﬁcant role in
+impacting the wind ﬂow of the urban street canyon, such that the trees
+planted in the sidewalk area perpendicular to the prevailing wind di-
+rection may reduce signi ﬁcantly the wind speed ( Park et al., 2012 ).
+Recently, there has been a growing interest in studying the aero-
+dynamics of the urban environment. Most studies have focused on the
+dispersion of air pollution and on pedestrian level winds. Typical ex-
+amples include: Dispersion of Air Pollution and its Penetration into the
+Local Environment (DAPPLE) project ( Arnold et al., 2004 ; Barlow et al.,
+2009); Fernando et al. (2010) ; Blocken et al. (2013) ; Tominaga and
+Stathopoulos (2013); Blocken et al. (2016); Cui et al. (2016); and Xu et al.
+(2017). Also, the development of boundary layers over urban environ-
+ment has been investigated and reviewed by several studies, i.e., Coceal
+and Belcher (2004) ; Burlando et al. (2007) ; Wang (2012 , 2014); Razak
+T. Stathopoulos et al. Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+153
+
+--- PAGE 10 ---
+et al. (2013) ; Barlow (2014); Blocken (2015); and Ricci et al. (2017) .
+In structural and evolutionary terms, the urban boundary layer, as
+depicted in Fig. 8 (Barlow, 2014 ), mainly consists of three parts: the
+urban canopy layer, the roughness sublayer and the inertial sublayer. The
+urban canopy layer is the lowest part, with a depth corresponding
+approximately to the mean roof height of the roughness elements (H).
+Through this layer, the ﬂow is locally and strongly in ﬂuenced by its
+interaction with the surface roughness and the ﬂow channeling occurs
+parallel to the ground. In the roughness sublayer, which has a depth of
+2–5H, the ﬂow is still in ﬂuenced by the surface roughness, albeit to a
+smaller degree. The inertial sublayer, where the ﬂow is characterized by
+relatively homogeneous turbulence, is less affected by the surface
+roughness. Grimmond and Oke (1999) have proposed a set of 14 cate-
+gories to assess the urban roughness parameters based on a
+comprehensive review of wind ﬂow observations covering areas of
+different urban roughness densities in terms of non-dimensional rough-
+ness coef ﬁcients (f d ¼ zd/zH and f o ¼ zo/zH), where z d is the zero-plane
+displacement length and z H is the height of the roughness element.
+Values of f d ¼ zd/zH range from 0.35 to 0.70 and values of f o ¼ zo/zH
+range between 0.06 and 0.20. Drew et al. (2013) proposed a method for
+modifying the prediction of the Numerical Objective Analysis of
+Boundary Layer (NOABL) wind speed database for better estimation of
+the variability of the annual mean wind speed across an urban area by
+considering the impact of the surface on a neighborhood scale assuming
+uniform surface characteristics over 1 km 2. Kanda et al. (2013) carried
+out LES simulations for 107 urban surfaces and 23 idealized building
+conﬁgurations. It was found that the building height variations are more
+relevant with bulk ﬂow properties than the complicities of the streets.
+Fig. 7. (a) Building-Integrated Wind Turbine (After Park et al., 2015 ) and (b) Power curve comparison of BIWT based on data from Saha et al. (2008) and Park
+et al. (2015) .
+T. Stathopoulos et al. Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+154
+
+--- PAGE 11 ---
+Kanda et al. (2013) produced a database for pro ﬁles of
+horizontally-averaged wind speed, the standard deviations of the wind
+speed components normalized by the friction velocity u *, turbulent ki-
+netic energy normalized by u * and total vertical momentum ﬂux. Mill-
+ward-Hopkins et al. (2013) compared the accuracy of three wind atlas
+methodologies for predicting above-roof mean wind speeds across
+several UK cities and derived two more complex methods which
+considered the wind directional effects and detailed building databases
+(building height heterogeneity). A recent study by Kent et al. (2017) used
+several databases to judge the methods of evaluation the aerodynamic
+roughness length (z
+o) and plane displacement (z d) of three nearby urban
+sites. Morphometric and anemometric analysis of aerodynamic parame-
+ters reveal that the estimated z d ranges between 5 and 45 m and z o be-
+tween 0.1 and 5 m.
+As already discussed, the wind ﬂow in urban areas is characterized by
+high turbulence due to the high roughness of the ground surface. Flow
+turbulence generally negatively affects the power output performance of
+the turbine, induces wind loads and noise propagation. On the other
+hand, the mean velocity and the density of the air ﬂow may increase in
+urban areas due to ﬂow channeling and corner stream effects. This
+positively inﬂuences the power output performance of the turbine.
+The Bahrain World Trade Centre (WTC), which is located at the edge
+of the Arabian Gulf, was completed in 2008 costing about $150 million. It
+is considered the world's ﬁrst skyscraper with integrated wind turbines.
+The twin towers have a height of 240 m and support three 29 m-diameter
+large scale horizontal axis wind turbines. The two towers combined have
+an aerodynamic shape like a funnel creating a wind ﬂow path to improve
+the power-generation ef ﬁciency. Measurements carried out by the
+meteorological stations documented that the average annual wind speed
+in Bahrain at 10 m height is 4.8 m/s with prevailing north-to-north-west
+direction. This level of wind speed was considered moderate and not
+economically viable for wind energy potential ( Bachellerie, 2012).
+Although the Bahrain WTC is an example of building-integrated wind
+energy where the system actually seems to function and to provide
+8–10% of the electricity consumption of the building, the Bahrain WTC
+design would have yielded a substantially higher wind energy output if
+the buildings were positioned in diverging rather than the existing
+converging con ﬁguration – see Fig. 9 , in line with earlier ﬁndings
+(Blocken et al., 2008b). From the wind energy point of view and based on
+wind-tunnel testing and CFD simulations carried out by Blocken (2016)
+Fig. 9. Bahrain world trade center Con ﬁgurations: (a) Converging (chosen). (b) Diverging (highest wind speed) ( Blocken, 2016 ).
+Fig. 8. Schematic illustration of boundary layers over urban environment (after Barlow, 2014 ). (H denotes the mean roof height).
+T. Stathopoulos et al. Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+155
+
+--- PAGE 12 ---
+on the modeled Bahrain WTC, it was found that the towers would pro-
+duce 14 percent more energy output per year if they were turned 180 /C14
+around. Moreover, integrating the wind turbines further downstream
+would have increased the ef ﬁciency up to 31% – see Fig. 10.
+Clearly, the thorough study of building and urban aerodynamics is
+extremely relevant to the location and con ﬁguration of urban wind tur-
+bines for optimal performance. In addition, a study to optimize the
+operating performance of building integrated wind turbines would cost
+an insigniﬁcant percentage of the total cost of the building construction
+but could produce results that are very valuable and even essential to the
+success of the project. It is therefore strongly advised to perform such
+studies in the design phase in order to optimally utilize the knowledge
+and the potential bene ﬁts of urban aerodynamics to improve the per-
+formance of building-integrated turbines.
+5. Summary and conclusions
+Urban wind energy consists of the utilization of wind energy tech-
+nology in applications to the urban and suburban built environment. The
+paper provides some views on the progress made recently in the areas of
+wind resource assessment in the urban habitat; the utilization of suitable
+wind turbines for enhancing the exploitation of these resources; and the
+signiﬁcant role of knowledge of building and urban aerodynamics for an
+optimal arrangement of interfacing augmented wind with its extraction
+mechanisms. The paper is not intended to be exhaustive, rather its pur-
+pose is to provide some views on the above-mentioned topics from the
+viewpoint of wind engineering and industrial aerodynamics in the
+context of buildings and cities.
+The paper has indicated that while substantial progress has been
+made in each of these ﬁelds, there is a strong need for additional
+comprehensive research, especially in the area of urban aerodynamics
+and wind resource assessment, in order to optimize the generation and
+utilization of urban wind energy.
+Acknowledgement
+This paper is based on a keynote lecture presentation given by the ﬁrst
+author at WINERCOST
+017, University of Coimbra, Portugal on April 21,
+2017. The ﬁnancial support from the Natural Sciences and Engineering
+Research Council of Canada for this study is gratefully acknowledged.
+References
+Abohela, I., Hamza, N., Dudek, S., 2013. Effect of roof shape, wind direction, building
+height and urban con ﬁguration on the energy yield and positioning of roof mounted
+wind turbines. Renew. Energy 50, 1106 –1118.
+Adaramola, M.S., Agelin-Chaab, M., Paul, S.S., 2014. Assessment of wind power
+generation along the coast of Ghana. Energy Convers. Manag. 77, 61 –69.
+Al-Quraan, A., Stathopoulos, T., Pillay, P., 2016. Comparison of wind tunnel and on-site
+measurements for urban wind energy estimation of potential yield. J. Wind Eng. Ind.
+Aerod. 158, 1 –10.
+Arnold, S.J., ApSimon, H., Barlow, J., Belcher, S., Bell, M., Boddy, J.W., Britter, R.,
+Cheng, H., Clark, R., Colvile, R.N., Dimitroulopoulou, S., Dobre, A., et al., 2004.
+Introduction to the DAPPLE air pollution project. Sci. Total Environ. 332 (1 –3),
+139–153.
+Bachellerie, I.J., 2012. Renewable Energy in GCC Countries: Resources, Potential, and
+Prospects. Gulf Research Centre, Jeddah, Kingdom of Saudi Arabia .
+Bahrain World Trade Centre, in http://bahrainwtc.com/(accessed August 2011).
+Baker, C.J., 2007. Wind engineering - past, present and future. J. Wind Eng. Ind. Aerod.
+95 (9 –11), 843 –870.
+Balduzzi, F., Bianchini, A., Ferrari, L., 2012a. Microeolic turbines in the built
+environment: in ﬂuence of the installation site on the potential energy yield. Renew.
+Energy 45, 163 –174.
+Balduzzi, F., Bianchini, A., Carnevale, E.A., Ferrari, L., Magnani, S., 2012b. Feasibility
+analysis of a Darrieus vertical-axis wind turbine installation in the rooftop of a
+building. Appl. Energy 97, 921 –929.
+Barlow, J.F., 2014. Progress in observing and modelling the urban boundary layer. Urban
+Climate 10, 216 –240.
+Barlow, J.F., Dobre, A., Smalley, R.J., Arnold, S.J., Tomlin, A.S., Belcher, S.E., 2009.
+Referencing of street-level ﬂows measured during the DAPPLE 2004 campaign.
+Atmos. Environ. 43, 5536 –5544.
+Batista, N.C., Melício, R., Mendes, V.M.F., Calder /C19on, M., Ramiro, A., 2015. On a self-start
+Darrieus wind turbine: blade design and ﬁeld tests. Renew. Sustain. Energy Rev. 52,
+508–522.
+Beller, C., 2009. Urban Wind Energy – State of the Art 2009. Riso DTU National
+Laboratory of Sustainable Energy. Riso-R-1668(EN) .
+Blocken, B., 2014. 50 years of computational wind engineering: past, present and future.
+J. Wind Eng. Ind. Aerod. 129, 69 –102.
+Blocken, B., 2015. Computational Fluid Dynamics for Urban Physics: importance, scales,
+possibilities, limitations and ten tips and tricks towards accurate and reliable
+simulations. Build. Environ. 91, 219 –245.
+Blocken, B., 2016. In: Smart Cities: a Wind Engineering Perspective. Presented at IN-
+VENTO 2016, XIV Conference of the Italian Association for Wind Engineering, 25-28
+September 2016, Terni, Italy .
+Blocken, B., Carmeliet, J., Stathopoulos, T., 2007. CFD evaluation of wind speed
+conditions in passages between parallel buildings-effect of wall-function roughness
+modiﬁ
+cations for the atmospheric boundary layer ﬂow. J. Wind Eng. Ind. Aerod. 95
+(9–11), 941 –962.
+Blocken, B., Carmeliet, J., Stathopoulos, T., 2013. CFD simulation of pedestrian-level
+wind conditions around buildings: past achievements and prospects. J. Wind Eng.
+Ind. Aerod. 121, 138 –145.
+Blocken, B., Moonen, P., Stathopoulos, T., Carmeliet, J., 2008b. A numerical study on the
+existence of the Venturi-effect in passages between perpendicular buildings. J. Eng.
+Mech. ASCE 134 (12), 1021 –1028.
+Blocken, B., Stathopoulos, T., Beeck, J.P., van, A.J., 2016. Pedestrian-level wind
+conditions around buildings: review of wind-tunnel and CFD techniques and their
+accuracy for wind comfort assessment. Build. Environ. 100, 50 –81.
+Blocken, B., Stathopoulos, T., Carmeliet, J., 2008a. Wind environmental conditions in
+passages between two long narrow perpendicular buildings. J. Aerospace Eng. ASCE
+21 (4), 280 –287.
+Burlando, M., Carassale, L., Georgieva, E., Ratto, C.F., Solari, G., 2007. A simple and
+efﬁcient procedure for the numerical simulation of wind ﬁelds in complex terrain.
+Boundary-Layer Meteorol. 125, 417 –439.
+Cace, J., Horst, E., Syngellakis, K., Niel, M., Clement, P., Heppener, R., Peirano, E., 2007.
+Urban wind turbines, guidelines for small wind turbines in the built environment, 41.
+Available. http://www.urbanwind.net/pdf/SMALL_WIND_TURBINES_GUIDE_ﬁnal.
+pdf.
+Campbell, N.S., Stankovic, S., 2001. Wind Energy for the Built Environment –Project WEB.
+A report for Joule III Contract No JOR3-CT98-01270 2001 .
+Chaudhry, H.N., Calautit, J.K.S., Hughes, B.R., 2014. The in ﬂuence of structural
+morphology on the ef ﬁciency of building integrated wind turbines (BIWT). AIMS
+Energy 2 (3), 219 –236.
+Cheng, H., Hayden, P., Robins, A.G., Castro, I.P., 2007. Flow over cube arrays of different
+packing densities. J. Wind Eng. Ind. Aerod. 95 (8), 715 –740.
+Chong, W.T., Naghavi, M.S., Poh, S.C., Mahlia, T.M.I., Pan, K.C., 2011. Techno-economic
+analysis of a wind –solar hybrid renewable energy system with rainwater collection
+feature for urban high-rise application. Appl. Energy 88 (11), 4067 –4077.
+Chong, W.T., Gwani, M., Tan, C.J., Muzammil, W.K., Poh, S.C., Wong, K.H., 2017. Design
+and testing of a novel building integrated cross axis wind turbine. Appl. Sci. 7 (3),
+251.
+Coceal, O., Belcher, S.E., 2004. A canopy model of mean winds through urban areas. Q. J.
+R. Meteorol. Soc. 130 (599), 1349 –1372.
+Cui, P.Y., Li, Z., Tao, W.Q., 2016. Wind-tunnel measurements for thermal effects on the
+air ﬂow and pollutant dispersion through different scale urban areas. Build. Environ.
+97, 137 –151.
+Dilimulati, A., Stathopoulos, T., Paraschivoiu, M., 2018. Wind turbine designs for urban
+applications: a case study of shrouded diffuser casing for turbines. J. Wind Eng. Ind.
+Aerod. 175, 179 –192.
+Drew, D.R., Barlow, J.F., Cockerill, T.T., 2013. Estimating the potential yield of small
+wind turbines in urban areas: a case study for Greater London, UK. J. Wind Eng. Ind.
+Aerod. 115, 104 –111.
+Emejeamara, F.C., Tomlin, A.S., Millward-Hopkins, J.T., 2015. Urban wind:
+characterisation of useful gust and energy capture. Renew. Energy 81, 162 –172.
+Fig. 10. Estimated Yearly Wind Energy Output using CFD ( Blocken, 2016 ).
+T. Stathopoulos et al. Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+156
+
+--- PAGE 13 ---
+Eriksson, S., Bernhoff, H., Leijon, M., 2008. Evaluation of different turbine concepts for
+wind power. Renew. Sustain. Energy Rev. 12 (5), 1419 –1434.
+Ferziger, J.H., 1990. Approaches to turbulent ﬂow computation: applications to ﬂow over
+obstacles. J. Wind Eng. Ind. Aerod. 35, 1 –19.
+Fernando, H.J.S., Zajic, D., Di Sabatino, S., Dimitrova, R., Hedquist, B., Dallman, A., 2010.
+Flow, turbulence and pollutant dispersion in urban atmospheres. Phys. Fluids 22 (5),
+1–20, 051301 .
+Franke, J., Hellsten, A., Schlünzen, H., Carissimo, B., 2007. Best practice guideline for the
+CFD simulation of ﬂows in the urban environment. COST 732: Quality Assurance and
+Improvement of Microscale Meteorological Models .
+Goltenbott, U., Ohya, Y., Yoshida, S., Jamieson, P., 2017. Aerodynamic interaction of
+diffuser augmented wind turbines in multi-rotor systems. Renew. Energy 112, 25 –34.
+Grant, A., Johnstone, C., Kelly, N., 2008. Urban wind energy conversion: the potential of
+ducted turbines. Renew. Energy 33 (6), 157 –1163.
+Grimmond, C.S., Oke, T.R., 1999. Aerodynamic properties of urban areas derived from
+analysis of surface form. Journal of Applied Meteorology and Climatology 38,
+1262–1292.
+Heath, M.A., Walshe, J.D., Watson, S.J., 2007. Estimating the potential yield of small
+building-mounted wind turbines. Wind Energy 10, 271 –287.
+Ishugah, T.F., Li, Y., Wang, R.Z., Kiplagat, J.K., 2014. Advances in wind energy resource
+exploitation in urban environment: a review. Renew. Sustain. Energy Rev. 37,
+613–626.
+Isyumov, N., Davenport, A.G., 1975. The ground level wind environment in built-up
+areas. In: Proceeding of Fourth International Conference on Wind Effects on Buildings
+and Structures. Cambridge University Press, Heathrow, UK, pp. 403 –422, 1975 .
+Jamil, M., Parsa, S., Majidi, M., 1995. Wind power statistics and an evaluation of wind
+energy density. Renew. Energy 6 (5 –6), 623 –628.
+Kanda, M., Inagaki, A., Miyamoto, T., Gryschka, M., Raasch, S., 2013. A New
+aerodynamic parametrization for real urban surfaces. Boundary-Layer Meteorol. 148
+(2), 357 –377.
+Kent, C.W., Grimmond, S., Barlow, J., Gatey, D., Kotthaus, S., Lindberg, F., Halios, C.H.,
+2017. Evaluation of urban local-scale aerodynamic parameters: implications for the
+vertical pro ﬁle of wind speed and for source areas. Boundary-Layer Meteorol. 164
+(2), 183 –213.
+Ledo, L., Kosasih, P.B., Cooper, P., 2011. Roof mounting site analysis for micro-wind
+turbines. Renew. Energy 36 (5), 1379 –1391.
+Leschziner, M.A., 1990. Modelling engineering ﬂows with Reynolds stress turbulence
+closure. J. Wind Eng. Ind. Aerod. 35, 21 –47.
+Li, Q.S., Shu, Z.R., Chen, F.B., 2016. Performance assessment of tall building-integrated
+wind turbines for power generation. Appl. Energy 165, 777 –788.
+Lu, L., Ip, K.Y., 2009. Investigation on the feasibility and enhancement methods of wind
+power utilization in high- rise buildings of Hong Kong. Renew. Sustain. Energy Rev.
+13 (2), 450 –461
+.
+Lu, L., Sun, K., 2014. Wind power evaluation and utilization over a reference high-rise
+building in urban area. Energy Build. 68, 339 –350.
+Mathew, S., Pandey, K.P., Kumar, V.A., 2002. Analysis of wind regimes for energy
+estimation. Renew. Energy 25 (3), 381 –399.
+Meroney, R.N., 2016. Ten questions concerning hybrid computational/physical model
+simulation of wind ﬂow in the built environment. Build. Environ. 96, 12 –21.
+Meroney, R.N., Derickson, R., 2014. Virtual reality in wind engineering: the windy world
+within the computer. J. Wind Eng. 11 (2), 11 –26.
+Mertens, S., 2002. Wind energy in urban areas: concentrator effects for wind turbines
+close to buildings. Refocus 3 (2), 22 –24.
+Mertens, S., 2006. Wind Energy in the Built Environment. Multi-science. Brentwood,
+Essex, UK .
+Millward-Hopkins, J.T., Tomlin, A.S., Ma, L., Ingham, D.B., Pourkashanian, M., 2013.
+Assessing the potential of urban wind energy in a major UK city using an analytical
+model. Renew. Energy 60, 701 –710.
+Mithraratne, N., 2009. Roof-top wind turbines for microgeneration in urban houses in
+New Zealand. Energy Build. 41 (10), 1013 –1018.
+Müller, G., Jentsch, M.F., Stoddart, E., 2009. Vertical axis resistance type wind turbines
+for use in buildings. Renew. Energy 34 (5), 1407 –1412.
+Murakami, S., 1990. Computational wind engineering. J. Wind Eng. Ind. Aerod. 36 (1),
+517–538.
+Murakami, S., 1997. Current status and future trends in computational wind engineering.
+J. Wind Eng. Ind. Aerod. 67 –68, 3 –34.
+Nagare, P., Shettigar, R., Nair, A., Kale, P., Nambiar, P., 2015. In: Vertical axis Wind
+Turbine. In Proceeding of 2015 International Conference on Technologies for
+Sustainable Development (ICTSD-2015), 1-6, Mumbai, India, Feb 04 –06.
+Nishimura, A., Ito, T., Kakita, M., Murata, J., Ando, T., Kamada, Y., Hirota, M., Kolhe, M.,
+2014. Impact of building layout on wind turbine power output in the built
+environment: a case study of Tsu city. J. Jpn. Inst. Energy 84, 315 –322.
+Ohya, Y., Karasudani, T., 2010. A shrouded wind turbine generating high output power
+with wind-lens technology. Energies 3 (4), 634 –649.
+Pagnini, L.C., Burlando, M., Repetto, M.P., 2015. Experimental power curve of small-size
+wind turbines in turbulent urban environment. Appl. Energy 154, 112 –121.
+Paraschivoiu, I., 2002. Wind Turbine Design: with Emphasis on Darrieus Concept.
+Polytechnic International Press, Canada .
+Park, J., Jung, H., Lee, S., Park, J., 2015. A new building-integrated wind turbine system
+utilizing the building. Energies 8 (10), 11846 –11870.
+Park, M., Hagishima, A., Tanimoto, J., Narita, K.I., 2012. Effect of urban vegetation on
+outdoor thermal environment: ﬁeld measurement at a scale model site. Build.
+Environ. 56, 38 –46.
+Peacock, A.D., Jenkins, D., Ahadzi, M., Berry, A., Turan, S., 2008. Micro wind turbines in
+the UK domestic sector. Energy Build. 40 (7), 1324 –1333.
+Pearl river tower, in http://smithgill.com/#/work/pearl river tower (accessed August
+2011).
+Ragheb, M., 2012. Wind turbines in the urban environment. http://mragheb.com/NPRE
+%20475%20Wind%20Power%20Systems/Wind%20Turbines%20in%20the%
+20Urban%20Environment.pdf.
+Razak, A.A., Hagishima, A., Ikegaya, N., Tanimoto, J., 2013. Analysis of air ﬂow over
+building arrays for assessment of urban wind environment. Build. Environ. 59,
+56–65.
+Ricci, A., Burlando, M., Freda, A., Repetto, M.P., 2017. Wind tunnel measurements of the
+urban boundary layer development over a historical district in Italy. Build. Environ.
+111, 192 –206.
+Saha, U.K., Thotla, S., Maity, D., 2008. Optimum design con ﬁguration of Savonius rotor
+through wind tunnel experiments. J. Wind Eng. Ind. Aerod. 96, 1359 –1375.
+Sari, D.P., 2015. Measurement of the in ﬂuence of roof pitch to increasing wind power
+density. Energy Procedia 65, 42 –47.
+Schatzmann, M., Rafailidis, S., Pavageau, M., 1997. Some remarks on the validation of
+small-scale dispersion models with ﬁeld and laboratory data. J. Wind Eng. Ind. Aerod.
+67–68, 885 –893.
+Sharpe, T., Proven, G., 2010. Cross ﬂex: concept and early development of a true building
+integrated wind turbine. Energy Build. 42 (12), 2365 –2375.
+Sieros, G., Chaviaropoulos, P., S ørensen, J.D., Bulder, B.H., Jamieson, P., 2012. Upscaling
+wind turbines: theoretical and practical aspects and their impact on the cost of
+energy. Wind Energy 15, 3 –17.
+Solari, G., 2007. The international association for wind engineering (IAWE): progress and
+prospects. J. Wind Eng. Ind. Aerod. 95, 813 –842.
+Stathopoulos, T., 1997. Computational wind engineering: past achievements and future
+challenges. J. Wind Eng. Ind. Aerod. 67 –68, 509 –532.
+Strata Tower, in http://inhabitat.com/ﬁrst-skyscraper-with-built-in-windturbinesopens-
+in-london/(accessed August 2011).
+Tabrizi, A.B., Whale, J., Lyons, T., Urmee, T., 2014. Performance and safety of rooftop
+wind turbines: use of CFD to gain insight into in ﬂow conditions. Renew. Energy 67,
+242–251.
+Toja-Silva, F., Colmenar-Santos, A., Castro-Gil, M., 2013. Urban wind energy exploitation
+systems: behaviour under multidirectional ﬂow conditions - opportunities and
+challenges. Renew. Sustain. Energy Rev. 24, 364 –378.
+Toja-Silva, F., Peralta, C., Lopez-Garcia, O., Navarro, J., Cruz, I., 2015. Roof region
+dependent wind potential assessment with different RANS turbulence models.
+J. Wind Eng. Ind. Aerod. 142, 258 –271.
+Tominaga, Y., Stathopoulos, T., 2013. CFD simulation of near- ﬁeld pollutant dispersion in
+the urban environment: a review of current modelling techniques. Atmos. Environ.
+79, 716 –730.
+Tominaga, Y., Mochida, A., Yoshie, R., Kataoka, H., Nozu, T., Yoshikawa, M.,
+Shirasawa, T., 2008. AIJ guidelines for practical applications of CFD to pedestrian
+wind environment around buildings. J. Wind Eng. Ind. Aerod. 96 (10 –11),
+1749–1761.
+Walker, S.L., 2011. Building mounted wind turbines and their suitability for the urban
+scale-A review of methods of estimating urban wind resource. Energy Build. 43 (8),
+1852–1862.
+Wang, B., Cot, L.D., Adolphe, L., Geoffroy, S., Morchain, J., 2015. Estimation of wind
+energy over roof of two perpendicular buildings. Energy Build. 88, 57 –67.
+Wang, W., 2012. An analytical model for mean wind pro ﬁles in sparse canopies.
+Boundary-Layer Meteorol. 142, 383 –399.
+Wang, W., 2014. Analytically modelling mean wind and stress pro ﬁles in canopies.
+Boundary-Layer Meteorol. 151, 239 –256.
+Weerasuriya, A.U., Tse, K.T., Zhang, X., Li, S.W., 2018. A wind tunnel study of effects of
+twisted wind ﬂows on the pedestrian-level wind ﬁeld in an urban environment. Build.
+Environ. 128, 225 –235.
+Wekesa, D.W., Wang, C., Wei, Y., Zhu, W., 2016. Experimental and numerical study of
+turbulence effect on aerodynamic performance of a small-scale vertical axis wind
+turbine. J. Wind Eng. Ind. Aerod. 157, 1 –14.
+Xu, X., Yang, Q., Yoshida, A., Tamura, Y., 2017. Characteristics of pedestrian-level wind
+around super-tall buildings with various con ﬁgurations. J. Wind Eng. Ind. Aerod.
+166, 61 –73.
+Yang, A., Su, Y., Wen, C., Juan, Y., Wang, W., Cheng, C., 2016. Estimation of wind power
+generation in dense urban area. Appl. Energy 171, 213 –230.
+T. Stathopoulos et al. Journal of Wind Engineering & Industrial Aerodynamics 179 (2018) 146 –157
+157

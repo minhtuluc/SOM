@@ -1,0 +1,74 @@
+{
+  "id": 23,
+  "slug": "23-guiyang-world-trade-center-landmark-tower",
+  "tier": "full",
+  "name": "Guiyang World Trade Center Landmark Tower",
+  "city": "Guiyang",
+  "country": "China",
+  "status": "On Hold",
+  "height_architectural_m": 380.0,
+  "height_tip_m": 380.0,
+  "height_occupied_m": null,
+  "floors_above": 92,
+  "floors_below": null,
+  "tower_gfa_m2": null,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Serviced Apartments / Hotel / Office",
+  "completion_year": null,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/guiyang-world-trade-center-landmark-tower/19128",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "21-building hillside riverfront mixed-use podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Tapered Rectangular",
+    "primary_aero_tactic": "Tapering + Exterior Bracing",
+    "corner_treatment": "Chamfered",
+    "taper_ratio_top_to_base": 0.65,
+    "setback_count": 2,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Tapered braced tube provides high lateral stiffness with reduced steel"
+  },
+  "structural_system": {
+    "typology_family": "Tapered Diagonal Braced Tube / Stepped Superframe",
+    "lateral_system": "Tapered diagonal braced megaframe + RC core",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.23,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Expressed diagonal braced superframe across curtain wall",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Braced tube axial stiffness"
+  },
+  "sustainability_mep": {
+    "highlights": "Pedestrian-oriented terraced hillside masterplan"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.6,
+    "slenderness_occ_est": null,
+    "base_width_est_m": 50.0,
+    "top_width_est_m": 32.5,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 92
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": 10,
+  "slug": "10-zifeng-tower",
+  "tier": "canon",
+  "name": "Zifeng Tower",
+  "city": "Nanjing",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 450.0,
+  "height_tip_m": 450.0,
+  "height_occupied_m": 316.6,
+  "floors_above": 66,
+  "floors_below": 5,
+  "tower_gfa_m2": 137529,
+  "num_elevators": 54,
+  "top_elevator_speed_ms": 7,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Hotel / Office",
+  "completion_year": 2010,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/zifeng-tower/165",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Gulou intersection stepped plaza podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Triangular / Stepped Prism",
+    "primary_aero_tactic": "Triangular Plan + Stepped Setbacks",
+    "corner_treatment": "Faceted / Sharp Triangle Tips",
+    "taper_ratio_top_to_base": 0.55,
+    "setback_count": 3,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Triangular cross-section + stepped program setbacks mitigate vortex shedding"
+  },
+  "structural_system": {
+    "typology_family": "RC Core + Steel Outriggers & Belt Trusses + Perimeter Megacolumns",
+    "lateral_system": "RC core + steel outrigger/belt trusses + composite perimeter columns",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.23,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 25,
+    "num_elevators": 54,
+    "top_elevator_speed_ms": 7
+  },
+  "facade_tectonics": {
+    "expression": "Diagonal faceted glass shingle curtain wall providing self-shading & reflection",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Composite outrigger + triangular aerodynamic stability"
+  },
+  "sustainability_mep": {
+    "highlights": "Shaded faceted curtain wall reduces solar heat gain"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.8,
+    "slenderness_occ_est": 5.49,
+    "base_width_est_m": 57.7,
+    "top_width_est_m": 31.7,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 66
+  }
+}

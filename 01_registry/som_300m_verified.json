@@ -1,0 +1,1219 @@
+[
+  {
+    "rank": "2",
+    "h": 828.0,
+    "st": "COM",
+    "yr": "2010",
+    "fl": "163",
+    "name": "Burj Khalifa",
+    "city": "Dubai",
+    "url": "/building/burj-khalifa/3",
+    "fn": "Office / Residential / Hotel",
+    "country": "United Arab Emirates",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "12",
+    "h": 555.0,
+    "st": "PRO",
+    "yr": "2035",
+    "fl": "108",
+    "name": "Hanoi Finance Tower",
+    "city": "Hanoi",
+    "url": "/building/hanoi-finance-tower/50844",
+    "fn": "Residential / SOHO / Hotel / Office",
+    "country": "Vietnam",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "13",
+    "h": 550.0,
+    "st": "PRO",
+    "yr": "-",
+    "fl": "N/A",
+    "name": "Burj Jumeira",
+    "city": "Dubai",
+    "url": "/building/burj-jumeira/34811",
+    "fn": "Residential / Hotel",
+    "country": "United Arab Emirates",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "14",
+    "h": 541.3,
+    "st": "COM",
+    "yr": "2014",
+    "fl": "94",
+    "name": "One World Trade Center",
+    "city": "New York City",
+    "url": "/building/one-world-trade-center/98",
+    "fn": "Office",
+    "country": "United States",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "16",
+    "h": 530.0,
+    "st": "COM",
+    "yr": "2019",
+    "fl": "97",
+    "name": "Tianjin CTF Finance Centre",
+    "city": "Tianjin",
+    "url": "/building/tianjin-ctf-finance-centre/310",
+    "fn": "Hotel / Serviced Apartments / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "Other Consultant\n\n                        \n                            \n                            \n                                Other Consultant refers to other organizations which provided significant consultation services for a building project (e.g. wind consultants, environmental consultants, fire and life safety consultants, etc).: Façade"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "20",
+    "h": 499.8,
+    "st": "UC",
+    "yr": "2028",
+    "fl": "102",
+    "name": "Greenland Jinmao International Financial Center",
+    "city": "Nanjing",
+    "url": "/building/greenland-jinmao-international-financial-center/36576",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design",
+      "Other Consultant\n\n                        \n                            \n                            \n                                Other Consultant refers to other organizations which provided significant consultation services for a building project (e.g. wind consultants, environmental consultants, fire and life safety consultants, etc).: Façade"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "21",
+    "h": 498.0,
+    "st": "OH",
+    "yr": "2027",
+    "fl": "101",
+    "name": "China International Silk Road Center",
+    "city": "Xi’an",
+    "url": "/building/china-international-silk-road-center/29370",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "22",
+    "h": 481.54,
+    "st": "PRO",
+    "yr": "2032",
+    "fl": "83",
+    "name": "175 Park Avenue",
+    "city": "New York City",
+    "url": "/building/175-park-avenue/39965",
+    "fn": "Hotel / Office",
+    "country": "United States",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "25",
+    "h": 460.0,
+    "st": "UC",
+    "yr": "2028",
+    "fl": "100",
+    "name": "Suzhou CSC Fortune Center",
+    "city": "Suzhou",
+    "url": "/building/suzhou-csc-fortune-center/41311",
+    "fn": "Residential / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "29",
+    "h": 450.0,
+    "st": "COM",
+    "yr": "2010",
+    "fl": "66",
+    "name": "Zifeng Tower",
+    "city": "Nanjing",
+    "url": "/building/zifeng-tower/165",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "30",
+    "h": 442.14,
+    "st": "COM",
+    "yr": "1974",
+    "fl": "108",
+    "name": "Willis Tower",
+    "city": "Chicago",
+    "url": "/building/willis-tower/169",
+    "fn": "Office",
+    "country": "United States",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "Other Consultant\n\n                        \n                            \n                            \n                                Other Consultant refers to other organizations which provided significant consultation services for a building project (e.g. wind consultants, environmental consultants, fire and life safety consultants, etc).: Observatory"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Gensler",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "31",
+    "h": 436.13,
+    "st": "OH",
+    "yr": "2030",
+    "fl": "92",
+    "name": "One Bangkok O4H4",
+    "city": "Bangkok",
+    "url": "/building/one-bangkok-o4h4/29323",
+    "fn": "Hotel / Office",
+    "country": "Thailand",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "32",
+    "h": 428.0,
+    "st": "COM",
+    "yr": "2026",
+    "fl": "88",
+    "name": "Greenland Shandong International Financial Center",
+    "city": "Jinan",
+    "url": "/building/greenland-shandong-international-financial-center/30121",
+    "fn": "Hotel / SOHO / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design",
+      "Project Manager\n\n                        \n                            \n                            \n                                The CTBUH lists a project manager when a specific firm has been commissioned to oversee this aspect of a tall building’s design/construction. When the project management efforts are handled by the developer, main contract, or architect, this field will be omitted."
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "33",
+    "h": 423.22,
+    "st": "COM",
+    "yr": "2009",
+    "fl": "98",
+    "name": "Trump International Hotel & Tower",
+    "city": "Chicago",
+    "url": "/building/trump-international-hotel-tower/203",
+    "fn": "Residential / Hotel",
+    "country": "United States",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "34",
+    "h": 423.06,
+    "st": "COM",
+    "yr": "2025",
+    "fl": "61",
+    "name": "JPMorganChase Tower",
+    "city": "New York City",
+    "url": "/building/jpmorganchase-tower/34450",
+    "fn": "Office",
+    "country": "United States",
+    "som_roles": [
+      "Other Consultant\n\n                        \n                            \n                            \n                                Other Consultant refers to other organizations which provided significant consultation services for a building project (e.g. wind consultants, environmental consultants, fire and life safety consultants, etc).: Interiors"
+    ],
+    "design_archs": [
+      "Foster + Partners",
+      "Foster + Partners"
+    ]
+  },
+  {
+    "rank": "35",
+    "h": 420.53,
+    "st": "COM",
+    "yr": "1999",
+    "fl": "88",
+    "name": "Jin Mao Tower",
+    "city": "Shanghai",
+    "url": "/building/jin-mao-tower/189",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "39",
+    "h": 412.6,
+    "st": "COM",
+    "yr": "2011",
+    "fl": "80",
+    "name": "Al Hamra Tower",
+    "city": "Kuwait City",
+    "url": "/building/al-hamra-tower/208",
+    "fn": "Office",
+    "country": "Kuwait",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "40",
+    "h": 411.6,
+    "st": "COM",
+    "yr": "2019",
+    "fl": "101",
+    "name": "LCT The Sharp Landmark Tower",
+    "city": "Busan",
+    "url": "/building/lct-the-sharp-landmark-tower/108",
+    "fn": "Hotel / Residential",
+    "country": "South Korea",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "41",
+    "h": 409.0,
+    "st": "COM",
+    "yr": "2025",
+    "fl": "80",
+    "name": "Ningbo Center Tower 1",
+    "city": "Ningbo",
+    "url": "/building/ningbo-center-tower-1/13153",
+    "fn": "Hotel / Residential / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "46",
+    "h": 390.0,
+    "st": "PRO",
+    "yr": "-",
+    "fl": "76",
+    "name": "COFCO Landmark Tower",
+    "city": "Tianjin",
+    "url": "/building/cofco-landmark-tower/10764",
+    "fn": "Residential / Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "47",
+    "h": 388.8,
+    "st": "STO",
+    "yr": "2028",
+    "fl": "79",
+    "name": "Lucheng Square",
+    "city": "Wenzhou",
+    "url": "/building/lucheng-square/41976",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "48",
+    "h": 388.05,
+    "st": "COM",
+    "yr": "2020",
+    "fl": "80",
+    "name": "Shum Yip Upperhills Tower 1",
+    "city": "Shenzhen",
+    "url": "/building/shum-yip-upperhills-tower-1/16001",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design",
+      "Other Consultant\n\n                        \n                            \n                            \n                                Other Consultant refers to other organizations which provided significant consultation services for a building project (e.g. wind consultants, environmental consultants, fire and life safety consultants, etc).: Civil"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "49",
+    "h": 388.0,
+    "st": "PRO",
+    "yr": "-",
+    "fl": "67",
+    "name": "Guohua Financial Center Tower 1",
+    "city": "Wuhan",
+    "url": "/building/guohua-financial-center-tower-1/34993",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "52",
+    "h": 380.0,
+    "st": "OH",
+    "yr": "-",
+    "fl": "92",
+    "name": "Guiyang World Trade Center Landmark Tower",
+    "city": "Guiyang",
+    "url": "/building/guiyang-world-trade-center-landmark-tower/19128",
+    "fn": "Serviced Apartments / Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design",
+      "Other Consultant\n\n                        \n                            \n                            \n                                Other Consultant refers to other organizations which provided significant consultation services for a building project (e.g. wind consultants, environmental consultants, fire and life safety consultants, etc).: Civil"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "54",
+    "h": 375.5,
+    "st": "COM",
+    "yr": "2025",
+    "fl": "60",
+    "name": "Guangdong Business Center",
+    "city": "Guangzhou",
+    "url": "/building/guangdong-business-center/30032",
+    "fn": "Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "55",
+    "h": 365.76,
+    "st": "PRO",
+    "yr": "-",
+    "fl": "85",
+    "name": "Transit Terminal Tower",
+    "city": "Philadelphia",
+    "url": "/building/transit-terminal-tower/26937",
+    "fn": "Office",
+    "country": "United States",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "59",
+    "h": 360.0,
+    "st": "UC",
+    "yr": "2027",
+    "fl": "70",
+    "name": "Taipei Twins Stars Tower D1",
+    "city": "Taipei",
+    "url": "/building/taipei-twins-stars-tower-d1/47880",
+    "fn": "Office",
+    "country": "",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "60",
+    "h": 358.0,
+    "st": "OH",
+    "yr": "2027",
+    "fl": "77",
+    "name": "Greenland Group Suzhou Center",
+    "city": "Suzhou",
+    "url": "/building/greenland-group-suzhou-center/12572",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "61",
+    "h": 358.0,
+    "st": "OH",
+    "yr": "-",
+    "fl": "75",
+    "name": "Naga 3 Tower A",
+    "city": "Phnom Penh",
+    "url": "/building/naga-3-tower-a/44992",
+    "fn": "Hotel / Casino",
+    "country": "Cambodia",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "63",
+    "h": 356.0,
+    "st": "UC",
+    "yr": "2028",
+    "fl": "71",
+    "name": "Guohong Center",
+    "city": "Wenzhou",
+    "url": "/building/guohong-center/330",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "64",
+    "h": 354.18,
+    "st": "COM",
+    "yr": "2015",
+    "fl": "90",
+    "name": "OKO - Residential Tower",
+    "city": "Moscow",
+    "url": "/building/oko-residential-tower/363",
+    "fn": "Residential / Serviced Apartments / Hotel",
+    "country": "Russia",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design",
+      "Other Consultant\n\n                        \n                            \n                            \n                                Other Consultant refers to other organizations which provided significant consultation services for a building project (e.g. wind consultants, environmental consultants, fire and life safety consultants, etc).: Civil"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "66",
+    "h": 343.69,
+    "st": "COM",
+    "yr": "1969",
+    "fl": "100",
+    "name": "875 North Michigan Avenue",
+    "city": "Chicago",
+    "url": "/building/875-north-michigan-avenue/345",
+    "fn": "Residential / Office",
+    "country": "United States",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "69",
+    "h": 339.1,
+    "st": "COM",
+    "yr": "2019",
+    "fl": "85",
+    "name": "LCT The Sharp Residential Tower A",
+    "city": "Busan",
+    "url": "/building/lct-the-sharp-residential-tower-a/235",
+    "fn": "Residential",
+    "country": "South Korea",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "70",
+    "h": 338.0,
+    "st": "COM",
+    "yr": "2016",
+    "fl": "72",
+    "name": "Tianjin Modern City Office Tower",
+    "city": "Tianjin",
+    "url": "/building/tianjin-modern-city-office-tower/9692",
+    "fn": "Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "71",
+    "h": 336.9,
+    "st": "COM",
+    "yr": "2011",
+    "fl": "75",
+    "name": "Tianjin World Financial Center",
+    "city": "Tianjin",
+    "url": "/building/tianjin-world-financial-center/360",
+    "fn": "Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "East China Architectural Design & Research Institute",
+      "Skidmore, Owings & Merrill LLP",
+      "East China Architectural Design & Research Institute",
+      "Skidmore, Owings & Merrill LLP",
+      "East China Architectural Design & Research Institute",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "73",
+    "h": 333.1,
+    "st": "COM",
+    "yr": "2019",
+    "fl": "85",
+    "name": "LCT The Sharp Residential Tower B",
+    "city": "Busan",
+    "url": "/building/lct-the-sharp-residential-tower-b/12160",
+    "fn": "Residential",
+    "country": "South Korea",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "76",
+    "h": 330.0,
+    "st": "COM",
+    "yr": "2010",
+    "fl": "74",
+    "name": "China World Tower",
+    "city": "Beijing",
+    "url": "/building/china-world-tower/379",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "77",
+    "h": 328.6,
+    "st": "UCT",
+    "yr": "2026",
+    "fl": "71",
+    "name": "Qingdao Landmark Tower 1",
+    "city": "Qingdao",
+    "url": "/building/qingdao-landmark-tower-1/12060",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "83",
+    "h": 320.0,
+    "st": "STO",
+    "yr": "2027",
+    "fl": "61",
+    "name": "Goldfinger Tower A",
+    "city": "Hangzhou",
+    "url": "/building/goldfinger-tower-a/43151",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "81",
+    "h": 320.0,
+    "st": "COM",
+    "yr": "2017",
+    "fl": "65",
+    "name": "Sinar Mas Center 1",
+    "city": "Shanghai",
+    "url": "/building/sinar-mas-center-1/419",
+    "fn": "Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "85",
+    "h": 314.0,
+    "st": "OH",
+    "yr": "-",
+    "fl": "58",
+    "name": "Zhongtian Future Ark City Window Office Tower",
+    "city": "Guiyang",
+    "url": "/building/zhongtian-future-ark-city-window-office-tower/36936",
+    "fn": "Office / Retail",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "87",
+    "h": 312.0,
+    "st": "STO",
+    "yr": "2026",
+    "fl": "N/A",
+    "name": "CITIC Financial Center Tower 1",
+    "city": "Shenzhen",
+    "url": "/building/citic-financial-center-tower-1/30882",
+    "fn": "Residential / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "Other Consultant\n\n                        \n                            \n                            \n                                Other Consultant refers to other organizations which provided significant consultation services for a building project (e.g. wind consultants, environmental consultants, fire and life safety consultants, etc).: Civil",
+      "Other Consultant\n\n                        \n                            \n                            \n                                Other Consultant refers to other organizations which provided significant consultation services for a building project (e.g. wind consultants, environmental consultants, fire and life safety consultants, etc).: Interiors"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "88",
+    "h": 311.0,
+    "st": "COM",
+    "yr": "2017",
+    "fl": "65",
+    "name": "Poly Pazhou C2",
+    "city": "Guangzhou",
+    "url": "/building/poly-pazhou-c2/16565",
+    "fn": "Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design",
+      "Other Consultant\n\n                        \n                            \n                            \n                                Other Consultant refers to other organizations which provided significant consultation services for a building project (e.g. wind consultants, environmental consultants, fire and life safety consultants, etc).: Interiors"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "91",
+    "h": 309.6,
+    "st": "COM",
+    "yr": "2013",
+    "fl": "71",
+    "name": "Pearl River Tower",
+    "city": "Guangzhou",
+    "url": "/building/pearl-river-tower/454",
+    "fn": "Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "92",
+    "h": 309.0,
+    "st": "OH",
+    "yr": "-",
+    "fl": "56",
+    "name": "Chengdu Poly International Plaza",
+    "city": "Chengdu",
+    "url": "/building/chengdu-poly-international-plaza/31642",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "93",
+    "h": 306.94,
+    "st": "COM",
+    "yr": "1989",
+    "fl": "60",
+    "name": "The Franklin - North Tower",
+    "city": "Chicago",
+    "url": "/building/the-franklin-north-tower/465",
+    "fn": "Office",
+    "country": "United States",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "94",
+    "h": 306.37,
+    "st": "COM",
+    "yr": "2013",
+    "fl": "73",
+    "name": "Cayan Tower",
+    "city": "Dubai",
+    "url": "/building/cayan-tower/464",
+    "fn": "Residential",
+    "country": "United Arab Emirates",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "95",
+    "h": 304.8,
+    "st": "COM",
+    "yr": "2019",
+    "fl": "72",
+    "name": "35 Hudson Yards",
+    "city": "New York City",
+    "url": "/building/35-hudson-yards/14698",
+    "fn": "Residential / Hotel",
+    "country": "United States",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "96",
+    "h": 303.69,
+    "st": "COM",
+    "yr": "2023",
+    "fl": "64",
+    "name": "Greenland Hangzhou Century Center South Tower",
+    "city": "Hangzhou",
+    "url": "/building/greenland-hangzhou-century-center-south-tower/20119",
+    "fn": "Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "97",
+    "h": 303.6,
+    "st": "COM",
+    "yr": "2019",
+    "fl": "67",
+    "name": "One Manhattan West",
+    "city": "New York City",
+    "url": "/building/one-manhattan-west/8898",
+    "fn": "Office",
+    "country": "United States",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "98",
+    "h": 303.32,
+    "st": "COM",
+    "yr": "2023",
+    "fl": "64",
+    "name": "Greenland Hangzhou Century Center North Tower",
+    "city": "Hangzhou",
+    "url": "/building/greenland-hangzhou-century-center-north-tower/20118",
+    "fn": "Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "99",
+    "h": 303.0,
+    "st": "COM",
+    "yr": "2014",
+    "fl": "61",
+    "name": "Greenland Puli Center",
+    "city": "Jinan",
+    "url": "/building/greenland-puli-center/10358",
+    "fn": "Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "100",
+    "h": 303.0,
+    "st": "COM",
+    "yr": "2015",
+    "fl": "59",
+    "name": "Jiangxi Nanchang Greenland Central Plaza, Parcel A",
+    "city": "Nanchang",
+    "url": "/building/jiangxi-nanchang-greenland-central-plaza-parcel-a/9109",
+    "fn": "Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "100",
+    "h": 303.0,
+    "st": "COM",
+    "yr": "2015",
+    "fl": "59",
+    "name": "Jiangxi Nanchang Greenland Central Plaza, Parcel B",
+    "city": "Nanchang",
+    "url": "/building/jiangxi-nanchang-greenland-central-plaza-parcel-b/9110",
+    "fn": "Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design",
+      "MEP Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "102",
+    "h": 302.37,
+    "st": "COM",
+    "yr": "1983",
+    "fl": "71",
+    "name": "1000 Louisiana",
+    "city": "Houston",
+    "url": "/building/1000-louisiana/493",
+    "fn": "Office",
+    "country": "United States",
+    "som_roles": [
+      "Architect: Design",
+      "Structural Engineer: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "104",
+    "h": 300.0,
+    "st": "STO",
+    "yr": "2027",
+    "fl": "68",
+    "name": "Goldfinger Tower B",
+    "city": "Hangzhou",
+    "url": "/building/goldfinger-tower-b/43150",
+    "fn": "Serviced Apartments / Hotel / Office",
+    "country": "China",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "rank": "106",
+    "h": 299.7,
+    "st": "UC",
+    "yr": "2028",
+    "fl": "63",
+    "name": "8 Shenton Way Redevelopment",
+    "city": "Singapore",
+    "url": "/building/8-shenton-way-redevelopment/44843",
+    "fn": "Residential / Hotel / Office",
+    "country": "Singapore",
+    "som_roles": [
+      "Architect: Design"
+    ],
+    "design_archs": [
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP",
+      "Skidmore, Owings & Merrill LLP"
+    ]
+  },
+  {
+    "h": 329.4,
+    "st": "COM",
+    "yr": "2017",
+    "fl": "80",
+    "name": "Hon Kwok City Center (check)",
+    "city": "Shenzhen",
+    "url": "/building/hon-kwok-city-center/403",
+    "fn": "",
+    "country": "China",
+    "som_roles": [],
+    "design_archs": []
+  }
+]

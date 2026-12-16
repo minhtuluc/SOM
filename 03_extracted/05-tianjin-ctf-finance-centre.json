@@ -1,0 +1,74 @@
+{
+  "id": 5,
+  "slug": "05-tianjin-ctf-finance-centre",
+  "tier": "canon",
+  "name": "Tianjin CTF Finance Centre",
+  "city": "Tianjin",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 530.0,
+  "height_tip_m": 530.4,
+  "height_occupied_m": 439.4,
+  "floors_above": 97,
+  "floors_below": 4,
+  "tower_gfa_m2": 291610,
+  "num_elevators": 81,
+  "top_elevator_speed_ms": 10,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Hotel / Serviced Apartments / Office",
+  "completion_year": 2019,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/tianjin-ctf-finance-centre/310",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Retail podium + sunken transit plaza"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Rounded-Corner Soft Square (Undulating)",
+    "primary_aero_tactic": "Curved Tapering + Rounded Corners + Open Lattice Crown",
+    "corner_treatment": "Large-Radius Fillet + Undulating Hips",
+    "taper_ratio_top_to_base": 0.45,
+    "setback_count": 3,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "18 wind-tunnel iterations eliminated auxiliary TMD requirement"
+  },
+  "structural_system": {
+    "typology_family": "Composite Core + Sloping Perimeter Megaframe + Outriggers",
+    "lateral_system": "RC core + 8 sloping CFT megacolumns + outrigger/belt trusses + steel plate shear walls",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.24,
+    "target_lease_span_m": 14.0,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 25,
+    "num_elevators": 81,
+    "top_elevator_speed_ms": 10
+  },
+  "facade_tectonics": {
+    "expression": "Curved unitized low-iron glass tracking sloping CFT columns; perforated crown",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Aerodynamic shape + porous lattice crown (no TMD needed)"
+  },
+  "sustainability_mep": {
+    "highlights": "LEED Gold; daylight-optimized tapering plates (~3,800 m2 base)"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 8.8,
+    "slenderness_occ_est": 7.3,
+    "base_width_est_m": 60.2,
+    "top_width_est_m": 27.1,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 97
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": 18,
+  "slug": "18-ningbo-center-tower-1",
+  "tier": "canon",
+  "name": "Ningbo Center Tower 1",
+  "city": "Ningbo",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 409.0,
+  "height_tip_m": 409.0,
+  "height_occupied_m": 370.5,
+  "floors_above": 80,
+  "floors_below": null,
+  "tower_gfa_m2": 113800,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Hotel / Residential / Office",
+  "completion_year": 2025,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/ningbo-center-tower-1/13153",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Ningbo Eastern New Town transit podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Scalloped Lotus / Petaled Square",
+    "primary_aero_tactic": "Scalloped Tapering Profile",
+    "corner_treatment": "Scalloped / Curved",
+    "taper_ratio_top_to_base": 0.58,
+    "setback_count": 5,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Tapering petal plan sheds typhoon wind and shrinks upper hotel plates"
+  },
+  "structural_system": {
+    "typology_family": "Hybrid RC Core + Perimeter Frame with Base Diagonal Columns",
+    "lateral_system": "RC core + sloping/diagonal perimeter columns at lower tiers + perimeter moment frame",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.23,
+    "target_lease_span_m": 13.5,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Scalloped fluted curtain wall panels stepping inward gracefully",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Base diagonal column stiffening reduces core overturning tension"
+  },
+  "sustainability_mep": {
+    "highlights": "Column-free office floor plates + daylight-optimized depth"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.6,
+    "slenderness_occ_est": 6.89,
+    "base_width_est_m": 53.8,
+    "top_width_est_m": 31.2,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 80
+  }
+}

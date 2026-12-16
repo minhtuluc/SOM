@@ -1,0 +1,74 @@
+{
+  "id": 45,
+  "slug": "45-chengdu-poly-international-plaza",
+  "tier": "full",
+  "name": "Chengdu Poly International Plaza",
+  "city": "Chengdu",
+  "country": "China",
+  "status": "On Hold",
+  "height_architectural_m": 309.0,
+  "height_tip_m": 309.0,
+  "height_occupied_m": 279.0,
+  "floors_above": 56,
+  "floors_below": 3,
+  "tower_gfa_m2": 130000,
+  "num_elevators": 36,
+  "top_elevator_speed_ms": 8,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Hotel / Office",
+  "completion_year": null,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/chengdu-poly-international-plaza/31642",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Typology-Inferred Baseline",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Integrated urban retail & transit podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Chamfered / Tapered Rectangle",
+    "primary_aero_tactic": "Tapering + Corner Chamfers",
+    "corner_treatment": "Chamfered",
+    "taper_ratio_top_to_base": 0.75,
+    "setback_count": 2,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
+  },
+  "structural_system": {
+    "typology_family": "Composite Core + Perimeter Frame",
+    "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Concrete-Steel Composite)",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.23,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 36,
+    "top_elevator_speed_ms": 8
+  },
+  "facade_tectonics": {
+    "expression": "Unitized curtain wall with vertical mullions/shading fins",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Core-outrigger lateral stiffness"
+  },
+  "sustainability_mep": {
+    "highlights": "High-performance glazing & structural material optimization"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.0,
+    "slenderness_occ_est": 6.33,
+    "base_width_est_m": 44.1,
+    "top_width_est_m": 33.1,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 56
+  }
+}

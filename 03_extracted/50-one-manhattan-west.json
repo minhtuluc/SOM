@@ -1,0 +1,74 @@
+{
+  "id": 50,
+  "slug": "50-one-manhattan-west",
+  "tier": "full",
+  "name": "One Manhattan West",
+  "city": "New York City",
+  "country": "United States",
+  "status": "Completed",
+  "height_architectural_m": 303.6,
+  "height_tip_m": 303.6,
+  "height_occupied_m": 279.2,
+  "floors_above": 67,
+  "floors_below": 2,
+  "tower_gfa_m2": 187114,
+  "num_elevators": 43,
+  "top_elevator_speed_ms": 8.1,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Office",
+  "completion_year": 2019,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/one-manhattan-west/8898",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Spans live Amtrak/LIRR Penn Station rail throat"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Rounded-Corner Rectangle",
+    "primary_aero_tactic": "Rounded Corners + Inward Base Cantilever",
+    "corner_treatment": "Curved / Rounded Glass Corners",
+    "taper_ratio_top_to_base": 0.92,
+    "setback_count": 0,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Rounded corners soften Midtown wind pressures; core-funnel eliminates trackside columns"
+  },
+  "structural_system": {
+    "typology_family": "Central RC Core + Funneling Perimeter Steel Moment Frame",
+    "lateral_system": "Central RC core carries entire base load over Penn Station tracks via inward-sloping perimeter steel columns",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.23,
+    "target_lease_span_m": 14.0,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 43,
+    "top_elevator_speed_ms": 8.1
+  },
+  "facade_tectonics": {
+    "expression": "Curved low-iron curtain wall + dramatic column-free sloped-base lobby",
+    "curtain_wall_module_m": 1.52
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "RC core + steel perimeter frame"
+  },
+  "sustainability_mep": {
+    "highlights": "LEED Gold; column-free structural efficiency over brownfield rail deck"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.4,
+    "slenderness_occ_est": 5.89,
+    "base_width_est_m": 47.4,
+    "top_width_est_m": 43.6,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.14,
+    "mullion_pitch_m": 1.52,
+    "estimated_floors_for_3d": 67
+  }
+}

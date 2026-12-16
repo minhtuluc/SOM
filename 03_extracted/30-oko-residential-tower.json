@@ -1,0 +1,74 @@
+{
+  "id": 30,
+  "slug": "30-oko-residential-tower",
+  "tier": "full",
+  "name": "OKO - Residential Tower",
+  "city": "Moscow",
+  "country": "Russia",
+  "status": "Completed",
+  "height_architectural_m": 354.18,
+  "height_tip_m": 354.2,
+  "height_occupied_m": 321.8,
+  "floors_above": 90,
+  "floors_below": 2,
+  "tower_gfa_m2": null,
+  "num_elevators": null,
+  "top_elevator_speed_ms": 8.3,
+  "structural_material": "All-Concrete",
+  "functions": "Residential / Serviced Apartments / Hotel",
+  "completion_year": 2015,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/oko-residential-tower/363",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Crystalline multi-level Moscow-City base podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Faceted Crystalline Prism",
+    "primary_aero_tactic": "Faceted Angular Setbacks",
+    "corner_treatment": "Faceted / Chamfered",
+    "taper_ratio_top_to_base": 0.72,
+    "setback_count": 4,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Crystalline stepped facets mitigate Moscow-City wind shear"
+  },
+  "structural_system": {
+    "typology_family": "High-Strength RC Core + Perimeter Frame",
+    "lateral_system": "Rigid high-strength reinforced concrete core + perimeter concrete columns",
+    "structural_material": "All-Concrete",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.23,
+    "target_lease_span_m": 10.5,
+    "typical_floor_to_floor_m": 3.4,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": null,
+    "top_elevator_speed_ms": 8.3
+  },
+  "facade_tectonics": {
+    "expression": "Randomly faceted unitized curtain wall strips with angled daylighting/vent slots",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "High-mass concrete core damping"
+  },
+  "sustainability_mep": {
+    "highlights": "Natural ventilation slots integrated into faceted glazing"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 8.0,
+    "slenderness_occ_est": 7.26,
+    "base_width_est_m": 44.3,
+    "top_width_est_m": 31.9,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 8.5,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 90
+  }
+}

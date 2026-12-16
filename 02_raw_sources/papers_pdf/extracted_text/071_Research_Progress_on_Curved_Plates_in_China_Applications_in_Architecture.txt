@@ -1,0 +1,941 @@
+--- PAGE 1 ---
+/gid00030/gid00035/gid00032/gid00030/gid00038/gid00001/gid00033/gid00042/gid00045/gid00001
+/gid00048/gid00043/gid00031/gid00028/gid00047/gid00032/gid00046
+Citation: Song, Y.; Wang, Z.; Chen, J.;
+Chen, J. Research Progress on Curved
+Plates in China: Applications in
+Architecture. Appl. Sci. 2022, 12, 550.
+https://doi.org/10.3390/app12020550
+Academic Editor: Abílio M.P . De
+Jesus
+Received: 22 November 2021
+Accepted: 1 January 2022
+Published: 6 January 2022
+Publisher’s Note: MDPI stays neutral
+with regard to jurisdictional claims in
+published maps and institutional afﬁl-
+iations.
+Copyright: © 2022 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license (https://
+creativecommons.org/licenses/by/
+4.0/).
+applied  
+sciences 
+Review
+Research Progress on Curved Plates in China: Applications
+in Architecture
+Yiheng Song 1
+ , Ziying Wang 1
+ , Jie Chen 2
+ and Jinxiang Chen 1,*
+1 School of Civil Engineering, Southeast University, Nanjing 211189, China; utsongyih@gmail.com (Y.S.);
+wangziying0115@163.com (Z.W.)
+2 Key Laboratory of Earthquake Engineering and Engineering Vibration, Institute of Engineering Mechanics,
+Harbin 150080, China; chenjie_98@hotmail.com
+* Correspondence: chenjpaper@yahoo.co.jp
+Abstract: Curved surfaces can give plates a unique aesthetic effect and physical advantages in
+acoustics and optics. Assembling such curved plates can greatly improve the image of buildings
+and enrich their functions. It is thus not surprising to notice that their wide applications in designed
+or completed buildings in China have become a trend. Thus, this study offers a comprehensive
+summary of the application progress of curved plates in the architectural ﬁeld from three aspects:
+image expression, acoustic characteristics, and optical characteristics. On this basis, future directions
+are proposed. The main ﬁndings or suggestions are as follows: (1) climate harshness has increased
+recently, and the safety of structures and materials and the coupling effect of the two must be fully
+considered when designing the shapes of curved surface buildings; (2) research on the mechanism
+and numerical calculation of curved diffuser systems with different sizes and curvatures needs
+to be further developed; and (3) experimental studies of various and complex curved plates and
+different conditions to explore their optimal reﬂectivity, transmittance, absorptivity, and other optical
+properties will be an important development direction.
+Keywords: curved plate; surface; building elements; architectural appearance; architectural acoustics;
+architectural optics
+1. Introduction
+The curved plate is a combination of function, technology, and image. Its mechanical
+properties, functions and forms can better meet people’s needs for the expected perfor-
+mance, special functions, and aesthetic effects of various products [1,2]. With the develop-
+ment of the global economy, science and technology, and people’s pursuit of diversiﬁcation
+of industry and life, many more applications of curved surfaces have arisen, for example,
+architecture [3–5], transportation [6–8], aerospace [9–11], medical devices [12–14] and agri-
+cultural machinery ﬁelds [15–17], which cover almost all ﬁelds involving physical designs,
+devices, or objects.
+As stated in the previous papers’ preface [1,18] regarding the research history of curved
+plates, as early as 1813, Sophie Germain derived the correct expression of the thin plate with
+ﬂexural vibration. In 1850, Kirchoff presented the important Kirchoff assumption in his
+paper “Equilibrium and movement of elastic circular plates” [ 19]. In the late 19th century,
+N. Aron and A. E. H. Love established the theory of plates and shells [ 20]. In the 20th
+century, Timoshenko published his Plate and Shell Theory [21,22] in 1940. In 1984, Wang
+et al. [1,23] studied the stability and vibration of laminated, sandwiched, and stiffened
+cylindrical plates. In 1991, Wang et al. [24] used the elastic-plastic ﬁnite element method
+considering large strain and took the crack tip opening angle as the fracture criterion to
+realize the numerical simulation of the entire propagation process, from crack initiation to
+instability, in a stiffened curved plate under bidirectional loading. In 2002, Stott et al. [25]
+studied the parameters affecting the stability of curved plates under heating conditions.
+Appl. Sci. 2022, 12, 550. https://doi.org/10.3390/app12020550 https://www.mdpi.com/journal/applsci
+
+--- PAGE 2 ---
+Appl. Sci. 2022, 12, 550 2 of 19
+In 2008, Deng et al. [26] studied the inﬂuence of the initial clearance on the ﬁnal welding
+deformation of asymmetric bent-plate structures. In 2011, Qin et al. [ 27] compared the
+anti-explosion impact performance of curved metal sandwich plates, ﬂat sandwich plates,
+curved single-layer solid plates, and ﬂat plates. Later, the same team [ 28] reported that
+the curvature of curved plates also had an impact on anti-explosion performance. In
+2015, Ren et al. [29] reported the vibration characteristics of curved sandwich plates with
+square honeycomb cores, which provided a necessary theoretical reference for the dynamic
+optimization design of honeycomb sandwich curved-plate structures. It can be seen that
+these quite systematic theoretical mechanics analyses and laboratory test research have laid
+the foundation for the application in the ﬁeld of architecture.
+Meanwhile, also thanks to the development of three-dimensional (3D) design algo-
+rithms [30], structural calculation theory [31], and preparation and construction technol-
+ogy [32,33] in recent years, complex surfaces that only existed in the imagination in the
+past have begun to be gradually applied in modern architecture. The structural form of the
+curved surface allows full philosophical concepts to be expressed more freely. Additionally,
+curved surfaces have been fully studied and developed in the practice of architectural
+construction [34]. Naturally, a large number of curved surface building cases in China came
+into being. However, they are mostly displayed in the form of engineering reports that lack
+systematicity. Therefore, to develop curved plates and their applications in engineering
+more effectively and accurately, on the basis of previous papers [1,18] that the description,
+preparation methods, and mechanical properties of curved plates have been reviewed, this
+paper focuses on improving the application of curved plates in China for building image
+and physical properties (especially acoustics and optics). Finally, the future development
+directions of these ﬁelds are proposed.
+2. Image Expression of Curved Plates
+2.1. Classiﬁcation of Architectural Images
+In the 21st century, with the development of new materials and technologies, archi-
+tecture has gradually broken through the shackles of traditional academism, and more
+design concepts and functional requirements have been represented [35]. Rationality and
+sensibility interweave in this process, and curved surfaces in buildings gradually show
+excellent expressive roles and practicability in modern architecture. The previous paper [1]
+provided theoretical classiﬁcation based on the geometric and mathematical expressions
+of surfaces, but in this paper, we take actual Chinese curved surface building engineering
+cases as the research object and sort and compile them into a brand new classiﬁcation
+system based on two dimensions, which are the design concept source and the role of
+curved plates as building elements in architecture (Figure 1, horizontal and vertical axes),
+as shown in 3 × 4 cases in Figure 1. The idea of the speciﬁc classiﬁcation is as follows.
+The appearance of curved surface buildings constitutes a “shape” that is accepted as a
+“symbol”, which means that the architectural image is not only a shape but also an internal
+concept that has a certain spirit or common physical representation [ 36]. Therefore, the
+design concept sources of curved surface buildings can be mainly divided into local culture,
+natural imagery, humanity imagery, and construction purposes (Figure 1, horizontal axis
+classiﬁcation). For local culture, the most direct reference for architecture is the people
+living around the building. By conforming to local social customs and behavioral habits,
+buildings can obtain the most basic historical identity and arouse resonance [ 37]. For
+natural and humanity imagery, both are conceptual recurrences of certain phenomena.
+The former focuses on imitating creatures and merging into nature, with soft curved
+surfaces and afﬁnity [3], while the latter focuses on the positive and enterprising spirit and
+conveys expectations of life [ 38]. For construction purposes, these imagery types show
+the actual functions of buildings and strengthen the expression of functions of buildings
+themselves according to the intuitive expression of the external image, which coincides
+with the connotation of functionalism [39]. Therefore, curved surface buildings are divided
+in detail on the horizontal axis, but it should be pointed out that a speciﬁc building can
+
+--- PAGE 3 ---
+Appl. Sci. 2022, 12, 550 3 of 19
+have the ability to express multiple image relationships, but for the purpose of guiding
+design, this paper introduces a construction case that emphatically elucidates only the core
+image expression characteristics.
+Elements usually need to perform a certain function to realize the value of their ar-
+rangement, mainly in load-bearing and space separation [40]. Therefore, the classiﬁcation
+of curved surface buildings according to the vertical axis is based on the building element
+roles played by the curved plates, which are mainly divided into load-bearing elements, en-
+velope enclosures, and internal partitions (Figure 1, vertical axis classiﬁcation). Speciﬁcally,
+as load-bearing elements, curved plates primarily bear the main load of the building and
+are the major force-bearing structure of the building. As an envelope enclosure, curved
+surfaces separate internal and external spaces and directly contribute to the appearance
+of the building. As internal partitions, curved surfaces have the effect of effectively and
+reasonably zoning building functions. Similar to the aforementioned horizontal axis clas-
+siﬁcation, in actual curved surface buildings, a certain element often has multiple roles.
+To systematically summarize, only the main function played by a curved surface will be
+discussed. In addition, since the vertical axis is clearly and obviously divided, it can also
+express curved plates’ contributions to building the architectural image. Therefore, the
+following sections ﬁrst address two aspects of curved plates, namely, as load-bearing ele-
+ments and space partitions (including enclosures and internal partitions), and speciﬁcally
+analyze typical cases of curved surface buildings in China.
+Figure 1. Classiﬁcation of curved plates and typical architectural cases. Line 1: (a) Nanchang Wanda
+Mall blue and white porcelain buildings [ 41] and local pattern [ 42], (b) Yangzhou International
+Horticultural Expo-International Pavilion [43], (c) Shanghai Sanlian bookstore—Huangshan Taoyuan
+store [44], and (d) Guangzhou Xinghai Concert Hall; Line 2: (e) Building 14, School of Architecture,
+Xiangshan Campus, China Academy of Art [45], (f) Anaya “Cloud Centre” [ 46], (g) Shenzhen Science
+and Technology Museum [ 47], and ( h) Harbin Polar Park [ 48]; Line 3: ( i) Shenzhen Bay Super
+Headquarters Base C Tower [ 49] and typical Terraced ﬁelds in China, ( j) Taichung Metropolitan
+Opera House [50] and the cave model [51], (k) Beijing Beigou village brick factory (b&B) [52] and
+typical brick kilns in China, and (l) Beijing the Playscape-Children’s Growth Centre [53].
+2.2. As Load-Bearing Elements
+A large curved surface can eliminate the boundary between the roof and sidewall so
+that the building is not limited by square edges and corners, and its performance is more
+diverse. Constructing a building with such a large curved surface requires a load-bearing
+design of the curved elements used [ 54,55]. To satisfy the requirements of load-bearing
+capacity, two types of curved surface structures, giant steel grid structures, and specially
+shaped concrete shell structures, were developed.
+
+--- PAGE 4 ---
+Appl. Sci. 2022, 12, 550 4 of 19
+For a giant steel grid structure, the basic idea is to divide the large surface into many
+small units to adapt changes in the curvature of the surface and then to construct the
+surface by connecting each surface plate unit with the network frame, that is, converting
+large issues into small issues. For example, a large number of porcelain curved plates
+(approximately 45,000 in total) and ethylene-tetra-ﬂuoro-ethylene (ETFE) curved plates
+(membranes) were used in the design of Nanchang Wanda Mall (Figure 1a) and Yangzhou
+International Horticultural Expo-International Pavilion (Figure 1b), respectively. The
+differences between the two buildings are as follows. (1) In the angle of force transmission,
+for the former, the load is directly transferred to the giant curved steel frame, and all the
+curved plate elements are not stressed. For the latter, the ETFE curved plates (membranes)
+are ﬁxed onto the steel frame to form an air-cushion membrane structure and bear the load
+together. (2) Regarding the curved plate unit material, for the former, porcelain is obviously
+the best choice for imitation of the blue and white porcelain exterior tank wall, with a
+surface also printed with many beautiful traditional Chinese blue-and-white patterns,
+as pictured (Figure 1a), showing the ancient charm of China [ 42], which was known as
+the Porcelain Capital, fully combined with the characteristics of local Jiangxi porcelain
+culture. For the latter, the ETFE material is used to outline the appearance of the ﬁnless
+porpoise, which is an endangered species in China, and at the same time, it skillfully
+and vividly shows the movement of the ﬁnless porpoise “cruising” by virtue of its high
+transparency, which greatly reﬂects the harmony between humans and nature and reﬂects
+the characteristics of the building’s full combination of natural imagery.
+The special-shaped concrete shell structure does not break the integrity of the large
+curved surface and does its best to serve the image expression of the whole building. For
+example, the Shanghai Sanlian Bookstore Huangshan Taoyuan store (Figure 1c) forms
+an overall upward-arching ﬂoor slab by folding longitudinal concrete curved slab strips.
+Combining this slab with the design of the building’s lower level, which is transparent
+and looks like ﬂowing water, the ancient typical corridor bridge, the humanity imagery is
+depicted, also showing the craftsman spirit of ancient builders. The special-shaped concrete
+shell is also used in the Xinghai Concert Hall (Figure 1d), which adopts a reinforced-concrete
+hyperbolic-parabolic curved roof (the curved area is more than 2700 m 2) and has great
+resistance to roof loading. From west to east, the south-casting surface and the platform
+on the second ﬂoor form a grand piano supporting the cover, which greatly reﬂects the
+purpose of construction. This shape informs people that the building is a concert hall at
+a glance.
+The above two cases are great manifestations of the combination of power and shape.
+The arc steel grid has a light weight and high strength, and this design is convenient for
+inlaying curved plate units of various materials to create different textures. The special-
+shaped concrete shell structure retains the integrity of the large curved surface, coherently
+and naturally showing the image of the building as a whole.
+2.3. As Envelope Enclosures
+The position distribution of a surface in space separates the space. In modern archi-
+tecture, curved surfaces have become the bridge of communication between architecture
+and the environment or people. When a curved surface is used as the envelope enclosure,
+it is directly exposed to the outside, forming the appearance of the building and directly
+expressing the architectural concept. When a curved surface is used as an internal partition,
+it not only plays the role of traditional functional partitioning but also strengthens the
+bilateral interaction between the building and the environment or people. The following
+correspond to the four different sources of design concepts, the characteristics of which are
+better illustrated by contrasting the case of envelope enclosure (Figure 1, line 2) with the
+case of internal separation (Figure 1, line 3).
+In terms of reﬂecting local culture, the Xiangshan Campus of China Academy of Art
+(Figure 1e) used curved plates to protect the corrugated roof [45], which clearly and directly
+expressed the winding mountain roads in traditional landscape paintings of areas south of
+
+--- PAGE 5 ---
+Appl. Sci. 2022, 12, 550 5 of 19
+the Yangtze River, and recycled local old bricks and tiles were used on the surface, which
+was an obvious symbol of local culture. In the stepped podium building of the Shenzhen
+Bay Super Headquarters Base C Tower (Figure 1i), curved surfaces create internal separation
+and then improve underground lighting, assist in ﬁltering pollutants in the environment,
+strengthen the benign interactions between curved surfaces and the environment, and
+generate a unique local terraced landscape overall based on curved surfaces.
+In terms of imitating natural imagery, the facade of the Qinhuangdao Anaya “Cloud
+Centre” (Figure 1f) building adopts ultra-white glass to construct curved surfaces, directly
+wrapping the building in the shape of clouds and creating the image of “a cloud ﬂoating
+in the forest”, which directly reﬂects the ﬂoating sense of the building. The Taichung
+Metropolitan Opera House (Figure 1j) creates a horizontal and vertical tubular space
+resembling a cave using 58 internal dividing curved plates (walls). With changes in lighting
+and natural light, visitors can feel as though they are in a cave and can hear different sounds
+in different locations [51,56,57], enhancing the interaction between people and the building.
+In terms of imitating humanity imagery, the Shenzhen Science and Technology Mu-
+seum (Figure 1g) adopts stainless-steel curved-plate enclosures of various colors to directly
+create an image of a “spaceship” sailing into the future, which is relevant to the contem-
+porary interest in unidentiﬁed ﬂying objects (UFOs) and contains future and high-tech
+humanity images. The b&B (Figure 1k) uses a curved surface of bricks and stones to
+integrate and divide the whole area and uses the purest embodiment technique to echo
+and distinguish the interactions between architectural space, landscape space, and nature
+in different proportions [52]. Because the b&B commemorated the former brick kiln factory
+and was rebuilt on this basis, it represents the Chinese people’s struggle in the 1970s and
+the corresponding human spirit of life.
+In terms of construction purposes, Harbin Polar Park (Figure 1h) directly creates a
+vivid image of the lovely white whale swimming by a white curved envelope, which
+naturally reminds people of polar scenery and strengthens the theme of the polar museum.
+In Beijing, the Playscape-Children’s Growth Centre (Figure 1l) aims to help children grow.
+A topographically designed curved hill system connects the main entrances and exits of
+each building, while two semi-outdoor circular theaters are arranged at the base of the hill.
+The whole site is covered by an undulating mountain formed by surfaces, through which
+children can interact with the building in a benign way to feel the changes in speed and
+mountain undulation, which helps children cognize their senses and integration.
+3. Acoustic Characteristics of Curved Plates
+In China, the acoustic characteristics of curved plates are mainly applied to improve
+the indoor acoustic environment of theaters. In view of the strong systematicity of these
+features, this section ﬁrst introduces the principle and then conducts a speciﬁc analysis
+based on the current development of theaters in China.
+3.1. Principle of Surface Acoustic Design
+Due to the different properties of sound waves at different scales, the propagation
+properties of acoustic waves should be considered when discussing the acoustic charac-
+teristics of curved plates. From the law of sound propagation in air, it can be seen that
+the wavelength is longer at low frequencies. Between 4 m and 5 m, waves show obvious
+diffraction characteristics when passing through some small-scale building elements or
+furniture (such as columns and chairs) and obvious reﬂection and diffusion characteristics
+when passing through large walls or ﬂoors [ 58]. At medium and high frequencies, the
+wavelength is short, which can produce diffusion and reﬂection effects on the surfaces of
+tiny elements. Since building elements have little inﬂuence on sound when sound waves
+diffract, this discussion will focus speciﬁcally on reﬂection and diffusion characteristics [58].
+However, curved plates have a great inﬂuence on the sound propagation path due to
+their geometric characteristics. On the same scale, using the characteristics of reﬂection
+and diffusion mentioned above [ 58], curved plates can be embodied as concave sound
+
+--- PAGE 6 ---
+Appl. Sci. 2022, 12, 550 6 of 19
+aggregation and convex sound diffusion in practical applications, with both applications
+presenting greater advantages than those of ﬂat plates [ 59]. Therefore, when it is necessary
+to plan and adjust the sound path, curved plates may be a good choice.
+The reﬂection of a sound source in a room mainly has three conditions: plane reﬂec-
+tion, concave reﬂection, and convex reﬂection. As shown in Figure 2a, plane reﬂection
+can produce a certain degree of diffusion, while a convex surface forms a more obvious
+diffusion [59]. Full diffusion in the hall can distribute sound energy uniformity, smoothly
+improving the full interior sound ﬁeld distribution of reverberation time attenuation, to
+ensure an appropriate early decay time, decrease the difference in sound level between the
+front and rear rows, and adjust the balance of clarity and fullness. It can also eliminate the
+possibility of quality defects, such as echoes and sound focusing acoustic, and suppress
+the acoustic feedback, which is very beneﬁcial to improve the sound quality of the hall.
+This effect is widely used in architectural acoustics. A concave surface produces sound
+focusing, which will form the virtual sound source S’ under certain circumstances. Energy
+is concentrated near the virtual sound source, resulting in insufﬁcient sound pressure at a
+distance and resulting in uneven sound energy density in the hall, thereby affecting the
+audio-visual experience. This situation should be avoided as much as possible in practical
+applications. However, sound focusing, to a certain extent, can compensate for the problem
+of insufﬁcient sound pressure in the back of an auditorium and improve the sound energy
+density in the back seating area by using sound focusing to balance the sound ﬁeld of the
+entire auditorium [60].
+Figure 2. (a) Three basic situations of sound wave reﬂection indoors. ( b) Concert hall sound diffuser
+group [61]. (c) Various forms of sound diffusers. Comparison of sound diffusion effects of triangular
+prism and semicylindrical diffusers: (d1) speciﬁc structure size, (d2) acoustic diffusion of triangular
+prisms, and (d3) acoustic diffusion of a semicylinder, where arrows indicate the direction in which
+sound waves are projected. Reﬂection effect of an incident plane wave in the local groove: ( e1) struc-
+ture schematic diagram, (e2) diagram of secondary-source radiation generated from independent
+grooves, and (e3) diagram of wavefront generated by multiple local secondary-source radiation [60],
+where the incident sound wave is not drawn and the asterisk indicates the secondary sound source.
+When a curved surface is applied in the acoustic design of theaters, to achieve a certain
+sound diffusion effect, different geometric shapes can be constructed on the surface of the
+sidewall, back wall, and ceiling of the theater according to the requirements of interior art,
+such as a semipillar (triangular, semicylindrical, etc.) and embossed details (Figure 2b,c).
+Triangles and semicylinders have simple structures and great diffusion effects and are
+
+--- PAGE 7 ---
+Appl. Sci. 2022, 12, 550 7 of 19
+widely used in the acoustic design of a theater. The effect of acoustic diffusion processing
+also depends on the size of the diffuser, and only when the size and appearance of the
+acoustic wave are diffused can the ideal diffusion effect be achieved. Therefore, Xiao [60]
+discussed the inﬂuence of the form and size of a diffuser on the diffusion effect, and
+research showed that the effect of a cylindrical diffuser is better than that of a triangular
+diffuser (Figure 2d). The diffusion effect of the diffuser increases with increasing sound
+frequency and diffuser size. Therefore, to ensure the diffusion of low-frequency sound,
+a diffuser should be of a certain size. Cylindrical diffusers have great advantages. If the
+size and shape design of a cylindrical diffuser are too simple, the reﬂection wavefront will
+interfere and affect sound diffusion. Therefore, to obtain the ideal diffusion effect over a
+wide frequency range, several diffusers of different sizes and shapes should be combined
+(Figure 2e).
+Currently, many concert halls design acoustic diffusion walls according to quadratic
+residue in number theory [ 62]. When a reﬂection surface is broken (i.e., by a relief) or
+has grooves of different depths (Figure 2(e1)), acoustic energy can be effectively diffused.
+The principle is that when a sound wave reaches a wall, the sound wave propagates into
+the groove and groove surface to generate reﬂections, forming a secondary sound source
+(Figure 2(e2)). The time difference between the two contact interfaces leads to reﬂected
+sound waves of different phases, forming an irregular wavefront (Figure 2(e3)), which are
+superimposed together into local nondirectional reﬂections, and this type of nondirectional
+reﬂection beneﬁts sound diffusion. On the whole, a large number of irregular concave
+and convex grooves form diffusion reﬂections of sound overall [ 63], which has better
+diffusion characteristics than conventional diffusers with general shapes and can obtain
+ideal diffusion effects over a wide frequency range [ 64]. Therefore, maximum length
+sequence (MLS) diffusers [65] and quadratic residue diffusers (QRDs) [66] were derived as
+supplements to architectural design. Overall structural designs of large sizes are combined
+with the undulation of the surface of the diffusion body to obtain a great sound diffusion
+effect [67], which is widely used in practical theater design. Therefore, the application of
+curved-surface acoustic characteristics is emphatically described in the following section
+based on typical domestic theaters.
+3.2. Curved Surfaces in Theater Acoustic Design
+The design of theaters has changed gradually with construction capacity. In the
+beginning, it was only possible to build square concert halls with small spans and simple
+shapes, but the heights of halls were increased due to the need for ventilation. The narrow
+and high shape resembled a shoebox, which is where the “shoe box-type concert hall”
+comes from [68]. With the improvement of architectural technology and the deepening
+of architectural acoustics studies, fan-type concert halls full of modern styles emerged,
+followed by unique and vineyard-type concert halls. In the process, changes in shape and
+acoustic requirements were compromised, and surfaces were gradually highlighted.
+The shoebox-type concert hall is equipped with an acoustic system within a square
+space. In the evolution from classical to modern, its walls have changed from the original
+ﬂannel carpets and exquisite reliefs to the modern curved surfaces. From empirical design to
+theoretical design, the reﬂection of a curved plate is used to greatly improve the distribution
+of sound ﬁelds. Since the shoe box-type concert hall itself has a great acoustic effect, most of
+the curved surface applications are as local ﬁne-tuning processing [69]. In China, the most
+typical cases are the Shanghai Grand Theater and Guilin Grand Theater. The parallel side
+design provides a great spreading environment for sound reverberation. At the same time,
+to improve the effect of sound diffusion, a convex-arc reﬂective surface is adopted in the
+front sidewall and ceiling of the halls, local sidewalls are serrated diffusers, while balconies
+and their fence plates are, respectively, wavy lines and serrated (Figure 3a,b). However,
+compared with the classical design of the Shanghai Grand Theater, Guilin Grand Theater
+also incorporates local cultural characteristics into the design of the sound diffusion group.
+The roof adopts the structural form of the top of a cave, and the whole theater adopts
+
+--- PAGE 8 ---
+Appl. Sci. 2022, 12, 550 8 of 19
+irregular natural streamline modeling, with locally uneven processing. On the side, the
+appearance of stalactites (Figure 3(b2)) is combined with the structural form of diffusers.
+The overall shape is irregular and wavy, and the local shape is similar to that of a stalactite.
+The concave and convex and thick and thin arrangements conform to the morphological
+rules of QRDs and MLS diffusers, respectively (Figure 3(b3)), meeting the requirements of
+the disordered arrangement of acoustic diffusers [70].
+Figure 3. (a) Shanghai Grand Theater Auditorium [71]. The main theater of Guilin Grand Theater [72]:
+(b1) sidewall appearance, (b2) stalactites, the prototype of sidewall, and ( b3) structural design of
+diffusers. Operatic Hall of Guangzhou Grand Theater [ 73]: ( c1) side and surrounding walls, and
+(c2) surface texture. (d) Grand Theater of Zhuhai Grand Theater [74]. (e) Symphony Hall of Xinghai
+Concert Hall [75].
+The fan-type theater conforms to the concept of modern architecture design, but due to
+its poor acoustic effect, it needs to seek help from the surface to improve the acoustics design
+in the development process, improve smooth transitions to be more natural, and decrease
+the sound ﬁeld darkness. With this series of local changes, the theater can signiﬁcantly
+improve the acoustic ﬁeld distribution and compensate for defects in natural modeling.
+For example, Guangzhou, Zhuhai Grand Theater (Figure 3c,d), which caters to the “pearl
+river stone” and “the sun moon scallop” [ 76,77], has a theater building modeled after a
+fan-type arrangement. To meet the acoustic requirements, the sound diffusion group is
+arranged in an arc shape at the top of the theater to achieve sound focusing to a certain
+extent, providing sound reﬂection to the rear balcony, which in turn provides sound
+reﬂection to the bottom pool seats, making up for the weak sound intensity at the back of
+the theater. Each independent sound diffuser is a convex surface, which locally performs
+sound diffusion and equalizes the sound energy density in the theater. Combined with
+the microstructures of surface materials and electroacoustic compensation, indoor acoustic
+designs can be effectively improved [78]. Compared with the Zhuhai Grand Theater, the
+side and surrounding walls of the Guangzhou Grand Theater are arranged in a zigzag
+shape (Figure 3c) to effectively avoid the impact of plane reﬂection on sound quality [79,80].
+The decorative surface of the whole theater adopts a “cat paw print” texture (Figure 3c),
+which avoids smooth surfaces, forming regular anti-acoustic wave arrays and a QRD anti-
+acoustic body [81], thus delivering shocking and nearly perfect effects, which are widely
+praised worldwide.
+To enhance the audio-visual experience, the design of overall architecture spaces in
+vineyard-type theaters has abandoned inherent appearance forms of a surface. In a surface-
+disordered appearance, it achieves agreement between the distribution of the sound ﬁeld
+
+--- PAGE 9 ---
+Appl. Sci. 2022, 12, 550 9 of 19
+and the whole building layout in audio-visual design. From overall appearance to the
+internal architectural layout, the building reﬂects the concept of diffusion everywhere,
+providing top audio-visual enjoyment. The Xinghai Concert Hall (Figure 3e) adopts
+a “vineyard-type” irregular space arrangement. A spherical section reﬂector is set on
+the top surface, and cone-shaped and arc-shaped directional reﬂectors are set on the
+periphery [82]. The entire hall consists of various arc diffusers. The acoustic optimization
+effect is remarkable, the direct sound is clear, enough reverberation is achieved, high
+frequencies are very balanced, and the acoustic ﬁeld distribution is uniform [70]. Without
+the aid of any sound ampliﬁers, the sound of the music played in the 1518 seats is almost
+the same (Figure 3b) [75], no matter the location of audience members. Built in 1988, it is
+still one of the most inﬂuential performance venues in China and one of the professional
+concert halls with the best sound in China [75].
+4. Optical Characteristics of Curved Plates
+As the famous architect Ieoh Ming Pei said, “Let the light do the design” [83]. Research
+of natural light and artiﬁcial light is very important in architectural design, and the former
+is more important—in addition to providing light, it also has a great impact on human
+physiology and psychology and can effectively save energy [84]. Therefore, this section
+mainly focuses on the design of natural lighting and takes the main structures and auxiliary
+elements in practical applications as objects to elaborate upon the optical characteristics
+of building curved plates. For the former, due to the large building volume, natural
+light sources are greatly affected by the shape, window layout, and other factors [ 85];
+thus, the effects are further subdivided and discussed as side, top, and top-side combined
+daylighting. For the latter, this section mainly introduces the reﬂector and Light duct
+lighting systems, which are two promising lighting facilities in China.
+4.1. Natural Lighting Design of the Main Structure
+4.1.1. Side Daylighting
+Side lighting of the main structure of a curved surface is mainly designed to optimize
+the layout of the plane, the essence of which is to use the curved surface to change the
+traditional angular layout of the building. There are two main purposes: one is to increase
+the contact surface between the building space and the outside world to obtain brighter
+light, and the other is to realize self-shading by blocking excessive light. For the ﬁrst
+purpose, take Lize SOHO (Figure 4a, designed by the Zaha Hadid team) as an example.
+By “twisting” the tower around the atrium by 45 ◦, a dislocated arrangement between
+ﬂoors is realized, with the bottom layer divided along the northeast and the top layer
+divided consistent with the street direction, allowing the central portion of each ﬂoor to
+enjoy natural light through the atrium (Figure 4(a2)) [86]. For the second purpose, curved
+surfaces are often applied to buildings in hot and arid areas, which is an application seldom
+seen in China at present. This section introduces Al Hamra Tower (Figure 4b) in the Kuwaiti
+Peninsula for a supplementary explanation. Al Hamra Tower utilizes the same layout
+method as Lize SOHO, with both using the technique of “reversal”, but unlike Lize SOHO’s
+simple overall (from bottom to top) reversal to a certain angle, it reverses the open part
+around the atrium and the reversal mode is given scientiﬁcally and accurately according to
+the dynamic variation of sunshine (Figure 4(b2)) [87]. The result is a successful response to
+the harsh desert climate, which may become an important design reference for areas such
+as Hainan in China.
+
+--- PAGE 10 ---
+Appl. Sci. 2022, 12, 550 10 of 19
+Figure 4. (a) Beijing Lize SOHO [88]: (a1) overall appearance and (a2) atrium. (b) Al Hamra Tower:
+(b1) overall appearance [89] and (b2) reverse design [90]. (c) Shenzhen Bao’an International Airport
+Terminal 3 [91]: (c1) lighting design and (c2) interior setting. (d) Shonan Christ Church [92]. (e) Harbin
+Grand Theater [93]. (f) London City Hall: (f1) overall appearance [94] and (f2) setback terrace design
+scheme [95].
+4.1.2. Top Daylighting
+Lighting design at the top of a curved main structure mainly concerns the skylight
+design, which mainly considers the scattering of natural light, that is, making it become
+softly scattered light. In practical applications, horizontal skylights and serrated skylights
+with special structures are used as models. The following is a detailed introduction of these
+two skylight lighting forms based on cases.
+Although horizontal skylight structures are simple and decoratively ﬂexible, special
+structures (or devices) are needed to provide light before scattering. Taking Terminal 3
+of Shenzhen Bao’an International Airport as an example, the designer implemented a
+special double-layered curved skin with dense honeycombed openings in its cladding,
+thus forming thousands of small hexagonal skylights. At the same time, a number of
+horizontal large skylights were set and embellished (Figure 4(c1)). As a result, natural
+light is ﬁrst reﬂected multiple times through the special double-layered structure and
+then converted into scattered light to uniformly illuminate the entire space through the
+horizontal skylight [ 96]. In addition, part of the building has two or three stories, and
+sunlight from the top of the space can provide direct illumination to meet the needs of
+natural lighting on the ground ﬂoor (Figure 4(c2)).
+Zigzag skylights can scatter light directly and effectively only due to their curved
+shape. They are seldom used in China but are relatively mature and widely used in
+neighboring Japan. Taking the Shonan Christian Church as an example, Takeshi Hosaka
+designed the overall shapes of six curved roofs, with partial gaps on both sides of each
+roof to provide natural sunlight (Figure 4d). These curved surface structures successfully
+adapt to local daylight changes throughout the day. In the morning and at noon, the space
+is dominated by soft diffuse light suitable for prayer, and in the afternoon and evening, the
+
+--- PAGE 11 ---
+Appl. Sci. 2022, 12, 550 11 of 19
+light pours in again. The walls are also deliberately set longitudinal grooves so that the
+curved beam top connection highlights and enhances the sense of light rhythm.
+4.1.3. Top-Side Combined Daylighting
+Buildings with a large curved surface often break the boundaries between the top and
+sides; thus, daylighting design needs to be directly optimized to improve the spatial optical
+effect and energy efﬁciency. The top side lighting design of the curved main structure
+uses a large area of the curved surface to form a whole external envelope structure from
+the sidewall and roof, which speciﬁcally manifests as an increase in the lighting window
+area or the formation of a self-shielding structure [ 97]. This study imitates the previous
+text and selects classic Chinese and foreign buildings (Harbin Grand Theater, Figure 4e;
+London City Hall, Figure 4f) for comparative analysis. To reduce the building area exposed
+to direct sunlight, both selected buildings are designed to tilt towards a certain direction in
+an irregular ellipsoid, but the differences between them are obvious. The former needed to
+consider dialogue and contact between two theater buildings and the integrity of a great
+large-scale special-shaped hyperbolic plate [98], rather than purely optical optimization
+of the surface design, which is a pity. The latter is based on accurate calculations of local
+solar angles and orbits and adopts the structural tilt 30◦ south and setback terrace design
+(Figure 4(f2)), which supplement each other. At high angles of the sun in the summer, the
+back form of the block structure guarantees that the rooms receive scattered light and avoid
+point-blank parallel light. When the sun angle is low in winter, the sun can precisely enter
+each ﬂoor, providing a stable top lighting source for the north facade of the building and
+improving the lighting of the building in winter, which shows a more ﬂexible and perfect
+method of natural lighting [95].
+4.2. Natural Lighting Design of Auxiliary Elements
+When the lighting design of the main structure is limited or the optical system of
+the completed building needs to be transformed, it is also possible to utilize the optical
+characteristics of the building auxiliary elements to design the lighting system by changing
+the light path.
+4.2.1. Curved-Plate Reﬂector
+The curved reﬂector is a simple natural lighting auxiliary element. Its design is rela-
+tively simple, and its cost is low. The basic design principle is to change the characteristics
+of the light path using the curved surface to adjust the reﬂection of incident light into the
+depth of the interior, improve illumination from far windows in the interior, improve the
+illumination uniformity of the entire interior, and effectively reduce direct glare generated
+by the lighting surface [99]. This design was widely used in early museums, such as The
+Nordic Art Museum in Denmark (Figure 5(a1)) and the Meet Foundation Museum in France
+(Figure 5(a2)). Arc-shaped reﬂectors are used to diffuse natural light entering through the
+skylight into the museum, which not only protects exhibits but also enables artwork to have
+better display effects. Subsequently, as a lighting improvement measure, arc reﬂectors were
+applied in lighting renovations of classrooms. In China, Xu et al. [100] chose classrooms
+in several universities in Beijing for lighting improvement research and concluded that
+the setting of arc reﬂectors must fully consider the constraints of the original classroom
+space and structure, especially for classrooms with protruding structural columns and
+longitudinal beams (Figure 5(a3)), which should be designed in combination with light
+path simulation.
+
+--- PAGE 12 ---
+Appl. Sci. 2022, 12, 550 12 of 19
+Figure 5. (a) Application of reﬂectors: ( a1) Nordic Art Museum, Denmark [ 101]; ( a2) The Meet
+Foundation Museum in France [101]; (a3) classrooms in a Chinese university [100]. (b) Light duct
+lighting system: (b1) tubular daylighting system (TDS) principle [102]; (b2) optical ﬁber daylighting
+system (OFDS) principle [103]; (b3) spectral analysis [104].
+4.2.2. Light Duct Lighting System
+As mentioned in Section 4.1.2, curved surface buildings that mainly rely on lighting
+from the top may lack effective natural lighting design in lower parts due to large height
+spaces or complex vertical structures. Therefore, a light duct lighting system represented
+by a tubular daylighting system (TDS) and an optical ﬁber daylighting system (OFDS) was
+developed. As shown in Figure 5(b1,b2), these two types of guided lighting systems mainly
+include three parts: the lighting area (I), transmission area (II), and diffuse reﬂection area
+(III) [105]. Among them, lighting areas and diffuse reﬂection areas are common between
+the two systems, and design research on lighting areas has developed rapidly in recent
+years [106], gradually developing from ﬁxed system to solar tracking systems and tracking
+algorithms is constantly improving [ 107]. The remaining transmission area reﬂects the
+difference between the two systems. The TDS transmission area directly uses aluminum or
+silver as a reﬂection ﬁlm material [ 108], which has a short transmission distance, but its
+advantage is that the construction technology is very low [109]. The OFDS, on the other
+hand, transmits light using ﬁber bundles [110] that can ﬂexibly provide various focusing
+multiples (100–10,000). The transmission distance is very long, even up to more than
+40 times that of the former, but the disadvantage is high technical difﬁculty [ 111]. As a
+result, the former is used in factories and gymnasiums, while the latter is used in ofﬁces
+and classrooms. For example, the gymnasium of the University of Science and Technology
+Beijing has adopted a TDS, and a total of 148 light tubes with a diameter of 530 mm are
+installed on the roof. With sufﬁcient sunlight, relying only on natural light can fully meet
+any requirements of students in classes and sports training [112]. In addition, according to
+spectral analysis (Figure 5(b3)), the TDS is very similar to natural light, while the OFDS
+can ﬁlter infrared light and process natural light into a cold light source, which is more
+conducive to reducing the cooling load of air conditioning.
+5. Future Directions
+By reviewing the application examples of curved surfaces in the ﬁeld of architecture,
+we display the unique aesthetic effect of the surface and the unique physical characteristics
+of the building. Based on real examples, we believe that with the development of the
+economy, science, and technology, combined with the function, technology, and image
+of curved plates, their ﬂexible form and unique mechanical properties will be better able
+to meet the expected performance in the various products, achieving unique functions
+and aesthetic appearances. These functions and effects of curved plates stem from the
+complexity of the surface itself. Therefore, although research on surfaces has made great
+achievements, as mentioned above, some related basic design theories and engineering
+application research still need to be systematically and deeply performed.
+
+--- PAGE 13 ---
+Appl. Sci. 2022, 12, 550 13 of 19
+5.1. Image Expression of Curved Plates
+First, as mentioned above, the role of curved surface elements in buildings is closely
+related to the image created; that is, load-bearing curved surface elements are often used
+in large (full) curved surface buildings, while non-load-bearing curved elements are often
+used in small (partial) curved surface buildings. Especially for the former, there should
+be a systematic and complete structural design and optimization process for the rational
+arrangement of curved surface elements and the overall mechanical characteristics. The
+development of geometrically adjustable curved sandwich plates (such as honeycomb
+plates [113] and beetle elytron plates [114]) and other elements will be able to better adapt
+to various curved surface construction projects by virtue of their lightweight and high-
+strength characteristics, achieving broad application prospects. In addition, in recent
+years, abnormal climate conditions (i.e., large typhoons) have frequently appeared, and
+because curved surface buildings in China are primarily large and medium public buildings,
+their safety should be tested with scale models using techniques such as wind tunnels
+(wind resistance) and shaking tables (earthquake resistance). Meanwhile, the mechanical
+properties of a structure are closely related to its material. Therefore, considering the
+coupling effect of structure and material to ensure the safety of curved surface buildings is
+the direction of future research.
+Second, with the development of cities and changes in people’s living modes, the living
+environment in the city is not only conﬁned to the interiors of buildings but also expands
+to broader urban public spaces. However, the lack of urban public activity spaces and the
+apathetic relationship between architecture and cities undoubtedly require architects to
+re-examine the relationship between architecture and the architectural community when
+engaged in architectural creation [115]. Therefore, it is more beneﬁcial to generalize and
+classify the surface forms of various architectural individuals systematically and extract
+their characteristics. A “surface library” can be formed for use in design by imitating the
+mechanical design parts library, which will beneﬁt popularization. At the same time, the
+application of surfaces is not conﬁned to individual buildings; thus, building communities
+in city areas should be considered, with transitional spaces between “big” and “small” and
+“high” and “low” buildings to make the spaces of tall buildings that are close to the ground
+nearer to the small scale and surrounding of buildings, providing humanized places [116].
+These will be research hotspots in the future.
+Third, through morphological bionics, we can obtain 3D spatial surfaces from the forms
+of animals and plants. For example, the surface of a beetle’s forewing has a lightweight and
+high strength, but the characteristics of its surface are still to be developed. Flowers are the
+representative of human favorites and beautiful plant imagery; thus, some beautiful natural
+petal surfaces, such as the use of petals, petals and stamens, petals and leaves, and even
+spatial geometric relationships between branches, can be ampliﬁed and used in buildings
+to obtain great bionic effects and form a green, ecological natural ﬂower-imitating surface
+of buildings.
+5.2. Acoustic Characteristics of Curved Plates
+First, sufﬁcient acoustic diffusion can improve the distribution of sound energy and
+sound ﬁelds inside theaters. The combination of curved diffusers with different sizes and
+curvatures combined with surface undulating structures will become a model (standard
+conﬁguration) of sound diffusion system design. At the same time, the design will continue
+to develop towards the direction of optimizing surfaces to meet acoustic and aesthetic
+needs. However, most existing research is based on actual engineering design veriﬁcation,
+and relevant theoretical and computer simulation (i.e., acoustic ﬁnite element simulation)
+research is still lacking. Therefore, for indoor acoustic effects, developing a mechanism and
+numerical calculation to optimize surfaces and improve indoor acoustic effects in theaters
+is one of the future development directions.
+Second, with the ﬂowering of stage performance forms, modern acoustic and electric
+technology is developing rapidly, especially sound source vocalization technology (such as
+
+--- PAGE 14 ---
+Appl. Sci. 2022, 12, 550 14 of 19
+directional vocalization) and innovative layout schemes are in the ascendance, which is
+bound to drive innovation in acoustic effect creation. For each new sound source system,
+the development of the corresponding complete set of acoustic characteristics of curved
+plates or structures will be a research hotspot closely related to the acoustic industry in
+the future.
+Third, architectural acoustics is not limited to the indoor acoustic design of theaters,
+and in fact, for most buildings, research on the partitioning of external noise is more
+urgent. At present, most newly built buildings in Chinese cities are high-rise structures,
+and because of the high population density, urban noise has become a problem that cannot
+be ignored. The characteristics of plane reﬂection and convex diffusion using curved plates
+are used to optimize building walls, roofs, and other envelope structures. This will become
+an important research direction in the future.
+5.3. Optical Characteristics of Curved Plates
+First, the natural light source is the sun, and its spatial position undergoes dynamic
+change relative to the earth. Compared with Chinese buildings, typical excellent curved
+surface buildings such as the Al Hamra tower and London City Hall ﬂexibly integrate the
+dynamic change characteristics of natural light into their designs, which not only creates a
+soft and comfortable lighting environment but also reduces energy consumption. Therefore,
+the excellent architectural design strategy of optical-mechanical analysis of natural light
+sources and optimization of building light environmental quality and energy consumption
+should be developed, which will lay a foundation for establishing corresponding universal
+and systematic methods in the near future.
+Second, zigzag skylights and curved reﬂectors have simple forms and are easy to
+use, and their improvement effects on architectural optics are remarkable, mainly because
+they make good use of their own curved surfaces. Therefore, maximizing these optical
+characteristics becomes a key focus. In fact, compared with the high requirement of optical
+testing accuracy in electronic chips and other ﬁelds, the required optical analysis accuracy in
+the construction ﬁeld (especially in practical engineering) is lower. The cost of experiments
+examining different surface forms and working conditions is not high. Therefore, the
+direction of future research will include examining various and even more complex surface
+forms, designing various conditions, and conducting experimental research to maximize
+the reﬂectivity, transmittance, absorptivity, and other optical properties of elements.
+Third, auxiliary elements such as optical guide systems have very distinct interdis-
+ciplinary characteristics, which are embodied in the creation of light-seeking and light-
+tracking algorithms and the design of materials such as lenses and optical ﬁber. With the
+upgrading of algorithms and the changing of materials, this auxiliary element will also
+undergo considerable development. Therefore, by developing the strengths of each similar
+discipline through proper integration, a lasting effect can be produced. This will also be a
+research hotspot in the future.
+6. Conclusions
+This review investigated the application of curved plates in the three aspects of image
+expression, acoustic characteristics, and optical characteristics with a focus on the Chinese
+architectural cases. The speciﬁc research results are as follows:
+(1) From the perspective of architectural image expression, a fresh classiﬁcation system
+for curved plates has been established in two dimensions of the design concept source
+and their role as building elements. This systematic classiﬁcation method can be used
+to guide the design of curved plates in buildings;
+(2) Based on the introduction to the principle of curved surface acoustic design, it focuses
+on the evolution of theater design form. Moreover, combined with the curved surface
+design cases of typical theaters in China, the curved surface acoustic characteristics in
+theaters are discussed;
+
+--- PAGE 15 ---
+Appl. Sci. 2022, 12, 550 15 of 19
+(3) The optical characteristics of the building are explained around the natural lighting
+design of the curved plates applied to the main structure of the building (side day-
+lighting, top daylighting, and top-side combined daylighting) and auxiliary elements
+(curved-plate reﬂector and light duct lighting system).
+Furthermore, on this basis, to develop curved plates and their applications in engi-
+neering more effectively and accurately, the following main future development directions
+are proposed:
+(1) In terms of architectural image expression, harsh climate conditions have increased
+in recent years. Future research will provide a better performance of curved surface
+building shapes on the basis of fully considering the coupling effect of structure and
+material.
+(2) In terms of architectural acoustics, research on the mechanism and numerical calcu-
+lation of curved diffuser systems with different sizes and curvatures is the focus of
+future research.
+(3) In terms of architectural optics, experimental research on various and complex curved
+plates and conditions and exploring their optimal optical characteristics will be an
+important development direction.
+Curved plates have a wide range of applications in Chinese architecture, and their
+applicability is expected to be broadened and optimized. This research has carefully
+summarized the applications of curved plates in image expression, acoustic characteristics,
+and optical characteristics using methods such as the establishment of a new classiﬁcation
+and case analysis. Moreover, the development directions described in this paper will also
+attract researchers engaged in curved plates research and engineering applications.
+Author Contributions: Conceptualization, Y.S. and J.C. (Jinxiang Chen); methodology, Y.S. and J.C.
+(Jinxiang Chen); investigation, J.C. (Jie Chen) and Z.W.; resources, J.C. (Jinxiang Chen); writing-
+review and editing, Z.W.; visualization, Y.S.; supervision, J.C. (Jinxiang Chen); funding acquisition,
+J.C. (Jinxiang Chen). All authors have read and agreed to the published version of the manuscript.
+Funding: This study was ﬁnancially supported by the National Natural Science Foundation of China
+(Grant No. 51875102).
+Institutional Review Board Statement: Not applicable.
+Informed Consent Statement: Not applicable.
+Data Availability Statement: Not applicable.
+Conﬂicts of Interest: The authors declare no conﬂict of interest.
+References
+1. Chen, J.X.; Song, Y.H.; Chen, J.S.; Du, S.C. Research progress of curved plates in China (I): Classiﬁcation and forming methods.
+Proc. Inst. Civ. Eng.-Struct. Build. 2021. [CrossRef]
+2. Zhou, Z.X.; Zhou, Q.Y.; Ren, Y.H. Current research and development trends of complex surface machining technology.J. Mech.
+Eng. 2010, 46, 105–113. (In Chinese) [CrossRef]
+3. Zuo, Y.H. Analysis on the application of curved surface in contemporary architectural design-taking Zaha Hadid’s “Plastic Flow”
+architectural surface as an example. Doors Windows 2017, 1, 144. (In Chinese)
+4. Xu, J.; Liu, F.; Zhao, H.S. From the dynamic composing to the overall design of non-linearity and ﬂuid style-interpreting the
+design vocabulary of Zaha Hadid’s two works for competition. Urban. Archit. 2008, 1, 76–77. (In Chinese)
+5. Zhang, Y. Inspiration from nature-bionic structure aesthetics. Chin. Overseas Archit. 2009, 8, 51–53. (In Chinese)
+6. Fang, H.Y.; Zhou, X.R.; Yuan, J.L. Bionic design in car styling. Art Educ. 2007, 9, 21. (In Chinese)
+7. Tian, H.Q.; Zhou, D.; Xu, P . Aerodynamic performance and streamlined head shape of train.China Railw. Sci. 2006, 27, 47–55.
+(In Chinese)
+8. Zhang, L.; Zhang, J.Y.; Li, T.; Zhang, Y.D. Multi-objective optimization design of the streamlined head shape of super high-speed
+trains. J. Mech. Eng. 2017, 53, 106–114. (In Chinese) [CrossRef]
+9. Tang, J.R.; Zhu, J.; Yu, J.X. Simulations on buckling characteristics of curving honeycomb.Mod. Def. Technol. 2016, 44, 186–193.
+(In Chinese)
+
+--- PAGE 16 ---
+Appl. Sci. 2022, 12, 550 16 of 19
+10. Pan, X. Test and analysis of the stability of curved plate under uniform axial load. China Sci. Technol. Inf. 2017, 11, 31–32.
+(In Chinese)
+11. Sun, W.M.; Tong, M.B.; Dong, D.K.; Li, X.X. Failure damage experiments of stiffened panels subjected to shear loading.Trans.
+Nanjing Univ. Astronaut. 2008, 40, 521–525. (In Chinese)
+12. Shun, S.X. Application and assessment of circular occlusal curve plate in teeth arrangement of complete denture. West China J.
+Stomatol. 1987, 5, 28–31. (In Chinese)
+13. Shun, S.X. Stomatologic Esthetics; Anhui Science and Technology Press: Hefei, China, 1994. (In Chinese)
+14. Shun, S.X.; Liu, Q.X.; Geng, Z.Y.; Guo, C.H. A comparative study of the clinical effect of the full-mouthed prosthetic round
+choreography panel drainage method IV , comparison of the grinding effect and the evaluation of clinical application.J. Clin.
+Stomatol. 1996, 12, 24–26. (In Chinese)
+15. Ren, L.Q.; Tong, J.; Li, J.Q.; Chen, B.C. Soil adhesion and biomimetics of soil-engaging elements: A review. J. Agric. Eng. Res. 2001,
+79, 239–263. [CrossRef]
+16. Salem, A.E.; Wang, H.; Gao, Y.; Zha, X.; Abdeen, M.A.; Zhang, G. Effect of biomimetic surface geometry, soil texture, and soil
+moisture content on the drag force of soil-touching parts. Appl. Sci. 2021, 11, 8927. [CrossRef]
+17. Zhang, J.B.; Tong, J.; Ma, Y.H. Design and experiment of bionic anti-drag subsoiler. Trans. Chin. Soc. Agric. Mach. 2014, 45,
+141–145. (In Chinese)
+18. Song, Y.H.; Lin, Q.Y.; Chen, J.X. Research progress of curved plates in China: Testing methods and mechanical properties.
+Structures 2021. under review.
+19. Kirchoff, G.R. Uber das Gleichgewicht und die Bewegung einer elastischen Scheibe. J. Reine Angew. Mathe. (Crelle’s J.) 1850, 40,
+51–88.
+20. Shen, Y.P .; He, F.B. The recent advance in research for Theory of Plates and Shells.Chin. J. Appl. Mech. 1988, 2, 3–18. (In Chinese)
+21. Brodetsky, S.P . Theory of plates and shells. Nature 1941, 148, 606. [CrossRef]
+22. Guo, R.X. Master of Mechanics: S.P . Timoshenko. Mech. Eng. 2016, 38, 462–464. (In Chinese)
+23. Wang, Z.M.; Dai, F.L.; Lv, M.S. Stability and vibration of laminated, Sandwiched and Stiffened Cylindrical Panels.Mech. Eng.
+1984, 4, 517–531. (In Chinese)
+24. Wang, D.M.; Guan, Z.X. An elastic plastic ﬁnite element analysis of cracked stiffened curved panel under biaxial stress. Acta
+Aeronaut. Astronaut. Sin. 1991, 12, 87–93. (In Chinese)
+25. Stott, J.A.K.; Denier, J.P . The stability of boundary layers on curved heated plates. ANZIAM J. 2002, 43, 333–358. [CrossRef]
+26. Deng, D.; Murakawa, H.; Liang, W. Prediction of welding distortion in a curved plate structure by means of elastic ﬁnite element
+method. J. Mater. Process. Technol. 2008, 203, 252–266. [CrossRef]
+27. Qin, Q.H.; Ai, W.L.; Zhang, J.X.; Wang, T.J. Study on the anti-explosion shock response of lightweight metal splints. In New
+Progress in Plastic Mechanics—Paper Collection of the 2011 National Conference on Plastic Mechanics; Chinese Institute of Mechanics,
+Peking University: Beijing, China, 2011. (In Chinese)
+28. Qin, Q.; Zhang, J.; Ai, W.; Wang, T.J. Study on resistance of lightweight sandwich curved plates with metal foam core to blast
+loadings. Chin. J. Solid Mech. 2017, 38, 391–399. (In Chinese)
+29. Ren, S.W.; Meng, H.; Xin, F.X.; Lu, T.J.; Ci, J.; Geng, L. Vibration analysis of simply supported curved sandwich panels with
+square honeycomb cores. J. Xi’an Jiaotong Univ. 2015, 49, 129–135. (In Chinese)
+30. Jolanta, D. Multi-objective optimizing curvilinear steel bar structures of hyperbolic paraboloid canopy roofs. Buildings 2020, 10,
+39. [CrossRef]
+31. Kim, J.H.; Park, D.H.; Kim, S.K.; Kim, M.S.; Lee, J.M. Experimental study and development of design formula for estimating the
+ultimate strength of curved plates. Appl. Sci. 2021, 11, 2379. [CrossRef]
+32. Mehdi, S.; Ricardo, A.S.; Jalal, J. Recent advances in the laser forming process: A review. Metals 2020, 10, 1472. [CrossRef]
+33. Ock, J.H. Testing as-built quality of free-form panels: Lessons learned from a case study and mock-up panel tests. Appl. Sci. 2021,
+11, 1439. [CrossRef]
+34. Jolanta, D. Rationalized Algorithmic-Aided Shaping a Responsive Curvilinear Steel Bar Structure.Buildings 2019, 9, 61. [CrossRef]
+35. Biao, H.; Gu, Y.G. The use of new technologies and materials in architectural design. Eng. Technol. 2015, 39, 52. (In Chinese)
+36. Zhu, T.W.; Bao, J.F. The subconscious of architecture-from concept to image. Environ. Archit. 2010, 5, 1–4. (In Chinese)
+37. Fang, S. On the integration of architectural design and regional culture. Sci. Technol. Innov. 2010, 14, 246–246. (In Chinese)
+38. Yang, Z. Ecological Conception in Architectural Creation. Master’s Thesis, Chongqing University, Chongqing, China, 2003.
+(In Chinese).
+39. Tian, Y.S.; Zhang, Y.E. Re-recognition of functionalism and the change of architectural design thinking mode.New Archit. 1997, 2,
+29–30. (In Chinese)
+40. Shi, Y.G. Research on the space of linear building elements. Architect 2009, 1, 83–86. (In Chinese)
+41. Wang, Y.L. A mall as a fairyland, a chinaware as a building-cultural exploration and analysis of Nanchang Wanda mall.Archit.
+Cult. 2017, 3, 32–36. (In Chinese)
+42. He, B.Q.; Xu, G.H. The development and expression of traditional auspicious culture in new era, architectural decoration of
+Nanchang Wanda mall program as an example. Art Des. 2015, 11, 126–127. (In Chinese)
+43. The International Horticultural Exposition 2021 Yangzhou. Available online: http://js.people.com.cn/GB/360446/362758/4006
+93/index.html (accessed on 22 November 2021). (In Chinese).
+
+--- PAGE 17 ---
+Appl. Sci. 2022, 12, 550 17 of 19
+44. Bridge Gallery: Shanghai Sanlian Bookstore Huangshan Taoyuan Store. Available online: https://www.archdaily.cn/cn/965531
+(accessed on 22 November 2021). (In Chinese).
+45. Bi, X.Q.; Zhou, Y. Architectural Symbiosis and Derivation: Re-observation of Xiang Shan Campus of China Academy of Arts.
+Archit. Cult. 2020, 9, 131–133. (In Chinese)
+46. Anaya’s “Cloud Centre” Scheme Was Exposed, the Cloud in the Sky. Available online: https://www.jianzhuj.cn/news/58263.
+html (accessed on 22 November 2021). (In Chinese).
+47. Shenzhen Science & Technology Museum. Available online: https://www.zaha-hadid.com/architecture/shenzhen-science-
+technology-museum (accessed on 22 November 2021). (In Chinese).
+48. Harbin’s Newly Added “Big Mac” Park, Costing 800 Million, Will Open on March 12. Available online: https://3g.163.com/dy/
+article/G40FIMT20544QKH3.html (accessed on 22 November 2021). (In Chinese).
+49. Tower C at Shenzhen Bay Super Headquarters Base. Available online: https://www.zaha-hadid.com/architecture/tower-c-at-
+shenzhen-bay-super-headquarters-base (accessed on 22 November 2021).
+50. The Most Complex Construction Project: Taichung Metropolitan Opera House, Toyo Ito. Available online: https://www.sohu.
+com/a/316252721_120052779 (accessed on 22 November 2021).
+51. Taichung City Government, Taichung Metropolitan Opera House. Archicreation; 2014; Volume 1, pp. 80–125. (In Chinese)
+52. Beijing Beigou Village Brick factory: The Only Rural Heritage Hotel in Beijing. Available online: https://neothinks.com/
+feiyipark/4415 (accessed on 22 November 2021).
+53. Beijing the Playscape-Children’s Growth Center. Available online: http://www.dinzd.com/works/waa01.html (accessed on 22
+November 2021).
+54. Berger, J.; Gericke, O.; Feix, J.; Sobek, W. Actively bent concrete shells. Struct. Concr. 2020, 21, 2282–2292. [CrossRef]
+55. Liu, J.B. Nonlinear Stability Analysis of Concrete Shell Structures. Master’s Thesis, China Academy of Building Research, Beijing,
+China 2017. (In Chinese).
+56. Wang, J.H.; Zhou, X.R. The practical application of bionic theory in architecture-Take the Metropolitan Opera in Taichung, Taiwan
+Province, as an example. Art Lit. Masses 2018, 24, 55. (In Chinese)
+57. Huang, Y. Formal Problem: Pure and mixed analysis on the Taichung metropolitan opera house design scheme. Architect 2014, 4,
+61–68. (In Chinese)
+58. Luo, S.Q. The Study on Acoustics Design of Spherical Indoor Space. Master’s Thesis, Hunan University, Changsha, China, 2006.
+(In Chinese).
+59. He, X.D. Emulational research on the reﬂection of several kinds of curve. Tech. Acoust. 2011, 30, 94–96. (In Chinese)
+60. Xiao, P .Y. Foundation of acoustics in theater architecture Medium. Pract. Video Audio Technol. 2003, 1, 84–87. (In Chinese)
+61. Xinghai Concert Hall. Available online: https://www.concerthall.com.cn/about/index1.php (accessed on 22 November 2021).
+62. Monazzam, M.R.; Nassiri, P . Performance of proﬁled vertical reﬂective parallel noise barriers with quadratic residue diffusers.
+Int. J. Environ. 2009, 3, 69–84.
+63. Shen, J.G. Acoustic phased source and the formation of acoustic beam. Prog. Geophys. 2004, 19, 191–200. (In Chinese)
+64. Lin, F.M.; Hong, P .; Lee, C. An experimental investigation into the sound-scattering performance of wooden diffusers with
+different structures. Appl. Acoust. 2010, 71, 68–78. [CrossRef]
+65. Schroeder, M.R. Diffuse sound reﬂection by maximum length sequences. J. Acoust. Soc. Am. 1975, 57, 149–150. [CrossRef]
+66. Schroeder, M.R. Binaural dissimilarity and optimum ceilings for concert halls: More lateral sound diffusion. J. Acoust. Soc. Am.
+1979, 65, 958–963. [CrossRef]
+67. Gao, H.C. The application of diffusion bodies. Int. Pro-Audio Lighting 2009, 1, 54–58. (In Chinese)
+68. Gang, Z. The changes and trends of the shape of the concert hall. Entertain. Technol. 2017, 12, 60–66. (In Chinese)
+69. Zhang, R. Measurement of Random Incidence Scattering Coefﬁcient of Common Diffusion Structures by Reverberation Chamber
+Method. Master’s Thesis, South China University of Technology, Guangzhou, China, 2012. (In Chinese).
+70. Zhang, Y.H. The Design and Research of Diffuser in Theater Based on Design Thinking in Theme Space ; Beijing University of Civil
+Engineering and Architecture: Beijing, China, 2013. (In Chinese)
+71. Shanghai Grand Theater. Available online: https://www .shgtheatre.com/facilities/shanghaidajuyuan (accessed on 22 November 2021).
+72. China International Performing Arts Fair Guangzhou 2017. Available online: https://www.sohu.com/a/209220685_802847
+(accessed on 22 November 2021). (In Chinese).
+73. Architectural Appreciation: Guangzhou Opera House. Available online: https://www.sj33.cn/architecture/jzsj/201103/27160
+.html (accessed on 22 November 2021). (In Chinese).
+74. The Story behind the Design of Zhuhai Grand Theater, the Only Grand Theater Built on an Island in China. Available online:
+https://new.qq.com/omn/20210602/20210602A0EERK00.html (accessed on 22 November 2021). (In Chinese).
+75. Xinghai Concert Hall. Available online: https://www.concerthall.com.cn/about/index4.php (accessed on 22 November 2021).
+(In Chinese).
+76. Feng, J.; Xu, H.H. Conversation about two stones beside the pearl river-On the technical design of Guangzhou Opera House. New
+Archit. 2006, 4, 42–44. (In Chinese)
+77. Zhu, S.L. The Sea Rises “Moonlight”-Zhuhai Grand Theater. Cities Towns Constr. Guangxi2017, 6, 88–93. (In Chinese)
+78. Xu, S.H. A Design Study of Theater Auditorium Based on CAAD. Master’s Thesis, Tsinghua University, Beijing, China, 2011.
+(In Chinese).
+
+--- PAGE 18 ---
+Appl. Sci. 2022, 12, 550 18 of 19
+79. Tan, Z.B.; Luo, Z.H. Relationship between opera house interior design and architectural acoustics. Archit. Tech. 2013, 5, 224–227.
+(In Chinese)
+80. Chen, X.P . New Views in Concert Hall Acoustics. Entertain. Technol. 2020, 169, 45–49. (In Chinese)
+81. Guangzhou Opera House. Available online: https://www.gzdjy.org (accessed on 22 November 2021).
+82. Xiang, D.Q.; Wang, Z.; Chen, J.J. Acoustic design of the symphony hall of Xinghai Concert Hall in Guangdong Province.
+Archicreation 2001, 4, 95–103. (In Chinese)
+83. Zhu, X.Y.; Jiang, B.; Bei, Y.M. A master architect who uses light to design. China Eng. Consult. 2018, 1, 72–83. (In Chinese)
+84. Gürlich, D.; Reber, A.; Biesinger, A. Ursula Eicker. Daylight performance of a translucent textile membrane roof with thermal
+insulation. Buildings 2018, 8, 118. [CrossRef]
+85. Guan, J.J. Application of Natural Light in Shaping Architectural Space. Master’s Thesis, Zhengzhou University, Zhengzhou,
+China, 2015. (In Chinese).
+86. Liu, C. Daylighting roof design and construction technology for Lize SOHO. China Build. Waterprooﬁng 2020, 432, 28–30. (In
+Chinese)
+87. Skidmore, Owings & Merrill. Alhamra Tower. Archicreation 2015, 2, 34–103. (In Chinese)
+88. SOHOCHINA. Available online: https://www.sohochina.com/project.aspx?projectid=12 (accessed on 22 November 2021).
+89. Al Hamra Tower. Available online: https://www.163.com/dy/media/T1493180213089.html (accessed on 22 November 2021).
+(In Chinese).
+90. Al Hamra Building-Structural Engineering. Available online: https://www.som.com/china/projects/al_hamra_tower_
+_structural_engineering (accessed on 22 November 2021). (In Chinese).
+91. Shenzhen Bao’an International Airport. Available online: https://fuksas.com/about/studio (accessed on 22 November 2021).
+92. Shonan Christ Church. Available online: https://www.hosakatakeshi.com/projects/shonan (accessed on 22 November 2021).
+93. Wei, D. The application of 3D technique in the design and construction of Harbin grand theater.Archit. Tech. 2017, 11, 112–118.
+(In Chinese)
+94. Top 12 Bionic Buildings in the World. Available online: https://www.163.com/news/article/4F48TGUG000125LI.html (accessed
+on 22 November 2021). (In Chinese).
+95. Cheng, L. Greater London Government Town Hall Building, London, United Kingdom. World Archit. 2002, 6, 30–33. (In Chinese)
+96. Yang, M.K.; Kang, K. Large space lighting energy saving design analysis for Shenzhen Bao’an International Airport Terminal.
+Electr. Technol. Intell. Build. 2013, 6, 52–56. (In Chinese)
+97. Zhang, J.Z. Research on Shape Optimization Design of Ofﬁce Buildings in Cold Areas Based on Natural Daylighting. Master’s
+Thesis, Harbin Institute of Technology, Harbin, China, 2017. (In Chinese).
+98. Zhao, C.Y. Design of special-shaped curved glass daylighting roof of Harbin grand theater.China Build. Waterprooﬁng 2017, 11,
+21–25. (In Chinese)
+99. Scartezzini, J.L.; Courret, G. Anidolic daylighting systems. Sol. Energy 2002, 73, 123–135. [CrossRef]
+100. Xu, C. Study on Lighting Design Optimization of Rectangular Plane Classroom with One Side Window in Colleges and
+Universities in Beijing. Master’s Thesis, Hebei University of Engineering, Handan, China, 2020. (In Chinese).
+101. Wang, Y.P . Application of Natural Light in Interior Space Design of Art Museum. Master’s Thesis, Southeast University, Nanjing,
+China, 2005. (In Chinese).
+102. The Magic Transparent Ball Lets You Bask Indoors. Available online: https://www.thepaper.cn/newsDetail_forward_9729594
+(accessed on 22 November 2021). (In Chinese).
+103. Application of Light Guiding Lighting Technology. Available online: https://mp.weixin.qq.com/s/G8v8r26TmQjjOYtI-SxcfQ
+(accessed on 22 November 2021). (In Chinese).
+104. Song, J.F.; Luo, G.; Li, L.; Tong, K.; Yang, Y.P .; Zhao, J. Application of heliostat in interior sunlight illumination for large buildings.
+Renew. Energ. 2018, 121, 19–27. [CrossRef]
+105. Ding, L.X.; Ou, X.F.; Lu, H.F.; Zhou, Z.G.; Yang, C.L.; Zeng, Y.G.; Yan, H.B. Application of light guides on building construction.
+Build. Energy Efﬁc. 2011, 1, 64–67. (In Chinese)
+106. Kim, J.T.; Kim, G. Overview and new developments in optical daylighting systems for building a healthy indoor environment.
+Build. Environ. 2010, 45, 256–2691. [CrossRef]
+107. Lee, C.Y.; Chou, P .C.; Chiang, C.; Lin, C.F. Sun tracking systems: A review.Sensors 2009, 9, 3875–3890. [CrossRef] [PubMed]
+108. Shao, G.X.; Zhang, Y. Discussion of natural lighting modes in buildings. Energy Conserv. 2010, 6, 32–35. (In Chinese)
+109. Wu, H.B.; Huang, K.; Wang, Y. Lighting energy saving measures of underground garage. Light Lighting 2018, 42, 44–46.
+(In Chinese)
+110. Song, J.F.; Yang, Y.P .; Hou, H.J.; Zhang, M.X. Conﬁguration of nature lighting system via ﬁbers and test of sunlight transmission.
+J. North China Electr. Power Univ. 2010, 6, 65–68. (In Chinese)
+111. Wang, L.L.; Zheng, Q.H.; Li, M. Designing and realization of the illuminating device based on optical ﬁber transmitting.J. Yunnan
+Norm. Univ. Nat. Sci. Ed. 2008, 28, 47–49. (In Chinese)
+112. Wu, Y.; Dai, D.C. Application of daylight light pipe system in the USTB gymnasium. China Illum. Eng. J. 2008, 19, 25–32.
+(In Chinese)
+113. Ma, Q.J.; Kuai, T.F.; Rejab, R.; Kumar, N.M.; Sahat, I.M. Effect of boundary factor and material property on single square
+honeycomb sandwich panel subjected to quasi-static compression loading. J. Mech. Eng. Sci. 2020, 14, 7348–7360. [CrossRef]
+
+--- PAGE 19 ---
+Appl. Sci. 2022, 12, 550 19 of 19
+114. Zhang, X.M.; Xie, J.; Chen, J.X.; Okabe, Y.J.; Pan, L.C.; Xu, M.Y. The beetle elytron plate: A lightweight, high-strength and buffering
+functional-structural bionic material. Sci. Rep. 2017, 7, 4440. [CrossRef] [PubMed]
+115. Ma, J. Investigating the uniﬁed environment of city and architecture. South Arch. 2004, a6, 54–55. (In Chinese)
+116. Bao, X.L. Large and small symbiosis-the relationship between large public buildings and surrounding small complexes. Urban
+Rural Dev. 2012, 16, 1–7. (In Chinese)

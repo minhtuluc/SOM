@@ -1,0 +1,713 @@
+--- PAGE 1 ---
+Buildings 2015, 5, 1070-1104; doi:10.3390/buildings5031070 
+ 
+buildings 
+ISSN 2075-5309 
+www.mdpi.com/journal/buildings/ 
+Review 
+Tall Buildings and Elevators: A Review of Recent  
+Technological Advances 
+Kheir Al-Kodmany 
+Department of Urban Planning and Policy, College of Urban Planning and Public Affairs, University 
+of Illinois at Chicago, Chicago, IL 60607, USA; E-Mail: profkheiralkodmanyuic@gmail.com 
+Academic Editor: Chimay J. Anumba 
+Received: 26 June 2015 / Accepted: 31 August 2015 / Published: 17 September 2015 
+ 
+Abstract: Efficient vertical mobility is a critic al component of tall building development 
+and construction. This paper i nvestigates recent advances in elevator technology and 
+examines their impact on tall building develo pment. It maps out, organizes, and collates 
+complex and scattered information on multiple aspects of elevator design, and presents them 
+in an accessible and non-technical discourse. Im portantly, the paper contextualizes recent 
+technological innovations by examining their imp lementations in recent major projects 
+including One World Trade Center in New York; Shanghai Tower in Shanghai; Burj Khalifa 
+in Dubai; Kingdom Tower in Jeddah, Saudi Arab ia; and the green retr ofit project of the 
+Empire State Building in New York. Furthe r, the paper discusses future vertical 
+transportation models including a vertical subway concept, a space lift, and electromagnetic 
+levitation technology. As these new technological advancements in elevator design empower 
+architects to create new forms and shapes of large-scale, mixed-use developments, this paper 
+concludes by highlighting the need for interdis ciplinary research in incorporating elevators 
+in skyscrapers. 
+Keywords: energy saving; efficiency; speed; long distances; comfort; safety; security 
+ 
+1. Introduction 
+When people think about the development of cities, rarely do they contemplate the critical role of 
+vertical transportation. Consider, however, that each day, more than 7 billion elevator journeys are taken 
+in tall buildings all over the world [1,2]. Efficient vertical transportation has the ability to limit or expand 
+OPEN ACCESS
+
+--- PAGE 2 ---
+Buildings 2015, 5 1071 
+ 
+ 
+our ability to build taller and tall er skyscrapers, and recent innovations  in elevator design promise to 
+significantly reduce energy consumption. 
+Antony Wood, 2014, a Professor of Architecture at the Illinois Institute of Technology (IIT) and  
+the Executive Director of the Council On Tall Buildings and Ur ban Habitats (CTBUH), explains that 
+advances in elevators over past 20 years are proba bly the greatest advances we have seen in tall  
+buildings [1]. Indeed, the race to build ever taller skyscrapers has sparked fierce competition among lift 
+manufacturers to build faster, more efficient, safe r, more comfortable and more economical elevators. 
+For example, elevators in the Kingdom Tower in Jeddah, Saudi Arabia, under construction, will reach a 
+height record of 660 m (2165 feet);  and elevators in CTF Finance Center in Guangzhou, China, under 
+construction, will travel with a speed record of 20 m/s (66 feet per second). 
+Daniel Levinson Wilk, a Professor of History at the Fashion Institute of Technology in New York 
+and a board member of the Elevator Museum in Qu eens, explains in an article, 2014, titled “How the 
+Elevator Transformed America” that the elevator is responsible for shaping modern life in ways that 
+most people simply don’t appreciate and that he would like people to be more conscious of the elevators 
+in their lives [3]. Professor Wilk is particularly “ disappointed with his fellow academics—people who 
+are supposed to be studying how the world works—for faili ng to consider just how much elevators  
+matter” [3]. 
+Similarly, Andreas Bernard’s research shows [4] how elevators have been responsible for reshaping 
+modern cities by concentrating large masses of peopl e and activities in smaller areas, creating vibrant 
+communities. Spatially speaking, the elevator’s ro le has been no less profound than that of the 
+automobile in transforming modern cities. While cars have facilitated horizontal spread of cities and 
+regions, encouraging sprawl and su burbia, elevators have enabled concentrating a large number of 
+people and human activities in a smaller footprint. New advances in elevator technologies are likely to 
+reshape cities further by enabling even taller buildings [2,3]. 
+In addition to highlighting the importance of elevat ors in the development of  our cities, this paper 
+aims to educate about the inters ection of green technologies with energy efficient elevators. New 
+innovations are leading to the intr oduction of energy efficient elevat ors that not only consume less 
+energy, but also produce clean energy. In this regard, the paper advocates for investment in innovative 
+research and development of “green” elevators. “Green” has become an emerging and dominant design 
+philosophy. With so many building products being market ed with a “green” angl e, this paper provides 
+useful information to help in making “green” choi ces when it comes to incorporating elevators in 
+skyscrapers [5–9]. Architects and arch itectural students may particularly  find this aspect of the paper 
+useful since it contains essential knowledge for incorporating elevators in tall buildings. 
+Third, this paper discusses the n eed for revisions to local buildi ng codes to allow and encourage 
+adoption of “green” elevators. Restrictive building codes in some countries, including the United States, 
+are often a barrier to employing innovative, emerging, elevator te chnologies. Governments should 
+consider financial incentives, perhaps in the form of tax credits, for the incorporation of green elevators 
+into future skyscrapers and the retrofitting of green elevators into older buildings. Authorities should 
+also encourage projects to pursue an efficiency-r ating system such as LEE D, BREAM, and ENERGY 
+STAR [10,11]. 
+To accomplish these goals, this research delves in to the recent technologi cal innovations of global 
+leaders of elevator manufacturers (e.g., KONE, Helsinki, Finland; Otis, Farmington, CT, USA; Mitsubishi,
+
+--- PAGE 3 ---
+Buildings 2015, 5 1072 
+ 
+ 
+Tokyo, Japan; Hitachi, Tokyo, Japan; and Thysse nKrupp, Essen, Germany). These companies are 
+producing and implementing premium elevators that  enjoy improved controls, hardware, and other 
+systems that not only use less energy but are also much more compact, efficient, and even generate 
+electricity that a building can use.  This study also builds on the work of many scholars who have been 
+active in elevator design and technology research [12–18]. 
+The paper follows a simple structure. First, it describes recent technological advancements in elevator 
+design. Next, it furnishes five deta iled case studies that  illustrate incorporating state-of-the-art 
+technologies in major skyscraper projects around the world including: One World Trade Center in New 
+York; Shanghai Tower in Shanghai; Burj Khalifa in Duba i; Kingdom Tower in Je ddah, Saudi Arabia; 
+and the green retrofit project of the Empire Stat e Building in New York. Th en, the paper discusses 
+technologies that focus on the passenger experi ence, including speed, co mfort, security, and 
+entertainment. Finally, it addresses future research and development on elevator design. 
+2. Recent Technological Developments 
+Much of the “green” agenda focuses on reduci ng energy consumption. Buildings consume about  
+40% of the world’s energy, and elevators account for 2%–10% of a building’s energy consumption. During 
+peak usage hours, elevators may utilize up to 40% of the building’s energy [19]. Glen Pederick, 2014, 
+explains that everyday there are more than 7 billi on elevator journeys taken in buildings all over the 
+world; and as such, energy-saving elevators will  reduce energy consumption significantly [20]. 
+Fortunately, new technologies and be st practices involving motors, regeneration converters, control 
+software, optimization of counterweights and cabin lighting can yield significant savings [20,21]. New 
+elevators provide efficiency gains of about 30–40 percent than buildings with older lifts [14]. Researcher 
+Patrick Bass writes of recent examples of ThyssenK rupp technologies that provide energy savings of 
+about 27% and space saving of about 30% [22]. Research on energy efficiency conducted by De Almeida 
+and colleagues has indicated that “considerable technical efficiency potentials exist for elevators (more 
+than 60%) ” [23]. They write “ By improving the energy efficiency  in existing and new equipment, 
+elevators and escalators can contribute to current energy and climate targets in Europe.” Quantitative 
+studies on energy consumption of ne wer and older elevator technologi es are now bei ng conducted to 
+assess the value of the new technologies. In this regards, ISO 25745-2:2015 standards are used to help 
+to estimate energy consumption. These standards provide measured values and calculations on an annual 
+basis for different types of elevators and present the data according to different energy classification 
+systems for new, existing, and modernized elevators. 
+However, research by De Almeida et al . explains that lack of aw areness of “green” elevator 
+technologies has impeded the full implementation of these technologies. This paper serves to respond to 
+this gap and educate architects and developers on how to harness the power of these new technologies. 
+For simplicity, new elevator technologies are discussed within two categories: energy-efficient hardware 
+(e.g., AC power, machine-room-less t echnology, regenerative drives, elevator ropes, TWIN systems, 
+double deck elevators, and LED lighting); and energy- efficient software (e.g., destination dispatching 
+systems, people flow solutions, and standby solutions ). Other technologies related to elevators are 
+discussed in the subsequent section. In order to provide development continuity, the discussion starts by
+
+--- PAGE 4 ---
+Buildings 2015, 5 1073 
+ 
+ 
+briefly mentioning earlier energy-efficient innovations  and then moves quickly to the most recent  
+ones [8,12,23]. 
+2.1. Energy-Efficient Hardware 
+2.1.1. AC and DC Motors 
+One of the significant advances in elevator technology has been from the replacement of conventional 
+brushed DC (direct current) motors with more effi cient AC (alternating current) motors. Before the 
+1990s, elevator systems relied on DC motors because  it was easier to contro l elevator acceleration, 
+deceleration, and stopping with this form of power. As a result, AC power typically was restricted to 
+freight elevators, where comfort and speed are not as critical as in passenger elevators. By the late 1990s, 
+however, more elevators had moved to AC mach ines because motor controller technology had  
+advanced enough so that it coul d regulate AC power, enabling sm ooth stopping, accel eration, and 
+deceleration [9,12,24]. 
+2.1.2. Geared and Gearless Motors 
+High-rise buildings typically employ geared or gearless traction elevators capable of high or variable 
+speed operation. In geared machines, the electric traction motor drives a reduction gearbox whose output 
+turns a sheave over which the rope passes between the car and the counterweights. In contrast, in gearless 
+elevators, the drive sheave is dire ctly connected to the motor, thereby eliminating gear-train energy 
+losses. Therefore, a major advantage of gearless motors is they save about 25 percent more energy than 
+geared motors. Gearless motors also run faster and enjoy greater longevity because they feature higher 
+torque and run at lower RPMs. The major disadvant age of gearless elevators is cost; materials, 
+installation, and maintenance are gene rally more expensive than geared elevators. In spite of the cost, 
+more elevators today use AC, gearless motor machin es because they are more efficient and last  
+longer [12,25]. 
+2.1.3. Machine-Room-Less (MRL) Technology 
+Introduced in the mid-1990s, machine-room-less (MRL) technology was one of the biggest advances 
+in elevator design since they went electric a centu ry before. Manufacturers redesigned the motors and 
+all other equipment normally housed in a machine room to fit into the hoistway, eliminating the need to 
+build a machine room. Earlier, elevator equipment was so massive that a dedicated machine room (about 
+8 feet tall or greater) was required, usually placed above the hoistway atop a building’s roof. The machine 
+room was costly because it needed to support hea vy machinery (Figure 1). Today, MRL elevators are 
+increasingly common [14,26]. The MRL system beco mes even more energy efficient when it is 
+combined with regenerative drives [14,26].
+
+--- PAGE 5 ---
+Buildings 2015, 5 1074 
+ 
+ 
+ 
+Figure 1. Gearless Machine-Roomless Revolution. Note space saving factor as technology 
+advances. This increases usable spaces, which is crucially important in skyscrapers. (Source: 
+http://www.otisworldwide.com). 
+2.1.4. Regenerative Drives 
+Regenerative drives are another remarkable adva ncement in energy-efficient elevator technology, 
+providing the ability to recycle energy rather th an waste it as heat. They work by capturing and 
+converting the energy used from braking to maintain  the elevators speed. More  specifically, traction 
+elevators use a counterweight to balance the weight of the elevator car and passengers. The counterweight 
+is sized in an optimal way, approximately to a car  loaded to 40%–50% of capacity. Hypothetically, if 
+the counterweight is too heavy or too light, then the elevator will overwork the motor and the braking 
+system. Instead, a middle weight is effective at leveling energy use in bot h up and down directions. 
+When the elevator car is loaded less or more than the 50 percent capacity (traveling up cars are light, or 
+traveling down cars are heavy) the elevator applies brakes to maintain their rated speed. Braking is 
+provided by allowing the AC motor to operate as a generator, converting mechanical energy to electrical 
+energy which is dissipated as heat by special heat resistors. The regenerative drive captures that energy 
+and channels it back to the building or the city power grid [15,16]. 
+Hughes [27], explains that the regenerative driv e can harness and save energy in multiple ways 
+including (Figure 2): 
+ When the elevator slows down, it applies brakes and energy is created. In a conventional elevator 
+system, that energy is dissipated as heat through a heat resister. The regenerative drive harnesses 
+that energy. 
+ Whenever an empty or lightly loaded elevator go es up, the elevator applies brakes to maintain 
+the rated speed. As is the case of slowing down, th at energy is usually lost but the regenerative 
+drive harnesses it. Further, when an empty or a lightly loaded elevator goes up, the motor spins 
+but the elevator’s counterweight does most of the work. The rege nerative drive harnesses that 
+spinning energy by transforming mechanical power into electrical power. 
+ When a heavy elevator goes down, it applies brakes to maintain the desired speed. In a conventional 
+system, the energy created by the braking system is  lost. The regenerative drive harnesses that
+
+--- PAGE 6 ---
+Buildings 2015, 5 1075 
+ 
+ 
+energy. Further, when a heavy elevator goes down, the motor spins but gravity does most of the 
+work. The regenerative drive agai n harnesses that spinning ener gy by transforming mechanical 
+power into electrical power. 
+ There is an additional energy savings that result s from eliminating the need to cool equipment 
+that gets exposed to excess heat generated by conventional motors. 
+ By design, regenerative drives use less energy th an non-regenerative drives because they are 
+much smaller, compact, and more efficient. 
+ When a heavily-loaded elevator goes down, it applies brakes to maintain the desired speed. In a 
+conventional system, the energy created by the br aking system is lost. The regenerative drive 
+harnesses that energy. Further, when a heavily-loaded elevator goes down, the motor spins but 
+gravity does most of the work. The regenerativ e drive again harnesses that spinning energy by 
+transforming mechanical power into electrical power. 
+ When an empty or lightly loaded  elevator goes up, the elevator applies brakes to maintain the 
+rated speed. That energy is lost in conventional elevators but the regenerative drive harnesses it. 
+Further, when an empty or a lightly loaded elev ator goes up, the motor sp ins but the elevator’s 
+counterweight does most of the work. The regene rative drive harnesses that spinning energy by 
+transforming mechanical power into electrical power. (Source: http://www.otisworldwide.com). 
+ 
+Figure 2. The regenerative drive system. 
+Over time these small amounts of harnessed and save d power on a daily basis add up to significant 
+energy savings. Generally, a regenerative drive can reduce energy consumption between 20% and 40%. The 
+ultimate amount of energy savings depends on several variables including: length of trips, frequency and 
+pattern of use, and age of equipment [28]. Overall, the longer the traveled distances and the greater the 
+number of trips result in the greater generated energy (Figure 3).
+
+--- PAGE 7 ---
+Buildings 2015, 5 1076 
+ 
+ 
+ 
+Figure 3. A comparison of energy consumptions among different elevator systems. (Source: 
+http://www.otisworldwide.com). 
+2.1.5. Elevator Rope 
+The elevator rope is an essential component of traction elevators because it connects the elevator 
+engine with the cab, sheaves, and counterweight. C onventionally, ropes are made of steel, which is 
+strong enough to hold cabins. Howeve r, in supertall and megatall build ings, as these r opes get longer, 
+they get extremely heavy—the rope weight increases exponentially with height. In very tall buildings, 
+ropes may stretch for too long, adding dozens of tons of additional weight that can result in the rope 
+breaking or snapping. In very tall buildings, almost 70% of the elevator’s weight is attributed to the cable 
+itself, and when the rope gets too long it cannot support its own weight [29]. 
+Johannes de Jong, Head of Technology at KONE, 2014, expl ains that the total ro pe’s weight for an 
+elevator with a rated load of 2000 kilograms at a travel distance of 500 m can be about 27,000 kg. This 
+weight needs to be accelerated and decelerated, and starting currents and energy consumption grows fast 
+with the increase in height ([29], p. 822). De Jong further explains that wh en a 50–70 ton rope moves 
+just 21 passengers, the long-term financial and ecological values of  these systems are questionable. 
+Another significant problem with very long cables is that during strong winds, they over sway and vibrate 
+like guitar strings.” Consequently, long cables cause damage to the shaft and to themselves. For example, 
+in the former World Trade Center Twin Towers, the elevators’ cables swung back and forth in the 
+building, and over the decades, their movements resulted in wearing deep holes in the shaft walls [17,30]. 
+In response to these problems, elevator companies have been working on improving cable capabilities. 
+For example, Schindler has invented the aramid fi ber rope, which is stronge r and lighter than the 
+conventional steel rope. Similarly, Otis has designed compact Gen2 lifts that replace the steel rope with 
+a band of ultra-thin cables encapsulated in a polyurethane sheath. According to Otis, the new belt system 
+is stronger and enjoys greater longe vity than their original steel cables (Figure 4). In the same manner, 
+Mitsubishi has manufactured a stronger, denser rope that incorpor ates concentric-layered steel wire. 
+These stronger and lighter ropes require less energy to move and transport el evator cabs, leading to 
+significant power savings.
+
+--- PAGE 8 ---
+Buildings 2015, 5 1077 
+ 
+ 
+ 
+Figure 4. Diagram of OTIS GeN2 Lift. (Source: http://www.otisworldwide.com). 
+However, the most significant breakthrough came recently from KONE. The “UltraRope” is comprised 
+of a carbon-fiber core and a unique high-friction coating, making it extremely light and enabling cars to 
+travel up to 1000 m (3280 feet). This is double the current maximum distance of 500 m (1640 feet) that 
+cars can travel. Johannes de Jong explains “At a travel of 500 m the weight of the UltraRope is only 10% 
+of the weight of steel ropes. This means that rope weight of a 2000-kilogram elevator traveling 500 m is 
+only about 2500 kilograms with Ultr aRope, compared with  27000 kilograms with ultra-high strength 
+steel ropes. The 90% reduction in rope mass also reduces the total moving masses by no less than  
+45%” ([29], p. 822–823). Further, in the case of maintenance and repair, the lighter UltraRope would require 
+much less time for replacement than regular ropes, reducing downtime considerably. This large decrease 
+in weight also reduces the energy needed in the acceleration and deceleration phases, resulting in about 
+15% energy reduction. According to Antony Wood, in summary, once the rope weight is reduced, the 
+whole elevator system becomes more efficient [1]. 
+This technological advancement is, referred to by Johannes de Jong as “t he biggest change in 
+elevators since 1853.” These carbon-fiber ropes are exciting to  architects and developers as they may 
+pave the path for a new generation of ever-taller buildings, even making Frank Lloyd Wright’s one-mile 
+tower (Illinois Tower) proposal technologically quite feasible [30–32]. This also implies that the 828 m 
+(2728 feet) Burj Khalifa in Dubai, in which the longest elevator travels a distance of 504 m (1654 feet), 
+will not remain the world’s tallest building for very long. Antony Wood explains:
+
+--- PAGE 9 ---
+Buildings 2015, 5 1078 
+ 
+ 
+“This is finally a breakthrough on one of the “holy gr ail” limiting factors of tall buildings—that is, 
+the height to which a single elevator could operate  before the weight of the steel rope becomes 
+unsupportable over that height—so it is not an exaggeration to say that this is revolutionary. However, 
+it is not just the enablement of greater height that is beneficial—the gr eater energy and material 
+efficiencies are equally important” [32]. 
+According to KONE, the UltraRope makes sense in buildings 200 m or taller. The UltraRope will be 
+implemented in the one-kilometer Kingdom Tower in Jeddah, Saudi Arabia, under construction (See 
+Case Studies Section). 
+2.1.6. The TWIN System 
+Germany-head quartered ThyssenK rupp, jointly with Eros Elevator s & Escalators, has developed  
+a TWIN-system for high-rise buildings. The advantage of the TWIN is that two cabs run independently 
+in a single shaft. The system keep s a safe distance between the two elevators (upper and lower cabins) 
+that are running on top of each other [33,34]. The TWIN  system basically provides savings in space as 
+it cuts the number of shafts need ed by one-third, compared to conven tional elevators. Glen Pederick 
+explains that the overall floor area savings from in stalling two less elevator shafts and a smaller lobby 
+on each floor of a 31-story building is more than 830 m 2, which is equivalent to an area of 20 hotel  
+rooms [35]. 
+In addition to freeing useful space, the TWIN syst em reduces required building materials for shafts, 
+and hence reduces costs. There is also one control machine for both elevators in the same shaft, leading 
+to additional savings on space and energy. Through a comp uterized system, it also optimizes the travel 
+of both cabins in assigning the most efficient destinations for passengers, providing efficient service that 
+minimizes wait time and provides fewer stops and empty trips. This leads to additional energy savings. 
+TWIN cars can travel in the shaft up to 7 m/s (23 feet/s) and travel down about 4 m/s (13 feet/s). When 
+the TWIN system is applied, it is often mixed with  non-TWIN lifts. The latter  serves passengers who 
+want to travel directly, for example, from the lowest floor to the top floor and vice versa [34]. 
+2.1.7. Double Deck Elevators 
+Double Deck elevators are two cabs tall, where one  cab serves even-numbered floors and the other 
+serves odd-numbered floors, resulti ng in reducing the total number of  needed elevators. Johannes de 
+Jong explains that “a 52-story office building, which earlier would have needed 24 single deck cars in 
+three zones, can now be designed using only two zones with a total of only 13 Double Decker elevators, 
+reducing the required core by no less than 11 hoistways” ([28], p.1). Double Deck elevators can reduce 
+a building’s overall energy usage by reducing the number of stops and even the total number of elevators 
+required when used with destination dispatch controls. As skyscrapers are getting higher, reducing the 
+number of needed elevators becomes more importan t because they eat up valuable interior space on 
+every floor [35]. This is more critical in upper floors where floor size gets smaller. In general, space-saving 
+elevator design is important because in high-rises elevators occupy more space than any other services. 
+Above 60 floors, arrangements of  Double Deck elevators and sky lobbies could be useful. Also, 
+Double Deck elevators are most useful for shuttle a pplications in very tall buildings. However, the 
+Double Deck elevators also suffer from some operati onal challenges. For example, for local service,
+
+--- PAGE 10 ---
+Buildings 2015, 5 1079 
+ 
+ 
+Double Deck elevators must load  and unload two decks simultane ously. In addition, Double Deck 
+elevators require stairs or escalators in the main lobby so that passengers can move between the lower 
+and upper level lobbies to get to their destination floor [36]. Cons equently, Double Deck elevators 
+became less popular because of passengers’ dissatisfacti on with having to transf er levels at the main 
+lobby and due to non-coincident stops. In response, Klan et al. [36], de Jong and Pederick indicate that 
+when Double Deck elevators are combined with De stination Dispatching Systems (See Section 2.2.1), 
+these problems are mitigated substantially. Knowing each passenger’s destination enables the system to 
+allocate passengers to elevator d ecks and cars strategically, allowing pa ssengers to catch their elevator 
+service from either the upper or the lower lobby, improving the overall performance of the service and 
+reducing non-coincident stops [35,37]. 
+2.1.8. LED Lighting 
+Robert Boog explains that energy efficient LED cab lights within an elevator car and their adjustment 
+to movement detectors are one of the main contri butors toward efficient power consumption in a 
+building. LEDs (light-emitting diodes) save substantial energy for they require less power than incandescent, 
+halogen, and fluorescent lamps. LED also emits less h eat, resulting in less energy needed to cool the 
+cab. LED lighting is currently utilized in many  new buildings. Additionally, building owners are 
+replacing traditional elevator lighting systems with LED lighting [38]. 
+2.2. Energy-Efficient Software 
+New elevator control software allows for the conducting of elevator traffic studies, which inform how 
+an elevator’s cycle affects its energy use. By obse rving and studying the irregul ar nature of elevator 
+operation, number of floors traveled, periods of peak load, and low-lo ad and empty trips, researchers 
+can create energy consumption models  that help to develop efficien t control strategies and make 
+recommendations for best management. 
+2.2.1. Destination Dispatching Systems 
+In a conventional call system, the users push up and down buttons, and elevators answer  
+the call. This system works fine in buildings that have low “vertical ridershi p” and do not experience 
+“rush hour” traffic. In heavy traffic, lots of buttons are pushed that will result in lots of elevator stops, 
+increasing travel and wait time. Johannes de Jong explains that in a high speed elevator, say with a speed 
+of 6 m per second, each stop may require as much as 10–13 s [29]. 
+To address this problem, elevator  designers have invented the Destination Dispatching System 
+(DDS). It was first introduced in the 1990s follo wing the surge of increase d microprocessor capacity 
+during the 1980s. A DDS is an optimization technique used for multi-elevator installations, which groups 
+passengers for the same destinations into the same elevators. In real-time, the system analyzes input data 
+from passengers and efficiently groups their destinations, resulting in decreasing the number of stops in 
+every elevator’s trip. Upon entering a destination by using keypads or touch screens on the Destination 
+Operation Panel (DOP), usually placed strategically in the lobby, the system quickly signals and directs 
+each passenger to the assigned elevator to board (Figure 5).
+
+--- PAGE 11 ---
+Buildings 2015, 5 1080 
+ 
+ 
+ 
+Figure 5.  Conventional ( top) versus destination dispatching system ( bottom). In 
+conventional systems, passengers press an up-or-down call button and wait. Then the crowd 
+board the first arriving car, jostle to select their destination and stop at every floor selected. 
+With the latter system, passengers input their destinations prior to entering the car using 
+keypads or touch-screens strate gically placed in th e lobby. The system instantly directs  
+each passenger to a car specifically assigned to his or her requested floor. Once in the 
+elevator car, it automatically takes the pa ssenger to the destination floor. (Source: 
+http://www.ThyssenKrupp.com). 
+DDS Benefits 
+James Fortune explains that the DDS provides important benefits including decreasing energy 
+consumption, reducing waiting time, and minimizing crowding and congestion in the building lobbies 
+and hallways. DDS’ manufacturers cl aim that the average traveling time can be reduced by about  
+30 percent. Katherine Rosman indicates that the average wait time for the elevator in a typical 16-floor 
+building with a dispatch system is 13 s, while the average wait time for the elevator in the same building 
+with a conventional system is 138 s [37]. 
+In addition to saving time, the system eases pedestrian traffic flow since each passenger heads directly 
+to a specific elevator, eliminating the need to ru sh to every arriving elevator, a common behavior 
+exhibited by passengers. The system also improves accessibility, as a mobility-impaired passenger can 
+move to his or her designated car  in advance. The DDS is mostly appreciated during elevators’ “rush 
+hours”, usually experienced in the morning and lunc htime [18]. Due to increased efficiencies in  
+handling a large number of people, DDS reduces the required number of elevator s. It also decreases 
+wear-and-tear factor because elevators make fewer stops [39,40].
+
+--- PAGE 12 ---
+Buildings 2015, 5 1081 
+ 
+ 
+DDS Implementations 
+The way of using the DDS could lead to different levels of energy saving. For example, if the system 
+has a passenger wait, say, an extra 15 s to get in an elevator that is already in transit, rather than 
+immediately sending another elevator , it should save energy without inordinately affecting passenger 
+service. Some systems also reduce elevator speed during low traffic times by about ten percent. That 
+also will save energy without substantially affecti ng the service [39]. Another management strategy is 
+related to switching the DDS mode from single to mu ltiple destinations for optimizing performance in 
+rush hours. That is, the DDS can assign a single elevator  that travels to a range of destinations such as 
+floor seven through floor nine, while assigning another elevator to destinations that range from floor ten 
+through floor twelve, for example. 
+The DDS can be implemented as “full configuration” or “hybrid configuration”. In the “full configuration” 
+scenario, destination hall panels are installed on all floors. In contrast, in the “hybrid configuration” case, 
+the destination hall pane ls are installed only on the busiest fl oors (mainly the ground or lobby floor), 
+while the other floors have conventional up and down cal l buttons. This is partic ularly beneficial to 
+improve traffic flow leaving from the busiest floors, and is especially useful in buildings with heavy up 
+peak traffic [39]. 
+One problem with dispatching systems is that they  do not differentiate a group of passengers from  
+a single passenger. This could potentially lead to an elevator stopping to pick up more passengers than 
+the elevator actually has capacity for, creating delays for other passengers. This situation is handled by 
+two solutions: providing a load va ne sensor on the elev ator or supplying a gr oup function button on  
+the keypad. The load vane tells the elevator controller that there is a high load in car and doesn’t stop at 
+other floors until the load is low enough to pick up more passengers. The group function button asks for 
+how many passengers are going to a floor, and then the system sends the correct number of elevators to 
+that floor. 
+DDS and Security 
+In today’s world, ensuring security in skyscraper s is exceedingly important. In this regard, the DDS 
+can function as a secondary ring of security for buildings. For example, the DDS can help restrict access 
+to certain floors by employing electronic devices th at carry personal information. When scanned upon 
+entering a building, the keycard integr ates with the elevator dispatch  system and can be set to call 
+elevators that go directly to the floor for which the cardholder has clearance. In the same manner, if a 
+visitor or tenant enters a location that requires a s ecurity clearance, the kios k will prompt the user for 
+security approval. Identifying de vices come in many forms including keycards, RFID cards, infrared 
+beams, key fobs, badges, PIN codes, key tags, and even watches. The card reading system also solve the 
+problem of having one person press the elevator bu tton multiple times, making the system think that 
+there are multiple people waiting for the elevator; and hence, it may allocate an empty car to serve a 
+single person [39]. 
+DDS and Other Applications 
+Some systems use the card reader to alert the elevat or to special needs. For example, a passenger  
+who has trouble walking could be assigned to a closer elevator, or the doors could be held open longer.
+
+--- PAGE 13 ---
+Buildings 2015, 5 1082 
+ 
+ 
+If someone uses a wheelchair, fewer people could be a ssigned to the elevator to be sure that there is 
+enough space. If someone is blind, a recording could speak the elevator  letter or number. An elevator 
+system could even be integrated into a building’s heating and cooli ng system so the temperature could 
+be adjusted when people arrive in the morning and leave in the evening. DDS can also play a role when 
+construction or renovation work is being performed. Facility executives could set keycards to access 
+only the floors under construction for any long-term cont ractors, while locking out  access to floors of 
+the rest of the building [26]. 
+2.2.2. People Flow Solutions 
+Similar to the DDS, People Flow Solutions are designed to smooth people flow and manage demand 
+on elevators but mainly in extreme cases. This is illustrated in the case of the Abraj Al Bait Hotel 
+Complex in Makkah, Saudi Arabia. The complex comprises seven towers including the tallest, the Clock 
+Royal Tower that reaches a height of 601 m (1972 feet) with 120 floors, and a 15-story podium. It is 
+situated in close proximity to the Masjid Al Haram, the holiest mosque in the Islamic faith. The hotel’s 
+visitors travel to the Masjid Al Haram five times a day to conduct congregational prayers. The daunting 
+task is to enable 75,000 people residi ng in the building complex to join  the five daily prayers in the 
+Masjid Al Harm within 30 min or less, and then bring them back to the hotel in a similar period of time. 
+This required a careful study to unde rstand “people flow” and to provi de optimal solutions. The study 
+recommended the implementation of over 180 elevator s and more than 100 escalators in the hotel 
+complex; 94 elevators and 16 escalators in the Makkah Clock Royal Tower. The elevators include large 
+shuttles that can hold 54 passengers each and take visitors up to the 15th level, one of the sky lobbies of 
+the tower. KONE has implemented a special group co ntrol software with artificial intelligence 
+capabilities to learn and track passengers’ traffic patterns in order to optimize people flow solution [41]. 
+2.2.3. Standby Solutions 
+Standby solutions power down the elev ator’s equipment when it is not in use, providing substantial 
+energy savings, especially in buildings with periods of low elevator usage. In-cab sensors and software 
+automatically switch to a “sleep mode,” turning off lights, fans, music, and video screens when 
+unoccupied. Energy savings from standby solutions c ould vary between 25% and 80% of the overall 
+consumption of the elevator, depending on multiple variables including the employed control system, 
+lighting type, floor displays  and operating consoles in each floor  and inside the elevator cabin. For 
+example, the lighting feature would greatly factor in the saving formul a. Lighting inside the elevator 
+cabin can be switched off 40 s after the weight sensor “feels” that there is no one inside. Thus, reducing 
+standby power, which can be relatively inexpensive in many cases, can dramatically cut total energy use.
+
+--- PAGE 14 ---
+Buildings 2015, 5 1083 
+ 
+ 
+3. Case Studies 
+The following case studies illustrate the implementati ons of state-of-the-art elevator technologies in 
+major skyscraper projects in various parts of the world including: One World Trade Center in New York; 
+Shanghai Tower in Shanghai; Burj Khalifa in Dubai; Kingdom Tower in Jeddah, Saudi Arabia; and the 
+Empire State Building in New York. These projects are of national and international significance so that 
+their sponsors, developers, and owners worked hard  to implement the most advanced technologies in 
+these buildings, including elevator technologies. Each case study starts by providing an overview of the 
+building. Then, it explains technologies related to elevators structured according different topics. 
+3.1. One World Trade Center, New York, USA 
+Height: 541 m, 1776 feet 
+Floors above ground: 104; below ground: 5 
+Architect: Skidmore, Owings & Merrill 
+Completion: 2014 
+3.1.1. Building Overview 
+The tower is the centerpiece of th e 16-acre site where the twin towe rs stood before the 9/11 tragic 
+event. Shaped like an obelisk with chamfered corners, One World Trade Center is the tallest building in 
+the Americas. Designed by Skidmore, Owings, and Me rrill (SOM), the tower not only establishes new 
+architectural and safety standards, but it also employs state-of-the-art environmental and green features 
+including sophisticated elevator systems. The advan ced life-safety systems exceed that required by the 
+New York City Building Code. The skyscraper’s st ructure contains nearly 50,000 tons of steel and  
+180 thousand cubic yards of concrete, making the building strong enough to withstand explosions, 
+storms, and earthquakes. Among the unique safety features are extra strong fireproofing and air-filtering 
+systems for chemical and biological particles, as we ll as pressurized and extra-wide emergency stairs. 
+These features, among many others; however, made the building the most expensive skyscraper in the 
+world. According to the Emporis database, One Worl d Trade Center’s costs reached US $3.9 billion. 
+About 26,000 people have been involved in constructing the 104-story skyscraper [17,41]. 
+3.1.2. Elevator Systems 
+One World Trade Center contains a total of 73 elevators and 11 escalators. Only ten elevators travel 
+directly from the ground floor to the roof. The five service elevators can stop at every floor, while the 
+elevators to the observation deck speed to the t op without stopping. These express elevators are  
+the fastest in the Western Hemisphere (they travel with a speed of 10.16 m/s or 2000 feet-per-minute) 
+and have a capacity of 4000 pounds. As such, the 394 m or1293-foot trip to the observation deck, located 
+on the 102nd floor, takes about 40 s. Tenants working higher than the 64th story take an express shuttle 
+to the sky lobby on the 64th floor, where they transfer  to “local” lifts that take them to upper floors 
+(Figure 6).
+
+--- PAGE 15 ---
+Buildings 2015, 5 1084 
+ 
+ 
+ 
+Figure 6. One World Trade Center. It contains a tota l of 73 elevators; ten travel directly 
+from the ground floor to the top. The design employs state-of-the-art technologies in almost 
+every aspect of elevators including: high-speed double-deck elevators that run at a speed of 
+10.16 m/s, computerized roller guides, air pr essure differential system, destination 
+dispatching system, and entertaining electr onic displays. However,  note that elevators 
+continue to take up considerable space of the floor plans. (Source: http://www.SOM.com). 
+Originally, the intended speed for elevators was 9.1 m per second, but it was increased to 10.16 m/s 
+to accommodate the number of tourists who want to visit the One World Trade Center observation deck. 
+The design team expected more than five million visitors a year to the observation deck (14,000 people 
+a day) and 10,000 people working daily on the office fl oors [42]. One World Trade Center is expected 
+to enjoy an annual “vertical ridership” of 3.5 million people in its elevators while traveling on 198 miles 
+of steel cable [42]. Eight 2.3-ton electric motors installed on 1 WTC’s roof  power the high-speed 
+elevators. Each elevator operates using a pulley-like system that cons ists of a cab and counterweights 
+connected by a cable. There are 66 other elevators in the building, 20 of which run at 9.14 m/s.  
+Together, One WTC’s elevators use about 454,000 kg of counterweight to as cend and descend the 
+building’s hoistways. 
+3.1.3. Computerized Roller Guides 
+An elevator needs more than just robust motors and powerful current to en able it to travel long 
+distances at high speeds. Like bullet trains, fast-moving elevators also require exceedingly smooth rails 
+and rail joints to move swiftly. To provide a smoothe r ride, train-rail segments have been increased in 
+length to reduce the number of joints over whic h a train must travel. For alignment precision 
+considerations, the vertical positi oning of elevator rails; however, li mits their length to about 4.9 m  
+(16 feet), which means any skyscraper will surely require a great number of ra il joints. Elevators must
+
+--- PAGE 16 ---
+Buildings 2015, 5 1085 
+ 
+ 
+also account for tiny changes in the distance between  guide rails that occur because of changes in 
+temperature (contraction and expans ion), wind forces, and other condit ions that cause skyscrapers to 
+sway slightly throughout the course of a day and night. These factors prevent the achievement of a 
+perfect plane for an elevator to travel in very tall buildings [42]. 
+In response to this problem, ThyssenKrupp has devised for the One World Trade Center computerized 
+roller guides that mitigate the impacts of the bumps in the guiderails by exerting forces in the opposite 
+direction. Roller guides keep an elevator’s wheels, know n as rollers, in contact with the guide rails as 
+the car ascends and descends. The rollers used at One WTC are made of polyurethane so they can absorb 
+slight imperfections in the rail joints and are cont rolled by a system that pushes and pulls against the 
+rails to prevent any misalignments or imperfections from causing shake and rattle. In other words, these 
+active roller guide systems functi on as intelligent shock absorbers that respond in real-time. They 
+simulate the function of a driver who knows that th ere is a large pothole on the road and swerves a bit 
+to avoid it. For example, if the pothole was on the right-hand side of the road, the driver turns slightly to 
+the left, and vice versa. Consequently, the express el evators not only move fast  (25% faster than the 
+express elevators that served the former World Trade Center Twin Towers), but they are also motionless 
+when compared to the former twin towers, and passengers experience no shake or rattle [42]. 
+3.1.4. Air Pressure Differential 
+Air pressure differential is also a concern when  designing and building high-speed elevator systems 
+that travel long distances, such as the case in supert all and megatall skyscrapers.  The first issue of air 
+pressure is related to the elevators as they pass floors with great speed, resulting in air drag in the elevator 
+shaft. Air-pressure effect is similar to that experienced in a subway: as  a train pulls into the station, it 
+pushes a wall of air in front of it. Similarly, when a typical 4500- kg car with a 7300-kg counterweight 
+swiftly ascends or descends into the elevator shaft, it generates enormous air displacement. With an area of 
+high pressure above the car and low pressure below it, the hoistway doors above the car get pushed into 
+the hallway, and the hoistway doors below the car get sucked into the hoist way. In response to the 
+problem, ThyssenKrupp attached wedge-shaped alum inum shrouds around the top and bottom of the 
+cabs to make them more aerodynamic when they rush up and down the shafts. The resulting aerodynamic 
+form of the cab reduces air resistance, minimizes air displacement, decreases door rattling, and reduces 
+wind noise—the “whooshing” sound [42]. 
+The second issue of air-pressure concerns passengers’ comfort and safety, particularly related to the 
+“ear-popping” effect as the elevator travels with higher speeds. This phenomenon results from a swift 
+and drastic change in air pressure as the elevator ascends and descends rapidly, although this problem is 
+more pronounced in the descending order. To appr eciate the dynamic situa tion resulting from swift 
+descent, it is important to note that elevators in super and mega tall buildings descend faster than a 
+descending commercial airplane. That is, the landing process of an airplane may take about 30 min, and 
+this provides a plenty of time to adjust air pressure in the airplane. In contrast , elevators in very tall 
+buildings might have just 30 s to adjust air pressure or to de-pressurize. This gives elevator’s passengers 
+limited time to adjust and forms the essence of the problem. In response, ThyssenKrupp’s approach at 
+One WTC was to pressurize cars (provide extra air pressure inside the cars) to compensate for pressure 
+drops, then slowly releas ing it to keep passenge rs’ ears from popping. Th rough extensive research,
+
+--- PAGE 17 ---
+Buildings 2015, 5 1086 
+ 
+ 
+ThyssenKrupp’s engineers have found the optimal speed for fans that control ai r pressure inside cars 
+while elevators descend swiftly. In  all cases, however, because of the air-pressure problem, elevators 
+continue to descend not faster than 10 m per second (33 feet/s) [42]. 
+3.1.5. Structural Safety 
+It is worth mentioning that the fo rmer World Trade Center had one of  the world’s greatest elevator 
+systems—198 of the largest, fastest elevators. However, during the tragic 9/11 event, at least 200 people 
+died inside the buildings’ elevators, the biggest elevator tragedy in history. This problem was attributed 
+to the steel exoskeleton structure of the towers, the vulnerability of which was revealed in this attack. In 
+contrast, in One WTC the elevator  hoistways run through the building’ s core, which is protected by a 
+one-meter-thick concrete shell. In addition to prot ecting elevators in thick concrete walls, each floor 
+contains a refuge area to protect tenants in case of  an emergency situation, such as fire. Additional 
+measures were taken to improve passengers’ safety. Conven tionally, if there is a fire, the emergency 
+elevator stops just below the floor affected and the fire fighters take the stairs to get to the source of the 
+blaze. In One WTC, the shaft of the emergency elevat or is kept at negative pressure to prevent smoke 
+from entering. The cab has a second door, which, in emergencies can be opened onto a separate corridor, 
+from which the firefighters can access the elevator [42]. 
+3.1.6. Destination Dispatching System 
+For a faster service, a Destination Dispatching Sy stem was implemented, in which all the elevators 
+are connected via an Intranet, and passengers headed for the same destination are grouped together and 
+share an elevator. The employed destination dispatch system is used in 63 of the building’s elevators. In 
+order to improve security, obligat ory building passes that  contain information about the holders and 
+where they work are implemented. When visitors swip e a badge at a turnstile, badge’s data are passed 
+on to the elevator. The digital display lights up with the number of the waiting elevator, almost in real-time. 
+Visitors and employees who are authorized to access several floors can override the system and change 
+their destination on a touch screen outside the elevator. 
+3.1.7. Elevator Maintenance 
+The elevator maintenance system at One WTC uses  Microsoft’s Azure Intelligent Systems Service. 
+This system responds to problems proactively by continuously sending service engineers real-time data 
+so that they can take steps to prevent elevators from breaking down. These data are entered into dynamic 
+predictive models that help engineers to take precautionary actions. In case an elevator reports a problem, 
+the system immediately suggests the most likely cause s. This helps technicians more quickly diagnose 
+and commence repairs, thereby reducing potential down time of the elevators [43]. 
+3.1.8. Entertainment 
+Elevators traveling to the observatory tower c ontain large high-definition monitors. The 47-s  
+(386-m; 1268-ft) ride features a breathtaking, immers ive, three-dimensional animation that “recreates” 
+the urban development of the New York City for th e past 515 years, from th e 1500s to today. This
+
+--- PAGE 18 ---
+Buildings 2015, 5 1087 
+ 
+ 
+emotional and remarkable journey begins as the elevator “rises out of the rock and swampy waters that 
+lay off Manhattan before humans decided to extend th e island. In the 1600s, homes of colonists start 
+materializing on the island’s meadows. In the 1700s, the shoreline creeps fart her south as the city 
+transforms into colonial New York. By 1839, passengers can see the tidal strait known as the East river. 
+For a few seconds in the late 20th century, the south tower of the or iginal World Trade Center looms 
+alongside the ascending elevator. Finally, steel beams and structural supports of the new tower spindle 
+outward into existence, and the building appears to coalesce around the elevator just in time for arrival 
+on the 102nd floor” [44]. One World Trade Center’s observation deck, which comprises three levels, 
+opened to the public just recently, on 29 May 2015 [45]. 
+3.2. Shanghai Tower, Shanghai, China 
+Height: 632 m, 2073 feet 
+Floor above ground: 121; below ground: 5 
+Architect: Gensler 
+Completion: 2015 
+3.2.1. Building Overview 
+Shanghai Tower, a new iconic landmark in the ever evolving Shanghai skyline, displays an evocative, 
+curved facade and spiraling form that symbolizes the dynamic emergence of modern China. It is the 
+world’s second tallest tower (next to Burj Khalifa); the tallest building in China; and the world’s tallest 
+double-skin building. It contains over four million square feet of above grade space and one and  
+one-half million square feet below grade. The tower houses offices, hotel accommodations, commercial 
+facilities, convention halls, exhibition halls, restaurants and culture and tourism facilities [17]. 
+3.2.2. Elevator Systems 
+Produced by Mitsubishi, 106 elevator s serve the tower’s tenants and vi sitors by taking them to the 
+various functions of the tower. Thre e sets of elevators, called bullet el evators, travel directly between 
+the second basement level and the observation deck on the 119th floor. These elevators are the world’s 
+fastest, traveling at a speed of 18 m per second or 59 feet/s (1080 m/min or 3543 feet/min—roughly  
+40.2 miles/h). The past world record for elevator speed was that of Taipei 101 which travels at a speed of 
+16.8 m (55 feet) per second, approximately 1011 m/min. Consequently, the journey from the basement 
+to the observation deck, a 565.4-m or 1855-feet journey, takes only about 32 s (Figures 7 and 8). 
+In addition, four sets of  double-deck elevators travel at a world record of 10 m (33 feet) per second 
+between the ground floor and the ho tel lobby on the 101st floor. Noticeab ly, all elevators are equipped 
+with energy-saving solutions, incl uding regenerative conve rters and group-control systems, lowering 
+energy use by up to 30 percent. Similar to the case of One WTC, aluminum covers at the top and bottom 
+of the elevator cars are employed to reduce air resistance and wind noise at high speeds. Rounding out 
+the tower’s impressive elevator system is an emergency elevator which became the world’s  
+longest-traveling elevator, operating between the 121st floor and the 3rd basement level; a distance of 
+almost 578.5 m (1900 feet) [17]. Like Otis’s original  elevator, the new Mitsub ishi moves by way of a
+
+--- PAGE 19 ---
+Buildings 2015, 5 1088 
+ 
+ 
+pulley. However, the car hangs from one end of a set of advanced sfleX-rope cables, and a 13-ton 
+counterweight hangs on the other. Th e sfleX-rope is made of high-inte nsity steel wire strands that are 
+wrapped in plastic. It allows 85 percent more load to be handled under braking while only increasing the 
+weight of the rope by 18 percent. A 310-kilowatt sophisticated motor at the top of the elevator shaft raises 
+and lowers the car by turning the pulley [46]. 
+ 
+Figure 7.  Shanghai Tower. Express and local elevators serve the 9 zones of the tower 
+efficiently. (Source: http://www.Gensler.com).
+
+--- PAGE 20 ---
+Buildings 2015, 5 1089 
+ 
+ 
+ 
+Figure 8. Shanghai Tower. Detail of elevator arrangement in Zone 5, Level 52. Passengers 
+transfer from 5 X express elevators to 5 A local elevators. (Source: http://www.Gensler.com). 
+3.2.3. New Braking System 
+In order to ensure safety during greater speed and longer travel distances, Mitsubishi had to come up 
+with a new braking solution. In the event that “cables become transected,” safety gears will automatically 
+activate brakes, which will grab the guide rails. A ne w two-tier braking system that uses brake shoes 
+made of ceramic is capable of handling shocks and excessive heat of 1000 degrees Celsius (1800 degrees 
+Fahrenheit). Therefore, during normal operation, a di sc brake stops the main pulley mechanism. If the 
+system detects that a car that is moving too quickly, it triggers a mechanism at the base of the car to grip 
+the rails, halting it within 15 m (50 feet). 
+3.2.4. Other Technologies 
+Similar to the case of One WTC, passengers feel much fewer vibrations during elevator travel due to 
+installed active roller guides. Elevators travel on two sturdy steel rails, and the active roller guides absorb 
+jiggle at high speeds by automatically counteracting shakes. Accelerometers attached to the car sense 
+when it sways slightly, and then electromagnetic actuators inside the rollers nudge the car minutely in 
+the opposite direction. In addition, sound insulation cages were installed around the cars to ensure a quiet 
+ride. Further, a pneumatic system was implemented to handle air-pressure differential and to prevent ear

@@ -1,0 +1,74 @@
+{
+  "id": 31,
+  "slug": "31-875-north-michigan-avenue",
+  "tier": "canon",
+  "name": "875 North Michigan Avenue",
+  "city": "Chicago",
+  "country": "United States",
+  "status": "Completed",
+  "height_architectural_m": 343.69,
+  "height_tip_m": 456.9,
+  "height_occupied_m": 321.3,
+  "floors_above": 100,
+  "floors_below": 1,
+  "tower_gfa_m2": 260126,
+  "num_elevators": 50,
+  "top_elevator_speed_ms": 9.2,
+  "structural_material": "All-Steel",
+  "functions": "Residential / Office",
+  "completion_year": 1969,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/875-north-michigan-avenue/345",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Sunken Michigan Avenue plaza + commercial base"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Tapered Rectangle",
+    "primary_aero_tactic": "Continuous Linear Taper (6.1-deg slope)",
+    "corner_treatment": "Sharp Orthogonal Tapered",
+    "taper_ratio_top_to_base": 0.62,
+    "setback_count": 0,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Tapered trussed-tube achieves ~29.7 psf steel efficiency (historic benchmark)"
+  },
+  "structural_system": {
+    "typology_family": "Braced / Trussed Steel Tube (Exoskeleton)",
+    "lateral_system": "5-tier exterior steel X-braced tube carrying both gravity & lateral wind loads (no interior core walls needed for lateral)",
+    "structural_material": "All-Steel",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.19,
+    "target_lease_span_m": 12.0,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 50,
+    "top_elevator_speed_ms": 9.2
+  },
+  "facade_tectonics": {
+    "expression": "Monumental exposed black steel X-bracing + spandrels expressing structural force flow",
+    "curtain_wall_module_m": 1.52
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Exoskeletal X-braced axial stiffness"
+  },
+  "sustainability_mep": {
+    "highlights": "Vertical mixed-use co-location reduces structural steel & commuter travel"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.9,
+    "slenderness_occ_est": 6.45,
+    "base_width_est_m": 49.8,
+    "top_width_est_m": 30.9,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 7.62,
+    "mullion_pitch_m": 1.52,
+    "estimated_floors_for_3d": 100
+  }
+}

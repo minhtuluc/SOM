@@ -1,0 +1,74 @@
+{
+  "id": 48,
+  "slug": "48-35-hudson-yards",
+  "tier": "full",
+  "name": "35 Hudson Yards",
+  "city": "New York City",
+  "country": "United States",
+  "status": "Completed",
+  "height_architectural_m": 304.8,
+  "height_tip_m": 304.8,
+  "height_occupied_m": 283.0,
+  "floors_above": 72,
+  "floors_below": null,
+  "tower_gfa_m2": 97547,
+  "num_elevators": 21,
+  "top_elevator_speed_ms": null,
+  "structural_material": "All-Concrete",
+  "functions": "Residential / Hotel",
+  "completion_year": 2019,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/35-hudson-yards/14698",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Decked over active Hudson Rail Yards"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Stepped Rectangular",
+    "primary_aero_tactic": "Asymmetric Stepped Setbacks",
+    "corner_treatment": "Stepped Orthogonal",
+    "taper_ratio_top_to_base": 0.65,
+    "setback_count": 4,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Setback terraces reduce wind catch on upper residential tiers"
+  },
+  "structural_system": {
+    "typology_family": "High-Strength RC Core + Perimeter Buttress Walls",
+    "lateral_system": "RC core + concrete buttress walls transferring loads onto caissons between active rail tracks",
+    "structural_material": "All-Concrete",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 10.5,
+    "typical_floor_to_floor_m": 3.4,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 21,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Bavarian Jura limestone vertical fins + high-performance IGUs",
+    "curtain_wall_module_m": 1.52
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "High-mass RC core + buttress walls"
+  },
+  "sustainability_mep": {
+    "highlights": "LEED Gold; microgrid CHP integration"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.5,
+    "slenderness_occ_est": 6.97,
+    "base_width_est_m": 40.6,
+    "top_width_est_m": 26.4,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 8.5,
+    "mullion_pitch_m": 1.52,
+    "estimated_floors_for_3d": 72
+  }
+}

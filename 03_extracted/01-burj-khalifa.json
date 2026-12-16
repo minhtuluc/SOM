@@ -1,0 +1,84 @@
+{
+  "id": 1,
+  "slug": "01-burj-khalifa",
+  "tier": "canon",
+  "name": "Burj Khalifa",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "status": "Completed",
+  "height_architectural_m": 828.0,
+  "height_tip_m": 829.8,
+  "height_occupied_m": 584.5,
+  "floors_above": 163,
+  "floors_below": 1,
+  "tower_gfa_m2": 309473,
+  "num_elevators": 58,
+  "top_elevator_speed_ms": 10,
+  "structural_material": "Steel Over Concrete",
+  "functions": "Office / Residential / Hotel",
+  "completion_year": 2010,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/burj-khalifa/3",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Integrated stepped lakeside park & retail podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Y-Shaped Tri-Wing",
+    "primary_aero_tactic": "Helical Setbacks + Tapering",
+    "corner_treatment": "Rounded / Bullnose Wing Tips",
+    "taper_ratio_top_to_base": 0.18,
+    "setback_count": 26,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "~30% force reduction vs straight prism (40+ wind tunnel tests)"
+  },
+  "structural_system": {
+    "typology_family": "Buttressed Core",
+    "lateral_system": "Hexagonal RC core + 3 Y-wing buttress shear walls + outriggers + steel spire (>585m)",
+    "structural_material": "Steel Over Concrete",
+    "ctbuh_structural_details": {
+      "Bottom of Building": {
+        "Core": "Reinforced Concrete",
+        "Columns": "Reinforced Concrete",
+        "Floor Spanning": "Reinforced Concrete Floorplate"
+      },
+      "Top of Building": {
+        "Columns": "Steel",
+        "Floor Spanning": "Steel Beam"
+      }
+    }
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.24,
+    "target_lease_span_m": 10.5,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 25,
+    "num_elevators": 58,
+    "top_elevator_speed_ms": 10
+  },
+  "facade_tectonics": {
+    "expression": "Curtain wall with vertical tubular stainless steel mullions/fins emphasizing wing steps",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Aerodynamic shaping + inherent concrete damping (no auxiliary TMD)"
+  },
+  "sustainability_mep": {
+    "highlights": "Condensate recovery (~15M gal/yr), high-performance reflective glazing"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 10.5,
+    "slenderness_occ_est": 7.41,
+    "base_width_est_m": 78.9,
+    "top_width_est_m": 14.2,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 163
+  }
+}

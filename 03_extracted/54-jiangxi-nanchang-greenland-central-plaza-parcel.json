@@ -1,0 +1,74 @@
+{
+  "id": 54,
+  "slug": "54-jiangxi-nanchang-greenland-central-plaza-parcel",
+  "tier": "full",
+  "name": "Jiangxi Nanchang Greenland Central Plaza, Parcel B",
+  "city": "Nanchang",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 303.0,
+  "height_tip_m": 303.0,
+  "height_occupied_m": 245.0,
+  "floors_above": 59,
+  "floors_below": 4,
+  "tower_gfa_m2": 110000,
+  "num_elevators": 20,
+  "top_elevator_speed_ms": 8,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Office",
+  "completion_year": 2015,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/jiangxi-nanchang-greenland-central-plaza-parcel-b/9110",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "100m-spaced twin-tower riverside plaza"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Twisting / Morphing Square-to-Diamond (45 deg)",
+    "primary_aero_tactic": "45-Deg Planar Rotation / Chamfered Morph",
+    "corner_treatment": "Morphing Chamfered",
+    "taper_ratio_top_to_base": 0.85,
+    "setback_count": 0,
+    "helical_twist_deg": 45.0,
+    "wind_notes": "45-deg geometric morphing mitigates cross-wind resonance"
+  },
+  "structural_system": {
+    "typology_family": "Composite Core + Perimeter Frame (45-Deg Planar Morph)",
+    "lateral_system": "Twin of Parcel A: composite RC core + perimeter frame morphing 45 deg",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 20,
+    "top_elevator_speed_ms": 8
+  },
+  "facade_tectonics": {
+    "expression": "Cold-bent warped unitized glass panels",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Composite core + frame"
+  },
+  "sustainability_mep": {
+    "highlights": "Cold-bent glazing"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.7,
+    "slenderness_occ_est": 5.42,
+    "base_width_est_m": 45.2,
+    "top_width_est_m": 38.4,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 59
+  }
+}

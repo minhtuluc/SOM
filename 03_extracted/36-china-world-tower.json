@@ -1,0 +1,74 @@
+{
+  "id": 36,
+  "slug": "36-china-world-tower",
+  "tier": "full",
+  "name": "China World Tower",
+  "city": "Beijing",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 330.0,
+  "height_tip_m": 330.0,
+  "height_occupied_m": 311.8,
+  "floors_above": 74,
+  "floors_below": 5,
+  "tower_gfa_m2": 280000,
+  "num_elevators": 41,
+  "top_elevator_speed_ms": 10,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Hotel / Office",
+  "completion_year": 2010,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/china-world-tower/379",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Beijing CBD China World Trade Center Phase 3A retail podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Folded / Tapered Square",
+    "primary_aero_tactic": "Subtle Taper + Folded Vertical Ribs",
+    "corner_treatment": "Stepped / Chamfered",
+    "taper_ratio_top_to_base": 0.78,
+    "setback_count": 2,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Tapered bamboo-inspired silhouette mitigates Beijing seismic & wind demands"
+  },
+  "structural_system": {
+    "typology_family": "Composite Core + Composite Moment Frame & Outriggers",
+    "lateral_system": "RC/composite core + composite perimeter moment frame + outrigger trusses",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.23,
+    "target_lease_span_m": 13.5,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 41,
+    "top_elevator_speed_ms": 10
+  },
+  "facade_tectonics": {
+    "expression": "Vertical stepped glass ribs mimicking bamboo nodes",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Composite moment frame + core"
+  },
+  "sustainability_mep": {
+    "highlights": "LEED Gold; high-efficiency curtain wall & heat recovery"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 7.0,
+    "slenderness_occ_est": 6.62,
+    "base_width_est_m": 47.1,
+    "top_width_est_m": 36.7,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 74
+  }
+}

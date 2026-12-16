@@ -1,0 +1,688 @@
+--- PAGE 1 ---
+buildings
+Review
+Sustainability and the 21st Century Vertical City:
+A Review of Design Approaches of Tall Buildings
+Kheir Al-Kodmany
+Department of Urban Planning and Policy, College of Urban Planning and Public Affairs,
+University of Illinois at Chicago, Chicago, IL 60607, USA; kheir@uic.edu
+Received: 19 June 2018; Accepted: 31 July 2018; Published: 3 August 2018
+/gid00030/gid00035/gid00032/gid00030/gid00038/gid00001/gid00033/gid00042/gid00045/gid00001
+/gid00048/gid00043/gid00031/gid00028/gid00047/gid00032/gid00046
+Abstract: As cities cope with rapid population growth—adding 2.5 billion dwellers by 2050—and
+grapple with destructive sprawl, politicians, planners, and architects have become increasingly
+interested in the vertical city paradigm. Given the large-scale problems of skyscrapers,
+any improvements in their planning, design, and construction would be signiﬁcant. This paper
+examines a new crop of skyscrapers that employs green design elements, including aerodynamic
+forms, greeneries, energy-saving systems, innovative renewable energy techniques, water-saving
+technologies, rainwater catchment systems, and the like. The examined projects illustrate foremost
+sustainable design features, strategies, and techniques that help to meet the functional requirements
+while resulting in attractive forms. They include towers that are completed, under-construction,
+on-hold, proposed and on the drawing boards. In an attempt to capture a wide-range of innovative
+ideas and concepts, this paper examines 30 major projects representing major world’s regions that
+have been active in constructing tall buildings including Southeast Asia and the Far East, the Middle
+East, Europe, and North America. The discussion section also engages the reader with additional
+buildings that have employed similar sustainable design. The paper concludes by identifying design
+approaches that could twin sustainability with iconicity, and highlights some of the shortfalls of
+intended sustainable design.
+Keywords: form; passive design; greeneries; function; energy; aesthetics; sustainable design
+1. Introduction
+1.1. Sustainability
+The concept of sustainability continues to be of paramount importance to our cities [1,2]. Planners,
+architects, economists, environmentalists, and politicians persist in using the term in their conversations
+and writings. The term “sustainability” frequently appears in academic literature, professional
+conferences and organizations, and in practice. For example, the American Planning Association (APA)
+continues to use this term in its discussions, publication, and programs. The APA’s Sustaining Places
+Initiative, a program that is dedicated to promoting sustainability in human settlements, has recently
+released several important reports that center on sustainability. Remarkably, among these reports is
+Sustaining Places: Best Practices for Comprehensive Plans (2015) by David R. Godschalk and David C.
+Rouse. The report offers planners and architects a detailed guide to creating comprehensive sustainable
+plans [3].
+Similarly, the United Nations’ World Urban Forum (WUF), which is the world’s premier
+conference on urban issues, uses “sustainability” as a guiding theme to its myriad activities. Since its
+ﬁrst meeting in Nairobi, Kenya in 2002, through the latest in Rio de Janeiro in 2016, the WUF uses the
+concept of “sustainability” as central to their agenda.
+Importantly, WUF uses the term “sustainable” in each of its objectives, as follows [4]:
+Buildings 2018, 8, 102; doi:10.3390/buildings8080102 www.mdpi.com/journal/buildings
+
+--- PAGE 2 ---
+Buildings 2018, 8, 102 2 of 40
+• raise awareness of sustainable urbanization among stakeholders and constituencies, including
+the general public;
+• improve the collective knowledge of sustainable urban development through inclusive,
+open debates, sharing of lessons learned and the exchange of best practices and commendable
+policies; and
+• increase coordination and cooperation between different stakeholders and constituencies for the
+advancement and implementation of sustainable urbanization.
+Sustainability is a broad concept. Its comprehensiveness is apparent in one of the earliest and most
+frequently used deﬁnitions that was created by the United Nations’ Bruntland Commission in 1987.
+The commission deﬁned sustainability as “meeting the needs of the present without compromising
+the ability of future generations to meet their own needs” [ 5]. Concisely, this deﬁnition resonates
+the root meaning of the word “sustain”, which is to “provide with nourishment” or to “keep going”,
+as deﬁned by Merriam-Webster Dictionary [ 6]. Therefore, in line with the urban planning and
+architecture professions, sustainability emphasizes the long-term implications of all human activities.
+It also presumes that resources are ﬁnite and that we should use them conservatively and wisely
+according to long-term priorities and consequences of the ways we use them [7,8]. Notably, in his book
+The Architecture of Community, Léon Krier presents sustainable urbanism as “an ethical and civilizing
+vision of universal stature” ([9], p. 101).
+Indeed, efforts to promote sustainability are growing throughout the world because
+people—including city ofﬁcials, planners, architects, and community members—can more easily
+see the links between sustainability and other important planning paradigms, including “resilient”,
+“ecological”, “green” and “smart” design. For example, it is not enough to build sustainable
+communities. We must make them resilient so that they withstand natural disasters, economic
+recessions, or political malfeasance. In the same token, it is not only crucial to design and construct
+resiliently but to employ also smart technologies, green designs, and ecological principles [ 10,11].
+Therefore, the centrality and comprehensiveness of sustainability suggest using it as an “umbrella”
+term that captures a wide-spectrum of practical projects under different agendas—“ecological”,
+“sustainable”, “green”, “resilient” and “smart”—which all share the common thread of reducing
+harmful impact on the environment while delivering economically viable, healthy, and comfortable
+human habitats.
+1.2. Sustainability and Tall Buildings
+Sustainable, high-performance buildings and ‘green architecture’ have become important
+architectural criteria today as concerns about increased world population in conjunction with the
+depletion of natural resources, renewal and recycling of natural and synthetic materials, as well as
+construction of non-renewable energy resources, take on global proportions. Architects have been in a
+race to build the most sustainable buildings, and most recently, architects have an aggressive agenda
+to build the greenest skyscrapers. “The green meets the blue” expression refers to how architects are
+incorporating sustainable design principles augmented with new materials and technology into the
+design of tall buildings. Green building design principles also point to resource-efﬁcient approaches to
+construct a tall building that will eventually be more economical to operate. Energy conservation in
+tall building design has become a determinant for the building’s form, expression, exterior cladding
+systems, nature and extent of exterior glazing, and the size and location of atrium [12,13].
+To be the greenest skyscraper in the city, designers are incorporating cutting-edge energy
+and water-saving technologies, like helical wind turbine technology, thousands of solar panels,
+sunlight-sensing LED lights, rainwater catchment systems, and even seawater-powered air
+conditioning. Recent green design demonstrates that energy-conserving measures can produce
+efﬁcient tall buildings. For example, New York City’s Hearst Tower is largely made from recycled
+steel and uses rainwater for 50% of its needs. The Pearl River Tower (also known as ‘Zero-Energy’
+Skyscraper) in Guangzhou, China, by SOM (Skidmore, Owings & Merrill) has semielliptical exterior
+
+--- PAGE 3 ---
+Buildings 2018, 8, 102 3 of 40
+and was designed to produce as much energy as it consumes. The 71-story tower uses wind, solar,
+and geothermal energy to power itself, and even the Empire State Building, one of the world’s oldest
+skyscrapers, recently underwent an energy retroﬁt facelift to stay in the race. The ‘bioclimatically
+designed’ buildings—including T.R. Hamzah and Ken Yeang’s Menara Mesiniaga/IBM Building
+of 1992 in Selangor, Malaysia—employ passive ventilation and “gardens in the air” [ 11]. Fox and
+Fowle’s Four Times Square Building (also known as Conde Nast Building) of 1999 in New York City
+incorporates an array of photovoltaic cells on its facades and roof to supply energy needs. Burjal-Taqa
+‘Energy Tower’, a 68-story proposed skyscraper with a 197-foot roof turbine and 161,459 square feet
+of solar panels, will create all of its own power. This is a growing trend in skyscraper design during
+the present energy-conscious era [14,15]. Notably, Commerzbank Tower is considered largely as the
+ﬁrst ecological tower in Europe. Building upon the High-Tech and Green traditions of earlier decades,
+the tower creatively employs passive ecological strategies in conjunction with advanced technologies.
+The tower’s rigorous integration of environmentally responsible technologies was a product of the
+unique political and economic climate of the 1990s when Frankfurt was governed by a coalition of
+Social Democrats and Green Party, who imposed a range of requirements to make tall buildings
+sustainable [16].
+1.3. Sustainability and Iconicity
+The term “iconic” often evokes controversy. In some design circles, iconic architecture has received
+harsh criticism for embracing inappropriate forms, including awkward, insensitive, inappropriate,
+cost intensive, and eccentric designs, for the mere purpose of competing for attention. According to
+Jeanne Gang, “The problem is that the highly visible position of the tall building in global culture has
+led to one-liners and symbolism in a superﬁcial battle for identity” ([17], p. 1). They have often been
+associated with irrelevant, ostentatious design meant to gain popularity and attention.
+Celebrated architects or “starchitects” have been criticized for producing ediﬁces that do not ﬁt
+the ecological and cultural contexts for which they were built and do not answer programmatic or
+functional needs. As Andree Iffrig has explained, the “iconic has become synonymous with wacky
+crowns on high-rise buildings that come down hard at grade, and are unusual architectural forms”
+([18], p. 1). According to Iffrig, these buildings outrageously defy basic needs and functionalities.
+They have added more harm than good to the built environment, and are considered inimical. The term
+“iconic” was once used to identify outstanding architecture. Today, the term has fallen into disrepute.
+For some critics, “iconicity” has become a disparaging appellation.
+However, green design is transforming the architecture of skyscrapers and producing new
+aesthetics that is based on eco-friendly design features and principles. In other words, the green design
+revolution has produced new aesthetical qualities, in some cases, iconic and strikingly unconventional.
+These iconic green skyscrapers enjoy local even global status and are considered to be among the most
+attractive. These tall buildings possess powerful imageability and embrace green design technologies
+simultaneously. These eco-iconic skyscrapers put their cities on the map by making their cities receive
+national and international recognition. Although modern skyscrapers tend to focus on employing green
+technologies to attain sustainable design, the paper reminds with the ecological work of Frank Lloyd
+Wright, speciﬁcally the Price Tower, which relied completely on passive green design measures [16].
+1.4. Goal of Study and Scope of Work
+The overarching purpose of this paper is to examine the effect of green design ideas on tall
+buildings. The speciﬁc goal is to investigate how green design ideas are inﬂuencing the resulting
+building’s form. The long and sustained debate on form versus function relates to this research; and as
+such, the paper’ ﬁndings may clarify some of the controversial issues on this topic. For that end,
+the paper attempts to answer the following inter-related questions:
+• What are the common green design ideas that tall buildings have been incorporating recently?
+• How green design features and approaches affect the resulting forms?
+
+--- PAGE 4 ---
+Buildings 2018, 8, 102 4 of 40
+• Does iconicity result from manipulating forms per se, or can it serve functional needs
+and purposes?
+• Can genuine concepts and green design principles result in interesting and eye-catching
+tall buildings?
+• How can tall buildings twin sustainability with innovative aesthetics?
+The paper attempts to devise a conceptual framework for understanding new functional and
+architectural expressions. In examining over 30 towers, the paper maps out key and common green
+design features. It summarizes them and identiﬁes important features that affect the resulting forms.
+The following examples illustrate a wide range of green design elements, strategies, and techniques.
+They include towers that were mainly constructed in the past two decades. Later, the paper in the
+discussion section engages additional tall buildings examples that have pursued green design, built
+and unbuilt. The examined case studies are presented in an order based on their continents: Southeast
+Asia and the Far East, Middle East, Europe, and North America.
+2. Southeast Asia and the Far East
+2.1. Shanghai Tower
+Located in the Pudong Financial District of Shanghai, China, the 128-ﬂoor Shanghai Tower rises
+to a height of 632 m (2073 ft). When completed in 2015, it became the tallest building in China and
+second world’s tallest, ranking that it retains to the present. As an exemplary mixed-use tower, it is
+divided into nine vertical zones with retail at the bottom, ofﬁces in the middle, and hotels, cultural
+facilities, and observation decks at the top. Designed by the architectural ﬁrm Gensler, the tower
+features numerous green design elements, including a tapering, twisting form that reduces wind
+loads by 24%, offering signiﬁcant savings in overall building materials. The building’s transparent
+inner and outer skins admit maximum natural daylight, thereby reducing the need for electric light.
+The tower’s outer skin also insulates the building, reducing energy use for heating and cooling. Further,
+the tower’s spiral parapet collects rainwater, which is used for the tower’s heating and air conditioning
+systems [16]. The Council on Tall Buildings and Urban Habitat (CTBUH) recognized Shanghai Tower
+as the “2016 Best Tall Building Worldwide” (Figure 1).
+2.2. Pearl River Tower
+Located in Guangzhou, China, the Pearl River Tower was designed by Adrian Smith and SOM.
+Rising to 309 m (1015 ft) at 71 ﬂoors, it is renowned as the ﬁrst “zero energy” tall building, having been
+designed to produce as much energy as it consumes. Completed in 2013, the Pearl River Tower serves as
+a pioneer in green design. The form of the skyscraper not only minimizes wind pressure—reducing the
+need for structural steel and concrete, and the carbon emissions that are embodied therein—but it also
+utilizes wind power. That is, the openings at the mechanical ﬂoors provide structural relief by allowing
+for the wind to pass through the building instead of pressing against it. Simultaneously, the tower’s
+innovative form harnesses wind energy by guiding the wind into these openings. The rapid winds push
+turbines that generate energy for the building’s HVAC (Heating, Ventilation, and Air Conditioning)
+system. The 212,165 m2 (2,281,949 ft2) building is also ﬁtted with advanced, double-glazed facades that
+provide abundant natural light. The outer skin features a high permeability for solar heat, while the
+inner skin prevents solar gain. The trapped heat rises, creating natural ventilation along the building’s
+facade. Toward the top, exchangers absorb, reuse, and store this rising heat. The inner skins on the
+eastern and western sides have been made of a triple glazed glass that insulates the building’s interior.
+Given the tower’s shallow ﬂoor plate, natural light can permeate most of the interior spaces [ 9]. On
+the south facade, large-scale solar panels have been installed on the roof and on lower areas, where
+wind openings are used to generate electricity [17,18]. The CTBUH recognized the Pearl River Tower
+as a Finalist for the “Best Tall Building Asia & Australasia” in the 2013 Awards Program (Figure 1).
+
+--- PAGE 5 ---
+Buildings 2018, 8, 102 5 of 40
+Shanghai Tower, Shanghai, 
+China. 
+Pearl River Tower, 
+Guangzhou, China. 
+Wuhan Greenland Center, 
+Wuhan, China. 
+Menara Mesiniaga, Subang
+Jaya, Malaysia. 
+Figure 1. Southeast Asia and the Far East
+Figure 1. Cont.
+
+--- PAGE 6 ---
+Buildings 2018, 8, 102 6 of 40
+ParkRoyal on Pickering, 
+Singapore.
+Parkview Green FangCaoDi, 
+Beijing, China.
+Oasia Downtown, Singapore. 
+CapitaGreen, Singapore.
+Figure 1. Cont. 
+Figure 1. Southeast Asia and the Far East.
+2.3. Wuhan Greenland Center
+The Wuhan Greenland Center, which is currently on hold, if completed, will become a new
+landmark in downtown Wuchang in Wuhan, the capital of Central China’s Hubei province. This tower
+has the potential to transform Wuhan from a regional center to an international city. At a height of 636 m
+
+--- PAGE 7 ---
+Buildings 2018, 8, 102 7 of 40
+(2087 ft), the 125-story tower will be one of the tallest in the world. The tower maximizes efﬁciency
+through adjustments in its form and structural systems, integrating the latest wind engineering
+technologies. The design features a tripod base that leads to an efﬁcient, aerodynamic proﬁle of three
+key components: a tapered body, softly rounded corners, and a domed top. These features reduce the
+wind resistance and vortex shedding that usually cause supertall buildings to sway [14], (Figure 1).
+2.4. Menara Mesiniaga
+Menara Mesiniaga is a well-known eco-skyscraper by Ken Yeang that is located in Subang Jaya
+near Kuala Lumpur, Malaysia. Its striking design features include a series of vertical plantings, situated
+along the façade and “skycourts” that start from a three-story high mound and spiral to the rooﬂine of
+the building. Curtain-wall glazing is used on north and south façades to moderate solar gain, while all
+of the windows facing the hot east and west façades have external aluminum ﬁns and louvers to
+provide sun shading. Other features include natural ventilation and ample sunlight. The rooftop
+terrace is covered with a sunroof of trussed steel and aluminum, which shades and ﬁlters light onto
+the swimming pool and gymnasium. The building also employs a range of automated systems in
+order to reduce energy consumption ([17], p. 31) (Figure 1).
+2.5. Oasia Hotel Downtown
+Designed by WOHA ﬁrm, Oasia Downtown (2016) boasts a 750 percent replacement “green
+value” by employing a façade of aluminum mesh covered in 20 species of ﬂowering vines and creeper
+plants. These greeneries provide shade, absorb heat, and cool and purify the air. To facilitate natural
+ventilation, the architects punctured the vegetated façade by alternating 30 m (98-ft) open-air sky
+gardens and employed a series of energy-efﬁcient fans to circulate breeze and cool air around the
+tower. Aesthetically, the tower takes different forms and shapes as plants grow and change color
+over seasons. Importantly, the chosen plants that grow over the exoskeleton require minimum
+maintenance. Patrick Sisson, in his recent (2016) article titled “Tower as Trellis: A Plant-Covered
+High-Rise Reimagines Tropical Buildings” explains this maintenance issue. He states, “It’s a departure
+from other experimental green high-rises, the Bosco Verticale in Milan, Italy, a celebrated green
+residential project that employs a team of ﬂying gardeners to maintain the trees and shrubs spread
+across the building’s balconies” [ 19]. Sisson cites in his article Richard Hassell, the cofounder of
+WOHA, the Singapore-based ﬁrm behind Oasia, explaining: “We’re always a little concerned that it’s
+tough to get a pool of laborers who are both Spiderman and gardeners. So for our projects, we always
+make sure they can take care of themselves without special maintenance or care” [19]. In May 2018,
+the building won the “CTBUH Best Tall Building Worldwide” award. Among the reasons for winning
+the award are “ . . . because it incorporates [many] stories of green walls along the exterior, . . . [and]
+because of its signiﬁcant commitment to communal space. The tower has given over 40 percent of its
+volume to open air communal terraces in the sky” [12] (Figure 1).
+2.6. Parkview Green FangCaoDi
+Parkview Green FangCaoDi complex (literally in Chinese, “green, grassy area”) is located in the
+heart of Beijing’s CBD (Central Business District). It is an iconic landmark and a potent symbol of
+creative design thinking that promotes attractive forms, efﬁcient utilities, functionality, and enjoyable
+experiences. The project was ﬁrst conceptualized in 2001, completed in 2010, and opened to the public
+in late 2012. Sheltered by a mega pyramidal envelope, the complex (dubbed the urban pyramid)
+simulates a city-within-a-city or a “vertical neighborhood”. It occupies two city blocks covering an
+area of 200 m by 200 m (656 ft by 656 ft). A spinal bridge connects the two opposite ends of the blocks
+diagonally allowing for pedestrians to make a walkable shortcut through the complex. Technologically,
+the mega pyramid’s micro climatic envelope comprises a Texlon ETFE (Ethylene Tetraﬂuoroethylene)
+membrane system of glass and structural steel facades. The envelope protects tenants and visitors
+
+--- PAGE 8 ---
+Buildings 2018, 8, 102 8 of 40
+from adverse weather conditions while providing an “outdoor” environment with abundant natural
+light and thermal comfort [15] (Figure 1).
+2.7. ParkRoyal on Pickering
+Completed in 2013, ParkRoyal on Pickering in Singapore offers ofﬁce and hotel spaces and
+it has been widely recognized for its vegetative scheme that features large balconies, sky gardens,
+and terraces (total of 15,000 m 2 (161,459 ft2))that contain tropical plants, water features, and green
+walls. As such, this complex achieved more than 200% of the site area in green replacement. Lush
+landscaping, plants, and shrubs permeate throughout and they are brought directly to the guestrooms
+and public areas [ 14]. Interestingly, the podium design embraces a “geological form” that echoes
+topographical contours, which is vividly seen in the faced and ceilings (Figure 1).
+2.8. CapitaGreen
+Also located in Singapore’s Central Business District (CBD), CapitaGreen features lush greenery
+(vegetation covers 55% of the perimeter of its facade) with the intention to reconnect people to nature
+and reintroduce the greenery that was present on the site before it was developed. The 242 m (794 ft)
+tower employs a double-skin facade that consists of an outer skin of frameless glass and an inner
+skin of double-glazed ﬂoor-to-ceiling glass that reduces solar heat gain by up to 26%. The facade also
+incorporates a maintenance ledge that facilitates easy access to the greenery. In addition to double-skin
+and greenery features, the building integrates a “wind scoop” that pulls in cooler air from the outside
+and channels it to each ﬂoor through an inner “air well” [ 14]. CapitaGreen received the CTBUH 2015
+Best Tall Building Award for Asia & Australasia Region. It was completed in 2014 (Figure 1).
+3. The Middle East
+3.1. Bahrain World Trade Center
+Designed by Atkins Design Studio, the Bahrain World Trade Center (BWTC) in Manama, Bahrain
+is a twin-tower complex that is largely considered to be the ﬁrst in the world to incorporate large-scale
+wind turbines to harness wind power. The 45-story, 240 m (787 ft) mixed-use towers contain a
+hotel, shopping center, and ofﬁces. The striking feature of the towers is three massive wind turbines
+that measure 29 m (95 ft) in diameter and are supported by bridges that span the two buildings.
+They generate about 15% of the buildings’ power. Each tower embraces a curvilinear proﬁle that
+funnels the existing on-shore Gulf breeze into the prominent wind turbines [16]. Placed conspicuously
+between the twin towers, the three massive turbines evoke a strong visual nod toward sustainability.
+These two towers, the second tallest in Bahrain, were completed in 2008, winning the CTBUH Best Tall
+Building in the Middle East and Africa Award that same year (Figure 2).
+3.2. Doha Tower
+Doha Tower is a 46-story, 238 m (781 ft) high-rise that is located in the West Bay of Doha,
+Qatar. Designed by Jean Nouvel, Doha Tower’s cylindrical form was designed to consider multiple
+factors, such as efﬁciency, daylight, wind resistance, and iconicity. The core of the building is
+off-center, allowing for more ﬂexible ofﬁce spaces. The exterior cladding evokes the traditional Islamic
+“mashrabiyya”, a popular form of wooden lattice screen found in vernacular Islamic architecture
+used to achieve privacy while reducing solar glare and heat gain. Placed along the building’s façade,
+the “modernized mashrabiyya” uses a single geometric motif overlaid at several scales and densities
+to produce the desired effect. That is, the overlays correspond to the local solar dynamics with a 25%
+opacity at the north elevation, a 40% at the south elevation, and 60% at the east and west elevations.
+Overall, the building’s façade is estimated to reduce cooling loads by 20%. Completed in 2012, Doha
+Tower has received the CTBUH Skyscraper Award for the Best Tall Building Worldwide that same
+year [16] (Figure 2).
+
+--- PAGE 9 ---
+Buildings 2018, 8, 102 9 of 40
+Bahrain World Trade Center, 
+Manama, Bahrain.
+Doha Tower, Qatar. 
+Al Bahar Towers, Abu Dhabi , UAE.
+ O-14 Building, Dubai, UAE.
+Figure 2. The Middle East
+Figure 2. Cont.
+
+--- PAGE 10 ---
+Buildings 2018, 8, 102 10 of 40
+Iris Bay, Dubai, UAE. 
+ Beirut Terraces, Beirut, 
+Lebanon. 
+National Commercial Bank, 
+Jeddah, Saudi Arabia. 
+Figure 2. Cont.
+Figure 2. The Middle East.
+
+--- PAGE 11 ---
+Buildings 2018, 8, 102 11 of 40
+3.3. Al Bahar Towers
+Completed in 2012, Al Bahar Towers house the new headquarters for the Abu Dhabi Investment
+Council. Occupying a prominent site on the North Shore of Abu Dhabi Island in UAE, the project
+consists of two 145 m (476 ft) tall towers that share a common podium and basement. Similar
+to Doha Tower, Al Bahar Towers take inspiration from traditional Islamic motifs, integrating the
+mashrabiyya into an innovative, automated shading system. In other words, the building’s dynamic
+façade has been conceived as a contemporary interpretation of traditional Islamic architectural forms.
+However, the mashrabiyya system of Al Bahar Towers contains a series of translucent umbrella-like
+units that open and close in response to the sun’s movement [14]. Each of the two towers contains over
+1000 individual shading devices, consisting of stretched PTFE (polytetraﬂuoroethylene), which are
+controlled by a centralized building management system (BMS). In 2013, the CTBUH recognized Al
+Bahar Towers as the “CTBUH Innovation Award Winner” and a “Best Tall Building Middle East &
+Africa Finalist” (Figure 2).
+3.4. O-14
+Completed in 2010, O-14 is a 24 story-tall high-rise in Dubai, UAE that has employed a unique
+exoskeleton concrete façade with circular openings. Designed by RUR Architecture, the building’s
+unique exterior serves as solar screens that protect the glass curtain wall from the harsh desert sun,
+while providing daylight and framing views to the outside. The one-meter space between the façade
+and the building’s glass surface also yields a chimney effect whereby hot air rises to create an efﬁcient
+passive cooling system. The façade also serves as a structural exoskeleton that bears the lateral loads
+of the tower [20]. In 2012, the CTBUH recognized O-14 as a “Best Tall Building Middle East & Africa
+Finalist”. The council praised the building’s exoskeleton by stating, “The curvaceous, porous form
+creates a sculptural shell that is monumental and ambiguous on the exterior and intimate and sheltered
+on the interior” [12] (Figure 2).
+3.5. Iris Bay
+Designed by Atkin, Iris Bay offers another example of a visually expressive sustainable tower.
+Completed in 2015, this ofﬁce tower sits in the burgeoning Business Bay district in downtown Dubai,
+near Burj Khalifa, the world’s tallest tower. Similar to neighboring towers, it rests on a four-story
+podium. However, its mass is distinctly different by offering a sculptural form that effectively
+responds to the region’s hot and arid climatic conditions. The tower’s southwest and northeast
+facades feature fewer openings to limit solar exposure; they also incorporate photovoltaic cells to
+harness solar energy. Meanwhile, the northwest façade—which has least solar exposure—features a
+ﬂoor-to-ceiling zigzagging curtain wall that allows in natural light and fresh air. The opposite façade
+integrates balconies with varying depths that correspond to the sun path, shading the spaces below.
+The convex-shaped facades also reduce the effect of prevailing winds on the building and hence
+decrease the required structural materials. The elliptical form also creates areas of negative pressure
+that draw air into the building, allowing for cross natural ventilation. Engineers placed mechanical
+ﬂoors in the center of the tower for a more efﬁcient distribution of services. Further, the tower’s
+podium hosts a wide-range of amenities and services, including retails, gym, prayer room, swimming
+pool, and 920 underground parking spaces. Moreover, architects placed green roofs atop the podium
+and the tower. In 2016, the CTBUH recognized Iris Bay as a “Best Tall Building Middle East & Africa
+Finalist” [12] (Figure 2).
+3.6. Beirut Terraces
+The “green veil” tower is spreading globally beyond tropical regions. Recently, Jacques Herzog
+and Pierre de Meuron have completed Beirut Terraces in Beirut, Lebanon. The building’s striking
+feature is staggered plant-covered, generous terraces that are made of white, slim slabs, creating a
+
+--- PAGE 12 ---
+Buildings 2018, 8, 102 12 of 40
+“hanging gardens” effect. Corner white columns support terraces, while glazed balustrades follow
+the perimeter. The idea of emphasizing outdoor living (for both people and plants) is suitable to
+the moderate climate of Beirut and its local culture. The 27-story building consists of ﬁve modular
+ﬂoors that rise in different combinations to create a dynamic composition. The 119 m (392 ft) tower
+offers apartments of different sizes (from 210-m 2 one-bedroom units to 1050-m 2 penthouses) and
+designs, as well as various amenities, including spa, pool, sauna, steam, massage rooms, and shopping
+facilities [14] (Figure 2).
+3.7. National Commercial Bank
+A notable eco-tower that preceded the Green Movement and responded to climatic conditions
+is SOM’s 27-story National Commercial Bank (1987) built in Jeddah, Saudi Arabia. The isosceles
+triangle-shaped ofﬁce tower signiﬁcantly departs from the Modernists’ steel-and-glass model by
+employing opaque walls punctuated by three dramatically large openings—30 m by 30 m (100 ft
+by 100 ft)—that create internal shaded sky gardens or “vertical courtyards”. Ofﬁce windows open
+directly onto the courtyards. With an inward orientation, typical of traditional Arabic-Islamic design,
+these windows can open up to the cooler central courtyard. The deep apertures carved into the sides of
+the building provide shade and natural light for ofﬁce spaces, which employ gray glazing to mitigate
+glare. Windows at the top ﬂoor, which houses the executive ofﬁces, are recessed 3 m (10 ft) to protect
+the tenants from sun and glare. In addition, the building’s vertical courtyards reduce air temperatures
+slightly before the intake air is used by air-conditioning machinery. The thermal mass provided by the
+opaque wall mitigates the rapid transference of excessive heat into the building. The tower is clad in
+1.5 m by 2.7 m (5 ft by 9 ft) panels of honed Roman travertine, which is suitable to Jeddah’s humid
+climate. Although the resulting appearance of the building has been controversial, the innovative
+“vertical courtyard” concept is well rooted in the local culture and climate [14] (Figure 2).
+4. Europe
+4.1. 30 St Mary Axe
+Designed by Foster and Partners, 30 St Mary Axe is an example of high-performance design and
+excellent aerodynamic form. The building rises 180 m (590 ft) and features a tapering proﬁle that
+reduces downward gusts of turbulent wind. The form also disperses reﬂected light, thereby enhancing
+its environmental effects. The employed steel spiral “diagrid” system and the aerodynamic form of the
+building improve the structure’s wind resistance. Its ofﬁce spaces are arranged around a central core
+that contains elevators, side rooms, and ﬁre escapes. Circular ﬂoor plans may pose an interior layout
+challenge. Foster worked around the problem by creating six rectangular spaces (spokes or ﬁngers)
+that radiate from the center where the core is located containing services and elevators. The triangle
+voids between these ﬁngers were turned into atria. Each ﬂoor rotates ﬁve degrees resulting in spiral
+atria or light wells that provide natural light and ventilation (forming the building’s lung) through
+automatically operable windows. These atria also provide strong visual interconnectivity between the
+ﬂoor spaces. To meet ﬁre code requirements, the spiral atria are interrupted every six ﬂoors so that
+updrafts of air do not become too strong. Importantly, the circular glass facades and the column-free
+ﬂoor plan reduce the need for artiﬁcial lighting. The artiﬁcial lighting systems in the building use
+motion sensors to reduce unnecessary lighting. In 2004, the tower won the United Kingdom’s top
+architectural accolade, the Stirling Prize, from the Royal Institute of British Architects; and in 2013,
+the Council on Tall Buildings and Urban Habitat (CTBUH) honored 30 St Mary Axe with the ﬁrst
+recipient of the 10 Year Award. The CTBUH has created this award to recognize proven value and
+performance, across one or more wide-ranging criteria in building design, over a period of at least
+10 years (Figure 3).
+
+--- PAGE 13 ---
+Buildings 2018, 8, 102 13 of 40
+30 St Mary Axe, London, UK. 
+ Strata SE1 Tower, London, UK. 
+Bosco Verticale, Milan, Italy.
+ Post Office Tower, Bonn, Germany.
+Figure 3. Europe
+Figure 3. Cont.
+
+--- PAGE 14 ---
+Buildings 2018, 8, 102 14 of 40
+GSW Headquarters, Berlin, 
+Germany. 
+KfW Headquarters, 
+Frankfurt, Germany. 
+Figure 3. Cont.
+Figure 3. Europe.
+4.2. Strata SE1 Tower
+The Strata SE1 Tower is a 148 m (485 ft), 43-story building at Elephant and Castle in the Borough
+of Southwark, London. Designed by BFLS (formerly Hamiltons), it is one of the tallest residential
+buildings in London containing 408 apartments for over 1000 residents. The tower is one of the ﬁrst
+buildings in the world to incorporate wind turbines within its form, with three 9 m (30 ft) wind
+turbines producing enough energy to power the building’s common areas. The three turbines are
+rated at 19 kW each and produce about 50 MW/h of electricity annually, or 8% of the Strata’s total
+estimated energy consumption. Strata Tower also uses post-tension slabs to reduce slab thickness,
+enabling greater ﬂoor-to-ceiling heights, and eventually developing a high-performance, three-layer,
+aluminum-and-glass façade. The building enjoys a tripartite structure of base, middle, and top; and it
+was completed in 2010 [15] (Figure 3).
+4.3. Bosco Verticale
+Lack of green spaces and an abundance of “concrete jungles” prevail in myriad cities. At the heart
+of Milan, the Bosco Verticale, or “Vertical Forest” tries to balance the urban with the natural. The pair
+of residential towers is festooned with concrete decks, staggered, and offset from one another, giving
+the structures a forest-like appearance. Completed in 2014, the project features about 800 trees (each
+measuring 3, 6, or 9 m (10, 20 or 30 ft) tall), alongside a wide-range of shrubs and ﬂowers on 8900 m 2
+(96,000 ft2) of terrace spaces. These are placed mainly on large, staggered, cantilevered balconies at
+a gracious height of two stories. The project also employs a photovoltaic-based energy system that
+produces electricity, making the project nearly energy self-sufﬁcient. The two towers—at 19 ﬂoors,
+85 m (279 ft) tall, and 27 ﬂoors, 116 m (380 ft)—accommodate a total of 400 condominium units [ 21].
+In 2015, Bosco Verticale won the “CTBUH 2015 Best Tall Building Worldwide Award.” One of the jurors
+stated: “The Bosco Verticale ‘vertical forest’ in Milan, Italy, takes the deﬁnition of ‘green skyscraper’ to
+a new level, deploying more than 13,000 plants across 90+ species, including full-sized trees, on all
+façades of both its towers” [12] (Figure 3).
+
+--- PAGE 15 ---
+Buildings 2018, 8, 102 15 of 40
+4.4. Post Ofﬁce Tower
+Completed in 2002, the 41-story, 163 m (535 ft)-high Post Ofﬁce Tower (also known as the
+Deutsche Post Tower and Post Turm) is the headquarters of the logistic company Deutsche Post DHL
+in Bonn, Germany. The tower rises from a park-like environment near the riverbank of the Rhine
+River. The ﬂoor plan of the tower consists of two staggered semi-ellipses (east-west axis) spaced 7.4 m
+(24 ft) apart, which create two separate buildings. This ﬂoor plan’s arrangement provides multiple
+functions, including structural, programmatic, and aesthetic beneﬁts. Dividing the tower’s mass into
+smaller sections makes it appear lighter, slenderer, and more elegant. The ﬂoor plan’s articulation also
+facilitates multiple sharp edges at the opposite ends of the tower, which strengthen the tower’s proﬁle
+by evoking a powerful sense of verticality. To provide natural ventilation and daylighting, as well
+as to save on energy, the tower employs multiple green features, including sky gardens, double skin
+facade, and water is pumped from the nearby Rhine River. The building’s supply of natural ventilation
+reduces the need for mechanical systems, air-conditioning components, and ventilation ducts that take
+up a signiﬁcant proportion of the interior space, saving on operational costs. The most striking feature
+of the Post Ofﬁce Tower, however, is its highly transparent form, which was made possible through
+the use of glass in many of the buildings’ components, including curtain walls, sky garden ﬂoors, lifts,
+interior partitions, windows and doors, escape routes (with ﬁre-resistant glass), and related elements.
+All of the glass used is white, which possesses a higher transparency than ordinary glass. Indeed,
+the abundant use of highly transparent glass gives the building a special character from wherever one
+experiences it: inside, nearby, or from a distance [16], (Figure 3).
+4.5. GSW Headquarters
+The GSW (Gemeinnützige Siedlungs—und Wohnungsbaugesellschaft mBH), which translates to
+the Charitable Settlement and Housing Association Ltd., is located about 250 m (820 ft) from the former
+Berlin Wall and the historical site of Checkpoint Charlie, occupying a sensitive place in the urban
+cultural fabric of the city. Berlin-based Sauerbruch Hutton Architects designed the GSW tower. The ﬁrm
+is renowned for creating functional and sensual architecture achieved using dynamic colors and ﬂuid
+curvilinear forms. Completed in 1999, the 22-story, 85 m (250 ft)-high GSW tower is an exemplar of
+ecological architecture—often referred to as “Germany’s ﬁrst ecological high-rise”—for integrating
+numerous sustainable features that facilitate natural ventilation (stack and cross ventilation) and
+daylighting. Some of the strategies employed include a narrow ﬂoor plate, automatically and manually
+operated windows, sun screening, blinds, thermal storage, stack heating, and a double-skin thermal
+ﬂue on the west facade. The layout of existing buildings on the site forces an undesirable east–west
+orientation to the tower. In response, the architects designed the west facade as a double-skin system
+with a thermal ﬂue, which provides automatic and manually operated triple-glazed windows on the
+inner skin. The outer skin contains ﬁxed single-glazed panels that consist of 3.3 m, 1.8 m, and 10 mm
+(11 ft, 6 ft, 0.4 in) glass panes. The inner skin consists of Low-E double-glazing. The interstitial space of
+0.9 m (3 ft) contains shading devices, a series of vertically pivoting and sliding louvers, which shut out
+the unwanted light of the harsh afternoon sun [16]. The louvers are made of 0.6 m (2 ft)-wide and 2.9 m
+(9.5 ft)-high aluminum panels and are colored red, pink, and orange. These rich colors along with
+the building’s ﬂying roof sculpture make the GSW Headquarters an instantly recognizable building
+(Figure 3).
+4.6. KfW Headquarters
+KfW (Kreditanstalt für Wiederaufbau, or Credit Buro for Reconstruction) is a government-owned
+mid-size bank in Frankfurt, Germany. The new 14-story, 39,000 m 2 (419,792 ft2) extension to the
+KfW Banking Group’s headquarters completes an existing ensemble of heterogeneous buildings
+from the last four decades by adding 700 new ofﬁces. The iconic ofﬁce tower takes on a ﬂowing
+form, rising 10 stories from a four-story podium. Designed by the Berlin-based Sauerbruch Hutton
+
+--- PAGE 16 ---
+Buildings 2018, 8, 102 16 of 40
+Architects, the building aimed to achieve an outstandingly low energy consumption rate of 98 kWh/m2
+(1055 kWh/ft2) per year. Sauerbruch Hutton crafted an aerodynamic form for the KfW building and
+strategically positioned it to effectively respond to prevailing winds and the sun’s path. The building
+possesses a lively colorful exterior, which is a remarkable feature of Sauerbruch Hutton architecture.
+The visual characteristics of the building are enhanced by the polychromy of the facade’s narrow
+ventilation ﬂaps with different hues of red, blue, and green. The color composition is dynamic; that is,
+the changing position and setting of the ventilation panels result in a vibrant play of color across the
+facade. The rich color scheme was inspired by the surrounding cityscape: green tones represent the
+Palmengarten, reds represent the Main sandstone prevalent in Frankfurt, and the blues complement
+the color scheme of KfW’s refurbished building ([16], p. 21). The building’s ﬂuid form and colorful
+texture enhance the visual expression of the exterior from every angle. Further, the voluminous, 56 m
+(180 ft)-tall building has been well integrated into the cluster of existing towers enhancing the skyline
+with a curvy four-story podium that is deﬁned by the edge of Zeppelinallee road (Figure 3).
+5. North America
+5.1. Bank of America (BoA) Tower
+Bank of America is one of the world’s major ﬁnancial institutions, serving a wide range of
+businesses and corporations with a full range of banking activities. The tower brilliantly merges the
+ethics of the green building movement with aesthetics of transparency. In this way, BoA Tower takes
+on a striking architectural form by innovatively reviving the traditional grammar (components) of the
+skyscraper—the base, shaft, and top. Its base is distinguished by the use of clear glass that blurs the
+boundaries of indoors and outdoors, as well as by a podium topped with a garden. The tower’s crown
+is distinguished by a slanted roof, while its shaft draws from the structure of quartz, diffusing light in a
+crystalline fashion. “With its chamfered top and crystalline geometry, the form of the building eschews
+the orthogonal blocks of the Modernist tradition creating a sculptural addition to the New York skyline
+without sacriﬁcing the efﬁciency and functionality of the ofﬁce ﬂoor plans” [16]. The building’s power
+comes from an on-site cogeneration plant, which works in concert with an ice storage system to
+reduce the building’s peak energy demands. A clean-burning, 5.0-megawatt (MW) cogeneration
+plant provides approximately 65% of the building’s annual electricity and it lowers the daytime peak
+demand by 30% ([16], p. 232). A thermal storage system, consisting of 44 storage tanks, further reduces
+peak loads on the city’s over-taxed electrical grid by producing ice at night that melts during the day
+to supplement the cooling system. Ice storage systems provide approximately 25% of the building’s
+annual cooling requirements. Moreover, because it is activated during off-peak nighttime hours when
+the electricity charging rate is reduced, this ice battery system saves on operational costs. The tower’s
+construction was completed in 2009. It was recognized as the “Best Tall Building Americas Winner” in
+the 2010 CTBUH Awards Program (Figure 4).
+5.2. New York Times Tower
+The 52-story, 319 m (1047 ft) tall New York Times Tower was designed by the Italian architect Renzo
+Piano in collaboration with FXFOWLE Architects, with interiors being done by Gensler. Completed
+in 2007, its chief tenant is The New York Times Company, publisher of The New York Times as
+well as the International Herald Tribune, and other newspapers. Among the green features of the
+building are solar screens of ceramic rods, automated skylights, on-site cogeneration, and a courtyard
+garden. The steel-framed tower, cruciform in plan, utilizes a screen of thin horizontal ceramic rods
+mounted to the exterior glass curtain walls on the east, west, and south facades—this forms the
+building’s most original and striking feature. The vertical arrangement of the rods resembles lines
+of newspaper columns. The rods, 1.5 m (5 ft) long and 4 cm (1.6 in) in diameter, are placed on a steel
+framework of 0.46 m (1.5 ft) in front of the Low-E glass curtain-wall. These ceramic rods, totaling
+186,000 separate pieces, create a second skin around the curtain walls. They diffuse sunlight, block
+
+--- PAGE 17 ---
+Buildings 2018, 8, 102 17 of 40
+direct sunlight, absorb the sun’s heat, and result in reduced cooling loads, giving the exterior a clean
+and uniform appearance. Other green features include curtain walls that are fully glazed with Low-E
+glass, maximizing natural light within the building. Mechanized shades controlled by sensors reduce
+glare, while more than 18,000 individually dimmable ﬂuorescent ﬁxtures supplement natural light,
+providing an energy savings of 30%. The tower was completed in 2007 [16] (Figure 4).
+Bank of America (BoA) 
+Tower, NYC.
+New York Times Tower, NYC. 
+Aqua Tower, Chicago, IL.
+VIA 57 WEST, NYC. 
+Figure 4. North America
+Figure 4. Cont.
+
+--- PAGE 18 ---
+Buildings 2018, 8, 102 18 of 40
+Devon Energy Center, Oklahoma
+City, OK.
+The Bow, Calgary, Canada.
+Manitoba Hydro Place (MHP), 
+Manitoba, Canada.
+Torre Cube, Guadalajara, 
+Mexico.
+Figure 4. Cont.
+Figure 4. Cont.
+
+--- PAGE 19 ---
+Buildings 2018, 8, 102 19 of 40
+Salesforce Tower, San Francisco, CA.
+Figure 4. Cont.
+Figure 4. North America.
+5.3. Aqua Tower
+Designed by Studio Gang, Aqua Tower offers a new sustainability paradigm. Located north of
+the Millennium Park in Chicago, Aqua is an 81-story, 251 m (823-ft)-tall mixed-use tower, comprising
+15 levels of hotel, 34 levels of rental apartments, and 28 levels of condominiums [ 14]. Surrounded
+by a forest of tall buildings, the tower’s sculpted form evokes a moving wave with a rippling effect
+across contours of natural formation. This effect is the result of free cantilevered, undulating balconies
+stretching outward from 0.6 to 3.7 m (2 to 12 ft). The layered topography of limestone outcroppings
+along the Great Lakes region inspired the building’s form. The tower’s spacious balconies shade the
+glass and offer a foil to wind pressure—two important concerns for tall buildings. They also allow for
+residents to enjoy spectacular views of the city while in the outdoor. Ninety percent of Aqua spaces
+enjoy natural ventilation and sunlight, exceeding the Chicago’s minimal requirements by more than
+50 percent. Also, architects placed solar glass, which reduces solar heat gain, in the areas where the
+balcony depth does not protect from the sun. Collectively, the tower utilizes six different types of glass
+(clear, tinted, reﬂective, spandrel, translucent, and ﬁtted glass)—to optimize relationships with external
+environmental conditions. In combination with the balcony handrail design, fritted glass reduces
+bird-building collision. Consequently, this ‘topographic” tower evokes a dazzling, new aesthetic
+direction that is rooted in function. It won the Emporis Skyscraper Award 2009 as the “skyscraper
+of the year” and received the CTBUH’s recognition as a Finalist in its Awards Program in 2010 [12]
+(Figure 4).
+5.4. VIA 57 WEST
+VIA 57 WEST creates a new sustainable tall building typology, “the courtscraper”, as described
+by BIG founder, Danish architect Bjarke Ingels. The 709-unit residential building forges a hybrid
+
+--- PAGE 20 ---
+Buildings 2018, 8, 102 20 of 40
+model that combines the advantages of the European’s courtyard block and the traditional Manhattan
+high-rise. That is, the building’s courtyard offers intimate, dense, greenery spaces that are typically
+found in European residential courtyards—the communal green space at the epicenter of the block
+resonates the classic Copenhagen “urban oasis”. Simultaneously, the tower embodies the grandeur,
+airiness, and expansive views found in many Manhattan skyscrapers. To maximize views of the
+nearby Hudson River, the courtyard block twists three dimensionally—facing the river—by raising
+one corner of the block and keeping three corners low. In addition to providing uninterrupted views
+towards the waterfront, the tower’s dramatic silhouette minimizes its perceptual impressions of
+enormity and obstruction and offers height transition between the low-rise buildings placed to the
+south, and residential towers placed to the north and west of the site. Consequently, VIA’s appearance
+changes dramatically, depending on the viewer’s location. That is, from the east, the building appears
+as a slender spire and from the west; it looks like a skewed pyramid. Collectively, VIA is one-of-a-kind
+building that twins sustainability with innovative aesthetics. It evokes a visually appealing architecture
+without sacriﬁcing environmental performance or residential quality. Completed in 2016, it is one of
+the most recent stunning additions to Manhattan skyline. The building received the 2016 CTBUH’s
+“Best Tall Building in the Americas Award” [14] (Figure 4).
+5.5. Devon Energy Center
+Designed by New Haven-based architect Pickard Chilton, the 170,000 m2 (1,800,000 ft2) complex
+serves as the ofﬁce home to the company’s more than 2000 employees and contractors, and the
+ground ﬂoor of the building is open to the public. The Devon Tower surpassed Chase Tower as the
+tallest building in Oklahoma City. The 50-story tower’s mass is articulated by three wings (forming a
+triangular base), with each being composed of two sides and a chamfered top, resulting in an elegant
+form that is well integrated into the neighborhood, lessening its visual impact on the signiﬁcantly
+shorter buildings nearby. Viewed from all angles, there is no place where the tower “turns its back” on
+the neighborhood. Further, the tripartite base facilitates a highly efﬁcient space through a relatively
+shallow ﬂoor plate, which maximizes natural light. The maximization of natural light is also enabled
+by a 3 m (10 ft) ﬂoor-to-ceiling glazing at the perimeters. The curtain wall consists of a continuous high
+performance clear glass with a Low-E coating that maximizes daylight and reduces heat gain, and the
+facades are characterized by a vertical glass blade with a ceramic frit, which is attached to ﬁve-foot
+modules to a stainless-steel-and-aluminum cladding system. Furthermore, the ﬂoor plates average
+2601 m2 (28,000 ft2) in area, accommodating up to 12 full-corner ofﬁces that bring natural light deep
+into the building. Additionally, the building’s layout, mass conﬁguration, and all-glass curtain wall
+facilitate panoramic views of the prairie landscape in the distance [15] (Figure 4).
+5.6. The Bow
+The 58-story Bow ofﬁce building rises to 238 m (779 ft) and it is currently the tallest tower in
+Calgary and the tallest in Canada outside of Toronto. As a bold new landmark on the city’s skyline,
+the 158,000 m2 (1,700,000 ft2) project is one of the largest commercial ofﬁce developments in Canada.
+The skyscraper is the headquarters for energy giants EnCana (TSX:ECA) and Cenovus (TSX:CVE),
+among other companies. It was designed by Foster & Partners and was completed in 2012. The original
+design proposed that the tower would reach a height of 300 m (1000 ft). However, due to shadowing
+concerns, it was lowered to 238 m (781 ft) [ 16]. The bow-shaped building provides the greatest
+perimeter accommodation, creating protected outside public space within the arc, facing south. It also
+provides an aerodynamic form (with the convex facade positioned against the prevailing wind),
+mitigating the impact of Calgary’s strong wind and decreasing the required structural support for the
+already efﬁcient diagrid structure. The aerodynamic form, orientation, and diagrid system collectively
+reduced the required steel by 30%. The diagrid is a large-scale system wherein each triangulated section
+uniﬁes six stories, resulting in segments that enhance the visual impact of the tower while avoiding a

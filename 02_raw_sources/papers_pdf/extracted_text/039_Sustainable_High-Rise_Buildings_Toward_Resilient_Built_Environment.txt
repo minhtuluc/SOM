@@ -1,0 +1,1356 @@
+--- PAGE 1 ---
+REVIEW
+published: 18 April 2022
+doi: 10.3389/frsc.2022.782007
+Frontiers in Sustainable Cities | www.frontiersin.org 1 April 2022 | Volume 4 | Article 782007
+Edited by:
+Elmira Jamei,
+Victoria University, Australia
+Reviewed by:
+Jason Barr,
+Rutgers University, Newark,
+United States
+Fabio Peron,
+Università Iuav di Venezia, Italy
+*Correspondence:
+Kheir Al-Kodmany
+kheir@uic.edu
+Specialty section:
+This article was submitted to
+Sustainable Infrastructure,
+a section of the journal
+Frontiers in Sustainable Cities
+Received: 23 September 2021
+Accepted: 23 March 2022
+Published: 18 April 2022
+Citation:
+Al-Kodmany K (2022) Sustainable
+High-Rise Buildings: Toward Resilient
+Built Environment.
+Front. Sustain. Cities 4:782007.
+doi: 10.3389/frsc.2022.782007
+Sustainable High-Rise Buildings:
+T oward Resilient Built Environment
+Kheir Al-Kodmany *
+Department of Urban Planning and Policy, University of Illin ois at Chicago, Chicago, IL, United States
+This article examines outstanding “sustainable” skyscrap ers that received international
+recognition, including LEED certiﬁcation. It identiﬁes vi tal green features in each building
+and summarizes the prominent elements for informing future projects. Overall, this
+research is signiﬁcant because, given the mega-scale of sky scrapers, any improvement
+in their design, engineering, and construction will have me ga impacts and major
+savings (e.g., structural materials, potable water, energ y, etc.). Therefore, the extracted
+design elements, principles, and recommendations from the reviewed case studies are
+substantial. Further, the article debates controversial d esign elements such as wind
+turbines, photovoltaic panels, glass skin, green roofs, aerodynamic forms, and mixed-use
+schemes. Finally, it discusses greenwashing and the impact of COVID-19 on sustainable
+design.
+Keywords: power consumption, renewable energy, aerodynamic forms, recycling systems, structural materials,
+greenwashing, COVID-19
+INTRODUCTION
+As cities cope with rapid urban population growth and attempt to curb urban sprawl, policymakers,
+and decision-makers are increasingly interested in vertical urbanism. The United Nations estimates
+that by 2050 the urban population will increase by about 2.5 billi on people, which translates to
+80 million dwellers a year, 1.5 million new a week, or 220 thous and a day (
+The United Nations ).
+Furthermore, it estimates that by 2100 the urban population wil l reach about 9 billion inhabitants,
+doubling today’s urban population of 4.5 billion. Consequently, to accommodate the inﬂux of urban
+population while reducing urban sprawl, we must engage the vert ical dimension of cities ( Beedle
+et al., 2007; Al-Kodmany and Ali, 2013; Wood and Henry, 2015 ).
+Indeed, employing high-rise buildings is not the only way to inc rease urban density.
+However, cities are embracing the tall building typology for a dditional reasons, including land
+prices, demographic change, globalization, urban regenerat ion, agglomeration, land preservation,
+infrastructure, transportation, international ﬁnance, an d air right, among others ( Short, 2013;
+Binder, 2015; Kim and Lee, 2018; Abbood et al., 2021 ). Notably, we have seen in the last 20 years,
+or so an unprecedented, accelerated pace in constructing sign iﬁcant high-rises. In the previous
+two decades, the world added 12,979 tall buildings (100 + m) to the 7,804 buildings they previously
+built. Further, “cities have erected over 1,361 towers withheights that exceed 200 m, while they built
+only 284 before. Cities also constructed 150 supertalls (300 + m), while they constructed merely 24
+supertalls previously. Further, cities recently completed three megatalls (600+ m); and obviously
+built none before” (Al-Kodmany, 2018a, p. 31).
+Climate change demands a new sustainable design that addres ses serious challenges such
+as massive storms, earthquakes, and ﬂooding. Urban planners h ave recently developed new
+models, for example, a “sponge city, ” which advocates designi ng buildings and infrastructure that
+safely accommodate anticipated massive ﬂooding. The “sponge city” model builds on the Green
+
+--- PAGE 2 ---
+Al-Kodmany Sustainable High-Rise Buildings
+Infrastructure (GI) model that aims to improve water
+management systems and enhance the ecological wellbeing
+of urban habitats. Integrating green elements in buildings a nd
+their surrounding will surely help to absorb rainwater. Sim ilarly,
+incorporating innovative engineering and architectural so lutions
+helps capture and recycle rainwater, further reducing the
+likelihood of ﬂooding (
+Yeang, 2008; Wang et al., 2018 ).
+Goals and Objectives
+The prime goal of this research is to map out “green” design ideas
+that contribute to the sustainability of tall buildings. This research
+is signiﬁcant because, given the mega scale of skyscrapers, a ny
+improvement in their design, engineering, and construction
+will have mega impacts and signiﬁcant savings. Therefore, th e
+extracted design elements, principles, and recommendations
+from the case studies examined in this article are substanti al.
+For example, tall buildings require extensive structural ma terials
+(
+Krummeck and MacLeod, 2016). Therefore, we can signiﬁcantly
+reduce costs and carbon emissions by employing appropriate
+technologies and eﬃcient structural systems. Likewise, ta ll
+buildings accommodate many tenants who consume enormous
+quantities of water. We can save valuable potable water by
+utilizing eﬃcient water systems and gray and black water
+recycling systems through the full height of tall buildings.
+Collectively, this article informs the readers of innovati ve ideas
+and promising projects that support sustainable architecture,
+engineering, and urban planning (
+Yeang, 1995, 1996, 2020).
+Sustainability as a Comprehensive
+Conceptual Framework
+Sustainability is a buzzword and a current policy, planning,
+and grant writing trend. Undoubtedly, the concept of urban
+sustainability continues to help guide and support architect ure
+and urban developments (
+Kim and Lee, 2018; Abbood et al.,
+2021). In 2015, the United Nations adopted the 2030 Agenda
+for Sustainable Development, which details 17 Sustainable
+Development Goals (SDG’s) and 169 Actionable Targets to be
+realized by 2030. In particular, Goal #11 refers to creating
+sustainable cities and communities. Further, the United Nat ions
+World Urban Forum (WUF), the world’s premier conference
+on urban development, has embraced “sustainability” as an
+overarching theme for its agendas. The commitment to SDG’s
+has been apparent since WUF’s ﬁrst meeting in 2002, titled
+“Sustainable Urbanization, ” in Nairobi, Kenya, through thelatest
+in 2020, in Abu Dhabi, United Arab Emirates. In the same
+vein, in 2016, the United Nations Conference on Housing
+and Sustainable Urban Development (Habitat III) adopted the
+New Urban Agenda (translated to 33 languages), stressing
+sustainability. Like the United Nations focus on and interes t
+in sustainability, other important organizations, such as t he
+World Bank, the Global Environment Facility (GEF), Local
+Government for Sustainability (ICLEI), and Global Platfor m
+for Sustainable Cities (GPSC), have worked on and supported
+local and global sustainability projects, initiatives, and programs
+(United Nations) (
+Short, 2013; Kim and Lee, 2018 ).
+Likewise, the term “sustainability” frequently appears in
+academic literature and is discussed in professional confer ences.
+In the United States, the American Planning Association (APA) ,
+the prime professional planning organization, continues to use
+the term “sustainability” in its National Planning Conferen ce
+(NPC) and publications. In 2010, at the United Nations 5th
+WUF , the APA announced the creation of the Sustaining Places
+Initiative, which focuses on sustainability as a key to all u rban
+planning activities. In recent years, the program has publishe d
+several key reports, articles, and books that highlight this
+planning approach; see Sustaining Places: Best Practices for
+Comprehensive Plans by
+Short (2013), Binder (2015), Godschalk
+and Rouse (2015).
+This research views “sustainability” as an overarching the me
+that links ideas of “ecological, ” “green, ” “resilient, ” and “smart, ”
+where each feeds into the three pillars of sustainability: so cial,
+economic, and environmental. That is, “sustainability” ca n
+be viewed as a central concept due to its comprehensive
+framework represented in its three pillars (social, economic , and
+environmental) or the 3Ps (people, proﬁt, and planet), where
+“people” refers to community wellbeing and equity; “proﬁt” refers
+to economic vitality; and “planet” refers to the environment
+and resource conservation. These pillars or dimensions are a lso
+expressed by the 3Es (equality, economic, and ecology) or wha t
+is known as the triple bottom line TBL or 3BL. Sustainability
+seeks to balance these three dimensions according to short- and
+long-term goals and across geographic scales—from individu al
+habitats to neighborhood, community, city, region, countr y,
+continent, and the planet (
+Binder, 2015; Al-Kodmany, 2018a).
+Sustainability has emphasized the concept of endurance and
+long-term survival. As such, it augmented the idea of resili ence.
+In turn, global warming and climate change have produced
+abnormal rates of ﬂooding, droughts, storms, tidal surges, s oil
+erosion, and sea-level rise, which collectively prompted resilience
+as paramount. As such, sustainable and resilient designs hav e
+merged and promoted emergency preparedness to reduce the
+harmful impacts on people, infrastructure, and institutions
+caused by unanticipated future natural disasters (
+Krummeck and
+MacLeod, 2016).
+Similarly, sustainability has always supported embracing
+technology to improve the performance of buildings,
+infrastructures, and overall quality of life. For example, it
+has advocated using technology to generate “green” energy
+and advanced rail mass systems over the private automobile.
+Integrating technology into the urban environment is meant to
+improve the three pillars of sustainability, including econom ic,
+social, and environmental.
+As such, a plethora of innovative “smart” technologies
+(e.g., smart elevators, smart appliances, smart payment, smart
+infrastructure, smart grid, smart traﬃc management systems, and
+smart parking) intend to achieve greener, more sustainable, and
+resilient cities. For example, smart grids can enable the eﬃc ient
+handling, distribution, and delivery of electricity throu ghout the
+city. Smart meters can warn homeowners or businesses when
+they have leaks in their water systems. Smart buildings employ
+intelligent features that use energy eﬃciently while increa sing
+user comfort by collecting and interpreting data related to power,
+security, occupancy, water, temperature, and humidity (
+Yeang,
+2020).
+Frontiers in Sustainable Cities | www.frontiersin.org 2 April 2022 | Volume 4 | Article 782007
+
+--- PAGE 3 ---
+Al-Kodmany Sustainable High-Rise Buildings
+Overall, the sustainability concept has been developed to
+become comprehensive and inclusive over the past three
+decades. It helps us adapt our activities to the constraints an d
+opportunities of the natural systems needed to support our lives .
+It also helps planning for balanced developments that make
+urban centers prosper and natural landscapes ﬂourish as an
+integral component of a diverse economy and cultural heritag e.
+Worldwide, sustainability eﬀorts are growing because people—
+including city oﬃcials, planners, architects, and communit y
+members—can more easily see the links between environmenta l,
+economic, and social objectives and higher quality of life (
+Yeang,
+1995, 1996).
+CASE STUDIES
+Over the past decade or so, a wealth of creative green
+solutions have been developed through the design and
+construction of skyscrapers, providing valuable knowledge
+that will beneﬁt the development of future towers (
+Du
+et al., 2015; Oldﬁeld, 2019 ). An in-depth evaluation
+would require building performance and operation data
+currently unavailable. In some cases, the data is simply
+not collected, and in others, the data is collected but not
+shared for liability reasons. Therefore, instead of focusi ng on
+evaluation, this paper elaborates on the sustainable design
+features employed in some of the world’s most notable
+contemporary skyscrapers (
+Wood, 2013; Al-Kodmany, 2015a,
+2018b). The following 12 case studies highlight vital green
+features of modern skyscrapers. They come mainly from
+three continents, including North America, China, and the
+Middle East.
+Bank of America T ower
+Bank of America is one of the world’s major ﬁnancial institutions.
+Bank of America Tower (also known as One Bryant Park)
+was designed by Cook + Fox Architects (
+Abbood et al.,
+TABLE 1 | Bank of America T ower: Key green features.
+Building information Green features
+Name: Bank of America T ower
+City: NYC
+Number of stories:
+Above ground: 55
+Below ground: 3
+Height:
+T o Tip: 365.8 m/1,200 ft
+Architectural: 365.8 m/1,200 ft
+Occupied: 234.5 m/769 ft
+Ranking:
+Worldwide: #60
+North America: #10
+NYC: #8
+Year of completion: 2009
+Design: Cook + Fox Architects
+Function: Commercial Ofﬁce
+Certiﬁcation: LEED Platinum
+• On-site cogeneration plant
+• Ice storage system
+• Building-integrated photovoltaic (BIPV) system
+• Air ﬁltration system removes 95% of airborne particulates
+• Air monitoring system tracks CO 2, CO, VOCs, and small particulates
+• Curtain wall with low-E glass and heat-reﬂecting ceramic fr it automated dimming system
+• Water management and recycling system (graywater); harve st rainwater; waterless urinals and low-ﬂow ﬁxtures
+• A high percentage of the building’ s materials and furnitur e come from recycled or locally sourced materials located within 800 km
+(500 mi) of NYC
+• Building’ s steel was made from 87% recycled materials, and the concrete was made from cement containing 45% recycled
+materials
+• Interior materials are low-VOCs, sustainably harvested, m anufactured locally, and recycled wherever possible
+• 91% of all construction and demolition waste was recycled o r otherwise diverted from going to landﬁll (
+Ali and Moon, 2007;
+Al-Kodmany, 2014)
+TABLE 2 | Key green features.
+Building information Green features
+Name: Bank of America T ower: Key
+green features
+City: NYC
+Number of stories:
+Above ground: 33
+Below ground: 2
+Height:
+T o Tip:109.7 m/360 ft
+Architectural: 109.7 m/360 ft
+Occupied: N.A
+Ranking:
+Worldwide: N.A.
+North America: N.A.
+NYC: N.A.
+Year of completion: 2008
+Design: Pelli Clarke Pelli Architects
+Function: Residential
+Certiﬁcation: LEED Platinum
+• Insulated low-E curtain wall and terra cotta rain-screens t hat provide thermal insulation, reduce the need for heating and cooling
+and accentuate aesthetics
+• Curtain wall was prewired for motorized solar shades to red uce solar gain
+• Single master switch at the entrance of each unit allows res idents to turn off lights in all rooms simultaneously as they leave the
+residence.
+• Building-integrated solar panels
+• 35% of its electric load is sourced from Green-e energy cert iﬁed provider that employs wind and other renewable energy sources
+• Natural gas powers the residential cooling systems and con tributes to the lowering of peak electricity demands on New Y ork
+City’ s power grid
+• On-site blackwater treatment system; low-ﬂow ﬁxture, harve sting rainwater
+• Building’ s potable water is centrally ﬁltered
+• Uses environmentally safe paints, adhesives, and sealant s, and no or low VOCs materials to provide healthful indoor
+environments
+• Wood was harvested in conformity with Forest Stewardship C ouncil certiﬁed standards
+• Half of all materials used to construct the tower were sourc ed within an 800 km (500 mi) radius (
+Robinson and Safarik, 2014;
+Moon, 2018)
+Frontiers in Sustainable Cities | www.frontiersin.org 3 April 2022 | Volume 4 | Article 782007
+
+--- PAGE 4 ---
+Al-Kodmany Sustainable High-Rise Buildings
+TABLE 3 | One World Trade Center: Key green features.
+Building information Green features
+Name: One World Trade Center
+City: NYC
+Number of stories:
+Above ground: 94
+Below ground: 5
+Height:
+T o Tip:546.2 m/1,792 ft
+Architectural: 541.3 m/1,776 ft
+Occupied: 386.5 m/1,268 ft
+Ranking:
+Worldwide: #6
+North America: # 1
+NYC: #1
+Year of completion: 2014
+Design: Skidmore, Owings, and
+Merrill LLP
+Function: Ofﬁce/Hotel/Retail
+Certiﬁcation: LEED Gold
+• T welve hydrogen fuel cells, which generate 4.8 megawatts o f power, partially power the tower
+• Waste heat output from the fuel cell system is recycled and u sed for hot water and heating
+• Central Chiller Plant
+• The building draws as much as 70% of its power from green ener gy sources
+• A water management system that collects rainwater and recy cles graywater, which is used to cool the building, irrigate the
+landscape, and provide ﬁre protection.
+• Low-ﬂow plumbing ﬁxtures
+• Curtain wall with insulated glazing units and ultra-clear Glass
+• Automatic dimming devices
+• Over 3,000 monitoring stations within the building were li nked to air handling software to provide fresh air when neces sary.
+• Building’ s structural materials contain a minimum of 75% r ecycled materials
+• Used “Green Concrete”
+• Fifty percent of all wood products installed in the tower we re certiﬁed by the Forest Stewardship Council
+• The building does not contain VOCs or chemicals that leach i n a gaseous form (
+T sang, 2014; Ilgin, 2018)
+TABLE 4 | The T ower at PNC Plaza: Key green features.
+Building information Green features
+Name: The T ower at PNC Plaza
+City: Pittsburgh, PA
+Number of stories:
+Above ground: 33
+Below ground: 3
+Height:
+T o Tip:166 m/544 ft
+Architectural: 166 m/544 ft
+Occupied: 129.2 m/424 ft
+Ranking:
+Worldwide: 4,027
+North America: N.A.
+Pittsburgh: #7
+Year of completion: 2014
+Design: Gensler
+Function: Commercial Ofﬁce
+Certiﬁcation: LEED Platinum
+• DSF incorporates vents in the outer skin, operable windows in the inner skin with the 1-m (3-ft) cavity. They work in a con cert
+of building management system (BMS) informed by sensors to f acilitate natural ventilation
+• Solar chimney, which enables the exhaust of hot air through the stack effect
+• Water conservation and management systems that treat gray and black water, harness rainwater, and utilize low-ﬂow ﬁxtur es
+• Uses locally sourced building materials, including FSC-c ertiﬁed red maple wood grown in western Pennsylvania
+• Building’ s furniture was made from recycled materials
+• Small lease span (
+Barkham et al., 2017; Al-Kodmany, 2018c )
+2021). The 336 m (1,200 ft) tall, 55-story BoA tower is
+proclaimed to be among the greenest skyscrapers in the U.S.
+It is the ﬁrst commercial high-rise to earn LEED Platinum
+certiﬁcation, the highest designation from the U.S. Green
+Building Council (USGBC). Table 1 highlights the building’s
+green features.
+The Visionaire T ower
+The Visionaire Tower is a 35-story building located in Batte ry
+Park City, NYC. Completed in 2008, the tower contains 251
+condominium units. Notably, it was the ﬁrst to receive the LE ED
+Platinum from the U.S. Green Building Council (USGBC) in
+New York City and is considered one of the greenest residenti al
+condominiums in the U.S. Pelli Clarke Pelli served as the
+architect (
+Al-Kodmany, 2018b). Table 2 highlights the building’s
+green features.
+One World Trade Center
+On September 11, 2001, the twin towers of the World Trade
+Center and several other buildings in Lower Manhattan were
+damaged or destroyed. Soon after the devastation, the ambit ious
+reconstruction to replace and honor the World Trade Center
+began. The massive One World Trade Center on the northwest
+corner of the 6.5-ha (16-ac) site was completed in 2015. The radio
+antenna that tops the 123 m (400 ft) spire reaches a symbolic
+height of precisely 541 m (1,776 ft) high to honor the year of
+America’s independence. The 105-ﬂoor 1 WTC is the tallest in
+North America (
+Binder, 2015 ). The building was designed by
+Skidmore, Owings, and Merrill (SOM). Table 3 highlights the
+building’s green features.
+The T ower at PNC Plaza
+The 33-story, 167 m (554 ft) Tower at PNC Plaza is the
+new corporate headquarters for the PNC Financial Services
+Frontiers in Sustainable Cities | www.frontiersin.org 4 April 2022 | Volume 4 | Article 782007
+
+--- PAGE 5 ---
+Al-Kodmany Sustainable High-Rise Buildings
+TABLE 5 | Salesforce T ower: Key green features.
+Building information Green features
+Name: Salesforce T ower
+City: San Francisco, CA
+Number of stories:
+Above ground: 61
+Below ground: 3
+Height:
+T o Tip:326.1 m/1,070 ft
+Architectural: 326.1 m/1,070 ft
+Occupied: 274.6 m/901 ft
+Ranking:
+Worldwide: 119
+North America: 17
+San Francisco: # 1
+Year of completion: 2018
+Design: Pelli Clarke Pelli Architects
+Function: Commercial Ofﬁce
+Certiﬁcation: LEED Gold
+• Full outside air economizer ventilation systems with ﬂoor- by-ﬂoor air intake via high-efﬁciency air-handlers
+• Under-ﬂoor air distribution (UFAD) reduces dependence on H VAC systems and improves occupant comfort and zone
+controllability
+• Floor-to-ceiling glazing
+• Water management and recycling system that reduces water u se by 54%
+• Rooftop “City Park” (
+Yeang, 2007; Wang et al., 2018 )
+TABLE 6 | Devon Energy Center: Key green features.
+Building information Green features
+Name: Devon Energy Center
+City: Oklahoma, OK
+Number of stories:
+Above ground: 52
+Below ground: 2
+Height:
+T o Tip:257.4 m/844 ft
+Architectural: 257.2 m/844 ft
+Occupied: 227.3 m/746 ft
+Ranking:
+Worldwide: #475
+North America: # 72
+Oklahoma City: # 1
+Year of completion: 2018
+Design: Pickard Chilton
+Function: Commercial Ofﬁce
+Certiﬁcation: LEED-NC Gold
+• Floor-to-ceiling glazing with high-performance clear Gl ass and low-E coating
+• Raised-ﬂoor ofﬁce environment
+• Energy use has been modulated by district cooling with on-s ite cogeneration
+• Water conservation system that contains highly efﬁcient pl umbing ﬁxtures and recycles used water, reducing consumptio n by
+up to 40%
+• Materials from the pre-existing parking lot and garage wer e reused in the new site, diverting 68,000 tons of waste and
+concrete from landﬁlls (
+Beatley, 2016; Gan et al., 2017 )
+Group, one of America’s oldest ﬁnancial institutions.
+Gensler led the tower’s architectural design, and Buro
+Happold led the building’s engineering in collaboration
+with the consulting ﬁrm Paladino & Co. The tower was
+completed in 2015 and received LEED Platinum certiﬁcation
+(
+Barkham et al., 2017 ). Table 4 highlights the building’s
+green features.
+Salesforce T ower
+The 326 m (1,070 ft) tall, iconic Transbay Tower is
+the tallest building in San Francisco, CA. Designed by
+Pelli Clarke Pelli Architects, the 80-story oﬃce tower
+is located adjacent to the San Francisco Transbay
+Transit Center (SFTTC), a multi-modal transportation
+hub. The building received LEED Gold certiﬁcation
+(
+Al-Kodmany, 2020 ). Table 5 highlights the building’s
+green features.
+Devon Energy Center
+The Devon Energy Center is the new headquarters of the
+independent oil and natural gas producer Devon Energy
+Corporation, located in the heart of Oklahoma City. The 50-
+story building was completed in 2012. Designed by New Haven-
+based architects Pickard Chilton, the Devon Energy buildin g
+is among the largest LEED-NC Gold-certiﬁed buildings in the
+world (
+Al-Kodmany, 2018b ). Table 6 highlights the building’s
+green features.
+Manitoba Hydro Place
+Manitoba Hydro is a major government-owned energy utility
+(electric and natural gas) in Manitoba, Canada. The complex
+consists of two 18-story twin oﬃce towers that sit on a stepped,
+three-story podium. Completed in 2009, it is the ﬁrst in Canada
+to achieve LEED Platinum Certiﬁcation from the Canada Green
+Building Council (CaGBC), the highest certiﬁcation availa ble
+Frontiers in Sustainable Cities | www.frontiersin.org 5 April 2022 | Volume 4 | Article 782007
+
+--- PAGE 6 ---
+Al-Kodmany Sustainable High-Rise Buildings
+TABLE 7 | Manitoba Hydro Place (MHP): Key green features.
+Building information Green features
+Name: Manitoba Hydro Place (MHP)
+City: Province of Manitoba, Canada
+Number of stories:
+Above ground: 52
+Below ground: 2
+Height:
+T o Tip:114.9 m/377 ft
+Architectural: 114.9 m/377 ft
+Occupied: N.A.
+Ranking:
+Worldwide: N.A.
+North America: N.A.
+Province of Manitoba: N.A.
+Year of completion: 2008
+Design: Kuwabara Payne McKenna
+Blumberg Architects
+Function: Commercial Ofﬁce
+Certiﬁcation: LEED Platinum
+• The heating and cooling provided primarily by a geothermal system
+• The tower’ s natural ventilation system is provided by a sol ar chimney, automated and operable windows, and three 6-sto ry
+winter gardens, containing water features that humidify/de humidify the fresh air
+• Narrow ﬂoor plates
+• Floor-to-ceiling glazing
+• DSF with a 1 m (3ft) wide cavity
+• T5 ﬂuorescent lights with sensors and a dimming system
+• Intensive, deep-soil green roofs
+• Low-proﬁle (only 21 stories)
+• 80% of the building’ s materials come from previously exist ing structures on the site (
+Bunster-Ossa, 2014; Lavery, 2016 )
+TABLE 8 | The Bow: Key green features.
+Building information Green features
+Name: The Bow
+City: Alberta, Canada
+Number of stories:
+Above ground: 57
+Below ground: 6
+Height:
+T o Tip:237.5 m/779 ft
+Architectural: 237.5 m/779 ft
+Occupied: 216.7 m/711 ft
+Ranking:
+Worldwide: #747
+North America: # 105
+Alberta, Canada: # 2
+Year of completion: 2012
+Design: Foster + Partners
+Function: Commercial Ofﬁce
+Certiﬁcation: LEED Gold
+• Efﬁcient diagrid structural system
+• Aerodynamic form
+• Sky gardens that run the full height of the atria and act as cl imatic buffer zones that insulate the inner ofﬁce space
+(
+Al-Kodmany and Ali, 2016 )
+under the LEED program. The challenge was to design an energy-
+eﬃcient building in a place that experiences extreme climates —
+temperatures ﬂuctuating from − 35◦C to + 34◦C ( − 31◦F to
++ 95◦F) over the year (
+Oldﬁeld, 2019 ). Table 7 highlights the
+building’s green features.
+The Bow
+EnCana Energy Company needed a signiﬁcant building to
+consolidate its scattered staﬀ and help revitalize Calgary ’s
+downtown, Alberta, Canada. The tower was named after
+the Bow River and forms the ﬁrst phase of a master
+plan covering two city blocks on the east side of Centre
+Street, a central axis through downtown Calgary. The 58-
+story Bow oﬃce building rises to 238 m (779 ft) and is
+the tallest oﬃce tower in Calgary. The skyscraper is the
+headquarters for energy giants EnCana (TSX:ECA) and Cenovu s
+(TSX:CVE), among other companies. The 238 m (781 ft)
+tower was designed by Foster and Partners and completed
+in 2012. The Bow has achieved LEED Gold certiﬁcation (
+Al-
+Kodmany and Ali, 2016 ). Table 8 highlights the building’s
+green features.
+Shanghai T ower
+The Shanghai Tower is the third tower in the trio of supertall
+buildings, including Jin Mao Tower and the Shanghai World
+Financial Center, located in the heart of Shanghai’s new
+Lujiazui Finance and Trade Zone. Rising to a height of 632 m
+(2,073 ft), it is the tallest building in China. The 121-stor y
+tower oﬀers a mix of functions, including oﬃces, hotels,
+shops, restaurants, and the world’s highest open-air observa tion
+deck at 562 m (1,844 ft). The tower has achieved LEED
+Platinum certiﬁcation (
+Al-Kodmany, 2015a ). Table 9 highlights
+the building’s green features.
+Frontiers in Sustainable Cities | www.frontiersin.org 6 April 2022 | Volume 4 | Article 782007
+
+--- PAGE 7 ---
+Al-Kodmany Sustainable High-Rise Buildings
+TABLE 9 | Shanghai T ower: Key green features.
+Building information Green features
+Name: Shanghai T ower
+City: Shanghai, China
+Number of stories:
+Above ground: 128
+Below ground: 5
+Height:
+T o Tip:632 m/2,073 ft
+Architectural: 632 m/2,073 ft
+Occupied: 583.4 m/1,914 ft
+Ranking:
+Worldwide: #2
+China: #1
+Shanghai: #1
+Year of completion: 2015
+Design: Gensler
+Function: Hotel/Ofﬁce/Retail
+Certiﬁcation: LEED Platinum
+• The tower is divided into nine vertical neighborhoods with 12-to-15-story-tall sky-gardens, which act as buffer zone s between
+the inside and the outside and form DSF
+• The tower’ s form aims to resist the typhoon-level winds by e mbracing multiple strategies, including asymmetry, tapering, rounded
+corners, and a reduced ﬂoor plate as the tower rises
+• Advanced lighting controls
+• Efﬁcient Central Plant
+• Wind turbines
+• Natural gas-ﬁred cogeneration system
+• Rainwater collector
+• Graywater recycling system
+• Mixed-use tower (
+Goncalves, 2010; Al-Kodmany, 2017 )
+TABLE 10 | Greenland Group Suzhou Center: Key green features.
+Building information Green features
+Name: Greenland Group Suzhou
+Center
+City: Suzhou, China
+Number of stories:
+Above ground: 77
+Below ground: 3
+Height:
+T o Tip:358 m/1,175 ft
+Architectural: 358 m/1,175 ft
+Occupied: 328.8 m/1,079 ft
+Ranking:
+Worldwide: N.A.
+China: N.A.
+Suzhou: N.A.
+Year of completion: 2022
+Design: Skidmore, Owings, and
+Merrill LLP
+Function: Hotel/Ofﬁce
+Certiﬁcation: LEED-CS Silver
+• 30-ﬂoor atrium that facilitates vertical stack effect
+• Water management and conservation system that uses efﬁcien t building ﬁxtures, rainwater harvesting, condensate recov ery
+• Aerodynamic form
+• Mixed-use tower (
+Ali and Moon, 2007 )
+Greenland Group Suzhou Center
+At 358 m (1,175 ft), Greenland Group Suzhou Center (also
+known as Wujiang Greenland Tower) visually anchors the
+Wujiang waterfront of Suzhou City, China. The tower is part
+of a larger multi-block development, and Suzhou Center aims
+to function as the catalyst. The 78-ﬂoor tower accommodates a
+mixed-use program of hotels, serviced apartments, oﬃces, and
+retail space. The building was completed in 2021 and aimed to
+achieve LEED-CS Silver status (
+Kim and Lee, 2018 ). Table 10
+highlights the building’s green features.
+Parkview Green FangCaoDi
+Parkview Green FangCaoDi complex is located in the heart
+of Beijing’s Central Business District (CBD). It is an iconi c
+landmark and a potent symbol of creative design thinking that
+promotes attractive forms, eﬃcient utilities, functionali ty, and
+enjoyable experiences. The project was designed by Integrate d
+Design Projects, engineered by ARUP , developed by Hong Kong
+Parkview Group, and is owned by Beijing Chyau Fwu Properties
+Ltd. Parkview Green FangCaoDi has achieved LEED Platinum
+certiﬁcation. The project was opened to the public in 2012 (
+Wood
+and Salib, 2013; Al-Kodmany, 2015a ). Table 11 highlights the
+building’s green features.
+Al Bahar T owers
+Al Bahar Towers, the new headquarters for the Abu Dhabi
+Investment Council, occupy a prominent site on the North
+Shore of Abu Dhabi Island in the United Arab Emirates (UAE).
+Completed in 2012, the project comprises two 25-story, 150 m
+(490 ft) tall oﬃce towers. They are among the ﬁrst buildings i n
+the Gulf to receive the U.S. Green Building Council LEED Silver
+Frontiers in Sustainable Cities | www.frontiersin.org 7 April 2022 | Volume 4 | Article 782007
+
+--- PAGE 8 ---
+Al-Kodmany Sustainable High-Rise Buildings
+TABLE 11 | Parkview Green FangCaoDi: Key green features.
+Building location Green features
+Name: Parkview Green FangCaoDi
+City: Beijing, China
+Number of stories:
+Above ground: 18
+Below ground: 3
+Height:
+T o Tip:87.0 m/285 ft
+Architectural: N.A.
+Occupied: N.A.
+Ranking:
+Worldwide: N.A.
+China: N.A.
+Beijing: N.A.
+Year of completion: 2010
+Design: Arup
+Function: Hotel/Ofﬁce/Retail
+Certiﬁcation: LEED Platinum
+• Pyramidic “microclimatic” envelop that improves the ther mal performance of the building, which work in tandem with na tural
+stack ventilation
+• DSF with a signiﬁcant gap that improves the building’ s therm al performance
+• Water-conservation features; graywater system
+• Mixed-use complex
+• 25% of the total building materials were made from recycled materials
+• Employing T exlon ETFE, 100% recyclable material
+• 81% of its construction waste was recycled, minimizing the complex’ s carbon footprint (
+Al-Kodmany, 2018b; Wang et al.,
+2018)
+TABLE 12 | Al Bahar T owers: Key green features.
+Building Green features
+Name: Al Bahar T owers
+City: Abu Dhabi, UAE
+Number of stories:
+Above ground: 29
+Below ground: 2
+Height:
+T o Tip:147 m/482 ft
+Architectural: 145.1 m/476 ft
+Occupied: 120 m/394 ft
+Ranking:
+Worldwide: N.A.
+UAE: N.A.
+Abu Dhabi: N.A.
+Year of completion: 2012
+Design: Arup
+Function: Commercial Ofﬁce
+Certiﬁcation: LEED Silver
+• Outer skin revives the traditional mashrabiyya. It comprises a series of transparent umbrella-like units ma de of PTFE
+(polytetraﬂuoroethylene) open and close in response to exte rnal solar conditions. Sensors on the façades communicate s olar
+conditions to the building’ s management system (BMS), whic h controls the opening and closing of the units (
+Al-Kodmany,
+2015b)
+rating ( Al-Kodmany, 2014 ). Table 12 highlights the building’s
+green features.
+DISCUSSION
+Vital Green Features
+The reviewed case studies oﬀer a wealth of green features.
+These are inspirational and form a foundation for architects
+interested in sustainable skyscrapers. Table 13 summarizes the
+prime green features based on LEED key topics and links
+them to sustainability. It gives the reader a quick overview and
+comparison among the diﬀerent buildings.
+Who Pays and Who Gains?
+It is often unclear who beneﬁts from employing green features .
+Table 14 attempts to illustrate the complexity of the issue by
+diﬀerentiating among the various stakeholders.
+Making a Choice
+The tables provided in this article help navigate “green”
+options. The decision will rely on multiple factors, including
+cost and beneﬁt analysis. All the green features that suggest
+employing technology, the ﬁnal decision will depend on
+the availability and aﬀordability of technology. When
+technology needs to be shipped thousands of miles,
+environmental, and monetary costs could be high. As
+a result, some of the claimed green features may not
+be green and may render to be controversial. Here are
+some examples:
+Wind Turbines
+Due to the higher velocity of wind at higher altitudes, it
+would make sense to take advantage of greater heights of
+tall buildings by integrating wind turbines into them. Furth er,
+turbines produce power on-site, saving power transmission costs.
+As such, tall buildings have the potential to harness wind ener gy.
+Frontiers in Sustainable Cities | www.frontiersin.org 8 April 2022 | Volume 4 | Article 782007
+
+--- PAGE 9 ---
+Al-Kodmany Sustainable High-Rise Buildings
+TABLE 13 | Crucial green features based on LEED key topics and link to su stainability.
+LEED T opic Green features Intended beneﬁts Sustainability
+dimensions
+Energy and
+Atmosphere (EA)
+• On-site cogeneration plant
+• Natural gas-ﬁred cogeneration system
+• Central Energy Plants
+• Green-e energy certiﬁed provider
+• Wind turbines
+• Solar panels/building-integrated photovoltaic
+(BIPV) system
+• Geothermal systems
+Generating and utilizing clean energy,
+reducing carbon emission, and saving
+ﬁnite energy sources by using
+renewable energy
+Environmental
+Water Efﬁciency
+(WE)
+• Rainwater harvesting systems
+• Recycling graywater and blackwater systems
+• Low-ﬂow ﬁxtures
+• Waterless urinals
+Saving potable water, putting less
+strain on municipal infrastructure,
+reducing urban ﬂooding, and
+reducing amount of graywater and
+sewage that need to be channeled to
+treatment plants
+Environmental
+and economic
+Indoor
+Environmental
+Quality (EQ)
+Air Social
+• Automated and operable windows
+• DSF with signiﬁcant cavity and vents in the outer
+skin and operable windows in the inner skin
+• Solar chimney
+• Gardens with water features
+• T all atria with vents that facilitate the vertical
+stacking effect
+• Complete outside air economizer ventilation
+systems with ﬂoor-by-ﬂoor air intake via
+high-efﬁciency air-handlers
+• Under-ﬂoor air distribution (UFAD)
+• Monitoring stations/sensors that track CO 2, CO,
+VOCs, and small particulates
+• Sensors are linked to air handling software to
+provide fresh air when necessary
+• Air ﬁltration systems
+Improving health of occupants by
+improving indoor air quality using
+natural and engineering systems
+• Environmentally safe paints, adhesives, and
+sealants, and no or low VOCs materials
+Improving the health of occupants by
+enhancing indoor air quality
+Lighting
+• Narrow ﬂoor plates or shallow lease span
+• Floor-to-ceiling glazing
+Harnessing natural daylighting to
+improve tenants’ comfort and
+reducing costs of artiﬁcial lighting and
+demand on power and associated
+CO2 emission. Also, improving visual
+connection with the outdoor
+environment
+• Automated dimming systems
+• T5 ﬂuorescent lights
+Reducing costs of artiﬁcial lighting
+and demand on power and reducing
+associated CO 2 emission
+• Shading systems and heat-reﬂecting ceramic frit Reducing d emand on cooling and
+improving occupants’ comfort
+• Low-E coating Improving the thermal performance of
+Glass and reducing costs of cooling
+and heating
+Materials and
+Resources (MR)
+Building Environmental
+• Locally-sourced materials Reducing transport costs and
+associated CO 2 emission and
+supporting the local economy
+• Recycled and recyclable materials Turning waste into an as set and
+reducing demand on ﬁnite natural
+resources
+(Continued)
+Frontiers in Sustainable Cities | www.frontiersin.org 9 April 2022 | Volume 4 | Article 782007
+
+--- PAGE 10 ---
+Al-Kodmany Sustainable High-Rise Buildings
+TABLE 13 | Continued
+LEED T opic Green features Intended beneﬁts Sustainability
+dimensions
+• Wood products that are certiﬁed by the Forest
+Stewardship Council
+Promoting responsible forest
+management and helping in reducing
+the impact of climate change
+• Green concrete Reducing energy consumption, CO 2
+emission. Also, using industrial waste
+and improving longevity
+Construction and demolition process
+• Recycle and use materials of previously existing
+structures on the site
+• Recycle and use waste generated materials by
+the construction process
+Saving on materials and natural
+resources and reducing
+transportation costs and associated
+CO2 emission
+Furniture
+• Made from recycled materials Turning waste into an asset an d
+reducing demand on ﬁnite natural
+resources
+• Locally sourced Reducing transport costs and
+associated CO 2 emissions. Also,
+supporting the local economy
+Sustainable Sites
+(SS)
+• Vertical landscaping such as green walls, sky
+gardens, and green roofs
+Improving health conditions by
+enhancing air quality, ambiance, and
+aesthetics
+Environmental
+and social
+Location and
+Transportation (LT)
+• Locate close to mass transit nodes Reducing Vehicles Trave led Miles
+(VTM) and associated CO 2 emission.
+Also, reducing trafﬁc congestion and
+parking footprint
+Environmental
+and economic
+Innovation (IN) • Articulate form and reduce the height Minimi zing casted shadow Environmental
+and economic
+• Craft an aerodynamic form (e.g., asymmetry,
+tapering, rounded corners, and a reduced ﬂoor
+plate as the tower rises)
+Improving the tower resistance to
+wind, particularly at higher altitudes
+where the wind is most potent
+• Efﬁcient structural systems such as the diagrid Reducing co sts of structural systems
+• Geothermal systems T aping into under-utilized natural
+resources and offering cleaner means
+for cooling and heating
+• Ice storage system Reducing cooling costs and reducing
+demand on the power grid during
+peak time
+• Solar chimney Improving air and thermal quality
+• Smart skin Responding intelligently to changing
+climatic conditions
+Regional Priority
+(RP)
+• A mixed-use scheme that integrates multiple uses
+such as retails, residential, ofﬁce, hotel, amenities,
+and recreations
+Improving connectivity, reducing
+travel distances, and boosting
+economic synergy and social life
+Environmental,
+economic, and
+social
+However, only a handful of tall buildings employed wind turbines
+worldwide due to practical challenges (e.g., turbulence, sm all
+blade size, specialized maintenance, little return on inves tment,
+and accidents). For example, Bahrain World Trade Centre, which
+innovatively integrated wind turbines, reports that manage ment
+has stopped the turbines as tenants complained about the noise
+generated by the turbines. Similarly, the power generated by
+wind turbines installed on the top of the Strata SE1 in London
+was too little—it can barely light the hallways of the buildin g.
+Eventually, the turbines were turned oﬀ. Likewise, Pearl Rive r
+Tower reports little beneﬁts from the employed turbines. In
+the case of Hess (Discovery) Tower in Houston, turbines were
+never operated because one of the blades fell oﬀ the roof onto a
+pickup truck.
+Photovoltaic Panels
+Similar renewable energy means, such as photovoltaic panels,
+continue to be largely impractical. First, the roof area in
+a skyscraper is relatively small and is often preoccupied by
+mechanical and digital equipment and antenna. Second, other
+buildings could block facades of tall buildings. In places tha t
+feature long overcast days, solar harnessing is minimal. Fu rther,
+Frontiers in Sustainable Cities | www.frontiersin.org 10 April 2022 | Volume 4 | Article 782007
+
+--- PAGE 11 ---
+Al-Kodmany Sustainable High-Rise Buildings
+TABLE 14 | Who pays and who gains by employing green features?
+LEED T opic Users, occupants,
+tenants, and visitors
+Owners Developers “Green” industries Society at large and
+environment
+Energy and
+Atmosphere (EA)
+Reduce utility bills Incur higher upfront
+construction costs but
+gain lower operational
+costs
+Gain tax incentives
+and funding
+opportunities
+Gain proﬁt by selling
+systems, parts, and
+equipment
+Reduce carbon emissions,
+protect the environment, and
+combat climate change
+Water Efﬁciency
+(WE)
+Reduce utility bills Incur higher upfront
+construction costs but
+gain lower operational
+costs
+Gain tax incentives
+and funding
+opportunities
+Gain proﬁt by selling
+systems, parts, and
+equipment
+Reduce chances of urban
+ﬂooding and amount of
+graywater and swage that
+needs to be channeled to
+treatment plants
+Indoor
+Environmental
+Quality (EQ)
+Enjoy healthier environment Incur higher upfront
+construction costs but
+gain higher rental and
+occupancy rates
+Gain tax incentives
+and funding
+opportunities
+Gain proﬁt by selling
+systems, parts, and
+equipment
+–
+Materials and
+Resources (MR)
+Educate about the necessity
+to preserve natural
+resources
+Incur higher upfront
+construction costs
+Gain tax incentives
+and funding
+opportunities
+Gain proﬁt by selling
+systems, parts, and
+equipment
+Reduce emissions, preserve
+natural resources, and help in
+combating climate change
+Sustainable Sites
+(SS)
+Enjoy and educate about
+indigenous vegetation and
+biodiversity
+Gain efﬁcient system Gain tax incentives
+and funding
+opportunities
+Gain proﬁt by selling
+systems, parts, and
+equipment
+Respect and value the natural
+environment, reduce ﬂooding,
+and promote biodiversity
+Location and
+Transportation (LT)
+Facilitate convenience and
+foster healthy habits such
+as daily walking and biking
+Gain higher rental and
+occupancy rates
+– – Reduce emissions, protect the
+environment, and combat
+climate change
+Innovation (IN) Inspire, educate, and
+promote innovation
+Gain fame Gain expertise and
+fame
+Advance science and
+technology
+Advance science and
+technology
+Regional Priority
+(RP)
+– – – – Meet local environmental,
+social equity, and public health
+priorities
+the technology continues to be ineﬃcient. Therefore, the re turn
+on investment is low, discouraging developers from pursuing this
+type of renewable energy.
+Glass Skin
+Glass skin continues to be controversial. Glass allows
+in natural light, resulting in a signiﬁcant saving on
+artiﬁcial lighting. However, Glass increases the demand fo r
+cooling and heating. Low-emission coating mitigates the
+problem. In any case, climatic conditions may inﬂuence
+the decision on the glass percentage. Some architects
+argue that overall Glass should not exceed 50% of the
+building. However, real estate experts argue that location
+to desirable views such as lakes and parks makes the
+Glass desirable.
+Green Roofs
+Again, the roof of a skyscraper is relatively tiny, and it is
+often preoccupied with mechanical and digital equipment.
+Further, wind’s high velocity at higher altitudes may
+render the place uncomfortable. However, there have been
+some cases that feature “successful” rooftop parks. For
+example, the rooftop park in Marina Bay Sands bridges
+three tall buildings, creating a spacious entertaining
+space in the sky—it became the signature feature of the
+entire complex.
+Aerodynamic Forms
+Aerodynamic forms are meant to mitigate the impact of wind by
+deﬂecting its forces. By so doing, the required structural elements
+will be reduced, entailing signiﬁcant cost savings. However,
+manipulating form should not result in unfunctional interio r
+spaces. Further, we may need to overcome “vanity height” (i.e .,
+reducing rather than boosting height for showing oﬀ). “A 1,5 00-
+foot (457-m) skyscraper must be ﬁfty times stronger against t he
+wind than a 200-foot (61-m) one (
+Al-Kodmany, 2018b , p.71).”
+Tall buildings are tested in a tunnel wind laboratory to optimi ze
+their forms at the design stage. A famous example is Burj Khalifa;
+the architects optimized its ﬁnal form in a wind tunnel.
+Mixed-Use T owers
+Recently, mixed-use tall buildings have been proliferating al l
+around the world. As the name indicates, mixed-use towers
+oﬀer spaces for multiple functions, including residential, oﬃc e,
+hotel, retail, educational, restaurant, café, sky-park, and sky-
+garden functions. The CTBUH deﬁnes a mixed-use tower as a
+tall building that contains two or more functions, where each
+of the functions occupies at least 15% of the tower’s total spac e.
+Car parks and mechanical plant space do not count as mixed-
+use functions—though incorporating them could be essential.
+A mixed-use tower could be more sustainable than a single-
+use tower for multiple reasons, namely economic uncertainty
+and ﬂuctuating markets, commercial synergy that results fr om
+Frontiers in Sustainable Cities | www.frontiersin.org 11 April 2022 | Volume 4 | Article 782007
+
+--- PAGE 12 ---
+Al-Kodmany Sustainable High-Rise Buildings
+diverse functions, adaptive reuse, convenience, and smaller plates
+on upper ﬂoors. Indeed, in an unstable economy, a mixed-
+use building oﬀers greater opportunities to secure investment
+in real estate development because the rental income comes
+from multiple sources. Second, various uses guarantee the
+presence of people and economic activities for longer hours—
+potentially around the clock—thereby providing convenience to
+local tenants and improving the perceived safety and security .
+Third, mixed-use towers have the potential to use resources a nd
+waste eﬃciently. For example, the water system can capture
+graywater from residential spaces (which generate a larger
+amount of graywater) and transfer the recovered water to the
+cooling system of oﬃce spaces where water consumption is high
+and potable water use is low. This type of system can drasticall y
+reduce the use of potable water (which is generally used in the
+cooling system) in oﬃce spaces, resulting in signiﬁcant savi ngs.
+The above examples illustrate that choosing a green feature i s
+not always straightforward. Likewise, assessing “greenness” could
+be controversial. For example, the Bank of America Tower in
+NYC employed green features, and upon completion, developers
+and owners claimed to be among the world’s greenest skyscrapers.
+It explicitly uses the most eﬃcient energy technologies, suc h as
+a 4.6-megawatt combined heat and power plant that runs on
+natural gas. The wasted heat created for electricity is recy cled to
+heat and cool the building in winter and summer, respectively,
+thus reducing overall natural gas usage. However, the skysc raper
+is one of the city’s highest energy users because it hosts large stock
+and bond traders who require intensive computing. Similarly ,
+abusive behavior of tenants (e.g., keeping lights on when not
+needed, overusing water in the shower, etc.) could alter the
+expected results. As such, trade-oﬀ analysis will help decide on
+selecting green features.
+Greenwashing
+While sustainability is an important concept, we need to stres s
+that greenwashing is prevalent. Cities’ “green” agendas hav e been
+“hijacked” by industries that wish to take advantage of the n ew
+trend by converting sustainable missions into money-grubb ing
+businesses. Industries propagate the notion that new technologies
+oﬀer superior beneﬁts. Mouzon reﬂects on this issue by stating:
+“Today, most discussions on sustainability focus on ‘gizmo green, ’
+which is the proposition that we can achieve sustainability
+simply by using better equipment and better materials” (
+Mouzon,
+2010, p. 42). Indeed, integrating “smart” technology and “green”
+machines into our daily life is essential; nevertheless, “t his is only
+a small part of the whole equation. Focusing on gizmo green
+misses the big picture entirely, ” according to
+Du et al. (2015,
+p. 43). We need to question where the technology comes from.
+In the context of the United States, he argues that using Low-
+E Glass imported from China and selling organic produce from
+Chile do not necessarily contribute to making our cities mor e
+sustainable when we consider transportation and environmen tal
+implications. We need to pay attention to both the broader issues
+of sustainability and the smaller measures such as banning plastic
+bags, restricting lawn watering, and using renewable energ y.
+COVID-19 and Sustainable Skyscraper
+Design
+Most of the examined buildings were conceived and constructed
+before COVID-19. However, the recent pandemic has stressed
+the sustainability mission of making our buildings healthi er.
+For example, COVID-19 has reminded us of the importance of
+natural ventilation that helps reduce the spread of the virus.In the
+post-pandemic era, it will be easier to make the case to invest in
+intelligent systems that ensure a high-quality air supply. Likewise,
+it is likely to be easier to make a case for water ﬁltering syst ems to
+ﬁght situations where a virus can contaminate the water supply .
+The pandemic also has reminded us of the importance of
+green and communal spaces within and around tall buildings,
+on and beyond the ground level, such as sky gardens, sky
+parks, green roofs, Phyto walls (modular wall system comprisin g
+containers of hydroponic plants), public parks, indoor gardens ,
+plants, and open spaces to oﬀer occupants accessibility to nature
+within tall buildings and combat adverse eﬀects of high density .
+Architects and tenants will value outdoor elements such as
+terraces, courtyards, gardens, and balconies to ease acces s to
+natural ventilation, daylight, and fresh air.
+Further, because of the pandemic, many people will likely
+favor natural elements such as green landscaping and community
+gardens to improve air quality and reduce carbon emissions
+resulting from transporting food. Similarly, the pandemic ha s
+taught us the importance of bringing natural light and sun
+rays into our buildings and public spaces to kill germs and
+improve our bodies’ immune systems. Extra hygiene could be
+further emphasized in dense places (such as high-rise building s)
+in every aspect and scale, such as elevators, stairways, hallw ays,
+corridors, door handles, and the like. For reinforcing indo or
+hygiene, many other innovations will take place. Spaces for
+exercise and meditation are likely to be emphasized in future
+oﬃces. Therefore, we predict that a “value” shift is underway . As
+public health becomes a priority, the sustainability mission will
+become a priority (
+Al-Kodmany, 2018d,e).
+CONCLUSION
+Given the massive densiﬁcation of the 21 st-century city,
+architects, engineers, and urban planners increasingly fac e the
+challenge of constructing taller buildings. This review pape r
+examines prominent examples of “sustainable” skyscrapers
+of varying geographic locations, climates, and socio-cultur al
+contexts. It summarizes the prime green features based on
+LEED key topics and links them to sustainability. The ﬁndings
+are inspirational and form a design foundation for building
+sustainable skyscrapers. They would help navigate “green”
+options while considering who pays and beneﬁts from them. The
+discussions also elaborate on controversial issues.
+AUTHOR CONTRIBUTIONS
+The author conﬁrms being the sole contributor of this work an d
+has approved it for publication.
+Frontiers in Sustainable Cities | www.frontiersin.org 12 April 2022 | Volume 4 | Article 782007
+
+--- PAGE 13 ---
+Al-Kodmany Sustainable High-Rise Buildings
+REFERENCES
+Abbood, I. S., Jasim, M. A., and Sardasht, S. W. (2021). High rise b uildings:
+design, analysis, and safety – an overview. Int. J. Arch. Eng. Technol. 8, 1–13.
+doi: 10.15377/2409-9821.2021.08.1
+Ali, M. M., and Moon, K. S. (2007). Structural developments in tall
+buildings: current trends and future prospects. Arch. Sci. Rev. 50, 205–223.
+doi: 10.3763/asre.2007.5027
+Al-Kodmany, K. (2014). Green towers and iconic design: cases fro m three
+continents. Int. J. Arch. Plan. Res. 1, 11–28. doi: 10.26687/archnet-ijar.v8i1.336
+Al-Kodmany, K. (2015a). Eco-Towers: Sustainable Cities in the Sky . Southampton:
+WIT Press.
+Al-Kodmany, K. (2015b). Tall buildings and elevators: a review of re cent
+technological advances. Buildings 5, 1070–1104. doi: 10.3390/buildings5031070
+Al-Kodmany, K. (2017). Understanding T all Buildings: A Theory of Placemaking .
+New York, NY: Routledge. doi: 10.4324/9781315749297
+Al-Kodmany, K. (2018a). The sustainable city: practical planning a nd design
+approaches. J. Urban Technol. 25, 95–100. doi: 10.1080/10630732.2018.1521584
+Al-Kodmany, K. (2018b). The Vertical City: A Sustainable Development Model .
+Southampton: WIT Press.
+Al-Kodmany, K. (2018c). Sustainability and the 21st century vert ical
+city: a review of design approaches of tall buildings. Buildings 8:102.
+doi: 10.3390/buildings8080102
+Al-Kodmany, K. (2018d). The sustainability of tall building deve lopments:
+conceptual framework. Buildings 8:7. doi: 10.3390/buildings8010007
+Al-Kodmany, K. (2018e). Skyscrapers in the twenty-ﬁrst century c ity: a global
+snapshot. Buildings 8:175. doi: 10.3390/buildings8120175
+Al-Kodmany, K. (2020). T all Buildings and the City: Improving the Understanding
+of Placemaking, Imageability, and Tourism . Singapore: Springer; NYC.
+doi: 10.1007/978-981-15-6029-3
+Al-Kodmany, K., and Ali, M. M. (2013). The Future of the City: T all Buildings and
+Urban Design. Southampton: WIT Press.
+Al-Kodmany, K., and Ali, M. M. (2016). An overview of structural an d aesthetic
+developments in tall buildings using exterior bracing and diagrid sy stems. Int.
+J. High Rise Build. 5, 271–291. doi: 10.21022/IJHRB.2016.5.4.271
+Barkham, R., Schoenmaker, D., and Daams, M. (2017). Reaching for the sky:
+the determinants of tall oﬃce development in global gateway cities. CTBUH
+J. 20–25.
+Beatley, T. (2016). Vertical city in a garden, Planning, the Magazine of the American
+Planning Association, Chicago, 64–69.
+Beedle, L., Ali, M. M., and Armstrong, P. J. (2007). The Skyscraper and the City:
+Design, Technology, and Innovation. Lewiston, NY: Edwin Mellen Press.
+Binder, G. (2015). T all Buildings of China. Mulgrave, VIC: Images Publishing.
+Bunster-Ossa, I. F. (2014). Reconsidering Ian McHarg: The Future of Urban Ecology.
+Washington, DC: Island Press.
+Du, P., Wood, A., Stephens, B., and Song, X. (2015). Life-cycle e nergy
+implications of downtown high-rise vs. suburban low-rise living: a n
+overview and quantitative case study for Chicago . Buildings 5, 1003–1024.
+doi: 10.3390/buildings5031003
+Gan, V. J., Cheng, J. C., Lo, I. M., and Chan, C. (2017). Developi ng a
+CO2-e accounting method for quantiﬁcation and analysis of embodie d
+carbon in high-rise buildings. J. Clean. Product. 141, 825–836.
+doi: 10.1016/j.jclepro.2016.09.126
+Godschalk, D. R., and Rouse, D. C. (2015). Sustaining Places: Best Practices
+for Comprehensive Plans, PAS Report 578 . Available online at: https://www.
+planning.org/publications/report/9026901/ (retrieved April 01, 202 2).
+Goncalves, J. C. S. (2010). The Environmental Performance of T all Buildings.
+London: Earth Scan. doi: 10.4324/9781849776554
+Ilgin, H. E. (2018). Potentials and limitations of supertall building structural systems:
+guiding for architects (Ph.D. dissertation). Middle East Technical University,
+Ankara, Turkey.
+Kim, T. Y., and Lee, K. H. (2018). Suggestions for developing inte grated
+risk assessment method for high-rise buildings in Korea: based on a nalysis
+of FEMA ’s IRVS. J. Arch. Eng. Technol. 5, 1–9. doi: 10.15377/2409-9821.
+2018.05.1
+Krummeck, S., and MacLeod, B. (2016). “Density our strength, ”The Linear City in
+Practice (CTBUH Research Paper) (Chicago), 272–280.
+Lavery, M. (2016). Sustainable Integration of T all Buildings and the Urban Habitat
+for the Megacities of the Future. Chicago: CTBUH Research Paper, 92–100.
+Moon, K. S. (2018). Comparative evaluation of structural systems fo r tapered tall
+buildings. Buildings 8:108. doi: 10.3390/buildings8080108
+Mouzon, S. (2010). The Original Green: Unlocking the Mystery of True
+Sustainability. Los Angeles, CA: Guild Foundation Press.
+Oldﬁeld, P. (2019). The Sustainable T all Building: A Design Primer .
+Oxford: Routledge.
+Robinson, J., and Safarik, D. (2014). Learning from 50 years of Ho ng Kong
+skybridges. CTBUH J. 21–24.
+Short, M. (2013). Planning for T all Buildings. New York, NY: Routledge.
+The United Nations. (2022). World Population Prospects: The 2021 Revision. New
+York, NY: United Nations. Available online at: https://population.u n.org/wpp/
+(accessed April 04, 2022).
+Tsang, T. (2014). The development and construction of megatall. CTBUH J. 23–24.
+Wang, J., Yu, C., and Pan, W. (2018). Life cycle energy of high- rise oﬃce buildings
+in Hong Kong, Energy Build. 167, 152–164. doi: 10.1016/j.enbuild.2018.
+02.038
+Wood, A. (2013). Best T all Buildings 2013, CTBUH International Award Winning
+Projects, Council on T all Buildings and Urban Habitat (CTBUH).New York, NY;
+London: Routledge; Taylor & Francis Group.
+Wood, A., and Henry, S. (2015).100 of the World’s T allest Buildings. Mulgrave, VIC:
+Images Publishing.
+Wood, A., and Salib, R. (2013). Natural Ventilation in High-Rise Oﬃce Buildings.
+New York, NY; London: Routledge, Taylor and Francis Group.
+Yeang, K. (1995). Designing with Nature: The Ecological Basis for Architectur al
+Design. New York: NY: McGraw-Hill.
+Yeang, K. (1996). The Skyscraper Bioclimatically Considered: A Design Primer .
+NYC: Wiley-Academy Group Ltd.
+Yeang, K. (2007). Designing the eco skyscraper: premises for tall b uilding design.
+J. Struct. Des. T all Special Build.16, 411–427. doi: 10.1002/tal.414
+Yeang, K. (2008). “Ecoskyscrapers and ecomimesis: new tall buildi ng typologies, ”
+in Proceedings of the 8th CTBUH World Congress on T all & Green:
+Typology for a Sustainable Urban Future , ed A. Wood (CD-ROM),
+84–94.
+Yeang, K. (2020). Saving the Planet by Design: Reinventing Our World Through
+Ecomimesis. London: W. F. Howes.
+Conﬂict of Interest: The author declares that the research was conducted in the
+absence of any commercial or ﬁnancial relationships that could be c onstrued as a
+potential conﬂict of interest.
+Publisher’s Note: All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their aﬃliated organizat ions, or those of
+the publisher, the editors and the reviewers. Any product that may b e evaluated in
+this article, or claim that may be made by its manufacturer, is not gua ranteed or
+endorsed by the publisher.
+Copyright © 2022 Al-Kodmany. This is an open-access article distr ibuted under the
+terms of the Creative Commons Attribution License (CC BY). T he use, distribution
+or reproduction in other forums is permitted, provided the or iginal author(s) and
+the copyright owner(s) are credited and that the original pub lication in this journal
+is cited, in accordance with accepted academic practice. No use, distribution or
+reproduction is permitted which does not comply with these t erms.
+Frontiers in Sustainable Cities | www.frontiersin.org 13 April 2022 | Volume 4 | Article 782007

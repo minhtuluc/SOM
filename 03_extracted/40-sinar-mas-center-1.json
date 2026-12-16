@@ -1,0 +1,74 @@
+{
+  "id": 40,
+  "slug": "40-sinar-mas-center-1",
+  "tier": "full",
+  "name": "Sinar Mas Center 1",
+  "city": "Shanghai",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 320.0,
+  "height_tip_m": 320.0,
+  "height_occupied_m": null,
+  "floors_above": 65,
+  "floors_below": null,
+  "tower_gfa_m2": null,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Office",
+  "completion_year": 2017,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/sinar-mas-center-1/419",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "North Bund waterfront retail & W Hotel podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Curved Triangular / Lotus-Petal",
+    "primary_aero_tactic": "Aerodynamic Curved Lotus-Petal Plan",
+    "corner_treatment": "Large-Radius Curved",
+    "taper_ratio_top_to_base": 0.75,
+    "setback_count": 2,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Curved triangular-petal plan minimizes cross-wind excitation along Huangpu River"
+  },
+  "structural_system": {
+    "typology_family": "Composite Core + Perimeter Frame",
+    "lateral_system": "RC core + composite perimeter columns + belt trusses",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Curved curtain wall with perforated metal light shelves & sunshades",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Composite frame stiffness"
+  },
+  "sustainability_mep": {
+    "highlights": "Perforated light shelves & energy-recovery ventilation"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.8,
+    "slenderness_occ_est": null,
+    "base_width_est_m": 47.1,
+    "top_width_est_m": 35.3,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 65
+  }
+}

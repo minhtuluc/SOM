@@ -1,0 +1,74 @@
+{
+  "id": 57,
+  "slug": "57-8-shenton-way-redevelopment",
+  "tier": "full",
+  "name": "8 Shenton Way Redevelopment",
+  "city": "Singapore",
+  "country": "Singapore",
+  "status": "Under Construction",
+  "height_architectural_m": 299.7,
+  "height_tip_m": 299.7,
+  "height_occupied_m": null,
+  "floors_above": 63,
+  "floors_below": 4,
+  "tower_gfa_m2": 148000,
+  "num_elevators": 55,
+  "top_elevator_speed_ms": null,
+  "structural_material": "Unspecified (Proposed/UC/On Hold)",
+  "functions": "Residential / Hotel / Office",
+  "completion_year": 2028,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/8-shenton-way-redevelopment/44843",
+  "source_note": "299.7m CTBUH / 305m SOM",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Singapore CBD Marina Bay biophilic public plaza & MRT link"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Clustered Bamboo-Grove Terraced",
+    "primary_aero_tactic": "Clustered Stepped Volumes + Porous Sky Terraces",
+    "corner_treatment": "Rounded / Organic Cluster",
+    "taper_ratio_top_to_base": 0.65,
+    "setback_count": 5,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Porous sky terraces and bamboo-cluster massing bleed tropical wind loads"
+  },
+  "structural_system": {
+    "typology_family": "Low-Carbon Composite Core + Reused Substructure",
+    "lateral_system": "Low-carbon composite RC core + perimeter frame resting partially on reused AXA Tower foundation piles",
+    "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 12.5,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 55,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Biophilic stepped terracotta/metal-accented curtain wall + planted sky terraces",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Composite core + sky-terrace transfer"
+  },
+  "sustainability_mep": {
+    "highlights": "BCA Green Mark Platinum; reused foundation & recycled concrete aggregates slash embodied carbon"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.6,
+    "slenderness_occ_est": null,
+    "base_width_est_m": 45.4,
+    "top_width_est_m": 29.5,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 63
+  }
+}

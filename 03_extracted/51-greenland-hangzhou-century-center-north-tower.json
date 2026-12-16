@@ -1,0 +1,74 @@
+{
+  "id": 51,
+  "slug": "51-greenland-hangzhou-century-center-north-tower",
+  "tier": "full",
+  "name": "Greenland Hangzhou Century Center North Tower",
+  "city": "Hangzhou",
+  "country": "China",
+  "status": "Completed",
+  "height_architectural_m": 303.32,
+  "height_tip_m": 303.3,
+  "height_occupied_m": 275.9,
+  "floors_above": 64,
+  "floors_below": 3,
+  "tower_gfa_m2": null,
+  "num_elevators": 54,
+  "top_elevator_speed_ms": 6,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Hotel / Office",
+  "completion_year": 2023,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-hangzhou-century-center-north-tower/20118",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Qianjiang Century City H-gateway civic podium"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Sinuous Twin-Tower Linked Arch",
+    "primary_aero_tactic": "Curved Tapering + Twin-Tower Skybridge Coupling",
+    "corner_treatment": "Rounded / Sinuous",
+    "taper_ratio_top_to_base": 0.72,
+    "setback_count": 1,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Coupled twin-tower lateral bracing via skybridge"
+  },
+  "structural_system": {
+    "typology_family": "8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge",
+    "lateral_system": "Twin counterpart to South Tower; RC core + 8 sloping megacolumns + Vierendeel transfer + skybridge arch",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.22,
+    "target_lease_span_m": 13.0,
+    "typical_floor_to_floor_m": 4.1,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": 54,
+    "top_elevator_speed_ms": 6
+  },
+  "facade_tectonics": {
+    "expression": "Uniform unitized curtain wall with branching corner mullions",
+    "curtain_wall_module_m": 1.5
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Coupled twin-tower skybridge"
+  },
+  "sustainability_mep": {
+    "highlights": "High-performance glazing + shared district MEP"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.8,
+    "slenderness_occ_est": 6.19,
+    "base_width_est_m": 44.6,
+    "top_width_est_m": 32.1,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 9.0,
+    "mullion_pitch_m": 1.5,
+    "estimated_floors_for_3d": 64
+  }
+}

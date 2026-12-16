@@ -1,0 +1,74 @@
+{
+  "id": 55,
+  "slug": "55-1000-louisiana",
+  "tier": "canon",
+  "name": "1000 Louisiana",
+  "city": "Houston",
+  "country": "United States",
+  "status": "Completed",
+  "height_architectural_m": 302.37,
+  "height_tip_m": 302.4,
+  "height_occupied_m": 291.0,
+  "floors_above": 71,
+  "floors_below": 4,
+  "tower_gfa_m2": 170362,
+  "num_elevators": null,
+  "top_elevator_speed_ms": null,
+  "structural_material": "All-Steel",
+  "functions": "Office",
+  "completion_year": 1983,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/1000-louisiana/493",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "Houston downtown glass-canopy atrium & double-deck sky lobbies"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Folded-Corner Square / Faceted",
+    "primary_aero_tactic": "Folded Corners + Sloped Top Setbacks",
+    "corner_treatment": "Folded / Notched 45-deg",
+    "taper_ratio_top_to_base": 0.72,
+    "setback_count": 3,
+    "helical_twist_deg": 0.0,
+    "wind_notes": "Folded faceted plan lowers Gulf Coast hurricane wind drag"
+  },
+  "structural_system": {
+    "typology_family": "Steel Framed Tube with Folded Corners",
+    "lateral_system": "Perimeter steel framed tube with four 45-deg folded/stepped corners + steel core bracing",
+    "structural_material": "All-Steel",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.21,
+    "target_lease_span_m": 13.5,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 20,
+    "num_elevators": null,
+    "top_elevator_speed_ms": null
+  },
+  "facade_tectonics": {
+    "expression": "Reflective green-tinted glass + granite spandrels with stepped vertical fins",
+    "curtain_wall_module_m": 1.52
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "Perimeter steel tube stiffness"
+  },
+  "sustainability_mep": {
+    "highlights": "Double-deck elevators cut core footprint"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 6.5,
+    "slenderness_occ_est": 6.26,
+    "base_width_est_m": 46.5,
+    "top_width_est_m": 33.5,
+    "podium_height_ratio": 0.1,
+    "structural_bay_grid_m": 4.57,
+    "mullion_pitch_m": 1.52,
+    "estimated_floors_for_3d": 71
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": 4,
+  "slug": "04-one-world-trade-center",
+  "tier": "canon",
+  "name": "One World Trade Center",
+  "city": "New York City",
+  "country": "United States",
+  "status": "Completed",
+  "height_architectural_m": 541.3,
+  "height_tip_m": 546.2,
+  "height_occupied_m": 386.5,
+  "floors_above": 94,
+  "floors_below": 5,
+  "tower_gfa_m2": 325279,
+  "num_elevators": 73,
+  "top_elevator_speed_ms": 10.16,
+  "structural_material": "Concrete-Steel Composite",
+  "functions": "Office",
+  "completion_year": 2014,
+  "ctbuh_url": "https://www.skyscrapercenter.com/building/one-world-trade-center/98",
+  "source_note": "",
+  "data_quality_flags": [],
+  "data_provenance": {
+    "quantitative_specs": "CTBUH Skyscraper Center",
+    "engineering_dna": "Documented (SOM/CTBUH/Literature)",
+    "parametric_3d_estimates": "Estimated / Typology-Normalized (Not Measured CAD)"
+  },
+  "urban_site": {
+    "podium_integration": "61m x 61m (200x200 ft) blast-resilient concrete podium matching historic Twin Towers footprint"
+  },
+  "massing_aerodynamics": {
+    "plan_archetype": "Square-to-Octagon Chamfered Prism",
+    "primary_aero_tactic": "Tapered Chamfered Corners (45-deg Rotation)",
+    "corner_treatment": "45-deg Chamfered Triangles",
+    "taper_ratio_top_to_base": 0.71,
+    "setback_count": 1,
+    "helical_twist_deg": 45.0,
+    "wind_notes": "8 alternating isosceles triangular facets break vortex shedding along height"
+  },
+  "structural_system": {
+    "typology_family": "Hybrid RC Core + Perimeter Steel Moment Frame",
+    "lateral_system": "High-strength RC shear-wall core (up to 96 MPa) + redundant perimeter steel moment frame",
+    "structural_material": "Concrete-Steel Composite",
+    "ctbuh_structural_details": {}
+  },
+  "core_floorplate_vertical": {
+    "estimated_core_to_floor_ratio": 0.25,
+    "target_lease_span_m": 13.7,
+    "typical_floor_to_floor_m": 4.3,
+    "mech_outrigger_interval_floors": 25,
+    "num_elevators": 73,
+    "top_elevator_speed_ms": 10.16
+  },
+  "facade_tectonics": {
+    "expression": "Full floor-to-floor (4.06m x 1.52m) spandrel-free low-iron laminated glass IGUs + stainless steel cable-net podium",
+    "curtain_wall_module_m": 1.52
+  },
+  "wind_seismic_damping": {
+    "damping_strategy": "High-mass concrete core + redundant ductile steel frame"
+  },
+  "sustainability_mep": {
+    "highlights": "LEED Gold; recycled steel/concrete, fuel cells, rainwater harvesting"
+  },
+  "parametric_3d_geometry": {
+    "slenderness_hb_est": 8.9,
+    "slenderness_occ_est": 6.36,
+    "base_width_est_m": 60.8,
+    "top_width_est_m": 43.2,
+    "podium_height_ratio": 0.08,
+    "structural_bay_grid_m": 9.14,
+    "mullion_pitch_m": 1.52,
+    "estimated_floors_for_3d": 94
+  }
+}
