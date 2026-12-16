@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "C",
+  "canonical_typology_group": "T6",
   "functions": "Hotel / Office",
   "completion_year": 2020,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/shum-yip-upperhills-tower-1/16001",
@@ -29,6 +32,8 @@
     "podium_integration": "Elevated pedestrian park bridge linking two urban parks"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "C",
+    "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
     "plan_archetype": "Slender Rectangular",
     "primary_aero_tactic": "Slender Beveled Corners + Micro-Tapering",
     "corner_treatment": "Beveled / Softened",
@@ -38,9 +43,12 @@
     "wind_notes": "Continuous floor-by-floor Ladder-Core tames 9.5:1 slenderness with 28.5m spans"
   },
   "structural_system": {
+    "canonical_typology_group": "T6",
+    "canonical_typology_label": "T6 — SOM Ladder-Core System",
     "typology_family": "Ladder-Core System (SOM Patented)",
     "lateral_system": "RC core + 8 perimeter megacolumns tied every floor via composite coupling beams (no discrete outriggers)",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

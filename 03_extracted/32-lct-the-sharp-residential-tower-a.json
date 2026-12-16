@@ -15,6 +15,9 @@
   "num_elevators": 16,
   "top_elevator_speed_ms": 5,
   "structural_material": "All-Concrete",
+  "canonical_material": "All-Concrete",
+  "canonical_archetype": "D",
+  "canonical_typology_group": "T4",
   "functions": "Residential",
   "completion_year": 2019,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/lct-the-sharp-residential-tower-a/235",
@@ -29,6 +32,8 @@
     "podium_integration": "Haeundae beachfront podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "D",
+    "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
     "plan_archetype": "Curved Tapered Residential Plan",
     "primary_aero_tactic": "Curved Tapering",
     "corner_treatment": "Rounded",
@@ -38,9 +43,12 @@
     "wind_notes": "Aerodynamic coastal typhoon profile (LCT complex)"
   },
   "structural_system": {
+    "canonical_typology_group": "T4",
+    "canonical_typology_label": "T4 — All-Concrete Core + Outrigger & Belt Walls",
     "typology_family": "Stepped Core-in-Core + Outrigger & Belt Walls",
     "lateral_system": "High-strength RC shear-wall core + outrigger/belt walls",
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

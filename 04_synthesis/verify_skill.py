@@ -1,10 +1,13 @@
 import csv
+import glob
 import json
 import os
 import py_compile
 import re
+import shutil
 import subprocess
 import sys
+import tempfile
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILL_DIR = os.path.join(BASE_DIR, "som-supertall-design")
@@ -87,6 +90,32 @@ def main():
             bad_sync.append((p["id"], p["name"], b, m))
     if bad_sync:
         errors.append(f"Gate #21 bay-to-mullion integer sync failed on dataset profiles: {bad_sync}")
+
+    # 2b. Parallel canonical taxonomy checks (A-G, T1-T9, normalized material)
+    valid_arch = set("ABCDEFG")
+    valid_typ = {f"T{i}" for i in range(1, 10)}
+    valid_mat = {"Composite", "All-Concrete", "All-Steel", "Steel Over Concrete", "Unspecified"}
+    csv_by_id = {int(r["id"]): r for r in rows}
+    seen_arch = set()
+    seen_typ = set()
+    for p in ds_json:
+        ca = p.get("canonical_archetype")
+        ct = p.get("canonical_typology_group")
+        cm = p.get("canonical_material")
+        if ca not in valid_arch:
+            errors.append(f"Invalid canonical_archetype on #{p['id']}: {ca}")
+        if ct not in valid_typ:
+            errors.append(f"Invalid canonical_typology_group on #{p['id']}: {ct}")
+        if cm not in valid_mat:
+            errors.append(f"Invalid canonical_material on #{p['id']}: {cm}")
+        r = csv_by_id[p["id"]]
+        if r.get("canonical_archetype") != ca or r.get("canonical_typology_group") != ct or r.get("canonical_material") != cm:
+            errors.append(f"CSV/JSON canonical taxonomy mismatch on #{p['id']}")
+        seen_arch.add(ca)
+        seen_typ.add(ct)
+    if seen_arch != valid_arch or seen_typ != valid_typ:
+        errors.append(f"Incomplete canonical taxonomy coverage: arch={sorted(seen_arch)}, typ={sorted(seen_typ)}")
+    print(f"[CHECK 2b] Canonical taxonomy 57/57 verified: 7/7 archetypes (A-G), 9/9 typology groups (T1-T9).")
 
     # 3. SKILL.md YAML frontmatter, line count, and relative links
     skill_txt = open(SKILL_MD, encoding="utf-8").read()
@@ -233,6 +262,24 @@ def main():
         errors.append("Extreme slenderness / unaligned footprint failed to emit feasibility_warnings")
     print("[CHECK 8.7] Site constraint overlays & feasibility_warnings verified.")
 
+    # Regression 8.8: Canonical taxonomy CLI filters (--archetype, --typology-group) & Mode B template routing
+    p_ar = run_eval(["--filter", "--archetype", "E", "--format", "json"])
+    p_tg = run_eval(["--filter", "--typology-group", "T5", "--format", "json"])
+    if p_ar.returncode != 0 or len(json.loads(p_ar.stdout)) < 4:
+        errors.append(f"--filter --archetype E failed: rc={p_ar.returncode}")
+    if p_tg.returncode != 0 or len(json.loads(p_tg.stdout)) < 3:
+        errors.append(f"--filter --typology-group T5 failed: rc={p_tg.returncode}")
+    p_route = run_eval(["--height", "442", "--width", "68", "--depth", "68", "--program", "office", "--wind-zone", "high", "--seismic-zone", "low", "--format", "json"])
+    if p_route.returncode != 0:
+        errors.append(f"Mode B routing check failed: {p_route.stderr}")
+    else:
+        p3 = json.loads(p_route.stdout)["parametric_3d_bounds"]
+        tpl = p3.get("recommended_bpy_template", "")
+        tpl_path = os.path.normpath(os.path.join(SKILL_DIR, tpl))
+        if p3.get("recommended_archetype_code") != "B" or not os.path.exists(tpl_path):
+            errors.append(f"Expected Archetype B template routing, got code={p3.get('recommended_archetype_code')}, tpl={tpl}")
+    print("[CHECK 8.8] Canonical CLI filters (--archetype / --typology-group) & Mode B template routing verified.")
+
     # 9. Batch 3 Engineering Depth & Mode B Examples
     ref_checks = [
         ("02-structural-selection-matrix.md", ["Soil–Structure Interaction", "Axial Shortening"]),
@@ -247,7 +294,16 @@ def main():
                 errors.append(f"{fname} missing Batch 3 topic '{tok}'")
     print("[CHECK 9.1] Batch 3 reference depth topics verified.")
 
-    for ex_name in ("bpy_archetype_c_chamfered_taper.py", "bpy_archetype_f_helical_twist.py"):
+    all_examples = (
+        "bpy_archetype_a_buttressed_core.py",
+        "bpy_archetype_b_bundled_tube.py",
+        "bpy_archetype_c_chamfered_taper.py",
+        "bpy_archetype_d_curved_taper.py",
+        "bpy_archetype_e_braced_exoskeleton.py",
+        "bpy_archetype_f_helical_twist.py",
+        "bpy_archetype_g_wind_portal.py",
+    )
+    for ex_name in all_examples:
         ex_path = os.path.join(SKILL_DIR, "examples", ex_name)
         if not os.path.exists(ex_path):
             errors.append(f"Missing Mode B example: {ex_path}")
@@ -263,9 +319,79 @@ def main():
             errors.append(f"{ex_name} uses deprecated 'material.use_nodes = True' or 'bpy.ops.mesh.'")
         if "bridge_vertex_rings" not in ex_txt:
             errors.append(f"{ex_name} missing watertight soffit ring bridging ('bridge_vertex_rings')")
+        if "utf-8-sig" not in ex_txt:
+            errors.append(f"{ex_name} missing BOM-safe 'utf-8-sig' JSON loading")
         if ex_name == "bpy_archetype_f_helical_twist.py" and ("for sx in (-1.0, 1.0):" not in ex_txt or "for sy in (-1.0, 1.0):" not in ex_txt):
             errors.append(f"{ex_name} missing symmetric +/-X and +/-Y facade loops")
-    print("[CHECK 9.2] Mode B Blender 5.x example templates compiled, manifold-bridged & API-checked.")
+    print(f"[CHECK 9.2] All {len(all_examples)}/7 Mode B Blender 5.x templates compiled, manifold-bridged & API-checked.")
+
+    # 9.3 Live headless Blender 5.x bmesh manifold & collection QA (when Blender is installed)
+    blender_exe = shutil.which("blender")
+    if not blender_exe:
+        candidates = sorted(glob.glob(r"C:\Program Files\Blender Foundation\Blender 5.*\blender.exe"), reverse=True)
+        if candidates:
+            blender_exe = candidates[0]
+    if blender_exe:
+        qa_code = (
+            "import bmesh, bpy, importlib.util, json, os, sys\n"
+            "ex_dir = sys.argv[sys.argv.index('--') + 1]\n"
+            "files = sys.argv[sys.argv.index('--') + 2:]\n"
+            "report = {}\n"
+            "for fn in files:\n"
+            "    bpy.ops.wm.read_factory_settings(use_empty=True)\n"
+            "    spec = importlib.util.spec_from_file_location('m', os.path.join(ex_dir, fn))\n"
+            "    mod = importlib.util.module_from_spec(spec)\n"
+            "    spec.loader.exec_module(mod)\n"
+            "    stats = mod.build_tower()\n"
+            "    cols = [c.name for c in bpy.data.collections]\n"
+            "    bad_man = {}\n"
+            "    bad_area = {}\n"
+            "    for obj in bpy.data.objects:\n"
+            "        if obj.type != 'MESH': continue\n"
+            "        bm = bmesh.new(); bm.from_mesh(obj.data)\n"
+            "        nm = sum(1 for e in bm.edges if not e.is_manifold)\n"
+            "        za = sum(1 for f in bm.faces if f.calc_area() < 1e-6)\n"
+            "        bm.free()\n"
+            "        if nm: bad_man[obj.name] = nm\n"
+            "        if za: bad_area[obj.name] = za\n"
+            "    report[fn] = {'tris': stats['total_tris'], 'cols': cols, 'bad_man': bad_man, 'bad_area': bad_area}\n"
+            "print('@@BLENDER_QA@@' + json.dumps(report))\n"
+        )
+        with tempfile.NamedTemporaryFile("w", suffix=".py", delete=False, encoding="utf-8") as tf:
+            tf.write(qa_code)
+            qa_path = tf.name
+        try:
+            proc_b = subprocess.run(
+                [blender_exe, "-b", "--factory-startup", "-P", qa_path, "--", os.path.join(SKILL_DIR, "examples")] + list(all_examples),
+                capture_output=True, text=True, timeout=120,
+            )
+            if proc_b.returncode != 0:
+                errors.append(f"Live Blender 5.x QA failed (rc={proc_b.returncode}): {proc_b.stderr[-400:]}")
+            else:
+                qa_line = next((ln for ln in proc_b.stdout.splitlines() if ln.startswith("@@BLENDER_QA@@")), None)
+                if not qa_line:
+                    errors.append("Live Blender 5.x QA did not emit @@BLENDER_QA@@ summary")
+                else:
+                    rep = json.loads(qa_line.replace("@@BLENDER_QA@@", ""))
+                    req_cols = {"01_Massing_Volumes", "02_Core_And_Slabs", "03_Primary_Structure", "04_Facade_Tectonics"}
+                    for fn, info in rep.items():
+                        ok_fn = True
+                        if info["bad_man"]:
+                            errors.append(f"Live Blender QA non-manifold edges in {fn}: {info['bad_man']}")
+                            ok_fn = False
+                        if info["bad_area"]:
+                            errors.append(f"Live Blender QA zero-area faces in {fn}: {info['bad_area']}")
+                            ok_fn = False
+                        if not req_cols.issubset(set(info["cols"])):
+                            errors.append(f"Live Blender QA missing standard collections in {fn}: {info['cols']}")
+                            ok_fn = False
+                        if ok_fn:
+                            print(f"  [BLENDER OK] {fn}: {info['tris']:,} tris, 0 non-manifold, 0 zero-area")
+        finally:
+            if os.path.exists(qa_path):
+                os.remove(qa_path)
+    else:
+        print("[CHECK 9.3] Blender CLI not found on host; skipped live bmesh QA.")
 
     if errors:
         print("\nVERIFICATION FAILED:")

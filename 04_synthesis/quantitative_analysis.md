@@ -54,8 +54,35 @@ Top Cities: New York City (4), Tianjin (4), Chicago (4), Hangzhou (4), Dubai (3)
 - **2025-2035:** 18
 - **TBD / Proposed:** 8
 
-## 3. SOM Structural Typology & Aerodynamic DNA Distribution
-### Structural Typology Families
+## 3. SOM Canonical & Detailed Structural / Massing Distribution
+### Canonical Material Families (Normalized)
+- **Composite:** 33 (57.9%)
+- **Unspecified:** 9 (15.8%)
+- **All-Concrete:** 8 (14.0%)
+- **All-Steel:** 6 (10.5%)
+- **Steel Over Concrete:** 1 (1.8%)
+
+### Canonical Structural Typology Groups (T1–T9)
+- **T1 — Buttressed Core:** 1 (1.8%)
+- **T2 — Composite Core + Outriggers / Megaframe:** 26 (45.6%)
+- **T3 — Hybrid RC Core + Perimeter Steel Moment Frame:** 2 (3.5%)
+- **T4 — All-Concrete Core + Outrigger & Belt Walls:** 5 (8.8%)
+- **T5 — Bundled Tube / Multi-Volume Megaframe:** 4 (7.0%)
+- **T6 — SOM Ladder-Core System:** 1 (1.8%)
+- **T7 — Braced Tube / Exoskeleton Diagrid / Steel Framed Tube:** 6 (10.5%)
+- **T8 — Rail-Spanning / Subterranean-Avoiding Transfer Frame:** 4 (7.0%)
+- **T9 — Sculptural Carved / Helical / Split-Core Systems:** 8 (14.0%)
+
+### Canonical 3D Massing Archetypes (A–G)
+- **Archetype A — Tri-Wing Stepped Buttressed Core:** 2 (3.5%)
+- **Archetype B — Asymmetric Bundled-Tube / Multi-Volume Matrix:** 5 (8.8%)
+- **Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism:** 28 (49.1%)
+- **Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper:** 9 (15.8%)
+- **Archetype E — Linear Tapered Exoskeleton / Braced Tube:** 5 (8.8%)
+- **Archetype F — Helical Twisting / Planar Morphing Tower:** 4 (7.0%)
+- **Archetype G — Porous Wind-Portal / Split-Core Tower:** 4 (7.0%)
+
+### Detailed Structural Typology Descriptions (Per-Tower)
 - **Composite Core + Outriggers + Perimeter Megaframe:** 7 (12.3%)
 - **Composite Core + Perimeter Frame:** 7 (12.3%)
 - **Stepped Core-in-Core + Outrigger & Belt Walls:** 3 (5.3%)

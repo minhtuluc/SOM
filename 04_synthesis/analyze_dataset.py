@@ -93,6 +93,9 @@ def main():
     typ_counts = Counter(p["structural_system"]["typology_family"] for p in profiles) if profiles else Counter()
     aero_counts = Counter(p["massing_aerodynamics"]["primary_aero_tactic"] for p in profiles) if profiles else Counter()
     plan_counts = Counter(p["massing_aerodynamics"]["plan_archetype"] for p in profiles) if profiles else Counter()
+    canon_typ_counts = Counter(p["structural_system"]["canonical_typology_label"] for p in profiles) if profiles else Counter()
+    canon_arch_counts = Counter(p["massing_aerodynamics"]["canonical_archetype_label"] for p in profiles) if profiles else Counter()
+    canon_mat_counts = Counter(p.get("canonical_material", "Unspecified") for p in profiles) if profiles else Counter()
 
     lines = [
         "# Quantitative Synthesis: SOM 300m+ Supertall Portfolio (N = 57)",
@@ -128,8 +131,20 @@ def main():
         lines.append(f"- **{k}:** {decades.get(k, 0)}")
 
     if profiles:
-        lines += ["", "## 3. SOM Structural Typology & Aerodynamic DNA Distribution"]
-        lines.append("### Structural Typology Families")
+        lines += ["", "## 3. SOM Canonical & Detailed Structural / Massing Distribution"]
+        lines.append("### Canonical Material Families (Normalized)")
+        for k, v in canon_mat_counts.most_common():
+            lines.append(f"- **{k}:** {v} ({v*100/len(profiles):.1f}%)")
+        lines.append("")
+        lines.append("### Canonical Structural Typology Groups (T1–T9)")
+        for k, v in sorted(canon_typ_counts.items()):
+            lines.append(f"- **{k}:** {v} ({v*100/len(profiles):.1f}%)")
+        lines.append("")
+        lines.append("### Canonical 3D Massing Archetypes (A–G)")
+        for k, v in sorted(canon_arch_counts.items()):
+            lines.append(f"- **{k}:** {v} ({v*100/len(profiles):.1f}%)")
+        lines.append("")
+        lines.append("### Detailed Structural Typology Descriptions (Per-Tower)")
         for k, v in typ_counts.most_common():
             lines.append(f"- **{k}:** {v} ({v*100/len(profiles):.1f}%)")
         lines.append("")

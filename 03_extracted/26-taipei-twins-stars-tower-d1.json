@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "All-Steel",
+  "canonical_material": "All-Steel",
+  "canonical_archetype": "D",
+  "canonical_typology_group": "T8",
   "functions": "Office",
   "completion_year": 2027,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/taipei-twins-stars-tower-d1/47880",
@@ -29,6 +32,8 @@
     "podium_integration": "Spans active Taipei Main Station MRT & rail tracks"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "D",
+    "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
     "plan_archetype": "Elliptical / Lenticular Tapered",
     "primary_aero_tactic": "Elliptical Plan + Tapering + Stacked Sky Terraces",
     "corner_treatment": "Fully Elliptical / Rounded",
@@ -38,9 +43,12 @@
     "wind_notes": "Elliptical aerodynamic footprint suppresses typhoon vortex shedding"
   },
   "structural_system": {
+    "canonical_typology_group": "T8",
+    "canonical_typology_label": "T8 — Rail-Spanning / Subterranean-Avoiding Transfer Frame",
     "typology_family": "Composite CFT Shear Walls + Outriggers + EBF + TSD",
     "lateral_system": "Composite CFT shear walls + transverse outriggers + longitudinal EBFs + rail-spanning transfer",
     "structural_material": "All-Steel",
+    "canonical_material": "All-Steel",
     "ctbuh_structural_details": {
       "General": {
         "Columns": "Steel",

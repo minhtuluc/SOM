@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": 8.3,
   "structural_material": "All-Concrete",
+  "canonical_material": "All-Concrete",
+  "canonical_archetype": "C",
+  "canonical_typology_group": "T4",
   "functions": "Residential / Serviced Apartments / Hotel",
   "completion_year": 2015,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/oko-residential-tower/363",
@@ -29,6 +32,8 @@
     "podium_integration": "Crystalline multi-level Moscow-City base podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "C",
+    "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
     "plan_archetype": "Faceted Crystalline Prism",
     "primary_aero_tactic": "Faceted Angular Setbacks",
     "corner_treatment": "Faceted / Chamfered",
@@ -38,9 +43,12 @@
     "wind_notes": "Crystalline stepped facets mitigate Moscow-City wind shear"
   },
   "structural_system": {
+    "canonical_typology_group": "T4",
+    "canonical_typology_label": "T4 — All-Concrete Core + Outrigger & Belt Walls",
     "typology_family": "High-Strength RC Core + Perimeter Frame",
     "lateral_system": "Rigid high-strength reinforced concrete core + perimeter concrete columns",
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

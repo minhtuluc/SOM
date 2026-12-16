@@ -15,6 +15,9 @@
   "num_elevators": 43,
   "top_elevator_speed_ms": 8.1,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "D",
+  "canonical_typology_group": "T8",
   "functions": "Office",
   "completion_year": 2019,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/one-manhattan-west/8898",
@@ -29,6 +32,8 @@
     "podium_integration": "Spans live Amtrak/LIRR Penn Station rail throat"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "D",
+    "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
     "plan_archetype": "Rounded-Corner Rectangle",
     "primary_aero_tactic": "Rounded Corners + Inward Base Cantilever",
     "corner_treatment": "Curved / Rounded Glass Corners",
@@ -38,9 +43,12 @@
     "wind_notes": "Rounded corners soften Midtown wind pressures; core-funnel eliminates trackside columns"
   },
   "structural_system": {
+    "canonical_typology_group": "T8",
+    "canonical_typology_label": "T8 — Rail-Spanning / Subterranean-Avoiding Transfer Frame",
     "typology_family": "Central RC Core + Funneling Perimeter Steel Moment Frame",
     "lateral_system": "Central RC core carries entire base load over Penn Station tracks via inward-sloping perimeter steel columns",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

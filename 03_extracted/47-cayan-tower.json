@@ -15,6 +15,9 @@
   "num_elevators": 7,
   "top_elevator_speed_ms": 8,
   "structural_material": "All-Concrete",
+  "canonical_material": "All-Concrete",
+  "canonical_archetype": "F",
+  "canonical_typology_group": "T9",
   "functions": "Residential",
   "completion_year": 2013,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/cayan-tower/464",
@@ -31,6 +34,8 @@
     "podium_integration": "Dubai Marina waterfront retail podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "F",
+    "canonical_archetype_label": "Archetype F — Helical Twisting / Planar Morphing Tower",
     "plan_archetype": "Helically Twisting Hexagon / Rounded Rectangle (90 deg total)",
     "primary_aero_tactic": "90-Deg Helical Twist (1.2 deg/floor)",
     "corner_treatment": "Rounded / Twisting",
@@ -40,9 +45,12 @@
     "wind_notes": "Continuous 90-deg twist disrupts Karman vortex shedding while keeping identical floor plates"
   },
   "structural_system": {
+    "canonical_typology_group": "T9",
+    "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
     "typology_family": "Circular RC Core + Rotating Perimeter Frame (Helical Twist)",
     "lateral_system": "Cylindrical high-strength RC core + identical perimeter RC columns rotating 1.2 deg/floor",
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

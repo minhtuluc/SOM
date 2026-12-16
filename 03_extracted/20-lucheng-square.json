@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "G",
+  "canonical_typology_group": "T2",
   "functions": "Hotel / Office",
   "completion_year": 2028,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/lucheng-square/41976",
@@ -29,6 +32,8 @@
     "podium_integration": "Oujiang waterfront plaza podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "G",
+    "canonical_archetype_label": "Archetype G — Porous Wind-Portal / Split-Core Tower",
     "plan_archetype": "Tapered Rectangle with Porous Crown",
     "primary_aero_tactic": "Porous Crown Wind-Bleed Opening ('Eye of Ou River')",
     "corner_treatment": "Softly Chamfered",
@@ -38,9 +43,12 @@
     "wind_notes": "Upper sloping crown portal bleeds vortex pressure at roof level"
   },
   "structural_system": {
+    "canonical_typology_group": "T2",
+    "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
     "typology_family": "Composite Core + Perimeter Frame + Porous Crown",
     "lateral_system": "Composite RC core + perimeter megaframe + porous structural crown portal",
     "structural_material": "Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

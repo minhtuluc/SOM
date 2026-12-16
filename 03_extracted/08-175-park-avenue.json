@@ -15,6 +15,9 @@
   "num_elevators": 59,
   "top_elevator_speed_ms": null,
   "structural_material": "Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "C",
+  "canonical_typology_group": "T8",
   "functions": "Hotel / Office",
   "completion_year": 2032,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/175-park-avenue/39965",
@@ -29,6 +32,8 @@
     "podium_integration": "Inverted taper opens Grand Central streetscape; bridges live Metro-North rail tracks"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "C",
+    "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
     "plan_archetype": "Stepped Rectangular / Terraced",
     "primary_aero_tactic": "Inverted Base Taper + Multi-Tier Setbacks",
     "corner_treatment": "Stepped / Terraced",
@@ -38,9 +43,12 @@
     "wind_notes": "Deep stepped terraces break wind coherence aloft"
   },
   "structural_system": {
+    "canonical_typology_group": "T8",
+    "canonical_typology_label": "T8 — Rail-Spanning / Subterranean-Avoiding Transfer Frame",
     "typology_family": "External Lattice / Bundled-Column Perimeter Tube + Core",
     "lateral_system": "External V-shaped steel lattice frame bundling into rail-avoiding touchdown piers + core",
     "structural_material": "Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

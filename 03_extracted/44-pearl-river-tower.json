@@ -15,6 +15,9 @@
   "num_elevators": 29,
   "top_elevator_speed_ms": 9,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "G",
+  "canonical_typology_group": "T9",
   "functions": "Office",
   "completion_year": 2013,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/pearl-river-tower/454",
@@ -29,6 +32,8 @@
     "podium_integration": "Zhujiang New Town civic plaza podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "G",
+    "canonical_archetype_label": "Archetype G — Porous Wind-Portal / Split-Core Tower",
     "plan_archetype": "Curved Sculpted Concave-South Rectangle",
     "primary_aero_tactic": "Aerodynamic Concave Wind-Scoop + 4 Turbine Portals (F24, F48)",
     "corner_treatment": "Rounded / Curved Ends",
@@ -38,9 +43,12 @@
     "wind_notes": "4 wind-relief portals bleed perpendicular wind pressure while driving VAWT turbines"
   },
   "structural_system": {
+    "canonical_typology_group": "T9",
+    "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
     "typology_family": "Composite Steel-Concrete Outrigger Frame + Wind Portals",
     "lateral_system": "Steel/composite outrigger frame + RC core interrupted cleanly around 4 elliptical wind-turbine tunnels",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

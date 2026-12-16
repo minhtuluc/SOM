@@ -37,7 +37,7 @@ def build_catalog(profiles):
         else:
             el_str = "N/A"
         lines += [
-            f"### {p['id']:02d}. {p['name']} (`{slug}`)",
+            f"### {p['id']:02d}. {p['name']} (`{slug}` | `{p['canonical_archetype']}` / `{p['canonical_typology_group']}`)",
             f"- **Location & Status:** {p['city']}, {p['country']} | **{p['status']}** ({p.get('completion_year') or 'TBD'})",
             f"- **CTBUH Metrics:** Architectural **{p['height_architectural_m']} m** | Tip: {p.get('height_tip_m') or '—'} m | Occupied: {p.get('height_occupied_m') or '—'} m | Floors: {p.get('floors_above') or '—'} | GFA: {gfa_str} | Elevators: {el_str}",
             f"- **Program & Material:** {p['functions']} | {p['structural_material']}",
@@ -55,15 +55,15 @@ def build_catalog(profiles):
         "",
         f"## Part 2: Complete Remaining Portfolio Sheets ({len(full)} Towers)",
         "",
-        "| ID | Slug | Building | City, Country | Status | Height (m) | Floors | Structural Material | SOM Typology Family | Plan Archetype & Aero Tactic |",
-        "|---:|---|---|---|---|---:|---:|---|---|---|",
+        "| ID | Slug | Arch/Typ | Building | City, Country | Status | Height (m) | Floors | Structural Material | SOM Typology Family | Plan Archetype & Aero Tactic |",
+        "|---:|---|---|---|---|---|---:|---:|---|---|---|",
     ]
     for p in full:
         fl = p.get("floors_above") or "—"
         yr = f" ({p['completion_year']})" if p.get("completion_year") else ""
         note = f" *[{p['source_note']}]*" if p.get("source_note") else ""
         lines.append(
-            f"| {p['id']:02d} | `{p['slug']}` | **{p['name']}**{note} | {p['city']}, {p['country']} | {p['status']}{yr} | {p['height_architectural_m']} | {fl} | {p['structural_material']} | {p['structural_system']['typology_family']} | {p['massing_aerodynamics']['plan_archetype']} — {p['massing_aerodynamics']['primary_aero_tactic']} |"
+            f"| {p['id']:02d} | `{p['slug']}` | `{p['canonical_archetype']}/{p['canonical_typology_group']}` | **{p['name']}**{note} | {p['city']}, {p['country']} | {p['status']}{yr} | {p['height_architectural_m']} | {fl} | {p['structural_material']} | {p['structural_system']['typology_family']} | {p['massing_aerodynamics']['plan_archetype']} — {p['massing_aerodynamics']['primary_aero_tactic']} |"
         )
 
     lines += ["", "### Detailed Engineering Notes for Full-Coverage Towers", ""]

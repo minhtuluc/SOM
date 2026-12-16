@@ -15,6 +15,9 @@
   "num_elevators": 55,
   "top_elevator_speed_ms": null,
   "structural_material": "Unspecified (Proposed/UC/On Hold)",
+  "canonical_material": "Unspecified",
+  "canonical_archetype": "B",
+  "canonical_typology_group": "T2",
   "functions": "Residential / Hotel / Office",
   "completion_year": 2028,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/8-shenton-way-redevelopment/44843",
@@ -31,6 +34,8 @@
     "podium_integration": "Singapore CBD Marina Bay biophilic public plaza & MRT link"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "B",
+    "canonical_archetype_label": "Archetype B — Asymmetric Bundled-Tube / Multi-Volume Matrix",
     "plan_archetype": "Clustered Bamboo-Grove Terraced",
     "primary_aero_tactic": "Clustered Stepped Volumes + Porous Sky Terraces",
     "corner_treatment": "Rounded / Organic Cluster",
@@ -40,9 +45,12 @@
     "wind_notes": "Porous sky terraces and bamboo-cluster massing bleed tropical wind loads"
   },
   "structural_system": {
+    "canonical_typology_group": "T2",
+    "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
     "typology_family": "Low-Carbon Composite Core + Reused Substructure",
     "lateral_system": "Low-carbon composite RC core + perimeter frame resting partially on reused AXA Tower foundation piles",
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

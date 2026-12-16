@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "Unspecified (Proposed/UC/On Hold)",
+  "canonical_material": "Unspecified",
+  "canonical_archetype": "C",
+  "canonical_typology_group": "T2",
   "functions": "Hotel / Office",
   "completion_year": 2028,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-jinmao-international-financial-center/36576",
@@ -29,6 +32,8 @@
     "podium_integration": "Jiangbei New Area mixed-use transit podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "C",
+    "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
     "plan_archetype": "Chamfered Stepped Square",
     "primary_aero_tactic": "Stepped Setbacks + Chamfered Corners",
     "corner_treatment": "Notched / Chamfered",
@@ -38,9 +43,12 @@
     "wind_notes": "Stepped setbacks mitigate vortex shedding under 500m Chinese code cap"
   },
   "structural_system": {
+    "canonical_typology_group": "T2",
+    "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
     "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
     "lateral_system": "RC core + steel outrigger trusses + concrete-encased steel perimeter megacolumns",
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

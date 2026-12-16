@@ -16,6 +16,9 @@
     "num_elevators": 58,
     "top_elevator_speed_ms": 10,
     "structural_material": "Steel Over Concrete",
+    "canonical_material": "Steel Over Concrete",
+    "canonical_archetype": "A",
+    "canonical_typology_group": "T1",
     "functions": "Office / Residential / Hotel",
     "completion_year": 2010,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/burj-khalifa/3",
@@ -30,6 +33,8 @@
       "podium_integration": "Integrated stepped lakeside park & retail podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "A",
+      "canonical_archetype_label": "Archetype A — Tri-Wing Stepped Buttressed Core",
       "plan_archetype": "Y-Shaped Tri-Wing",
       "primary_aero_tactic": "Helical Setbacks + Tapering",
       "corner_treatment": "Rounded / Bullnose Wing Tips",
@@ -39,9 +44,12 @@
       "wind_notes": "~30% force reduction vs straight prism (40+ wind tunnel tests)"
     },
     "structural_system": {
+      "canonical_typology_group": "T1",
+      "canonical_typology_label": "T1 — Buttressed Core",
       "typology_family": "Buttressed Core",
       "lateral_system": "Hexagonal RC core + 3 Y-wing buttress shear walls + outriggers + steel spire (>585m)",
       "structural_material": "Steel Over Concrete",
+      "canonical_material": "Steel Over Concrete",
       "ctbuh_structural_details": {
         "Bottom of Building": {
           "Core": "Reinforced Concrete",
@@ -100,6 +108,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
+    "canonical_archetype": "G",
+    "canonical_typology_group": "T9",
     "functions": "Residential / SOHO / Hotel / Office",
     "completion_year": 2035,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/hanoi-finance-tower/50844",
@@ -114,6 +125,8 @@
       "podium_integration": "North Hanoi Smart City transit-oriented TOD plaza"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "G",
+      "canonical_archetype_label": "Archetype G — Porous Wind-Portal / Split-Core Tower",
       "plan_archetype": "Split / Twin-Leg Rectangular",
       "primary_aero_tactic": "Wind-Channeling Portal + Sky Gardens",
       "corner_treatment": "Chamfered / Softened",
@@ -123,9 +136,12 @@
       "wind_notes": "Split-core vertical voids bleed cross-wind pressure and funnel turbines"
     },
     "structural_system": {
+      "canonical_typology_group": "T9",
+      "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
       "typology_family": "Split-Core Aerodynamic Portal",
       "lateral_system": "Split reinforced concrete/composite core + perimeter megaframe + wind-portal bridge trusses",
       "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "canonical_material": "Unspecified",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -174,6 +190,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
+    "canonical_archetype": "E",
+    "canonical_typology_group": "T7",
     "functions": "Residential / Hotel",
     "completion_year": null,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/burj-jumeira/34811",
@@ -188,6 +207,8 @@
       "podium_integration": "Fingerprint-patterned stepped water basin & amphitheater podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "E",
+      "canonical_archetype_label": "Archetype E — Linear Tapered Exoskeleton / Braced Tube",
       "plan_archetype": "Bifurcated Oval / Split-Leg",
       "primary_aero_tactic": "Central Wind Void + Tapering",
       "corner_treatment": "Elliptical / Curved",
@@ -197,9 +218,12 @@
       "wind_notes": "Central void reduces cross-wind vortex organization"
     },
     "structural_system": {
+      "canonical_typology_group": "T7",
+      "canonical_typology_label": "T7 — Braced Tube / Exoskeleton Diagrid / Steel Framed Tube",
       "typology_family": "Perimeter Diagrid Exoskeleton",
       "lateral_system": "Bifurcated split-form exterior diagrid / braced exoskeleton",
       "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "canonical_material": "Unspecified",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -248,6 +272,9 @@
     "num_elevators": 73,
     "top_elevator_speed_ms": 10.16,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T3",
     "functions": "Office",
     "completion_year": 2014,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/one-world-trade-center/98",
@@ -262,6 +289,8 @@
       "podium_integration": "61m x 61m (200x200 ft) blast-resilient concrete podium matching historic Twin Towers footprint"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Square-to-Octagon Chamfered Prism",
       "primary_aero_tactic": "Tapered Chamfered Corners (45-deg Rotation)",
       "corner_treatment": "45-deg Chamfered Triangles",
@@ -271,9 +300,12 @@
       "wind_notes": "8 alternating isosceles triangular facets break vortex shedding along height"
     },
     "structural_system": {
+      "canonical_typology_group": "T3",
+      "canonical_typology_label": "T3 — Hybrid RC Core + Perimeter Steel Moment Frame",
       "typology_family": "Hybrid RC Core + Perimeter Steel Moment Frame",
       "lateral_system": "High-strength RC shear-wall core (up to 96 MPa) + redundant perimeter steel moment frame",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -322,6 +354,9 @@
     "num_elevators": 81,
     "top_elevator_speed_ms": 10,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "D",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Serviced Apartments / Office",
     "completion_year": 2019,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/tianjin-ctf-finance-centre/310",
@@ -336,6 +371,8 @@
       "podium_integration": "Retail podium + sunken transit plaza"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "D",
+      "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
       "plan_archetype": "Rounded-Corner Soft Square (Undulating)",
       "primary_aero_tactic": "Curved Tapering + Rounded Corners + Open Lattice Crown",
       "corner_treatment": "Large-Radius Fillet + Undulating Hips",
@@ -345,9 +382,12 @@
       "wind_notes": "18 wind-tunnel iterations eliminated auxiliary TMD requirement"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Sloping Perimeter Megaframe + Outriggers",
       "lateral_system": "RC core + 8 sloping CFT megacolumns + outrigger/belt trusses + steel plate shear walls",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -396,6 +436,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": 2028,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-jinmao-international-financial-center/36576",
@@ -410,6 +453,8 @@
       "podium_integration": "Jiangbei New Area mixed-use transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered Stepped Square",
       "primary_aero_tactic": "Stepped Setbacks + Chamfered Corners",
       "corner_treatment": "Notched / Chamfered",
@@ -419,9 +464,12 @@
       "wind_notes": "Stepped setbacks mitigate vortex shedding under 500m Chinese code cap"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
       "lateral_system": "RC core + steel outrigger trusses + concrete-encased steel perimeter megacolumns",
       "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "canonical_material": "Unspecified",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -470,6 +518,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": 2027,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/china-international-silk-road-center/29370",
@@ -484,6 +535,8 @@
       "podium_integration": "Xi'an Fengdong commercial plaza podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Tapering Chamfered Square",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -493,9 +546,12 @@
       "wind_notes": "Tapered pagoda-proportioned massing calibrated to 498m height cap"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
       "lateral_system": "RC core + composite perimeter megaframe + outrigger trusses",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -544,6 +600,9 @@
     "num_elevators": 59,
     "top_elevator_speed_ms": null,
     "structural_material": "Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T8",
     "functions": "Hotel / Office",
     "completion_year": 2032,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/175-park-avenue/39965",
@@ -558,6 +617,8 @@
       "podium_integration": "Inverted taper opens Grand Central streetscape; bridges live Metro-North rail tracks"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Stepped Rectangular / Terraced",
       "primary_aero_tactic": "Inverted Base Taper + Multi-Tier Setbacks",
       "corner_treatment": "Stepped / Terraced",
@@ -567,9 +628,12 @@
       "wind_notes": "Deep stepped terraces break wind coherence aloft"
     },
     "structural_system": {
+      "canonical_typology_group": "T8",
+      "canonical_typology_label": "T8 — Rail-Spanning / Subterranean-Avoiding Transfer Frame",
       "typology_family": "External Lattice / Bundled-Column Perimeter Tube + Core",
       "lateral_system": "External V-shaped steel lattice frame bundling into rail-avoiding touchdown piers + core",
       "structural_material": "Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -618,6 +682,9 @@
     "num_elevators": 34,
     "top_elevator_speed_ms": null,
     "structural_material": "Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "B",
+    "canonical_typology_group": "T5",
     "functions": "Residential / Office",
     "completion_year": 2028,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/suzhou-csc-fortune-center/41311",
@@ -632,6 +699,8 @@
       "podium_integration": "Suzhou Industrial Park lakeside podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "B",
+      "canonical_archetype_label": "Archetype B — Asymmetric Bundled-Tube / Multi-Volume Matrix",
       "plan_archetype": "Tri-Volume Bundled / Clustered",
       "primary_aero_tactic": "Clustered Stepped Volumes + Skybridge Voids",
       "corner_treatment": "Rounded / Softened",
@@ -641,9 +710,12 @@
       "wind_notes": "Three slender interlocking shafts terminate at staggered heights"
     },
     "structural_system": {
+      "canonical_typology_group": "T5",
+      "canonical_typology_label": "T5 — Bundled Tube / Multi-Volume Megaframe",
       "typology_family": "Composite Core + Outriggers + Bundled Megaframe",
       "lateral_system": "Triple-volume bundled composite megaframe + central RC core + outrigger trusses",
       "structural_material": "Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -692,6 +764,9 @@
     "num_elevators": 54,
     "top_elevator_speed_ms": 7,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": 2010,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/zifeng-tower/165",
@@ -706,6 +781,8 @@
       "podium_integration": "Gulou intersection stepped plaza podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Triangular / Stepped Prism",
       "primary_aero_tactic": "Triangular Plan + Stepped Setbacks",
       "corner_treatment": "Faceted / Sharp Triangle Tips",
@@ -715,9 +792,12 @@
       "wind_notes": "Triangular cross-section + stepped program setbacks mitigate vortex shedding"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "RC Core + Steel Outriggers & Belt Trusses + Perimeter Megacolumns",
       "lateral_system": "RC core + steel outrigger/belt trusses + composite perimeter columns",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -766,6 +846,9 @@
     "num_elevators": 104,
     "top_elevator_speed_ms": 8.1,
     "structural_material": "All-Steel",
+    "canonical_material": "All-Steel",
+    "canonical_archetype": "B",
+    "canonical_typology_group": "T5",
     "functions": "Office",
     "completion_year": 1974,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/willis-tower/169",
@@ -780,6 +863,8 @@
       "podium_integration": "Granite-paved Chicago Loop plaza + multi-level retail atrium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "B",
+      "canonical_archetype_label": "Archetype B — Asymmetric Bundled-Tube / Multi-Volume Matrix",
       "plan_archetype": "3x3 Modular Square Grid (Stepped)",
       "primary_aero_tactic": "Asymmetric Bundled-Tube Step-Backs (Floors 50, 66, 90, 108)",
       "corner_treatment": "Sharp Orthogonal Grid",
@@ -789,9 +874,12 @@
       "wind_notes": "Asymmetric tube terminations break vortex coherence; ~33 psf steel weight"
     },
     "structural_system": {
+      "canonical_typology_group": "T5",
+      "canonical_typology_label": "T5 — Bundled Tube / Multi-Volume Megaframe",
       "typology_family": "Bundled Steel Framed Tube",
       "lateral_system": "3x3 matrix of 22.9x22.9m (75x75 ft) steel framed tubes; columns at 4.57m (15 ft) OC",
       "structural_material": "All-Steel",
+      "canonical_material": "All-Steel",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -840,6 +928,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": 2030,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/one-bangkok-o4h4/29323",
@@ -854,6 +945,8 @@
       "podium_integration": "16-hectare One Bangkok LEED-ND Platinum vertical village podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Stepped Tapered Rectangle",
       "primary_aero_tactic": "Setbacks + Chamfered Corners",
       "corner_treatment": "Chamfered",
@@ -863,9 +956,12 @@
       "wind_notes": "Stepped profile reduces overturning moments on Bangkok soft clay"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Outriggers",
       "lateral_system": "RC core + outrigger trusses + composite perimeter frame on deep piled raft",
       "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "canonical_material": "Unspecified",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -914,6 +1010,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / SOHO / Office",
     "completion_year": 2026,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-shandong-international-financial-center/30121",
@@ -930,6 +1029,8 @@
       "podium_integration": "Jinan CBD multi-tower cultural & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Faceted Tapering Square",
       "primary_aero_tactic": "East-West Stepped Setbacks + Faceted Taper",
       "corner_treatment": "Faceted / Stepped",
@@ -939,9 +1040,12 @@
       "wind_notes": "Crystalline tapering geometry breaks cross-wind flow"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
       "lateral_system": "Composite RC core + outrigger trusses + perimeter megaframe",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -990,6 +1094,9 @@
     "num_elevators": 27,
     "top_elevator_speed_ms": 8,
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T4",
     "functions": "Residential / Hotel",
     "completion_year": 2009,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/trump-international-hotel-tower/203",
@@ -1004,6 +1111,8 @@
       "podium_integration": "Stepped Chicago Riverwalk plaza parallel to riverbank"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Slender Rectangular with Asymmetric Setbacks",
       "primary_aero_tactic": "3 Asymmetric Setbacks (F16, F29, F51) + Rounded Corners",
       "corner_treatment": "Filleted / Rounded",
@@ -1013,9 +1122,12 @@
       "wind_notes": "Setbacks + rounded corners eliminate auxiliary TMD despite high slenderness"
     },
     "structural_system": {
+      "canonical_typology_group": "T4",
+      "canonical_typology_label": "T4 — All-Concrete Core + Outrigger & Belt Walls",
       "typology_family": "All-Concrete Core + Outrigger & Belt Walls",
       "lateral_system": "All-cast-in-place high-strength RC core (up to 110 MPa) + concrete outriggers & belt walls",
       "structural_material": "All-Concrete",
+      "canonical_material": "All-Concrete",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1064,6 +1176,9 @@
     "num_elevators": 61,
     "top_elevator_speed_ms": 9,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": 1999,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/jin-mao-tower/189",
@@ -1078,6 +1193,8 @@
       "podium_integration": "Pudong Lujiazui 6-story banquet/retail podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Stepped Pagoda Cruciform / Square-Octagon",
       "primary_aero_tactic": "13 Harmonic Setbacks (Base-8 Rhythm)",
       "corner_treatment": "Notched / Re-entrant Stepped Corners",
@@ -1087,9 +1204,12 @@
       "wind_notes": "Tiered pagoda setbacks disrupt typhoon vortices up to 200 km/h"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Octagonal RC Core + 8 Composite Supercolumns + Steel Outriggers",
       "lateral_system": "Octagonal RC shear core + 2-story steel outriggers (F24-26, 51-53, 85-87) + 8 composite supercolumns",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1138,6 +1258,9 @@
     "num_elevators": 43,
     "top_elevator_speed_ms": 10,
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
+    "canonical_archetype": "F",
+    "canonical_typology_group": "T9",
     "functions": "Office",
     "completion_year": 2011,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/al-hamra-tower/208",
@@ -1152,6 +1275,8 @@
       "podium_integration": "24m column-free concrete lamella atrium lobby + luxury retail podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "F",
+      "canonical_archetype_label": "Archetype F — Helical Twisting / Planar Morphing Tower",
       "plan_archetype": "Carved Quarter-Circle C-Plan (Rotating 130 deg)",
       "primary_aero_tactic": "Asymmetric Carving + Continuous Helical Void",
       "corner_treatment": "Carved Flared Wings",
@@ -1161,9 +1286,12 @@
       "wind_notes": "Asymmetric rotating void disrupts vortex shedding while cutting south solar load"
     },
     "structural_system": {
+      "canonical_typology_group": "T9",
+      "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
       "typology_family": "Carved Flared RC Shear-Wall Core + Perimeter MRF + Base Lamella",
       "lateral_system": "Sculptural carved RC core + 80m south concrete flare walls + perimeter MRF + 24m base lamella ribs",
       "structural_material": "All-Concrete",
+      "canonical_material": "All-Concrete",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1212,6 +1340,9 @@
     "num_elevators": 46,
     "top_elevator_speed_ms": 10,
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
+    "canonical_archetype": "A",
+    "canonical_typology_group": "T4",
     "functions": "Hotel / Residential",
     "completion_year": 2019,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/lct-the-sharp-landmark-tower/108",
@@ -1226,6 +1357,8 @@
       "podium_integration": "Haeundae beachfront podium connecting 3 towers"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "A",
+      "canonical_archetype_label": "Archetype A — Tri-Wing Stepped Buttressed Core",
       "plan_archetype": "Soft Curved Tri-Wing / Y-Influenced",
       "primary_aero_tactic": "Curved Tapering + Soft Y-Footprint",
       "corner_treatment": "Rounded / Wave-Curved",
@@ -1235,9 +1368,12 @@
       "wind_notes": "Coastal Haeundae typhoon mitigation via curved tapering & soft wings"
     },
     "structural_system": {
+      "canonical_typology_group": "T4",
+      "canonical_typology_label": "T4 — All-Concrete Core + Outrigger & Belt Walls",
       "typology_family": "Stepped Core-in-Core + Outrigger & Belt Walls",
       "lateral_system": "High-strength RC stepped core-in-core (>1m thick base walls) + concrete outrigger/belt walls",
       "structural_material": "All-Concrete",
+      "canonical_material": "All-Concrete",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1286,6 +1422,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "D",
+    "canonical_typology_group": "T3",
     "functions": "Hotel / Residential / Office",
     "completion_year": 2025,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/ningbo-center-tower-1/13153",
@@ -1300,6 +1439,8 @@
       "podium_integration": "Ningbo Eastern New Town transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "D",
+      "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
       "plan_archetype": "Scalloped Lotus / Petaled Square",
       "primary_aero_tactic": "Scalloped Tapering Profile",
       "corner_treatment": "Scalloped / Curved",
@@ -1309,9 +1450,12 @@
       "wind_notes": "Tapering petal plan sheds typhoon wind and shrinks upper hotel plates"
     },
     "structural_system": {
+      "canonical_typology_group": "T3",
+      "canonical_typology_label": "T3 — Hybrid RC Core + Perimeter Steel Moment Frame",
       "typology_family": "Hybrid RC Core + Perimeter Frame with Base Diagonal Columns",
       "lateral_system": "RC core + sloping/diagonal perimeter columns at lower tiers + perimeter moment frame",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1360,6 +1504,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Residential / Hotel / Office",
     "completion_year": null,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/cofco-landmark-tower/10764",
@@ -1374,6 +1521,8 @@
       "podium_integration": "Integrated urban retail & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered / Tapered Rectangle",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -1383,9 +1532,12 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
       "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite (Inferred))",
       "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "canonical_material": "Unspecified",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1434,6 +1586,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "G",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": 2028,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/lucheng-square/41976",
@@ -1448,6 +1603,8 @@
       "podium_integration": "Oujiang waterfront plaza podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "G",
+      "canonical_archetype_label": "Archetype G — Porous Wind-Portal / Split-Core Tower",
       "plan_archetype": "Tapered Rectangle with Porous Crown",
       "primary_aero_tactic": "Porous Crown Wind-Bleed Opening ('Eye of Ou River')",
       "corner_treatment": "Softly Chamfered",
@@ -1457,9 +1614,12 @@
       "wind_notes": "Upper sloping crown portal bleeds vortex pressure at roof level"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Perimeter Frame + Porous Crown",
       "lateral_system": "Composite RC core + perimeter megaframe + porous structural crown portal",
       "structural_material": "Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1508,6 +1668,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T6",
     "functions": "Hotel / Office",
     "completion_year": 2020,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/shum-yip-upperhills-tower-1/16001",
@@ -1522,6 +1685,8 @@
       "podium_integration": "Elevated pedestrian park bridge linking two urban parks"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Slender Rectangular",
       "primary_aero_tactic": "Slender Beveled Corners + Micro-Tapering",
       "corner_treatment": "Beveled / Softened",
@@ -1531,9 +1696,12 @@
       "wind_notes": "Continuous floor-by-floor Ladder-Core tames 9.5:1 slenderness with 28.5m spans"
     },
     "structural_system": {
+      "canonical_typology_group": "T6",
+      "canonical_typology_label": "T6 — SOM Ladder-Core System",
       "typology_family": "Ladder-Core System (SOM Patented)",
       "lateral_system": "RC core + 8 perimeter megacolumns tied every floor via composite coupling beams (no discrete outriggers)",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1582,6 +1750,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": null,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/guohua-financial-center-tower-1/34993",
@@ -1596,6 +1767,8 @@
       "podium_integration": "Integrated urban retail & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered / Tapered Rectangle",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -1605,9 +1778,12 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
       "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite (Inferred))",
       "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "canonical_material": "Unspecified",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1656,6 +1832,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "E",
+    "canonical_typology_group": "T7",
     "functions": "Serviced Apartments / Hotel / Office",
     "completion_year": null,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/guiyang-world-trade-center-landmark-tower/19128",
@@ -1670,6 +1849,8 @@
       "podium_integration": "21-building hillside riverfront mixed-use podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "E",
+      "canonical_archetype_label": "Archetype E — Linear Tapered Exoskeleton / Braced Tube",
       "plan_archetype": "Tapered Rectangular",
       "primary_aero_tactic": "Tapering + Exterior Bracing",
       "corner_treatment": "Chamfered",
@@ -1679,9 +1860,12 @@
       "wind_notes": "Tapered braced tube provides high lateral stiffness with reduced steel"
     },
     "structural_system": {
+      "canonical_typology_group": "T7",
+      "canonical_typology_label": "T7 — Braced Tube / Exoskeleton Diagrid / Steel Framed Tube",
       "typology_family": "Tapered Diagonal Braced Tube / Stepped Superframe",
       "lateral_system": "Tapered diagonal braced megaframe + RC core",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1730,6 +1914,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "All-Steel",
+    "canonical_material": "All-Steel",
+    "canonical_archetype": "E",
+    "canonical_typology_group": "T9",
     "functions": "Office",
     "completion_year": 2025,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/guangdong-business-center/30032",
@@ -1744,6 +1931,8 @@
       "podium_integration": "Pazhou CBD transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "E",
+      "canonical_archetype_label": "Archetype E — Linear Tapered Exoskeleton / Braced Tube",
       "plan_archetype": "Offset-Core Rectangle",
       "primary_aero_tactic": "Chamfered Corners + Recessed Terraces",
       "corner_treatment": "Chamfered",
@@ -1753,9 +1942,12 @@
       "wind_notes": "3-side mega-brace + EBF counteracts torsional eccentricity from offset core"
     },
     "structural_system": {
+      "canonical_typology_group": "T9",
+      "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
       "typology_family": "Offset Steel-Gravity Core + EBF + 3-Side Mega-Braced Frame",
       "lateral_system": "West-offset steel/concrete core + steel EBF links + 3-side perimeter mega-braced frame",
       "structural_material": "All-Steel",
+      "canonical_material": "All-Steel",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1804,6 +1996,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "All-Steel",
+    "canonical_material": "All-Steel",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T7",
     "functions": "Office",
     "completion_year": null,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/transit-terminal-tower/26937",
@@ -1818,6 +2013,8 @@
       "podium_integration": "Integrated urban retail & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered / Tapered Rectangle",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -1827,9 +2024,12 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
+      "canonical_typology_group": "T7",
+      "canonical_typology_label": "T7 — Braced Tube / Exoskeleton Diagrid / Steel Framed Tube",
       "typology_family": "All-Steel Perimeter Frame / Braced Tube + Outriggers",
       "lateral_system": "All-steel lateral frame / braced core + outriggers (All-Steel)",
       "structural_material": "All-Steel",
+      "canonical_material": "All-Steel",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -1878,6 +2078,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "All-Steel",
+    "canonical_material": "All-Steel",
+    "canonical_archetype": "D",
+    "canonical_typology_group": "T8",
     "functions": "Office",
     "completion_year": 2027,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/taipei-twins-stars-tower-d1/47880",
@@ -1892,6 +2095,8 @@
       "podium_integration": "Spans active Taipei Main Station MRT & rail tracks"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "D",
+      "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
       "plan_archetype": "Elliptical / Lenticular Tapered",
       "primary_aero_tactic": "Elliptical Plan + Tapering + Stacked Sky Terraces",
       "corner_treatment": "Fully Elliptical / Rounded",
@@ -1901,9 +2106,12 @@
       "wind_notes": "Elliptical aerodynamic footprint suppresses typhoon vortex shedding"
     },
     "structural_system": {
+      "canonical_typology_group": "T8",
+      "canonical_typology_label": "T8 — Rail-Spanning / Subterranean-Avoiding Transfer Frame",
       "typology_family": "Composite CFT Shear Walls + Outriggers + EBF + TSD",
       "lateral_system": "Composite CFT shear walls + transverse outriggers + longitudinal EBFs + rail-spanning transfer",
       "structural_material": "All-Steel",
+      "canonical_material": "All-Steel",
       "ctbuh_structural_details": {
         "General": {
           "Columns": "Steel",
@@ -1958,6 +2166,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "G",
+    "canonical_typology_group": "T9",
     "functions": "Hotel / Office",
     "completion_year": 2027,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-group-suzhou-center/12572",
@@ -1972,6 +2183,8 @@
       "podium_integration": "Taihu Lake waterfront podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "G",
+      "canonical_archetype_label": "Archetype G — Porous Wind-Portal / Split-Core Tower",
       "plan_archetype": "Sculpted Curved / Tapered",
       "primary_aero_tactic": "Curved Tapering + Operable Atrium Lung",
       "corner_treatment": "Rounded",
@@ -1981,9 +2194,12 @@
       "wind_notes": "Aerodynamically tapered cross-section reduces lateral wind pressure"
     },
     "structural_system": {
+      "canonical_typology_group": "T9",
+      "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
       "typology_family": "Split-Core Upper Atrium + Composite Outrigger Frame",
       "lateral_system": "RC core splitting around 30-story central atrium + composite outriggers",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2032,6 +2248,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Casino",
     "completion_year": null,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/naga-3-tower-a/44992",
@@ -2046,6 +2265,8 @@
       "podium_integration": "Integrated urban retail & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered / Tapered Rectangle",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -2055,9 +2276,12 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
       "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite (Inferred))",
       "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "canonical_material": "Unspecified",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2106,6 +2330,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": 2028,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/guohong-center/330",
@@ -2120,6 +2347,8 @@
       "podium_integration": "Integrated urban retail & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered / Tapered Rectangle",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -2129,9 +2358,12 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
       "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite)",
       "structural_material": "Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2180,6 +2412,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": 8.3,
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T4",
     "functions": "Residential / Serviced Apartments / Hotel",
     "completion_year": 2015,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/oko-residential-tower/363",
@@ -2194,6 +2429,8 @@
       "podium_integration": "Crystalline multi-level Moscow-City base podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Faceted Crystalline Prism",
       "primary_aero_tactic": "Faceted Angular Setbacks",
       "corner_treatment": "Faceted / Chamfered",
@@ -2203,9 +2440,12 @@
       "wind_notes": "Crystalline stepped facets mitigate Moscow-City wind shear"
     },
     "structural_system": {
+      "canonical_typology_group": "T4",
+      "canonical_typology_label": "T4 — All-Concrete Core + Outrigger & Belt Walls",
       "typology_family": "High-Strength RC Core + Perimeter Frame",
       "lateral_system": "Rigid high-strength reinforced concrete core + perimeter concrete columns",
       "structural_material": "All-Concrete",
+      "canonical_material": "All-Concrete",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2254,6 +2494,9 @@
     "num_elevators": 50,
     "top_elevator_speed_ms": 9.2,
     "structural_material": "All-Steel",
+    "canonical_material": "All-Steel",
+    "canonical_archetype": "E",
+    "canonical_typology_group": "T7",
     "functions": "Residential / Office",
     "completion_year": 1969,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/875-north-michigan-avenue/345",
@@ -2268,6 +2511,8 @@
       "podium_integration": "Sunken Michigan Avenue plaza + commercial base"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "E",
+      "canonical_archetype_label": "Archetype E — Linear Tapered Exoskeleton / Braced Tube",
       "plan_archetype": "Tapered Rectangle",
       "primary_aero_tactic": "Continuous Linear Taper (6.1-deg slope)",
       "corner_treatment": "Sharp Orthogonal Tapered",
@@ -2277,9 +2522,12 @@
       "wind_notes": "Tapered trussed-tube achieves ~29.7 psf steel efficiency (historic benchmark)"
     },
     "structural_system": {
+      "canonical_typology_group": "T7",
+      "canonical_typology_label": "T7 — Braced Tube / Exoskeleton Diagrid / Steel Framed Tube",
       "typology_family": "Braced / Trussed Steel Tube (Exoskeleton)",
       "lateral_system": "5-tier exterior steel X-braced tube carrying both gravity & lateral wind loads (no interior core walls needed for lateral)",
       "structural_material": "All-Steel",
+      "canonical_material": "All-Steel",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2328,6 +2576,9 @@
     "num_elevators": 16,
     "top_elevator_speed_ms": 5,
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
+    "canonical_archetype": "D",
+    "canonical_typology_group": "T4",
     "functions": "Residential",
     "completion_year": 2019,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/lct-the-sharp-residential-tower-a/235",
@@ -2342,6 +2593,8 @@
       "podium_integration": "Haeundae beachfront podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "D",
+      "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
       "plan_archetype": "Curved Tapered Residential Plan",
       "primary_aero_tactic": "Curved Tapering",
       "corner_treatment": "Rounded",
@@ -2351,9 +2604,12 @@
       "wind_notes": "Aerodynamic coastal typhoon profile (LCT complex)"
     },
     "structural_system": {
+      "canonical_typology_group": "T4",
+      "canonical_typology_label": "T4 — All-Concrete Core + Outrigger & Belt Walls",
       "typology_family": "Stepped Core-in-Core + Outrigger & Belt Walls",
       "lateral_system": "High-strength RC shear-wall core + outrigger/belt walls",
       "structural_material": "All-Concrete",
+      "canonical_material": "All-Concrete",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2402,6 +2658,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Office",
     "completion_year": 2016,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/tianjin-modern-city-office-tower/9692",
@@ -2416,6 +2675,8 @@
       "podium_integration": "Tianjin Heping commercial retail podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Tapered / Stepped Square",
       "primary_aero_tactic": "Setbacks + Softened Corners",
       "corner_treatment": "Chamfered",
@@ -2425,9 +2686,12 @@
       "wind_notes": "Stepped composite megaframe reduces wind drift"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Megaframe + Outrigger/Belt Trusses + RC Core",
       "lateral_system": "RC core wall + composite megacolumns + belt & outrigger trusses",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2476,6 +2740,9 @@
     "num_elevators": 41,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "D",
+    "canonical_typology_group": "T2",
     "functions": "Office",
     "completion_year": 2011,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/tianjin-world-financial-center/360",
@@ -2490,6 +2757,8 @@
       "podium_integration": "Hai River waterfront plaza podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "D",
+      "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
       "plan_archetype": "Entasis-Curved Origami-Pleated Square",
       "primary_aero_tactic": "Entasis Taper + Pleated Facade",
       "corner_treatment": "Folded / Pleated Corners",
@@ -2499,9 +2768,12 @@
       "wind_notes": "Entasis taper + folded origami surface breaks wind vortex formation"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "CFT Perimeter Frame + Steel Plate Shear Walls (SPSW)",
       "lateral_system": "Concrete-filled steel tube (CFT) columns + prefabricated steel plate shear walls (shipbuilding tech)",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2550,6 +2822,9 @@
     "num_elevators": 16,
     "top_elevator_speed_ms": 5,
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
+    "canonical_archetype": "D",
+    "canonical_typology_group": "T4",
     "functions": "Residential",
     "completion_year": 2019,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/lct-the-sharp-residential-tower-b/12160",
@@ -2564,6 +2839,8 @@
       "podium_integration": "Haeundae beachfront podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "D",
+      "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
       "plan_archetype": "Curved Tapered Residential Plan",
       "primary_aero_tactic": "Curved Tapering",
       "corner_treatment": "Rounded",
@@ -2573,9 +2850,12 @@
       "wind_notes": "Aerodynamic coastal typhoon profile (LCT complex)"
     },
     "structural_system": {
+      "canonical_typology_group": "T4",
+      "canonical_typology_label": "T4 — All-Concrete Core + Outrigger & Belt Walls",
       "typology_family": "Stepped Core-in-Core + Outrigger & Belt Walls",
       "lateral_system": "High-strength RC shear-wall core + outrigger/belt walls",
       "structural_material": "All-Concrete",
+      "canonical_material": "All-Concrete",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2624,6 +2904,9 @@
     "num_elevators": 41,
     "top_elevator_speed_ms": 10,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": 2010,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/china-world-tower/379",
@@ -2638,6 +2921,8 @@
       "podium_integration": "Beijing CBD China World Trade Center Phase 3A retail podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Folded / Tapered Square",
       "primary_aero_tactic": "Subtle Taper + Folded Vertical Ribs",
       "corner_treatment": "Stepped / Chamfered",
@@ -2647,9 +2932,12 @@
       "wind_notes": "Tapered bamboo-inspired silhouette mitigates Beijing seismic & wind demands"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Composite Moment Frame & Outriggers",
       "lateral_system": "RC/composite core + composite perimeter moment frame + outrigger trusses",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2698,6 +2986,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Residential / Office",
     "completion_year": 2017,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/hon-kwok-city-center/403",
@@ -2712,6 +3003,8 @@
       "podium_integration": "Integrated urban retail & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered / Tapered Rectangle",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -2721,9 +3014,12 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Perimeter Frame",
       "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Concrete-Steel Composite)",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2772,6 +3068,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": 2026,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/qingdao-landmark-tower-1/12060",
@@ -2786,6 +3085,8 @@
       "podium_integration": "Integrated urban retail & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered / Tapered Rectangle",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -2795,9 +3096,12 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Perimeter Frame",
       "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Concrete-Steel Composite)",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2846,6 +3150,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": 2027,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/goldfinger-tower-a/43151",
@@ -2860,6 +3167,8 @@
       "podium_integration": "Integrated urban retail & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered / Tapered Rectangle",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -2869,9 +3178,12 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Perimeter Frame",
       "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite)",
       "structural_material": "Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2920,6 +3232,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "D",
+    "canonical_typology_group": "T2",
     "functions": "Office",
     "completion_year": 2017,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/sinar-mas-center-1/419",
@@ -2934,6 +3249,8 @@
       "podium_integration": "North Bund waterfront retail & W Hotel podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "D",
+      "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
       "plan_archetype": "Curved Triangular / Lotus-Petal",
       "primary_aero_tactic": "Aerodynamic Curved Lotus-Petal Plan",
       "corner_treatment": "Large-Radius Curved",
@@ -2943,9 +3260,12 @@
       "wind_notes": "Curved triangular-petal plan minimizes cross-wind excitation along Huangpu River"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Perimeter Frame",
       "lateral_system": "RC core + composite perimeter columns + belt trusses",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -2994,6 +3314,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Office / Retail",
     "completion_year": null,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/zhongtian-future-ark-city-window-office-tower/36936",
@@ -3008,6 +3331,8 @@
       "podium_integration": "Integrated urban retail & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered / Tapered Rectangle",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -3017,9 +3342,12 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Perimeter Frame",
       "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Concrete-Steel Composite)",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3068,6 +3396,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
+    "canonical_archetype": "E",
+    "canonical_typology_group": "T7",
     "functions": "Residential / Office",
     "completion_year": 2026,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/citic-financial-center-tower-1/30882",
@@ -3082,6 +3413,8 @@
       "podium_integration": "Shenzhen Bay Super Headquarters Base multi-tower podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "E",
+      "canonical_archetype_label": "Archetype E — Linear Tapered Exoskeleton / Braced Tube",
       "plan_archetype": "Stepped / Tapered Rectangular",
       "primary_aero_tactic": "Load-Responsive Braced Exoskeleton + Setbacks",
       "corner_treatment": "Chamfered",
@@ -3091,9 +3424,12 @@
       "wind_notes": "Morphing brace angles optimize stiffness-to-weight ratio from base to crown"
     },
     "structural_system": {
+      "canonical_typology_group": "T7",
+      "canonical_typology_label": "T7 — Braced Tube / Exoskeleton Diagrid / Steel Framed Tube",
       "typology_family": "Load-Responsive Exoskeleton + Patented Ductile Steel Links",
       "lateral_system": "Morphing external braced exoskeleton + SOM-patented replaceable ductile steel seismic links + core",
       "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "canonical_material": "Unspecified",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3142,6 +3478,9 @@
     "num_elevators": 57,
     "top_elevator_speed_ms": 6,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Office",
     "completion_year": 2017,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/poly-pazhou-c2/16565",
@@ -3156,6 +3495,8 @@
       "podium_integration": "Pazhou Island exhibition/commercial podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Faceted Rectangular",
       "primary_aero_tactic": "Chamfered / Faceted Profile",
       "corner_treatment": "Chamfered",
@@ -3165,9 +3506,12 @@
       "wind_notes": "Faceted massing reduces subtropical typhoon pressure"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "RC / Composite Core + Perimeter Frame",
       "lateral_system": "RC central core + perimeter composite moment frame",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3216,6 +3560,9 @@
     "num_elevators": 29,
     "top_elevator_speed_ms": 9,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "G",
+    "canonical_typology_group": "T9",
     "functions": "Office",
     "completion_year": 2013,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/pearl-river-tower/454",
@@ -3230,6 +3577,8 @@
       "podium_integration": "Zhujiang New Town civic plaza podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "G",
+      "canonical_archetype_label": "Archetype G — Porous Wind-Portal / Split-Core Tower",
       "plan_archetype": "Curved Sculpted Concave-South Rectangle",
       "primary_aero_tactic": "Aerodynamic Concave Wind-Scoop + 4 Turbine Portals (F24, F48)",
       "corner_treatment": "Rounded / Curved Ends",
@@ -3239,9 +3588,12 @@
       "wind_notes": "4 wind-relief portals bleed perpendicular wind pressure while driving VAWT turbines"
     },
     "structural_system": {
+      "canonical_typology_group": "T9",
+      "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
       "typology_family": "Composite Steel-Concrete Outrigger Frame + Wind Portals",
       "lateral_system": "Steel/composite outrigger frame + RC core interrupted cleanly around 4 elliptical wind-turbine tunnels",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3290,6 +3642,9 @@
     "num_elevators": 36,
     "top_elevator_speed_ms": 8,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Hotel / Office",
     "completion_year": null,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/chengdu-poly-international-plaza/31642",
@@ -3304,6 +3659,8 @@
       "podium_integration": "Integrated urban retail & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered / Tapered Rectangle",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -3313,9 +3670,12 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Perimeter Frame",
       "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Concrete-Steel Composite)",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3364,6 +3724,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Office",
     "completion_year": 1989,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/the-franklin-north-tower/465",
@@ -3378,6 +3741,8 @@
       "podium_integration": "Monroe St stone arcade & 30-ft structural glass lobby"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Classic Stepped Setback Rectangle",
       "primary_aero_tactic": "Symmetrical Stepped Setbacks + Twin Spires",
       "corner_treatment": "Notched / Re-entrant Setbacks",
@@ -3387,9 +3752,12 @@
       "wind_notes": "3 major setbacks break up Chicago wind vortex coherence"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Steel Perimeter Frame with Stepped Setbacks",
       "lateral_system": "Composite core + steel perimeter frame transferring loads cleanly across setbacks (F15, F30, F45)",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3438,6 +3806,9 @@
     "num_elevators": 7,
     "top_elevator_speed_ms": 8,
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
+    "canonical_archetype": "F",
+    "canonical_typology_group": "T9",
     "functions": "Residential",
     "completion_year": 2013,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/cayan-tower/464",
@@ -3454,6 +3825,8 @@
       "podium_integration": "Dubai Marina waterfront retail podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "F",
+      "canonical_archetype_label": "Archetype F — Helical Twisting / Planar Morphing Tower",
       "plan_archetype": "Helically Twisting Hexagon / Rounded Rectangle (90 deg total)",
       "primary_aero_tactic": "90-Deg Helical Twist (1.2 deg/floor)",
       "corner_treatment": "Rounded / Twisting",
@@ -3463,9 +3836,12 @@
       "wind_notes": "Continuous 90-deg twist disrupts Karman vortex shedding while keeping identical floor plates"
     },
     "structural_system": {
+      "canonical_typology_group": "T9",
+      "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
       "typology_family": "Circular RC Core + Rotating Perimeter Frame (Helical Twist)",
       "lateral_system": "Cylindrical high-strength RC core + identical perimeter RC columns rotating 1.2 deg/floor",
       "structural_material": "All-Concrete",
+      "canonical_material": "All-Concrete",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3514,6 +3890,9 @@
     "num_elevators": 21,
     "top_elevator_speed_ms": null,
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T8",
     "functions": "Residential / Hotel",
     "completion_year": 2019,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/35-hudson-yards/14698",
@@ -3528,6 +3907,8 @@
       "podium_integration": "Decked over active Hudson Rail Yards"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Stepped Rectangular",
       "primary_aero_tactic": "Asymmetric Stepped Setbacks",
       "corner_treatment": "Stepped Orthogonal",
@@ -3537,9 +3918,12 @@
       "wind_notes": "Setback terraces reduce wind catch on upper residential tiers"
     },
     "structural_system": {
+      "canonical_typology_group": "T8",
+      "canonical_typology_label": "T8 — Rail-Spanning / Subterranean-Avoiding Transfer Frame",
       "typology_family": "High-Strength RC Core + Perimeter Buttress Walls",
       "lateral_system": "RC core + concrete buttress walls transferring loads onto caissons between active rail tracks",
       "structural_material": "All-Concrete",
+      "canonical_material": "All-Concrete",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3588,6 +3972,9 @@
     "num_elevators": 28,
     "top_elevator_speed_ms": 6,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "B",
+    "canonical_typology_group": "T5",
     "functions": "Office",
     "completion_year": 2023,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-hangzhou-century-center-south-tower/20119",
@@ -3602,6 +3989,8 @@
       "podium_integration": "Qianjiang Century City H-gateway civic podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "B",
+      "canonical_archetype_label": "Archetype B — Asymmetric Bundled-Tube / Multi-Volume Matrix",
       "plan_archetype": "Sinuous Twin-Tower Linked Arch",
       "primary_aero_tactic": "Curved Tapering + Twin-Tower Skybridge Coupling",
       "corner_treatment": "Rounded / Sinuous",
@@ -3611,9 +4000,12 @@
       "wind_notes": "Mid-level skybridge couples twin towers laterally"
     },
     "structural_system": {
+      "canonical_typology_group": "T5",
+      "canonical_typology_label": "T5 — Bundled Tube / Multi-Volume Megaframe",
       "typology_family": "8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge",
       "lateral_system": "RC core (octagon-to-rectangle) + 8 outward-sloping megacolumns + Vierendeel transfer truss + skybridge arch",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3662,6 +4054,9 @@
     "num_elevators": 43,
     "top_elevator_speed_ms": 8.1,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "D",
+    "canonical_typology_group": "T8",
     "functions": "Office",
     "completion_year": 2019,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/one-manhattan-west/8898",
@@ -3676,6 +4071,8 @@
       "podium_integration": "Spans live Amtrak/LIRR Penn Station rail throat"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "D",
+      "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
       "plan_archetype": "Rounded-Corner Rectangle",
       "primary_aero_tactic": "Rounded Corners + Inward Base Cantilever",
       "corner_treatment": "Curved / Rounded Glass Corners",
@@ -3685,9 +4082,12 @@
       "wind_notes": "Rounded corners soften Midtown wind pressures; core-funnel eliminates trackside columns"
     },
     "structural_system": {
+      "canonical_typology_group": "T8",
+      "canonical_typology_label": "T8 — Rail-Spanning / Subterranean-Avoiding Transfer Frame",
       "typology_family": "Central RC Core + Funneling Perimeter Steel Moment Frame",
       "lateral_system": "Central RC core carries entire base load over Penn Station tracks via inward-sloping perimeter steel columns",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3736,6 +4136,9 @@
     "num_elevators": 54,
     "top_elevator_speed_ms": 6,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "B",
+    "canonical_typology_group": "T5",
     "functions": "Hotel / Office",
     "completion_year": 2023,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-hangzhou-century-center-north-tower/20118",
@@ -3750,6 +4153,8 @@
       "podium_integration": "Qianjiang Century City H-gateway civic podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "B",
+      "canonical_archetype_label": "Archetype B — Asymmetric Bundled-Tube / Multi-Volume Matrix",
       "plan_archetype": "Sinuous Twin-Tower Linked Arch",
       "primary_aero_tactic": "Curved Tapering + Twin-Tower Skybridge Coupling",
       "corner_treatment": "Rounded / Sinuous",
@@ -3759,9 +4164,12 @@
       "wind_notes": "Coupled twin-tower lateral bracing via skybridge"
     },
     "structural_system": {
+      "canonical_typology_group": "T5",
+      "canonical_typology_label": "T5 — Bundled Tube / Multi-Volume Megaframe",
       "typology_family": "8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge",
       "lateral_system": "Twin counterpart to South Tower; RC core + 8 sloping megacolumns + Vierendeel transfer + skybridge arch",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3810,6 +4218,9 @@
     "num_elevators": 22,
     "top_elevator_speed_ms": 6,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "D",
+    "canonical_typology_group": "T2",
     "functions": "Office",
     "completion_year": 2014,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-puli-center/10358",
@@ -3824,6 +4235,8 @@
       "podium_integration": "Jinan historic-core mixed-use podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "D",
+      "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
       "plan_archetype": "Rounded Triangular",
       "primary_aero_tactic": "Triangular Plan + Full-Height Undulating Fins",
       "corner_treatment": "Rounded Triangle Tips",
@@ -3833,9 +4246,12 @@
       "wind_notes": "Triangular plan + undulating vertical fins disrupt boundary-layer flow"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Triangular RC Core + Perimeter Frame",
       "lateral_system": "RC core + composite/concrete perimeter frame",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3884,6 +4300,9 @@
     "num_elevators": 20,
     "top_elevator_speed_ms": 8,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "F",
+    "canonical_typology_group": "T9",
     "functions": "Office",
     "completion_year": 2015,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/jiangxi-nanchang-greenland-central-plaza-parcel-a/9109",
@@ -3898,6 +4317,8 @@
       "podium_integration": "100m-spaced twin-tower riverside plaza"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "F",
+      "canonical_archetype_label": "Archetype F — Helical Twisting / Planar Morphing Tower",
       "plan_archetype": "Twisting / Morphing Square-to-Diamond (45 deg)",
       "primary_aero_tactic": "45-Deg Planar Rotation / Chamfered Morph",
       "corner_treatment": "Morphing Chamfered",
@@ -3907,9 +4328,12 @@
       "wind_notes": "45-deg geometric morphing mitigates cross-wind resonance"
     },
     "structural_system": {
+      "canonical_typology_group": "T9",
+      "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
       "typology_family": "Composite Core + Perimeter Frame (45-Deg Planar Morph)",
       "lateral_system": "Composite RC core + perimeter frame transitioning 45 deg from square base to diamond top",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -3958,6 +4382,9 @@
     "num_elevators": 20,
     "top_elevator_speed_ms": 8,
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "F",
+    "canonical_typology_group": "T9",
     "functions": "Office",
     "completion_year": 2015,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/jiangxi-nanchang-greenland-central-plaza-parcel-b/9110",
@@ -3972,6 +4399,8 @@
       "podium_integration": "100m-spaced twin-tower riverside plaza"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "F",
+      "canonical_archetype_label": "Archetype F — Helical Twisting / Planar Morphing Tower",
       "plan_archetype": "Twisting / Morphing Square-to-Diamond (45 deg)",
       "primary_aero_tactic": "45-Deg Planar Rotation / Chamfered Morph",
       "corner_treatment": "Morphing Chamfered",
@@ -3981,9 +4410,12 @@
       "wind_notes": "45-deg geometric morphing mitigates cross-wind resonance"
     },
     "structural_system": {
+      "canonical_typology_group": "T9",
+      "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
       "typology_family": "Composite Core + Perimeter Frame (45-Deg Planar Morph)",
       "lateral_system": "Twin of Parcel A: composite RC core + perimeter frame morphing 45 deg",
       "structural_material": "Concrete-Steel Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -4032,6 +4464,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "All-Steel",
+    "canonical_material": "All-Steel",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T7",
     "functions": "Office",
     "completion_year": 1983,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/1000-louisiana/493",
@@ -4046,6 +4481,8 @@
       "podium_integration": "Houston downtown glass-canopy atrium & double-deck sky lobbies"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Folded-Corner Square / Faceted",
       "primary_aero_tactic": "Folded Corners + Sloped Top Setbacks",
       "corner_treatment": "Folded / Notched 45-deg",
@@ -4055,9 +4492,12 @@
       "wind_notes": "Folded faceted plan lowers Gulf Coast hurricane wind drag"
     },
     "structural_system": {
+      "canonical_typology_group": "T7",
+      "canonical_typology_label": "T7 — Braced Tube / Exoskeleton Diagrid / Steel Framed Tube",
       "typology_family": "Steel Framed Tube with Folded Corners",
       "lateral_system": "Perimeter steel framed tube with four 45-deg folded/stepped corners + steel core bracing",
       "structural_material": "All-Steel",
+      "canonical_material": "All-Steel",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -4106,6 +4546,9 @@
     "num_elevators": null,
     "top_elevator_speed_ms": null,
     "structural_material": "Composite",
+    "canonical_material": "Composite",
+    "canonical_archetype": "C",
+    "canonical_typology_group": "T2",
     "functions": "Serviced Apartments / Hotel / Office",
     "completion_year": 2027,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/goldfinger-tower-b/43150",
@@ -4120,6 +4563,8 @@
       "podium_integration": "Integrated urban retail & transit podium"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "C",
+      "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
       "plan_archetype": "Chamfered / Tapered Rectangle",
       "primary_aero_tactic": "Tapering + Corner Chamfers",
       "corner_treatment": "Chamfered",
@@ -4129,9 +4574,12 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Composite Core + Perimeter Frame",
       "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Composite)",
       "structural_material": "Composite",
+      "canonical_material": "Composite",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {
@@ -4180,6 +4628,9 @@
     "num_elevators": 55,
     "top_elevator_speed_ms": null,
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
+    "canonical_archetype": "B",
+    "canonical_typology_group": "T2",
     "functions": "Residential / Hotel / Office",
     "completion_year": 2028,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/8-shenton-way-redevelopment/44843",
@@ -4196,6 +4647,8 @@
       "podium_integration": "Singapore CBD Marina Bay biophilic public plaza & MRT link"
     },
     "massing_aerodynamics": {
+      "canonical_archetype": "B",
+      "canonical_archetype_label": "Archetype B — Asymmetric Bundled-Tube / Multi-Volume Matrix",
       "plan_archetype": "Clustered Bamboo-Grove Terraced",
       "primary_aero_tactic": "Clustered Stepped Volumes + Porous Sky Terraces",
       "corner_treatment": "Rounded / Organic Cluster",
@@ -4205,9 +4658,12 @@
       "wind_notes": "Porous sky terraces and bamboo-cluster massing bleed tropical wind loads"
     },
     "structural_system": {
+      "canonical_typology_group": "T2",
+      "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
       "typology_family": "Low-Carbon Composite Core + Reused Substructure",
       "lateral_system": "Low-carbon composite RC core + perimeter frame resting partially on reused AXA Tower foundation piles",
       "structural_material": "Unspecified (Proposed/UC/On Hold)",
+      "canonical_material": "Unspecified",
       "ctbuh_structural_details": {}
     },
     "core_floorplate_vertical": {

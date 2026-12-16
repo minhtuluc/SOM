@@ -15,6 +15,9 @@
   "num_elevators": 20,
   "top_elevator_speed_ms": 8,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "F",
+  "canonical_typology_group": "T9",
   "functions": "Office",
   "completion_year": 2015,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/jiangxi-nanchang-greenland-central-plaza-parcel-b/9110",
@@ -29,6 +32,8 @@
     "podium_integration": "100m-spaced twin-tower riverside plaza"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "F",
+    "canonical_archetype_label": "Archetype F — Helical Twisting / Planar Morphing Tower",
     "plan_archetype": "Twisting / Morphing Square-to-Diamond (45 deg)",
     "primary_aero_tactic": "45-Deg Planar Rotation / Chamfered Morph",
     "corner_treatment": "Morphing Chamfered",
@@ -38,9 +43,12 @@
     "wind_notes": "45-deg geometric morphing mitigates cross-wind resonance"
   },
   "structural_system": {
+    "canonical_typology_group": "T9",
+    "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
     "typology_family": "Composite Core + Perimeter Frame (45-Deg Planar Morph)",
     "lateral_system": "Twin of Parcel A: composite RC core + perimeter frame morphing 45 deg",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

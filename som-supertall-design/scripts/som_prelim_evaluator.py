@@ -27,6 +27,16 @@ PROGRAM_DEFAULTS = {
     "mixed": {"f2f": 4.05, "lease_span": (10.5, 13.5), "core_ratio": 0.23, "elev_per_10f": 5.2, "milli_g_limit": 18},
 }
 
+ARCHETYPE_TEMPLATE_MAP = {
+    "A": "./examples/bpy_archetype_a_buttressed_core.py",
+    "B": "./examples/bpy_archetype_b_bundled_tube.py",
+    "C": "./examples/bpy_archetype_c_chamfered_taper.py",
+    "D": "./examples/bpy_archetype_d_curved_taper.py",
+    "E": "./examples/bpy_archetype_e_braced_exoskeleton.py",
+    "F": "./examples/bpy_archetype_f_helical_twist.py",
+    "G": "./examples/bpy_archetype_g_wind_portal.py",
+}
+
 SITE_CONSTRAINT_NOTES = {
     "none": "Standard deep foundation / urban site — verify geotechnical bearing capacity and podium downdraft mitigation.",
     "rail-tracks": "Subterranean rail/transit clearance — resolve column transfers visibly via V-lattice piers, sloping core-funneling columns, or concrete buttress walls (175 Park Ave / One Manhattan West / 35 Hudson Yards / Taipei Twins lineage).",
@@ -60,10 +70,12 @@ def select_structural_system(
 
     if height >= 600 or (height >= 500 and slenderness >= 10.0):
         return _apply_site_overlays({
+            "typology_group": "T1",
             "typology": "Buttressed Core (Y-Shaped Tri-Wing)",
             "material": "High-strength RC (C60-C80+) transitioning to structural steel spire above ~0.72H",
             "lateral_notes": "Hexagonal central RC core buttressed by three 120-deg wing corridor shear walls + mechanical-level outriggers.",
             "damping_tier": "Tier 1 (Helical stepped setbacks) + Tier 2 (Buttressed core stiffness); auxiliary TMD typically unnecessary.",
+            "archetype_code": "A",
             "archetype": "Archetype A — Tri-Wing Stepped Buttressed Core (Burj Khalifa lineage)",
             "uses_discrete_outriggers": True,
             "plan_fill_factor": 0.32,
@@ -73,10 +85,12 @@ def select_structural_system(
     if site_constraint == "rail-tracks":
         needs_outriggers = slenderness >= 7.5 or height >= 380
         return _apply_site_overlays({
+            "typology_group": "T8",
             "typology": "Rail-Spanning / Subterranean-Avoiding Transfer Frame + Core",
             "material": "Composite / Steel V-Lattice or Inward-Sloping Perimeter Columns + High-Strength RC Core",
             "lateral_notes": "Concentrate perimeter gravity & lateral loads onto rail-avoiding touchdown piers, V-lattice, buttress walls, or core-funneling transfers.",
             "damping_tier": "Tier 1 (Stepped setbacks or rounded corners) + Tier 2 (Transfer frame + core" + (" + outriggers" if needs_outriggers else "") + ").",
+            "archetype_code": "C",
             "archetype": "Archetype C/D — Rail-Spanning Transfer Tower (175 Park Ave / One Manhattan West / Taipei Twins lineage)",
             "uses_discrete_outriggers": needs_outriggers,
             "plan_fill_factor": 0.85,
@@ -85,10 +99,12 @@ def select_structural_system(
 
     if slenderness >= 9.0 and program in ("residential", "hotel"):
         return _apply_site_overlays({
+            "typology_group": "T4",
             "typology": "High-Strength All-Concrete Core + Outrigger & Belt Walls",
             "material": "High-strength cast-in-place RC (70-110 MPa)",
             "lateral_notes": "Central RC shear core coupled to perimeter columns via concrete outrigger and belt walls at setback/mech tiers.",
             "damping_tier": "Tier 1 (Asymmetric setbacks + rounded corners) + Tier 2 (High RC mass & damping); verify <=15 milli-g.",
+            "archetype_code": "D",
             "archetype": "Archetype D/C — Slender Concrete Setback Tower (Trump Chicago / LCT Sharp lineage)",
             "uses_discrete_outriggers": True,
             "plan_fill_factor": 0.85,
@@ -97,10 +113,12 @@ def select_structural_system(
 
     if 320 <= height <= 430 and slenderness >= 8.5 and program in ("office", "mixed"):
         return _apply_site_overlays({
+            "typology_group": "T6",
             "typology": "SOM Ladder-Core System (Floor-by-Floor Composite Coupling)",
             "material": "Composite (RC core + 8 CFT/SRC perimeter megacolumns + composite coupling beams)",
             "lateral_notes": "Couples central RC core to 8 perimeter megacolumns on every floor, eliminating obstructive discrete 2-story outrigger floors.",
             "damping_tier": "Tier 1 (Beveled corners + micro-taper) + Tier 2 (Continuous Ladder-Core ductility).",
+            "archetype_code": "C",
             "archetype": "Archetype C/D — Slender Beveled Ladder-Core Tower (Shum Yip Upperhills T1 lineage)",
             "uses_discrete_outriggers": False,
             "plan_fill_factor": 0.85,
@@ -109,10 +127,12 @@ def select_structural_system(
 
     if height >= 400 and program == "office" and slenderness <= 7.2 and base_area >= 3600 and seismic != "high":
         return _apply_site_overlays({
+            "typology_group": "T5",
             "typology": "Bundled Steel Framed Tube / Multi-Volume Megaframe",
             "material": "Structural Steel Framed Tube or Composite Multi-Volume Megaframe",
             "lateral_notes": "3x3 modular framed tubes (4.57 m column spacing) or linked slender shafts stepping back at major tiers to disrupt vortices.",
             "damping_tier": "Tier 1 (Asymmetric bundled-tube step-backs) + Tier 2 (High perimeter tube stiffness).",
+            "archetype_code": "B",
             "archetype": "Archetype B — Asymmetric Bundled-Tube Matrix (Willis Tower / Suzhou CSC lineage)",
             "uses_discrete_outriggers": False,
             "plan_fill_factor": 0.92,
@@ -122,20 +142,24 @@ def select_structural_system(
     if height >= 400:
         if seismic == "high" and program == "office":
             return _apply_site_overlays({
+                "typology_group": "T3",
                 "typology": "Hybrid RC Core + Perimeter Steel Moment Frame (+ Outriggers if H/B > 8.5)",
                 "material": "High-strength RC core (80-96 MPa) + ductile perimeter steel frame",
                 "lateral_notes": "Monolithic RC core resists shear while redundant perimeter steel frame delivers seismic ductility and column-free spans.",
                 "damping_tier": "Tier 1 (45-deg chamfered taper) + Tier 2 (Hybrid stiffness); evaluate EBF/viscous dampers if high seismic+typhoon.",
+                "archetype_code": "C",
                 "archetype": "Archetype C — Square-to-Octagon Chamfered Prism (One WTC lineage)",
                 "uses_discrete_outriggers": slenderness > 8.5,
                 "plan_fill_factor": 0.85,
                 "recommended_twist_deg": 45.0,
             })
         return _apply_site_overlays({
+            "typology_group": "T2",
             "typology": "Composite Core + Sloping Perimeter Megaframe + Outrigger/Belt Trusses",
             "material": "Concrete-Steel Composite (RC core + CFT/SRC megacolumns + steel floor framing)",
             "lateral_notes": "Central RC core linked to 8-12 sloping/stepped perimeter megacolumns via 2-story outriggers & belt trusses every ~20-25 floors.",
             "damping_tier": "Tier 1 (Continuous taper + rounded/chamfered corners + porous crown) + Tier 2 (Outrigger megaframe); Tier 3 TSD only if typhoon + H/B > 8.5.",
+            "archetype_code": "D",
             "archetype": "Archetype D — Curved Undulating Taper (Tianjin CTF / Jin Mao / Ningbo Center lineage)",
             "uses_discrete_outriggers": True,
             "plan_fill_factor": 0.85,
@@ -144,11 +168,14 @@ def select_structural_system(
 
     # 300 - 399 m tier
     if seismic == "high" or effective_wind == "typhoon":
+        arch_code = "G" if effective_wind == "typhoon" and seismic != "high" else "E"
         return _apply_site_overlays({
+            "typology_group": "T7" if arch_code == "E" else "T9",
             "typology": "Load-Responsive Exoskeleton / Composite Core + Outriggers & Ductile Steel Links (EBF)",
             "material": "Composite (CFT diagrid/megacolumns + RC core + replaceable steel shear links)",
             "lateral_notes": "Pair stiff core-outrigger or exterior variable-angle diagrid with Eccentrically Braced Frames (EBF) or ductile fuse links.",
             "damping_tier": "Tier 1 (Elliptical/chamfered taper or wind portals) + Tier 2 (Ductile EBF/diagrid) + Tier 3 (TSD if typhoon residential/hotel).",
+            "archetype_code": arch_code,
             "archetype": "Archetype E or G — Braced Exoskeleton or Aerodynamic Portal (CITIC T1 / Taipei Twin / Pearl River lineage)",
             "uses_discrete_outriggers": True,
             "plan_fill_factor": 0.85,
@@ -158,20 +185,24 @@ def select_structural_system(
     if slenderness <= 6.8:
         if program in ("residential", "hotel"):
             return _apply_site_overlays({
+                "typology_group": "T9",
                 "typology": "Circular RC Core + Rotating Perimeter Frame (Helical Twist)",
                 "material": "High-strength Cast-in-Place RC Core + Rotating Perimeter Columns",
                 "lateral_notes": "Cylindrical central RC core with identical floor plates rotating 1.2 deg/floor (90 deg total) to disrupt vortex shedding.",
                 "damping_tier": "Tier 1 (90-deg helical twist) + Tier 2 (Cylindrical RC core stiffness).",
+                "archetype_code": "F",
                 "archetype": "Archetype F — Helical Twisting Tower (Cayan Tower lineage)",
                 "uses_discrete_outriggers": False,
                 "plan_fill_factor": 0.85,
                 "recommended_twist_deg": 90.0,
             })
         return _apply_site_overlays({
+            "typology_group": "T2",
             "typology": "Composite Core + Perimeter Moment/Framed Tube",
             "material": "Concrete-Steel Composite (RC core + perimeter composite frame)",
             "lateral_notes": "Stiff central RC core working with perimeter frame/tube; discrete outriggers optional at this moderate slenderness.",
             "damping_tier": "Tier 1 (Corner chamfers, fillets, or 45-deg planar morph) + Tier 2 (Core-frame interaction).",
+            "archetype_code": "C",
             "archetype": "Archetype C or F — Chamfered Prism or 45-Deg Planar Morph (One Manhattan West / Nanchang Greenland lineage)",
             "uses_discrete_outriggers": False,
             "plan_fill_factor": 0.88,
@@ -179,10 +210,12 @@ def select_structural_system(
         })
 
     return _apply_site_overlays({
+        "typology_group": "T2",
         "typology": "Composite Core + Single/Dual Outrigger & Belt Trusses",
         "material": "Concrete-Steel Composite (RC core + composite perimeter megacolumns)",
         "lateral_notes": "Central RC core + 1-2 outrigger/belt levels co-located within mechanical/refuge bands.",
         "damping_tier": "Tier 1 (Tapering + corner chamfer/fillet) + Tier 2 (Outrigger stiffness).",
+        "archetype_code": "C",
         "archetype": "Archetype C/D — Tapered Chamfered or Rounded-Corner Tower",
         "uses_discrete_outriggers": True,
         "plan_fill_factor": 0.85,
@@ -429,6 +462,8 @@ def evaluate(args) -> dict:
         },
         "parametric_3d_bounds": {
             "coordinate_system": "Z-up, 1 unit = 1 meter, tower centered at (0, 0)",
+            "recommended_archetype_code": struct["archetype_code"],
+            "recommended_bpy_template": ARCHETYPE_TEMPLATE_MAP[struct["archetype_code"]],
             "base_footprint_m": [args.width, args.depth],
             "top_footprint_m": [top_w, top_d],
             "corner_chamfer_m": round(min_b * 0.12, 2),
@@ -487,7 +522,7 @@ def format_markdown(res: dict) -> str:
         f"- **Serviceability Targets:** Drift `{cv['drift_limit']}` | 10-yr Peak Acceleration `<= {cv['peak_10yr_accel_limit_milli_g']} milli-g`",
         "",
         "## 5. Parametric 3D Generation Bounds (Blender / CAD)",
-        f"- **Archetype:** {st['archetype']}",
+        f"- **Archetype & Template:** {st['archetype']} (`{p3['recommended_archetype_code']}` -> `{p3['recommended_bpy_template']}`)",
         f"- **Base -> Top Extents:** `{p3['base_footprint_m']}` m -> `{p3['top_footprint_m']}` m | **Corner Chamfer/Fillet:** `{p3['corner_chamfer_m']} m` | **Twist:** `{p3['recommended_twist_deg']}°`",
         f"- **Setback Floors & Elevations (Z):** Floors `{p3['setback_floors']}` -> `{p3['setback_elevations_m']}` m",
         f"- **Tectonic Grid:** `{p3['structural_bay_grid_m']} m` structural bay = `{p3['modules_per_bay']}` x `{p3['curtain_wall_mullion_pitch_m']} m` curtain wall modules",
@@ -515,10 +550,10 @@ def run_lookup(query: str, fmt: str) -> None:
         print(f"No SOM tower matched query: `{query}`")
         return
     for p in matches:
-        print(f"### {p['id']:02d}. {p['name']} (`{p['slug']}`, tier `{p['tier']}`)")
+        print(f"### {p['id']:02d}. {p['name']} (`{p['slug']}`, tier `{p['tier']}`, `{p.get('canonical_archetype', '?')}/{p.get('canonical_typology_group', '?')}`)")
         print(f"- **Location & Status:** {p['city']}, {p['country']} | {p['status']} ({p.get('completion_year') or 'TBD'})")
         print(f"- **Metrics:** Arch `{p['height_architectural_m']} m` | Occ `{p.get('height_occupied_m')} m` | Floors `{p.get('floors_above')}` | GFA `{p.get('tower_gfa_m2')}` m² | Elevators `{p.get('num_elevators')}` @ `{p.get('top_elevator_speed_ms')}` m/s")
-        print(f"- **Material & Program:** {p['structural_material']} | {p['functions']}")
+        print(f"- **Material & Program:** {p['structural_material']} (canonical: `{p.get('canonical_material', '?')}`) | {p['functions']}")
         print(f"- **Structure:** `{p['structural_system']['typology_family']}` — {p['structural_system']['lateral_system']}")
         print(f"- **Aero & 3D:** {p['massing_aerodynamics']['plan_archetype']} | *{p['massing_aerodynamics']['primary_aero_tactic']}* | Taper `{p['massing_aerodynamics']['taper_ratio_top_to_base']}` | Twist `{p['massing_aerodynamics']['helical_twist_deg']}°` | Est. $H/B$ `{p['parametric_3d_geometry']['slenderness_hb_est']}`")
         print(f"- **Facade & Damping:** {p['facade_tectonics']['expression']} | Damping: {p['wind_seismic_damping']['damping_strategy']}")
@@ -538,9 +573,17 @@ def run_filter(args) -> None:
             continue
         if args.max_height is not None and h > args.max_height:
             continue
-        if args.material and args.material.lower() not in (r.get("structural_material") or "").lower():
-            continue
+        if args.material:
+            ml = args.material.lower()
+            raw_m = (r.get("structural_material") or "").lower()
+            can_m = (r.get("canonical_material") or "").lower()
+            if ml not in raw_m and ml != can_m:
+                continue
         if args.typology and args.typology.lower() not in (r.get("typology_family") or "").lower():
+            continue
+        if args.typology_group and args.typology_group.upper() != (r.get("canonical_typology_group") or "").upper():
+            continue
+        if args.archetype and args.archetype.upper() != (r.get("canonical_archetype") or "").upper():
             continue
         if args.country and args.country.lower() not in (r.get("country") or "").lower():
             continue
@@ -552,10 +595,10 @@ def run_filter(args) -> None:
         print(json.dumps(out, indent=2, ensure_ascii=False))
         return
     print(f"Matched {len(out)} / {len(rows)} SOM supertalls:\n")
-    print("| ID | Name | City, Country | H (m) | Status | Material | Typology | Aero |")
-    print("|---:|---|---|---:|---|---|---|---|")
+    print("| ID | Arch/Typ | Name | City, Country | H (m) | Status | Material | Typology |")
+    print("|---:|---|---|---|---:|---|---|---|")
     for r in out:
-        print(f"| {r['id']} | {r['name']} | {r['city']}, {r['country']} | {r['height_architectural_m']} | {r['status']} | {r['structural_material']} | {r['typology_family']} | {r['primary_aero_tactic']} |")
+        print(f"| {r['id']} | `{r.get('canonical_archetype','')}/{r.get('canonical_typology_group','')}` | {r['name']} | {r['city']}, {r['country']} | {r['height_architectural_m']} | {r['status']} | {r['structural_material']} | {r['typology_family']} |")
 
 
 def main():
@@ -576,8 +619,10 @@ def main():
     parser.add_argument("--filter", action="store_true", help="Filter the 57-tower dataset using filter flags below")
     parser.add_argument("--min-height", type=float, help="Minimum height (m) for --filter")
     parser.add_argument("--max-height", type=float, help="Maximum height (m) for --filter")
-    parser.add_argument("--material", type=str, help="Material substring filter for --filter (e.g. All-Steel, All-Concrete)")
-    parser.add_argument("--typology", type=str, help="Typology substring filter for --filter")
+    parser.add_argument("--material", type=str, help="Material substring or canonical family filter (e.g. Composite, All-Steel, All-Concrete)")
+    parser.add_argument("--typology", type=str, help="Detailed typology substring filter for --filter")
+    parser.add_argument("--typology-group", type=str, choices=["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9"], help="Canonical structural typology group (T1–T9) for --filter")
+    parser.add_argument("--archetype", type=str, choices=["A", "B", "C", "D", "E", "F", "G"], help="Canonical 3D massing archetype (A–G) for --filter")
     parser.add_argument("--country", type=str, help="Country substring filter for --filter")
     parser.add_argument("--status", type=str, help="Status substring filter for --filter")
     parser.add_argument("--format", choices=["markdown", "json"], default="markdown")

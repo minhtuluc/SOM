@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "All-Steel",
+  "canonical_material": "All-Steel",
+  "canonical_archetype": "E",
+  "canonical_typology_group": "T9",
   "functions": "Office",
   "completion_year": 2025,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/guangdong-business-center/30032",
@@ -29,6 +32,8 @@
     "podium_integration": "Pazhou CBD transit podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "E",
+    "canonical_archetype_label": "Archetype E — Linear Tapered Exoskeleton / Braced Tube",
     "plan_archetype": "Offset-Core Rectangle",
     "primary_aero_tactic": "Chamfered Corners + Recessed Terraces",
     "corner_treatment": "Chamfered",
@@ -38,9 +43,12 @@
     "wind_notes": "3-side mega-brace + EBF counteracts torsional eccentricity from offset core"
   },
   "structural_system": {
+    "canonical_typology_group": "T9",
+    "canonical_typology_label": "T9 — Sculptural Carved / Helical / Split-Core Systems",
     "typology_family": "Offset Steel-Gravity Core + EBF + 3-Side Mega-Braced Frame",
     "lateral_system": "West-offset steel/concrete core + steel EBF links + 3-side perimeter mega-braced frame",
     "structural_material": "All-Steel",
+    "canonical_material": "All-Steel",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

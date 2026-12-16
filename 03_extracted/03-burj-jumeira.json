@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "Unspecified (Proposed/UC/On Hold)",
+  "canonical_material": "Unspecified",
+  "canonical_archetype": "E",
+  "canonical_typology_group": "T7",
   "functions": "Residential / Hotel",
   "completion_year": null,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/burj-jumeira/34811",
@@ -29,6 +32,8 @@
     "podium_integration": "Fingerprint-patterned stepped water basin & amphitheater podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "E",
+    "canonical_archetype_label": "Archetype E — Linear Tapered Exoskeleton / Braced Tube",
     "plan_archetype": "Bifurcated Oval / Split-Leg",
     "primary_aero_tactic": "Central Wind Void + Tapering",
     "corner_treatment": "Elliptical / Curved",
@@ -38,9 +43,12 @@
     "wind_notes": "Central void reduces cross-wind vortex organization"
   },
   "structural_system": {
+    "canonical_typology_group": "T7",
+    "canonical_typology_label": "T7 — Braced Tube / Exoskeleton Diagrid / Steel Framed Tube",
     "typology_family": "Perimeter Diagrid Exoskeleton",
     "lateral_system": "Bifurcated split-form exterior diagrid / braced exoskeleton",
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

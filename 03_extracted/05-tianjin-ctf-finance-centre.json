@@ -15,6 +15,9 @@
   "num_elevators": 81,
   "top_elevator_speed_ms": 10,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "D",
+  "canonical_typology_group": "T2",
   "functions": "Hotel / Serviced Apartments / Office",
   "completion_year": 2019,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/tianjin-ctf-finance-centre/310",
@@ -29,6 +32,8 @@
     "podium_integration": "Retail podium + sunken transit plaza"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "D",
+    "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
     "plan_archetype": "Rounded-Corner Soft Square (Undulating)",
     "primary_aero_tactic": "Curved Tapering + Rounded Corners + Open Lattice Crown",
     "corner_treatment": "Large-Radius Fillet + Undulating Hips",
@@ -38,9 +43,12 @@
     "wind_notes": "18 wind-tunnel iterations eliminated auxiliary TMD requirement"
   },
   "structural_system": {
+    "canonical_typology_group": "T2",
+    "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
     "typology_family": "Composite Core + Sloping Perimeter Megaframe + Outriggers",
     "lateral_system": "RC core + 8 sloping CFT megacolumns + outrigger/belt trusses + steel plate shear walls",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

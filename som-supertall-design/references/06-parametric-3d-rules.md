@@ -87,5 +87,12 @@ When writing Blender `bpy` or parametric scripts, construct the model strictly i
 
 When executing Mode B inside Blender:
 1. **Load `blender-core` first:** Follow Blender 5.2+/5.3 Data API rules (`bmesh` + `bpy.data` over `bpy.ops.mesh.*`, locale-safe Principled BSDF lookup via `n.type == "BSDF_PRINCIPLED"`, avoid deprecated `material.use_nodes = True`, respect lightweight preview render settings, and never delete existing user scene data).
-2. **Start from tested Mode B templates:** Adapt `../examples/bpy_archetype_c_chamfered_taper.py` (chamfered tapered composite tower) or `../examples/bpy_archetype_f_helical_twist.py` (helical twisting tower) with values from `../scripts/som_prelim_evaluator.py --format json`.
+2. **Start from tested Mode B templates (100% `A–G` coverage):** Use the `recommended_bpy_template` returned by `../scripts/som_prelim_evaluator.py --format json`:
+   - Archetype A: `../examples/bpy_archetype_a_buttressed_core.py` (Tri-Wing Buttressed Core)
+   - Archetype B: `../examples/bpy_archetype_b_bundled_tube.py` (3x3 Asymmetric Bundled Tube)
+   - Archetype C: `../examples/bpy_archetype_c_chamfered_taper.py` (Chamfered Tapered Composite)
+   - Archetype D: `../examples/bpy_archetype_d_curved_taper.py` (Curved Superellipse Taper)
+   - Archetype E: `../examples/bpy_archetype_e_braced_exoskeleton.py` (Tapered X-Diagrid Exoskeleton)
+   - Archetype F: `../examples/bpy_archetype_f_helical_twist.py` (Helical Twisting Tower)
+   - Archetype G: `../examples/bpy_archetype_g_wind_portal.py` (Porous Wind-Portal / Split-Core)
 3. **Run `blender-asset-qa` before completion:** Execute `qa_check.py` (and multi-angle viewport/render inspection) to verify applied scale `(1, 1, 1)`, consistent outward normals, zero Z-fighting between slabs/mullions/glazing, and zero floating components.

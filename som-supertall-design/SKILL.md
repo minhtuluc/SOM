@@ -19,11 +19,11 @@ Determine the user's primary intent and load only the targeted references needed
 
 1. **Mode A — Architectural, Structural & Aerodynamic Design / Critique**
    - **Consult / Concept Design:** Run the **6-Step Integrated Workflow** below, invoke `./scripts/som_prelim_evaluator.py` (passing `--site-constraint` when rail tracks, foundation reuse, coastal typhoon, or hot-arid conditions apply), and consult `./references/01-som-dna-principles.md`, `./references/02-structural-selection-matrix.md`, `./references/03-aerodynamics-and-massing.md`, `./references/04-core-floorplate-vertical.md`, and `./references/05-facade-tectonics-carbon.md`.
-   - **Design Critique / Audit:** Score the proposed tower against the 25-point rubric in `./resources/som_design_review_checklist.md` and query real SOM precedents via `./scripts/som_prelim_evaluator.py --lookup <name>` or `--filter` (avoid loading the full 57-tower JSON/catalog unless needed).
+   - **Design Critique / Audit:** Score the proposed tower against the 25-point rubric in `./resources/som_design_review_checklist.md` and query real SOM precedents via `./scripts/som_prelim_evaluator.py --lookup <name>` or `--filter` (supports `--archetype A..G`, `--typology-group T1..T9`, `--material`, `--country`, `--status`; avoid loading the full 57-tower JSON/catalog unless needed).
 2. **Mode B — Parametric & 3D Geometric Generation (Blender `bpy` / CAD / Grasshopper)**
-   - Run `./scripts/som_prelim_evaluator.py` first to obtain concrete numerical bounds (`base_footprint_m`, `top_footprint_m`, `setback_elevations_m`, `recommended_twist_deg`, `structural_bay_grid_m`, `curtain_wall_mullion_pitch_m`, `mech_refuge_floors`).
-   - Read `./references/06-parametric-3d-rules.md` for canonical massing archetypes, core drop-off, facade-to-structure grid alignment, and LOD progression.
-   - When executing in Blender, load `blender-core` (Blender 5.2+/5.3 Data API & lightweight preview render budget), adapt `./examples/bpy_archetype_c_chamfered_taper.py` or `./examples/bpy_archetype_f_helical_twist.py`, and run `blender-asset-qa` before completing the model.
+   - Run `./scripts/som_prelim_evaluator.py --format json` first to obtain concrete numerical bounds (`base_footprint_m`, `top_footprint_m`, `setback_elevations_m`, `recommended_twist_deg`, `structural_bay_grid_m`, `curtain_wall_mullion_pitch_m`, `mech_refuge_floors`, and exact `recommended_bpy_template`).
+   - Read `./references/06-parametric-3d-rules.md` for canonical massing archetypes (`A–G`), core drop-off, facade-to-structure grid alignment, and LOD progression.
+   - When executing in Blender, load `blender-core` (Blender 5.2+/5.3 Data API & lightweight preview render budget), adapt the matching starter template from `./examples/` (all 7 archetypes `A–G` covered), and run `blender-asset-qa` before completing the model.
 
 ---
 
@@ -121,6 +121,11 @@ Follow SOM's strict **3-tier dynamic response hierarchy** (details in `./referen
 | [som_design_review_checklist.md](./resources/som_design_review_checklist.md) | 25-point SOM design & 3D quality audit rubric | Step 6 design critique |
 | [som_supertalls_dataset.csv](./resources/som_supertalls_dataset.csv) | Clean 57-row empirical dataset of SOM >=300 m towers | Programmatic lookup |
 | [som_supertalls_dataset.json](./resources/som_supertalls_dataset.json) | Full 8-axis structured JSON dataset of all 57 towers | Detailed precedent queries |
-| [som_prelim_evaluator.py](./scripts/som_prelim_evaluator.py) | CLI sizing, typology, 3D bounds, `--lookup` & `--filter` query tool | Every new brief, precedent query, or 3D prompt |
-| [bpy_archetype_c_chamfered_taper.py](./examples/bpy_archetype_c_chamfered_taper.py) | Blender 5.x Mode B starter template (Chamfered Tapered Composite) | Mode B 3D generation (Archetype C) |
-| [bpy_archetype_f_helical_twist.py](./examples/bpy_archetype_f_helical_twist.py) | Blender 5.x Mode B starter template (Helical Twisting Tower) | Mode B 3D generation (Archetype F) |
+| [som_prelim_evaluator.py](./scripts/som_prelim_evaluator.py) | CLI sizing, typology, 3D bounds, `--lookup` & `--filter` (`A–G`, `T1–T9`) | Every new brief, precedent query, or 3D prompt |
+| [bpy_archetype_a_buttressed_core.py](./examples/bpy_archetype_a_buttressed_core.py) | Blender 5.x Mode B template — Archetype A (Tri-Wing Buttressed Core) | Mode B 3D generation (Megatall / Y-Plan) |
+| [bpy_archetype_b_bundled_tube.py](./examples/bpy_archetype_b_bundled_tube.py) | Blender 5.x Mode B template — Archetype B (3x3 Asymmetric Bundled Tube) | Mode B 3D generation (Modular Office) |
+| [bpy_archetype_c_chamfered_taper.py](./examples/bpy_archetype_c_chamfered_taper.py) | Blender 5.x Mode B template — Archetype C (Chamfered Tapered Composite) | Mode B 3D generation (Chamfered Prism) |
+| [bpy_archetype_d_curved_taper.py](./examples/bpy_archetype_d_curved_taper.py) | Blender 5.x Mode B template — Archetype D (Curved Superellipse Taper) | Mode B 3D generation (Undulating Curve) |
+| [bpy_archetype_e_braced_exoskeleton.py](./examples/bpy_archetype_e_braced_exoskeleton.py) | Blender 5.x Mode B template — Archetype E (Tapered X-Diagrid Exoskeleton) | Mode B 3D generation (Braced Steel Tube) |
+| [bpy_archetype_f_helical_twist.py](./examples/bpy_archetype_f_helical_twist.py) | Blender 5.x Mode B template — Archetype F (Helical Twisting Tower) | Mode B 3D generation (Helical Twist) |
+| [bpy_archetype_g_wind_portal.py](./examples/bpy_archetype_g_wind_portal.py) | Blender 5.x Mode B template — Archetype G (Porous Wind-Portal / Split-Core) | Mode B 3D generation (Wind Portals) |

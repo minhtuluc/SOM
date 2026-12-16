@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "C",
+  "canonical_typology_group": "T2",
   "functions": "Office",
   "completion_year": 1989,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/the-franklin-north-tower/465",
@@ -29,6 +32,8 @@
     "podium_integration": "Monroe St stone arcade & 30-ft structural glass lobby"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "C",
+    "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
     "plan_archetype": "Classic Stepped Setback Rectangle",
     "primary_aero_tactic": "Symmetrical Stepped Setbacks + Twin Spires",
     "corner_treatment": "Notched / Re-entrant Setbacks",
@@ -38,9 +43,12 @@
     "wind_notes": "3 major setbacks break up Chicago wind vortex coherence"
   },
   "structural_system": {
+    "canonical_typology_group": "T2",
+    "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
     "typology_family": "Composite Core + Steel Perimeter Frame with Stepped Setbacks",
     "lateral_system": "Composite core + steel perimeter frame transferring loads cleanly across setbacks (F15, F30, F45)",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

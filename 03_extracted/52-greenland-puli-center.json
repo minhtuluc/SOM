@@ -15,6 +15,9 @@
   "num_elevators": 22,
   "top_elevator_speed_ms": 6,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "D",
+  "canonical_typology_group": "T2",
   "functions": "Office",
   "completion_year": 2014,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-puli-center/10358",
@@ -29,6 +32,8 @@
     "podium_integration": "Jinan historic-core mixed-use podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "D",
+    "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
     "plan_archetype": "Rounded Triangular",
     "primary_aero_tactic": "Triangular Plan + Full-Height Undulating Fins",
     "corner_treatment": "Rounded Triangle Tips",
@@ -38,9 +43,12 @@
     "wind_notes": "Triangular plan + undulating vertical fins disrupt boundary-layer flow"
   },
   "structural_system": {
+    "canonical_typology_group": "T2",
+    "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
     "typology_family": "Triangular RC Core + Perimeter Frame",
     "lateral_system": "RC core + composite/concrete perimeter frame",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

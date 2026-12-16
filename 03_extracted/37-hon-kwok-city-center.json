@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "C",
+  "canonical_typology_group": "T2",
   "functions": "Residential / Office",
   "completion_year": 2017,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/hon-kwok-city-center/403",
@@ -29,6 +32,8 @@
     "podium_integration": "Integrated urban retail & transit podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "C",
+    "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
     "plan_archetype": "Chamfered / Tapered Rectangle",
     "primary_aero_tactic": "Tapering + Corner Chamfers",
     "corner_treatment": "Chamfered",
@@ -38,9 +43,12 @@
     "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
   },
   "structural_system": {
+    "canonical_typology_group": "T2",
+    "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
     "typology_family": "Composite Core + Perimeter Frame",
     "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (Concrete-Steel Composite)",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

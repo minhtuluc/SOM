@@ -15,6 +15,9 @@
   "num_elevators": 73,
   "top_elevator_speed_ms": 10.16,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "C",
+  "canonical_typology_group": "T3",
   "functions": "Office",
   "completion_year": 2014,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/one-world-trade-center/98",
@@ -29,6 +32,8 @@
     "podium_integration": "61m x 61m (200x200 ft) blast-resilient concrete podium matching historic Twin Towers footprint"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "C",
+    "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
     "plan_archetype": "Square-to-Octagon Chamfered Prism",
     "primary_aero_tactic": "Tapered Chamfered Corners (45-deg Rotation)",
     "corner_treatment": "45-deg Chamfered Triangles",
@@ -38,9 +43,12 @@
     "wind_notes": "8 alternating isosceles triangular facets break vortex shedding along height"
   },
   "structural_system": {
+    "canonical_typology_group": "T3",
+    "canonical_typology_label": "T3 — Hybrid RC Core + Perimeter Steel Moment Frame",
     "typology_family": "Hybrid RC Core + Perimeter Steel Moment Frame",
     "lateral_system": "High-strength RC shear-wall core (up to 96 MPa) + redundant perimeter steel moment frame",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

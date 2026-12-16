@@ -4,7 +4,7 @@ Architectural, structural, aerodynamic, and procedural 3D design DNA grounded in
 
 ## Repository Layout
 
-- `som-supertall-design/` — Self-contained agent skill (`SKILL.md`, `references/01..08`, `resources/` 57-tower CSV/JSON + 25-point rubric, `scripts/som_prelim_evaluator.py`, and `examples/` Blender 5.x Mode B templates).
+- `som-supertall-design/` — Self-contained agent skill (`SKILL.md`, `references/01..08`, `resources/` 57-tower CSV/JSON with parallel canonical taxonomy `A–G` & `T1–T9` + 25-point rubric, `scripts/som_prelim_evaluator.py`, and all 7 `examples/bpy_archetype_*.py` Blender 5.x Mode B templates).
 - `01_registry/` — Master & CTBUH-enriched 57-tower registry scripts and source lists.
 - `02_raw_sources/` — CTBUH specs, SOM monographs, Wikipedia dossiers, and paper metadata/text extracts (`papers_pdf/*.pdf` excluded from Git via `.gitignore`).
 - `03_extracted/` — Structured 8-axis JSON profiles (`all_57_profiles.json` and per-tower files) built by `build_57_profiles.py`.
@@ -19,6 +19,8 @@ python som-supertall-design/scripts/som_prelim_evaluator.py \
 
 python som-supertall-design/scripts/som_prelim_evaluator.py --lookup burj
 python som-supertall-design/scripts/som_prelim_evaluator.py --filter --material All-Steel
+python som-supertall-design/scripts/som_prelim_evaluator.py --filter --archetype E
+python som-supertall-design/scripts/som_prelim_evaluator.py --filter --typology-group T5
 ```
 
 ### 2. Generate Mode B Parametric Massing in Blender 5.2+/5.3

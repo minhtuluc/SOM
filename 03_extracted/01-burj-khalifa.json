@@ -15,6 +15,9 @@
   "num_elevators": 58,
   "top_elevator_speed_ms": 10,
   "structural_material": "Steel Over Concrete",
+  "canonical_material": "Steel Over Concrete",
+  "canonical_archetype": "A",
+  "canonical_typology_group": "T1",
   "functions": "Office / Residential / Hotel",
   "completion_year": 2010,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/burj-khalifa/3",
@@ -29,6 +32,8 @@
     "podium_integration": "Integrated stepped lakeside park & retail podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "A",
+    "canonical_archetype_label": "Archetype A — Tri-Wing Stepped Buttressed Core",
     "plan_archetype": "Y-Shaped Tri-Wing",
     "primary_aero_tactic": "Helical Setbacks + Tapering",
     "corner_treatment": "Rounded / Bullnose Wing Tips",
@@ -38,9 +43,12 @@
     "wind_notes": "~30% force reduction vs straight prism (40+ wind tunnel tests)"
   },
   "structural_system": {
+    "canonical_typology_group": "T1",
+    "canonical_typology_label": "T1 — Buttressed Core",
     "typology_family": "Buttressed Core",
     "lateral_system": "Hexagonal RC core + 3 Y-wing buttress shear walls + outriggers + steel spire (>585m)",
     "structural_material": "Steel Over Concrete",
+    "canonical_material": "Steel Over Concrete",
     "ctbuh_structural_details": {
       "Bottom of Building": {
         "Core": "Reinforced Concrete",

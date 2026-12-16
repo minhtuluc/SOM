@@ -15,6 +15,9 @@
   "num_elevators": 41,
   "top_elevator_speed_ms": 10,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "C",
+  "canonical_typology_group": "T2",
   "functions": "Hotel / Office",
   "completion_year": 2010,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/china-world-tower/379",
@@ -29,6 +32,8 @@
     "podium_integration": "Beijing CBD China World Trade Center Phase 3A retail podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "C",
+    "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
     "plan_archetype": "Folded / Tapered Square",
     "primary_aero_tactic": "Subtle Taper + Folded Vertical Ribs",
     "corner_treatment": "Stepped / Chamfered",
@@ -38,9 +43,12 @@
     "wind_notes": "Tapered bamboo-inspired silhouette mitigates Beijing seismic & wind demands"
   },
   "structural_system": {
+    "canonical_typology_group": "T2",
+    "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
     "typology_family": "Composite Core + Composite Moment Frame & Outriggers",
     "lateral_system": "RC/composite core + composite perimeter moment frame + outrigger trusses",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

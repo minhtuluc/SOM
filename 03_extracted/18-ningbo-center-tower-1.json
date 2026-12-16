@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "D",
+  "canonical_typology_group": "T3",
   "functions": "Hotel / Residential / Office",
   "completion_year": 2025,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/ningbo-center-tower-1/13153",
@@ -29,6 +32,8 @@
     "podium_integration": "Ningbo Eastern New Town transit podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "D",
+    "canonical_archetype_label": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
     "plan_archetype": "Scalloped Lotus / Petaled Square",
     "primary_aero_tactic": "Scalloped Tapering Profile",
     "corner_treatment": "Scalloped / Curved",
@@ -38,9 +43,12 @@
     "wind_notes": "Tapering petal plan sheds typhoon wind and shrinks upper hotel plates"
   },
   "structural_system": {
+    "canonical_typology_group": "T3",
+    "canonical_typology_label": "T3 — Hybrid RC Core + Perimeter Steel Moment Frame",
     "typology_family": "Hybrid RC Core + Perimeter Frame with Base Diagonal Columns",
     "lateral_system": "RC core + sloping/diagonal perimeter columns at lower tiers + perimeter moment frame",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

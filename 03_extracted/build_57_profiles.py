@@ -9,6 +9,57 @@ SKILL_RES = os.path.join(BASE_DIR, "som-supertall-design", "resources")
 os.makedirs(OUT_DIR, exist_ok=True)
 os.makedirs(SKILL_RES, exist_ok=True)
 
+CANONICAL_ARCHETYPE_LABELS = {
+    "A": "Archetype A — Tri-Wing Stepped Buttressed Core",
+    "B": "Archetype B — Asymmetric Bundled-Tube / Multi-Volume Matrix",
+    "C": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
+    "D": "Archetype D — Curved Undulating / Rounded-Corner / Elliptical Taper",
+    "E": "Archetype E — Linear Tapered Exoskeleton / Braced Tube",
+    "F": "Archetype F — Helical Twisting / Planar Morphing Tower",
+    "G": "Archetype G — Porous Wind-Portal / Split-Core Tower",
+}
+
+CANONICAL_TYPOLOGY_LABELS = {
+    "T1": "T1 — Buttressed Core",
+    "T2": "T2 — Composite Core + Outriggers / Megaframe",
+    "T3": "T3 — Hybrid RC Core + Perimeter Steel Moment Frame",
+    "T4": "T4 — All-Concrete Core + Outrigger & Belt Walls",
+    "T5": "T5 — Bundled Tube / Multi-Volume Megaframe",
+    "T6": "T6 — SOM Ladder-Core System",
+    "T7": "T7 — Braced Tube / Exoskeleton Diagrid / Steel Framed Tube",
+    "T8": "T8 — Rail-Spanning / Subterranean-Avoiding Transfer Frame",
+    "T9": "T9 — Sculptural Carved / Helical / Split-Core Systems",
+}
+
+CANONICAL_TAXONOMY_BY_ID = {
+    1: ("A", "T1"), 2: ("G", "T9"), 3: ("E", "T7"), 4: ("C", "T3"), 5: ("D", "T2"),
+    6: ("C", "T2"), 7: ("C", "T2"), 8: ("C", "T8"), 9: ("B", "T5"), 10: ("C", "T2"),
+    11: ("B", "T5"), 12: ("C", "T2"), 13: ("C", "T2"), 14: ("C", "T4"), 15: ("C", "T2"),
+    16: ("F", "T9"), 17: ("A", "T4"), 18: ("D", "T3"), 19: ("C", "T2"), 20: ("G", "T2"),
+    21: ("C", "T6"), 22: ("C", "T2"), 23: ("E", "T7"), 24: ("E", "T9"), 25: ("C", "T7"),
+    26: ("D", "T8"), 27: ("G", "T9"), 28: ("C", "T2"), 29: ("C", "T2"), 30: ("C", "T4"),
+    31: ("E", "T7"), 32: ("D", "T4"), 33: ("C", "T2"), 34: ("D", "T2"), 35: ("D", "T4"),
+    36: ("C", "T2"), 37: ("C", "T2"), 38: ("C", "T2"), 39: ("C", "T2"), 40: ("D", "T2"),
+    41: ("C", "T2"), 42: ("E", "T7"), 43: ("C", "T2"), 44: ("G", "T9"), 45: ("C", "T2"),
+    46: ("C", "T2"), 47: ("F", "T9"), 48: ("C", "T8"), 49: ("B", "T5"), 50: ("D", "T8"),
+    51: ("B", "T5"), 52: ("D", "T2"), 53: ("F", "T9"), 54: ("F", "T9"), 55: ("C", "T7"),
+    56: ("C", "T2"), 57: ("B", "T2"),
+}
+
+
+def canonical_material_family(raw_mat: str) -> str:
+    low = (raw_mat or "").lower()
+    if "steel over concrete" in low:
+        return "Steel Over Concrete"
+    if "composite" in low:
+        return "Composite"
+    if "all-concrete" in low:
+        return "All-Concrete"
+    if "all-steel" in low:
+        return "All-Steel"
+    return "Unspecified"
+
+
 # Per-building curated architectural, aerodynamic, structural, and geometric DNA metadata
 # Values marked None for dimensions/ratios are filled cleanly via typology-inferred rules with provenance tags.
 BUILDING_DNA = {
@@ -672,6 +723,9 @@ def infer_dna(rec: dict) -> dict:
 
     h_occ = rec.get("height_occupied_m")
     slend_occ_est = round(h_occ / base_width_est, 2) if h_occ and base_width_est > 0 else None
+    raw_mat = rec.get("structural_material") or "Unspecified (Proposed/UC/On Hold)"
+    c_arch, c_typ = CANONICAL_TAXONOMY_BY_ID[rec["id"]]
+    c_mat = canonical_material_family(raw_mat)
 
     return {
         "id": rec["id"],
@@ -689,7 +743,10 @@ def infer_dna(rec: dict) -> dict:
         "tower_gfa_m2": rec.get("tower_gfa_m2"),
         "num_elevators": rec.get("num_elevators"),
         "top_elevator_speed_ms": rec.get("top_elevator_speed_ms"),
-        "structural_material": rec.get("structural_material") or "Unspecified (Proposed/UC/On Hold)",
+        "structural_material": raw_mat,
+        "canonical_material": c_mat,
+        "canonical_archetype": c_arch,
+        "canonical_typology_group": c_typ,
         "functions": rec.get("functions") or "Mixed-Use",
         "completion_year": rec.get("completion_year"),
         "ctbuh_url": rec["ctbuh_url"],
@@ -704,6 +761,8 @@ def infer_dna(rec: dict) -> dict:
             "podium_integration": cur["urban_podium"],
         },
         "massing_aerodynamics": {
+            "canonical_archetype": c_arch,
+            "canonical_archetype_label": CANONICAL_ARCHETYPE_LABELS[c_arch],
             "plan_archetype": cur["plan_archetype"],
             "primary_aero_tactic": cur["primary_aero_tactic"],
             "corner_treatment": cur["corner_treatment"],
@@ -713,9 +772,12 @@ def infer_dna(rec: dict) -> dict:
             "wind_notes": cur["documented_wind_reduction"],
         },
         "structural_system": {
+            "canonical_typology_group": c_typ,
+            "canonical_typology_label": CANONICAL_TYPOLOGY_LABELS[c_typ],
             "typology_family": cur["typology_family"],
             "lateral_system": cur["lateral_system"],
-            "structural_material": rec.get("structural_material") or "Unspecified (Proposed/UC/On Hold)",
+            "structural_material": raw_mat,
+            "canonical_material": c_mat,
             "ctbuh_structural_details": rec.get("structural_details") or {},
         },
         "core_floorplate_vertical": {
@@ -777,7 +839,9 @@ def main():
         "id", "slug", "tier", "name", "city", "country", "status",
         "height_architectural_m", "height_tip_m", "height_occupied_m",
         "floors_above", "tower_gfa_m2", "num_elevators", "top_elevator_speed_ms",
-        "structural_material", "typology_family", "plan_archetype",
+        "structural_material", "canonical_material",
+        "canonical_typology_group", "typology_family",
+        "canonical_archetype", "plan_archetype",
         "primary_aero_tactic", "slenderness_hb_est", "taper_ratio_top_to_base",
         "functions", "completion_year", "ctbuh_url", "source_note",
     ]
@@ -802,7 +866,10 @@ def main():
                 "num_elevators": p["num_elevators"],
                 "top_elevator_speed_ms": p["top_elevator_speed_ms"],
                 "structural_material": p["structural_material"],
+                "canonical_material": p["canonical_material"],
+                "canonical_typology_group": p["canonical_typology_group"],
                 "typology_family": p["structural_system"]["typology_family"],
+                "canonical_archetype": p["canonical_archetype"],
                 "plan_archetype": p["massing_aerodynamics"]["plan_archetype"],
                 "primary_aero_tactic": p["massing_aerodynamics"]["primary_aero_tactic"],
                 "slenderness_hb_est": p["parametric_3d_geometry"]["slenderness_hb_est"],

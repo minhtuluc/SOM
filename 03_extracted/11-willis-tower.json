@@ -15,6 +15,9 @@
   "num_elevators": 104,
   "top_elevator_speed_ms": 8.1,
   "structural_material": "All-Steel",
+  "canonical_material": "All-Steel",
+  "canonical_archetype": "B",
+  "canonical_typology_group": "T5",
   "functions": "Office",
   "completion_year": 1974,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/willis-tower/169",
@@ -29,6 +32,8 @@
     "podium_integration": "Granite-paved Chicago Loop plaza + multi-level retail atrium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "B",
+    "canonical_archetype_label": "Archetype B — Asymmetric Bundled-Tube / Multi-Volume Matrix",
     "plan_archetype": "3x3 Modular Square Grid (Stepped)",
     "primary_aero_tactic": "Asymmetric Bundled-Tube Step-Backs (Floors 50, 66, 90, 108)",
     "corner_treatment": "Sharp Orthogonal Grid",
@@ -38,9 +43,12 @@
     "wind_notes": "Asymmetric tube terminations break vortex coherence; ~33 psf steel weight"
   },
   "structural_system": {
+    "canonical_typology_group": "T5",
+    "canonical_typology_label": "T5 — Bundled Tube / Multi-Volume Megaframe",
     "typology_family": "Bundled Steel Framed Tube",
     "lateral_system": "3x3 matrix of 22.9x22.9m (75x75 ft) steel framed tubes; columns at 4.57m (15 ft) OC",
     "structural_material": "All-Steel",
+    "canonical_material": "All-Steel",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

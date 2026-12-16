@@ -15,6 +15,9 @@
   "num_elevators": 21,
   "top_elevator_speed_ms": null,
   "structural_material": "All-Concrete",
+  "canonical_material": "All-Concrete",
+  "canonical_archetype": "C",
+  "canonical_typology_group": "T8",
   "functions": "Residential / Hotel",
   "completion_year": 2019,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/35-hudson-yards/14698",
@@ -29,6 +32,8 @@
     "podium_integration": "Decked over active Hudson Rail Yards"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "C",
+    "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
     "plan_archetype": "Stepped Rectangular",
     "primary_aero_tactic": "Asymmetric Stepped Setbacks",
     "corner_treatment": "Stepped Orthogonal",
@@ -38,9 +43,12 @@
     "wind_notes": "Setback terraces reduce wind catch on upper residential tiers"
   },
   "structural_system": {
+    "canonical_typology_group": "T8",
+    "canonical_typology_label": "T8 — Rail-Spanning / Subterranean-Avoiding Transfer Frame",
     "typology_family": "High-Strength RC Core + Perimeter Buttress Walls",
     "lateral_system": "RC core + concrete buttress walls transferring loads onto caissons between active rail tracks",
     "structural_material": "All-Concrete",
+    "canonical_material": "All-Concrete",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

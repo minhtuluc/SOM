@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "Unspecified (Proposed/UC/On Hold)",
+  "canonical_material": "Unspecified",
+  "canonical_archetype": "C",
+  "canonical_typology_group": "T2",
   "functions": "Hotel / Office",
   "completion_year": 2030,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/one-bangkok-o4h4/29323",
@@ -29,6 +32,8 @@
     "podium_integration": "16-hectare One Bangkok LEED-ND Platinum vertical village podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "C",
+    "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
     "plan_archetype": "Stepped Tapered Rectangle",
     "primary_aero_tactic": "Setbacks + Chamfered Corners",
     "corner_treatment": "Chamfered",
@@ -38,9 +43,12 @@
     "wind_notes": "Stepped profile reduces overturning moments on Bangkok soft clay"
   },
   "structural_system": {
+    "canonical_typology_group": "T2",
+    "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
     "typology_family": "Composite Core + Outriggers",
     "lateral_system": "RC core + outrigger trusses + composite perimeter frame on deep piled raft",
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

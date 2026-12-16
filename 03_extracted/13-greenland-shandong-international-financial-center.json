@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "Concrete-Steel Composite",
+  "canonical_material": "Composite",
+  "canonical_archetype": "C",
+  "canonical_typology_group": "T2",
   "functions": "Hotel / SOHO / Office",
   "completion_year": 2026,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/greenland-shandong-international-financial-center/30121",
@@ -31,6 +34,8 @@
     "podium_integration": "Jinan CBD multi-tower cultural & transit podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "C",
+    "canonical_archetype_label": "Archetype C — Chamfered / Stepped Rectangular-Octagonal Prism",
     "plan_archetype": "Faceted Tapering Square",
     "primary_aero_tactic": "East-West Stepped Setbacks + Faceted Taper",
     "corner_treatment": "Faceted / Stepped",
@@ -40,9 +45,12 @@
     "wind_notes": "Crystalline tapering geometry breaks cross-wind flow"
   },
   "structural_system": {
+    "canonical_typology_group": "T2",
+    "canonical_typology_label": "T2 — Composite Core + Outriggers / Megaframe",
     "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
     "lateral_system": "Composite RC core + outrigger trusses + perimeter megaframe",
     "structural_material": "Concrete-Steel Composite",
+    "canonical_material": "Composite",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

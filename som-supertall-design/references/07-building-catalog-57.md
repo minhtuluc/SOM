@@ -6,7 +6,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 
 ## Part 1: Core Canon Technical Monographs (17 Landmark Towers)
 
-### 01. Burj Khalifa (`01-burj-khalifa`)
+### 01. Burj Khalifa (`01-burj-khalifa` | `A` / `T1`)
 - **Location & Status:** Dubai, United Arab Emirates | **Completed** (2010)
 - **CTBUH Metrics:** Architectural **828.0 m** | Tip: 829.8 m | Occupied: 584.5 m | Floors: 163 | GFA: 309,473 m² | Elevators: 58 (@ up to 10 m/s)
 - **Program & Material:** Office / Residential / Hotel | Steel Over Concrete
@@ -17,7 +17,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Integrated stepped lakeside park & retail podium | Condensate recovery (~15M gal/yr), high-performance reflective glazing
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/burj-khalifa/3
 
-### 02. Hanoi Finance Tower (`02-hanoi-finance-tower`)
+### 02. Hanoi Finance Tower (`02-hanoi-finance-tower` | `G` / `T9`)
 - **Location & Status:** Hanoi, Vietnam | **Proposed** (2035)
 - **CTBUH Metrics:** Architectural **555.0 m** | Tip: — m | Occupied: 488.8 m | Floors: 108 | GFA: 328,195 m² | Elevators: N/A
 - **Program & Material:** Residential / SOHO / Hotel / Office | Unspecified (Proposed/UC/On Hold)
@@ -28,7 +28,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** North Hanoi Smart City transit-oriented TOD plaza | Integrated wind turbines, passive cooling, sky gardens
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/hanoi-finance-tower/50844
 
-### 04. One World Trade Center (`04-one-world-trade-center`)
+### 04. One World Trade Center (`04-one-world-trade-center` | `C` / `T3`)
 - **Location & Status:** New York City, United States | **Completed** (2014)
 - **CTBUH Metrics:** Architectural **541.3 m** | Tip: 546.2 m | Occupied: 386.5 m | Floors: 94 | GFA: 325,279 m² | Elevators: 73 (@ up to 10.16 m/s)
 - **Program & Material:** Office | Concrete-Steel Composite
@@ -39,7 +39,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** 61m x 61m (200x200 ft) blast-resilient concrete podium matching historic Twin Towers footprint | LEED Gold; recycled steel/concrete, fuel cells, rainwater harvesting
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/one-world-trade-center/98
 
-### 05. Tianjin CTF Finance Centre (`05-tianjin-ctf-finance-centre`)
+### 05. Tianjin CTF Finance Centre (`05-tianjin-ctf-finance-centre` | `D` / `T2`)
 - **Location & Status:** Tianjin, China | **Completed** (2019)
 - **CTBUH Metrics:** Architectural **530.0 m** | Tip: 530.4 m | Occupied: 439.4 m | Floors: 97 | GFA: 291,610 m² | Elevators: 81 (@ up to 10 m/s)
 - **Program & Material:** Hotel / Serviced Apartments / Office | Concrete-Steel Composite
@@ -50,7 +50,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Retail podium + sunken transit plaza | LEED Gold; daylight-optimized tapering plates (~3,800 m2 base)
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/tianjin-ctf-finance-centre/310
 
-### 08. 175 Park Avenue (`08-175-park-avenue`)
+### 08. 175 Park Avenue (`08-175-park-avenue` | `C` / `T8`)
 - **Location & Status:** New York City, United States | **Proposed** (2032)
 - **CTBUH Metrics:** Architectural **481.54 m** | Tip: 481.5 m | Occupied: 433.6 m | Floors: 83 | GFA: 262,470 m² | Elevators: 59 (top speed N/A)
 - **Program & Material:** Hotel / Office | Composite
@@ -61,7 +61,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Inverted taper opens Grand Central streetscape; bridges live Metro-North rail tracks | All-electric target, landscaped terraces, transit-integrated urbanism
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/175-park-avenue/39965
 
-### 10. Zifeng Tower (`10-zifeng-tower`)
+### 10. Zifeng Tower (`10-zifeng-tower` | `C` / `T2`)
 - **Location & Status:** Nanjing, China | **Completed** (2010)
 - **CTBUH Metrics:** Architectural **450.0 m** | Tip: 450.0 m | Occupied: 316.6 m | Floors: 66 | GFA: 137,529 m² | Elevators: 54 (@ up to 7 m/s)
 - **Program & Material:** Hotel / Office | Concrete-Steel Composite
@@ -72,7 +72,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Gulou intersection stepped plaza podium | Shaded faceted curtain wall reduces solar heat gain
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/zifeng-tower/165
 
-### 11. Willis Tower (`11-willis-tower`)
+### 11. Willis Tower (`11-willis-tower` | `B` / `T5`)
 - **Location & Status:** Chicago, United States | **Completed** (1974)
 - **CTBUH Metrics:** Architectural **442.14 m** | Tip: 527.0 m | Occupied: 412.7 m | Floors: 108 | GFA: 423,638 m² | Elevators: 104 (@ up to 8.1 m/s)
 - **Program & Material:** Office | All-Steel
@@ -83,7 +83,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Granite-paved Chicago Loop plaza + multi-level retail atrium | Structural steel efficiency (~33 psf vs ~50 psf conventional frame)
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/willis-tower/169
 
-### 14. Trump International Hotel & Tower (`14-trump-international-hotel-and-tower`)
+### 14. Trump International Hotel & Tower (`14-trump-international-hotel-and-tower` | `C` / `T4`)
 - **Location & Status:** Chicago, United States | **Completed** (2009)
 - **CTBUH Metrics:** Architectural **423.22 m** | Tip: 423.2 m | Occupied: 340.1 m | Floors: 98 | GFA: 241,548 m² | Elevators: 27 (@ up to 8 m/s)
 - **Program & Material:** Residential / Hotel | All-Concrete
@@ -94,7 +94,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Stepped Chicago Riverwalk plaza parallel to riverbank | High-durability concrete mix + river-water cooling integration
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/trump-international-hotel-tower/203
 
-### 15. Jin Mao Tower (`15-jin-mao-tower`)
+### 15. Jin Mao Tower (`15-jin-mao-tower` | `C` / `T2`)
 - **Location & Status:** Shanghai, China | **Completed** (1999)
 - **CTBUH Metrics:** Architectural **420.53 m** | Tip: 420.5 m | Occupied: 348.4 m | Floors: 88 | GFA: 289,500 m² | Elevators: 61 (@ up to 9 m/s)
 - **Program & Material:** Hotel / Office | Concrete-Steel Composite
@@ -105,7 +105,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Pudong Lujiazui 6-story banquet/retail podium | 35-story central hotel atrium brings daylight to interior core
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/jin-mao-tower/189
 
-### 16. Al Hamra Tower (`16-al-hamra-tower`)
+### 16. Al Hamra Tower (`16-al-hamra-tower` | `F` / `T9`)
 - **Location & Status:** Kuwait City, Kuwait | **Completed** (2011)
 - **CTBUH Metrics:** Architectural **412.6 m** | Tip: 412.6 m | Occupied: 351.2 m | Floors: 80 | GFA: 178,061 m² | Elevators: 43 (@ up to 10 m/s)
 - **Program & Material:** Office | All-Concrete
@@ -116,7 +116,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** 24m column-free concrete lamella atrium lobby + luxury retail podium | Solid stone south wall eliminates direct desert solar heat gain
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/al-hamra-tower/208
 
-### 18. Ningbo Center Tower 1 (`18-ningbo-center-tower-1`)
+### 18. Ningbo Center Tower 1 (`18-ningbo-center-tower-1` | `D` / `T3`)
 - **Location & Status:** Ningbo, China | **Completed** (2025)
 - **CTBUH Metrics:** Architectural **409.0 m** | Tip: 409.0 m | Occupied: 370.5 m | Floors: 80 | GFA: 113,800 m² | Elevators: N/A
 - **Program & Material:** Hotel / Residential / Office | Concrete-Steel Composite
@@ -127,7 +127,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Ningbo Eastern New Town transit podium | Column-free office floor plates + daylight-optimized depth
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/ningbo-center-tower-1/13153
 
-### 21. Shum Yip Upperhills Tower 1 (`21-shum-yip-upperhills-tower-1`)
+### 21. Shum Yip Upperhills Tower 1 (`21-shum-yip-upperhills-tower-1` | `C` / `T6`)
 - **Location & Status:** Shenzhen, China | **Completed** (2020)
 - **CTBUH Metrics:** Architectural **388.05 m** | Tip: 388.1 m | Occupied: 379.1 m | Floors: 80 | GFA: N/A | Elevators: N/A
 - **Program & Material:** Hotel / Office | Concrete-Steel Composite
@@ -138,7 +138,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Elevated pedestrian park bridge linking two urban parks | Elimination of bulky outrigger trusses saves material & maximizes leasable space
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/shum-yip-upperhills-tower-1/16001
 
-### 31. 875 North Michigan Avenue (`31-875-north-michigan-avenue`)
+### 31. 875 North Michigan Avenue (`31-875-north-michigan-avenue` | `E` / `T7`)
 - **Location & Status:** Chicago, United States | **Completed** (1969)
 - **CTBUH Metrics:** Architectural **343.69 m** | Tip: 456.9 m | Occupied: 321.3 m | Floors: 100 | GFA: 260,126 m² | Elevators: 50 (@ up to 9.2 m/s)
 - **Program & Material:** Residential / Office | All-Steel
@@ -149,7 +149,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Sunken Michigan Avenue plaza + commercial base | Vertical mixed-use co-location reduces structural steel & commuter travel
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/875-north-michigan-avenue/345
 
-### 44. Pearl River Tower (`44-pearl-river-tower`)
+### 44. Pearl River Tower (`44-pearl-river-tower` | `G` / `T9`)
 - **Location & Status:** Guangzhou, China | **Completed** (2013)
 - **CTBUH Metrics:** Architectural **309.6 m** | Tip: 309.6 m | Occupied: 289.9 m | Floors: 71 | GFA: 165,840 m² | Elevators: 29 (@ up to 9 m/s)
 - **Program & Material:** Office | Concrete-Steel Composite
@@ -160,7 +160,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Zhujiang New Town civic plaza podium | Net-zero benchmark: radiant chilled ceilings, underfloor air, VAWT turbines, BIPV
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/pearl-river-tower/454
 
-### 46. The Franklin - North Tower (`46-the-franklin-north-tower`)
+### 46. The Franklin - North Tower (`46-the-franklin-north-tower` | `C` / `T2`)
 - **Location & Status:** Chicago, United States | **Completed** (1989)
 - **CTBUH Metrics:** Architectural **306.94 m** | Tip: 306.9 m | Occupied: 252.0 m | Floors: 60 | GFA: 157,934 m² | Elevators: N/A
 - **Program & Material:** Office | Concrete-Steel Composite
@@ -171,7 +171,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Monroe St stone arcade & 30-ft structural glass lobby | Thermal mass granite + recessed window reveals
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/the-franklin-north-tower/465
 
-### 47. Cayan Tower (`47-cayan-tower`)
+### 47. Cayan Tower (`47-cayan-tower` | `F` / `T9`)
 - **Location & Status:** Dubai, United Arab Emirates | **Completed** (2013)
 - **CTBUH Metrics:** Architectural **306.37 m** | Tip: 306.4 m | Occupied: 263.1 m | Floors: 73 | GFA: 111,000 m² | Elevators: 7 (@ up to 8 m/s)
 - **Program & Material:** Residential | All-Concrete
@@ -182,7 +182,7 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 - **Urbanism & Sustainability:** Dubai Marina waterfront retail podium | Deep recessed facade screen blocks harsh desert glare
 - **CTBUH Reference:** https://www.skyscrapercenter.com/building/cayan-tower/464
 
-### 55. 1000 Louisiana (`55-1000-louisiana`)
+### 55. 1000 Louisiana (`55-1000-louisiana` | `C` / `T7`)
 - **Location & Status:** Houston, United States | **Completed** (1983)
 - **CTBUH Metrics:** Architectural **302.37 m** | Tip: 302.4 m | Occupied: 291.0 m | Floors: 71 | GFA: 170,362 m² | Elevators: N/A
 - **Program & Material:** Office | All-Steel
@@ -197,48 +197,48 @@ Covers all **57** skyscrapers >= 300 m (including borderline 299.7 m *8 Shenton 
 
 ## Part 2: Complete Remaining Portfolio Sheets (40 Towers)
 
-| ID | Slug | Building | City, Country | Status | Height (m) | Floors | Structural Material | SOM Typology Family | Plan Archetype & Aero Tactic |
-|---:|---|---|---|---|---:|---:|---|---|---|
-| 03 | `03-burj-jumeira` | **Burj Jumeira** | Dubai, United Arab Emirates | Proposed | 550.0 | — | Unspecified (Proposed/UC/On Hold) | Perimeter Diagrid Exoskeleton | Bifurcated Oval / Split-Leg — Central Wind Void + Tapering |
-| 06 | `06-greenland-jinmao-international-financial-center` | **Greenland Jinmao International Financial Center** | Nanjing, China | Under Construction (2028) | 499.8 | 102 | Unspecified (Proposed/UC/On Hold) | Composite Core + Outriggers + Perimeter Megaframe | Chamfered Stepped Square — Stepped Setbacks + Chamfered Corners |
-| 07 | `07-china-international-silk-road-center` | **China International Silk Road Center** | Xi’an, China | On Hold (2027) | 498.0 | 101 | Concrete-Steel Composite | Composite Core + Outriggers + Perimeter Megaframe | Tapering Chamfered Square — Tapering + Corner Chamfers |
-| 09 | `09-suzhou-csc-fortune-center` | **Suzhou CSC Fortune Center** | Suzhou, China | Under Construction (2028) | 460.0 | 100 | Composite | Composite Core + Outriggers + Bundled Megaframe | Tri-Volume Bundled / Clustered — Clustered Stepped Volumes + Skybridge Voids |
-| 12 | `12-one-bangkok-o4h4` | **One Bangkok O4H4** | Bangkok, Thailand | On Hold (2030) | 436.13 | 92 | Unspecified (Proposed/UC/On Hold) | Composite Core + Outriggers | Stepped Tapered Rectangle — Setbacks + Chamfered Corners |
-| 13 | `13-greenland-shandong-international-financial-center` | **Greenland Shandong International Financial Center** | Jinan, China | Completed (2026) | 428.0 | 88 | Concrete-Steel Composite | Composite Core + Outriggers + Perimeter Megaframe | Faceted Tapering Square — East-West Stepped Setbacks + Faceted Taper |
-| 17 | `17-lct-the-sharp-landmark-tower` | **LCT The Sharp Landmark Tower** | Busan, South Korea | Completed (2019) | 411.6 | 101 | All-Concrete | Stepped Core-in-Core + Outrigger & Belt Walls | Soft Curved Tri-Wing / Y-Influenced — Curved Tapering + Soft Y-Footprint |
-| 19 | `19-cofco-landmark-tower` | **COFCO Landmark Tower** | Tianjin, China | Proposed | 390.0 | 76 | Unspecified (Proposed/UC/On Hold) | Composite Core + Outriggers + Perimeter Megaframe | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
-| 20 | `20-lucheng-square` | **Lucheng Square** | Wenzhou, China | Structurally Topped Out (2028) | 388.8 | 79 | Composite | Composite Core + Perimeter Frame + Porous Crown | Tapered Rectangle with Porous Crown — Porous Crown Wind-Bleed Opening ('Eye of Ou River') |
-| 22 | `22-guohua-financial-center-tower-1` | **Guohua Financial Center Tower 1** | Wuhan, China | Proposed | 388.0 | 67 | Unspecified (Proposed/UC/On Hold) | Composite Core + Outriggers + Perimeter Megaframe | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
-| 23 | `23-guiyang-world-trade-center-landmark-tower` | **Guiyang World Trade Center Landmark Tower** | Guiyang, China | On Hold | 380.0 | 92 | Concrete-Steel Composite | Tapered Diagonal Braced Tube / Stepped Superframe | Tapered Rectangular — Tapering + Exterior Bracing |
-| 24 | `24-guangdong-business-center` | **Guangdong Business Center** | Guangzhou, China | Completed (2025) | 375.5 | 60 | All-Steel | Offset Steel-Gravity Core + EBF + 3-Side Mega-Braced Frame | Offset-Core Rectangle — Chamfered Corners + Recessed Terraces |
-| 25 | `25-transit-terminal-tower` | **Transit Terminal Tower** | Philadelphia, United States | Proposed | 365.76 | 85 | All-Steel | All-Steel Perimeter Frame / Braced Tube + Outriggers | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
-| 26 | `26-taipei-twins-stars-tower-d1` | **Taipei Twins Stars Tower D1** | Taipei, Taiwan | Under Construction (2027) | 360.0 | 70 | All-Steel | Composite CFT Shear Walls + Outriggers + EBF + TSD | Elliptical / Lenticular Tapered — Elliptical Plan + Tapering + Stacked Sky Terraces |
-| 27 | `27-greenland-group-suzhou-center` | **Greenland Group Suzhou Center** | Suzhou, China | On Hold (2027) | 358.0 | 77 | Concrete-Steel Composite | Split-Core Upper Atrium + Composite Outrigger Frame | Sculpted Curved / Tapered — Curved Tapering + Operable Atrium Lung |
-| 28 | `28-naga-3-tower-a` | **Naga 3 Tower A** | Phnom Penh, Cambodia | On Hold | 358.0 | 75 | Unspecified (Proposed/UC/On Hold) | Composite Core + Outriggers + Perimeter Megaframe | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
-| 29 | `29-guohong-center` | **Guohong Center** | Wenzhou, China | Under Construction (2028) | 356.0 | 71 | Composite | Composite Core + Outriggers + Perimeter Megaframe | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
-| 30 | `30-oko-residential-tower` | **OKO - Residential Tower** | Moscow, Russia | Completed (2015) | 354.18 | 90 | All-Concrete | High-Strength RC Core + Perimeter Frame | Faceted Crystalline Prism — Faceted Angular Setbacks |
-| 32 | `32-lct-the-sharp-residential-tower-a` | **LCT The Sharp Residential Tower A** | Busan, South Korea | Completed (2019) | 339.1 | 85 | All-Concrete | Stepped Core-in-Core + Outrigger & Belt Walls | Curved Tapered Residential Plan — Curved Tapering |
-| 33 | `33-tianjin-modern-city-office-tower` | **Tianjin Modern City Office Tower** | Tianjin, China | Completed (2016) | 338.0 | 72 | Concrete-Steel Composite | Composite Megaframe + Outrigger/Belt Trusses + RC Core | Tapered / Stepped Square — Setbacks + Softened Corners |
-| 34 | `34-tianjin-world-financial-center` | **Tianjin World Financial Center** | Tianjin, China | Completed (2011) | 336.9 | 75 | Concrete-Steel Composite | CFT Perimeter Frame + Steel Plate Shear Walls (SPSW) | Entasis-Curved Origami-Pleated Square — Entasis Taper + Pleated Facade |
-| 35 | `35-lct-the-sharp-residential-tower-b` | **LCT The Sharp Residential Tower B** | Busan, South Korea | Completed (2019) | 333.1 | 85 | All-Concrete | Stepped Core-in-Core + Outrigger & Belt Walls | Curved Tapered Residential Plan — Curved Tapering |
-| 36 | `36-china-world-tower` | **China World Tower** | Beijing, China | Completed (2010) | 330.0 | 74 | Concrete-Steel Composite | Composite Core + Composite Moment Frame & Outriggers | Folded / Tapered Square — Subtle Taper + Folded Vertical Ribs |
-| 37 | `37-hon-kwok-city-center` | **Hon Kwok City Center** *[Attributed to SOM via Wikipedia/SkyscraperPage; CTBUH listing omits Design Architect]* | Shenzhen, China | Completed (2017) | 329.4 | 80 | Concrete-Steel Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
-| 38 | `38-qingdao-landmark-tower-1` | **Qingdao Landmark Tower 1** | Qingdao, China | Architecturally Topped Out (2026) | 328.6 | 71 | Concrete-Steel Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
-| 39 | `39-goldfinger-tower-a` | **Goldfinger Tower A** | Hangzhou, China | Structurally Topped Out (2027) | 320.0 | 61 | Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
-| 40 | `40-sinar-mas-center-1` | **Sinar Mas Center 1** | Shanghai, China | Completed (2017) | 320.0 | 65 | Concrete-Steel Composite | Composite Core + Perimeter Frame | Curved Triangular / Lotus-Petal — Aerodynamic Curved Lotus-Petal Plan |
-| 41 | `41-zhongtian-future-ark-city-window-office` | **Zhongtian Future Ark City Window Office Tower** | Guiyang, China | On Hold | 314.0 | 58 | Concrete-Steel Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
-| 42 | `42-citic-financial-center-tower-1` | **CITIC Financial Center Tower 1** | Shenzhen, China | Structurally Topped Out (2026) | 312.0 | — | Unspecified (Proposed/UC/On Hold) | Load-Responsive Exoskeleton + Patented Ductile Steel Links | Stepped / Tapered Rectangular — Load-Responsive Braced Exoskeleton + Setbacks |
-| 43 | `43-poly-pazhou-c2` | **Poly Pazhou C2** | Guangzhou, China | Completed (2017) | 311.0 | 65 | Concrete-Steel Composite | RC / Composite Core + Perimeter Frame | Faceted Rectangular — Chamfered / Faceted Profile |
-| 45 | `45-chengdu-poly-international-plaza` | **Chengdu Poly International Plaza** | Chengdu, China | On Hold | 309.0 | 56 | Concrete-Steel Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
-| 48 | `48-35-hudson-yards` | **35 Hudson Yards** | New York City, United States | Completed (2019) | 304.8 | 72 | All-Concrete | High-Strength RC Core + Perimeter Buttress Walls | Stepped Rectangular — Asymmetric Stepped Setbacks |
-| 49 | `49-greenland-hangzhou-century-center-south-tower` | **Greenland Hangzhou Century Center South Tower** | Hangzhou, China | Completed (2023) | 303.69 | 64 | Concrete-Steel Composite | 8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge | Sinuous Twin-Tower Linked Arch — Curved Tapering + Twin-Tower Skybridge Coupling |
-| 50 | `50-one-manhattan-west` | **One Manhattan West** | New York City, United States | Completed (2019) | 303.6 | 67 | Concrete-Steel Composite | Central RC Core + Funneling Perimeter Steel Moment Frame | Rounded-Corner Rectangle — Rounded Corners + Inward Base Cantilever |
-| 51 | `51-greenland-hangzhou-century-center-north-tower` | **Greenland Hangzhou Century Center North Tower** | Hangzhou, China | Completed (2023) | 303.32 | 64 | Concrete-Steel Composite | 8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge | Sinuous Twin-Tower Linked Arch — Curved Tapering + Twin-Tower Skybridge Coupling |
-| 52 | `52-greenland-puli-center` | **Greenland Puli Center** | Jinan, China | Completed (2014) | 303.0 | 61 | Concrete-Steel Composite | Triangular RC Core + Perimeter Frame | Rounded Triangular — Triangular Plan + Full-Height Undulating Fins |
-| 53 | `53-jiangxi-nanchang-greenland-central-plaza-parcel` | **Jiangxi Nanchang Greenland Central Plaza, Parcel A** | Nanchang, China | Completed (2015) | 303.0 | 59 | Concrete-Steel Composite | Composite Core + Perimeter Frame (45-Deg Planar Morph) | Twisting / Morphing Square-to-Diamond (45 deg) — 45-Deg Planar Rotation / Chamfered Morph |
-| 54 | `54-jiangxi-nanchang-greenland-central-plaza-parcel` | **Jiangxi Nanchang Greenland Central Plaza, Parcel B** | Nanchang, China | Completed (2015) | 303.0 | 59 | Concrete-Steel Composite | Composite Core + Perimeter Frame (45-Deg Planar Morph) | Twisting / Morphing Square-to-Diamond (45 deg) — 45-Deg Planar Rotation / Chamfered Morph |
-| 56 | `56-goldfinger-tower-b` | **Goldfinger Tower B** | Hangzhou, China | Structurally Topped Out (2027) | 300.0 | 68 | Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
-| 57 | `57-8-shenton-way-redevelopment` | **8 Shenton Way Redevelopment** *[299.7m CTBUH / 305m SOM]* | Singapore, Singapore | Under Construction (2028) | 299.7 | 63 | Unspecified (Proposed/UC/On Hold) | Low-Carbon Composite Core + Reused Substructure | Clustered Bamboo-Grove Terraced — Clustered Stepped Volumes + Porous Sky Terraces |
+| ID | Slug | Arch/Typ | Building | City, Country | Status | Height (m) | Floors | Structural Material | SOM Typology Family | Plan Archetype & Aero Tactic |
+|---:|---|---|---|---|---|---:|---:|---|---|---|
+| 03 | `03-burj-jumeira` | `E/T7` | **Burj Jumeira** | Dubai, United Arab Emirates | Proposed | 550.0 | — | Unspecified (Proposed/UC/On Hold) | Perimeter Diagrid Exoskeleton | Bifurcated Oval / Split-Leg — Central Wind Void + Tapering |
+| 06 | `06-greenland-jinmao-international-financial-center` | `C/T2` | **Greenland Jinmao International Financial Center** | Nanjing, China | Under Construction (2028) | 499.8 | 102 | Unspecified (Proposed/UC/On Hold) | Composite Core + Outriggers + Perimeter Megaframe | Chamfered Stepped Square — Stepped Setbacks + Chamfered Corners |
+| 07 | `07-china-international-silk-road-center` | `C/T2` | **China International Silk Road Center** | Xi’an, China | On Hold (2027) | 498.0 | 101 | Concrete-Steel Composite | Composite Core + Outriggers + Perimeter Megaframe | Tapering Chamfered Square — Tapering + Corner Chamfers |
+| 09 | `09-suzhou-csc-fortune-center` | `B/T5` | **Suzhou CSC Fortune Center** | Suzhou, China | Under Construction (2028) | 460.0 | 100 | Composite | Composite Core + Outriggers + Bundled Megaframe | Tri-Volume Bundled / Clustered — Clustered Stepped Volumes + Skybridge Voids |
+| 12 | `12-one-bangkok-o4h4` | `C/T2` | **One Bangkok O4H4** | Bangkok, Thailand | On Hold (2030) | 436.13 | 92 | Unspecified (Proposed/UC/On Hold) | Composite Core + Outriggers | Stepped Tapered Rectangle — Setbacks + Chamfered Corners |
+| 13 | `13-greenland-shandong-international-financial-center` | `C/T2` | **Greenland Shandong International Financial Center** | Jinan, China | Completed (2026) | 428.0 | 88 | Concrete-Steel Composite | Composite Core + Outriggers + Perimeter Megaframe | Faceted Tapering Square — East-West Stepped Setbacks + Faceted Taper |
+| 17 | `17-lct-the-sharp-landmark-tower` | `A/T4` | **LCT The Sharp Landmark Tower** | Busan, South Korea | Completed (2019) | 411.6 | 101 | All-Concrete | Stepped Core-in-Core + Outrigger & Belt Walls | Soft Curved Tri-Wing / Y-Influenced — Curved Tapering + Soft Y-Footprint |
+| 19 | `19-cofco-landmark-tower` | `C/T2` | **COFCO Landmark Tower** | Tianjin, China | Proposed | 390.0 | 76 | Unspecified (Proposed/UC/On Hold) | Composite Core + Outriggers + Perimeter Megaframe | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
+| 20 | `20-lucheng-square` | `G/T2` | **Lucheng Square** | Wenzhou, China | Structurally Topped Out (2028) | 388.8 | 79 | Composite | Composite Core + Perimeter Frame + Porous Crown | Tapered Rectangle with Porous Crown — Porous Crown Wind-Bleed Opening ('Eye of Ou River') |
+| 22 | `22-guohua-financial-center-tower-1` | `C/T2` | **Guohua Financial Center Tower 1** | Wuhan, China | Proposed | 388.0 | 67 | Unspecified (Proposed/UC/On Hold) | Composite Core + Outriggers + Perimeter Megaframe | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
+| 23 | `23-guiyang-world-trade-center-landmark-tower` | `E/T7` | **Guiyang World Trade Center Landmark Tower** | Guiyang, China | On Hold | 380.0 | 92 | Concrete-Steel Composite | Tapered Diagonal Braced Tube / Stepped Superframe | Tapered Rectangular — Tapering + Exterior Bracing |
+| 24 | `24-guangdong-business-center` | `E/T9` | **Guangdong Business Center** | Guangzhou, China | Completed (2025) | 375.5 | 60 | All-Steel | Offset Steel-Gravity Core + EBF + 3-Side Mega-Braced Frame | Offset-Core Rectangle — Chamfered Corners + Recessed Terraces |
+| 25 | `25-transit-terminal-tower` | `C/T7` | **Transit Terminal Tower** | Philadelphia, United States | Proposed | 365.76 | 85 | All-Steel | All-Steel Perimeter Frame / Braced Tube + Outriggers | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
+| 26 | `26-taipei-twins-stars-tower-d1` | `D/T8` | **Taipei Twins Stars Tower D1** | Taipei, Taiwan | Under Construction (2027) | 360.0 | 70 | All-Steel | Composite CFT Shear Walls + Outriggers + EBF + TSD | Elliptical / Lenticular Tapered — Elliptical Plan + Tapering + Stacked Sky Terraces |
+| 27 | `27-greenland-group-suzhou-center` | `G/T9` | **Greenland Group Suzhou Center** | Suzhou, China | On Hold (2027) | 358.0 | 77 | Concrete-Steel Composite | Split-Core Upper Atrium + Composite Outrigger Frame | Sculpted Curved / Tapered — Curved Tapering + Operable Atrium Lung |
+| 28 | `28-naga-3-tower-a` | `C/T2` | **Naga 3 Tower A** | Phnom Penh, Cambodia | On Hold | 358.0 | 75 | Unspecified (Proposed/UC/On Hold) | Composite Core + Outriggers + Perimeter Megaframe | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
+| 29 | `29-guohong-center` | `C/T2` | **Guohong Center** | Wenzhou, China | Under Construction (2028) | 356.0 | 71 | Composite | Composite Core + Outriggers + Perimeter Megaframe | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
+| 30 | `30-oko-residential-tower` | `C/T4` | **OKO - Residential Tower** | Moscow, Russia | Completed (2015) | 354.18 | 90 | All-Concrete | High-Strength RC Core + Perimeter Frame | Faceted Crystalline Prism — Faceted Angular Setbacks |
+| 32 | `32-lct-the-sharp-residential-tower-a` | `D/T4` | **LCT The Sharp Residential Tower A** | Busan, South Korea | Completed (2019) | 339.1 | 85 | All-Concrete | Stepped Core-in-Core + Outrigger & Belt Walls | Curved Tapered Residential Plan — Curved Tapering |
+| 33 | `33-tianjin-modern-city-office-tower` | `C/T2` | **Tianjin Modern City Office Tower** | Tianjin, China | Completed (2016) | 338.0 | 72 | Concrete-Steel Composite | Composite Megaframe + Outrigger/Belt Trusses + RC Core | Tapered / Stepped Square — Setbacks + Softened Corners |
+| 34 | `34-tianjin-world-financial-center` | `D/T2` | **Tianjin World Financial Center** | Tianjin, China | Completed (2011) | 336.9 | 75 | Concrete-Steel Composite | CFT Perimeter Frame + Steel Plate Shear Walls (SPSW) | Entasis-Curved Origami-Pleated Square — Entasis Taper + Pleated Facade |
+| 35 | `35-lct-the-sharp-residential-tower-b` | `D/T4` | **LCT The Sharp Residential Tower B** | Busan, South Korea | Completed (2019) | 333.1 | 85 | All-Concrete | Stepped Core-in-Core + Outrigger & Belt Walls | Curved Tapered Residential Plan — Curved Tapering |
+| 36 | `36-china-world-tower` | `C/T2` | **China World Tower** | Beijing, China | Completed (2010) | 330.0 | 74 | Concrete-Steel Composite | Composite Core + Composite Moment Frame & Outriggers | Folded / Tapered Square — Subtle Taper + Folded Vertical Ribs |
+| 37 | `37-hon-kwok-city-center` | `C/T2` | **Hon Kwok City Center** *[Attributed to SOM via Wikipedia/SkyscraperPage; CTBUH listing omits Design Architect]* | Shenzhen, China | Completed (2017) | 329.4 | 80 | Concrete-Steel Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
+| 38 | `38-qingdao-landmark-tower-1` | `C/T2` | **Qingdao Landmark Tower 1** | Qingdao, China | Architecturally Topped Out (2026) | 328.6 | 71 | Concrete-Steel Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
+| 39 | `39-goldfinger-tower-a` | `C/T2` | **Goldfinger Tower A** | Hangzhou, China | Structurally Topped Out (2027) | 320.0 | 61 | Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
+| 40 | `40-sinar-mas-center-1` | `D/T2` | **Sinar Mas Center 1** | Shanghai, China | Completed (2017) | 320.0 | 65 | Concrete-Steel Composite | Composite Core + Perimeter Frame | Curved Triangular / Lotus-Petal — Aerodynamic Curved Lotus-Petal Plan |
+| 41 | `41-zhongtian-future-ark-city-window-office` | `C/T2` | **Zhongtian Future Ark City Window Office Tower** | Guiyang, China | On Hold | 314.0 | 58 | Concrete-Steel Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
+| 42 | `42-citic-financial-center-tower-1` | `E/T7` | **CITIC Financial Center Tower 1** | Shenzhen, China | Structurally Topped Out (2026) | 312.0 | — | Unspecified (Proposed/UC/On Hold) | Load-Responsive Exoskeleton + Patented Ductile Steel Links | Stepped / Tapered Rectangular — Load-Responsive Braced Exoskeleton + Setbacks |
+| 43 | `43-poly-pazhou-c2` | `C/T2` | **Poly Pazhou C2** | Guangzhou, China | Completed (2017) | 311.0 | 65 | Concrete-Steel Composite | RC / Composite Core + Perimeter Frame | Faceted Rectangular — Chamfered / Faceted Profile |
+| 45 | `45-chengdu-poly-international-plaza` | `C/T2` | **Chengdu Poly International Plaza** | Chengdu, China | On Hold | 309.0 | 56 | Concrete-Steel Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
+| 48 | `48-35-hudson-yards` | `C/T8` | **35 Hudson Yards** | New York City, United States | Completed (2019) | 304.8 | 72 | All-Concrete | High-Strength RC Core + Perimeter Buttress Walls | Stepped Rectangular — Asymmetric Stepped Setbacks |
+| 49 | `49-greenland-hangzhou-century-center-south-tower` | `B/T5` | **Greenland Hangzhou Century Center South Tower** | Hangzhou, China | Completed (2023) | 303.69 | 64 | Concrete-Steel Composite | 8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge | Sinuous Twin-Tower Linked Arch — Curved Tapering + Twin-Tower Skybridge Coupling |
+| 50 | `50-one-manhattan-west` | `D/T8` | **One Manhattan West** | New York City, United States | Completed (2019) | 303.6 | 67 | Concrete-Steel Composite | Central RC Core + Funneling Perimeter Steel Moment Frame | Rounded-Corner Rectangle — Rounded Corners + Inward Base Cantilever |
+| 51 | `51-greenland-hangzhou-century-center-north-tower` | `B/T5` | **Greenland Hangzhou Century Center North Tower** | Hangzhou, China | Completed (2023) | 303.32 | 64 | Concrete-Steel Composite | 8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge | Sinuous Twin-Tower Linked Arch — Curved Tapering + Twin-Tower Skybridge Coupling |
+| 52 | `52-greenland-puli-center` | `D/T2` | **Greenland Puli Center** | Jinan, China | Completed (2014) | 303.0 | 61 | Concrete-Steel Composite | Triangular RC Core + Perimeter Frame | Rounded Triangular — Triangular Plan + Full-Height Undulating Fins |
+| 53 | `53-jiangxi-nanchang-greenland-central-plaza-parcel` | `F/T9` | **Jiangxi Nanchang Greenland Central Plaza, Parcel A** | Nanchang, China | Completed (2015) | 303.0 | 59 | Concrete-Steel Composite | Composite Core + Perimeter Frame (45-Deg Planar Morph) | Twisting / Morphing Square-to-Diamond (45 deg) — 45-Deg Planar Rotation / Chamfered Morph |
+| 54 | `54-jiangxi-nanchang-greenland-central-plaza-parcel` | `F/T9` | **Jiangxi Nanchang Greenland Central Plaza, Parcel B** | Nanchang, China | Completed (2015) | 303.0 | 59 | Concrete-Steel Composite | Composite Core + Perimeter Frame (45-Deg Planar Morph) | Twisting / Morphing Square-to-Diamond (45 deg) — 45-Deg Planar Rotation / Chamfered Morph |
+| 56 | `56-goldfinger-tower-b` | `C/T2` | **Goldfinger Tower B** | Hangzhou, China | Structurally Topped Out (2027) | 300.0 | 68 | Composite | Composite Core + Perimeter Frame | Chamfered / Tapered Rectangle — Tapering + Corner Chamfers |
+| 57 | `57-8-shenton-way-redevelopment` | `B/T2` | **8 Shenton Way Redevelopment** *[299.7m CTBUH / 305m SOM]* | Singapore, Singapore | Under Construction (2028) | 299.7 | 63 | Unspecified (Proposed/UC/On Hold) | Low-Carbon Composite Core + Reused Substructure | Clustered Bamboo-Grove Terraced — Clustered Stepped Volumes + Porous Sky Terraces |
 
 ### Detailed Engineering Notes for Full-Coverage Towers
 

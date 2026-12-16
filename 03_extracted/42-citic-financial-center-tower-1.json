@@ -15,6 +15,9 @@
   "num_elevators": null,
   "top_elevator_speed_ms": null,
   "structural_material": "Unspecified (Proposed/UC/On Hold)",
+  "canonical_material": "Unspecified",
+  "canonical_archetype": "E",
+  "canonical_typology_group": "T7",
   "functions": "Residential / Office",
   "completion_year": 2026,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/citic-financial-center-tower-1/30882",
@@ -29,6 +32,8 @@
     "podium_integration": "Shenzhen Bay Super Headquarters Base multi-tower podium"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "E",
+    "canonical_archetype_label": "Archetype E — Linear Tapered Exoskeleton / Braced Tube",
     "plan_archetype": "Stepped / Tapered Rectangular",
     "primary_aero_tactic": "Load-Responsive Braced Exoskeleton + Setbacks",
     "corner_treatment": "Chamfered",
@@ -38,9 +43,12 @@
     "wind_notes": "Morphing brace angles optimize stiffness-to-weight ratio from base to crown"
   },
   "structural_system": {
+    "canonical_typology_group": "T7",
+    "canonical_typology_label": "T7 — Braced Tube / Exoskeleton Diagrid / Steel Framed Tube",
     "typology_family": "Load-Responsive Exoskeleton + Patented Ductile Steel Links",
     "lateral_system": "Morphing external braced exoskeleton + SOM-patented replaceable ductile steel seismic links + core",
     "structural_material": "Unspecified (Proposed/UC/On Hold)",
+    "canonical_material": "Unspecified",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {

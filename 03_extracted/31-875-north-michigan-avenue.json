@@ -15,6 +15,9 @@
   "num_elevators": 50,
   "top_elevator_speed_ms": 9.2,
   "structural_material": "All-Steel",
+  "canonical_material": "All-Steel",
+  "canonical_archetype": "E",
+  "canonical_typology_group": "T7",
   "functions": "Residential / Office",
   "completion_year": 1969,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/875-north-michigan-avenue/345",
@@ -29,6 +32,8 @@
     "podium_integration": "Sunken Michigan Avenue plaza + commercial base"
   },
   "massing_aerodynamics": {
+    "canonical_archetype": "E",
+    "canonical_archetype_label": "Archetype E — Linear Tapered Exoskeleton / Braced Tube",
     "plan_archetype": "Tapered Rectangle",
     "primary_aero_tactic": "Continuous Linear Taper (6.1-deg slope)",
     "corner_treatment": "Sharp Orthogonal Tapered",
@@ -38,9 +43,12 @@
     "wind_notes": "Tapered trussed-tube achieves ~29.7 psf steel efficiency (historic benchmark)"
   },
   "structural_system": {
+    "canonical_typology_group": "T7",
+    "canonical_typology_label": "T7 — Braced Tube / Exoskeleton Diagrid / Steel Framed Tube",
     "typology_family": "Braced / Trussed Steel Tube (Exoskeleton)",
     "lateral_system": "5-tier exterior steel X-braced tube carrying both gravity & lateral wind loads (no interior core walls needed for lateral)",
     "structural_material": "All-Steel",
+    "canonical_material": "All-Steel",
     "ctbuh_structural_details": {}
   },
   "core_floorplate_vertical": {
