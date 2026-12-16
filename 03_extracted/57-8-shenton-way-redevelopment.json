@@ -19,7 +19,9 @@
   "completion_year": 2028,
   "ctbuh_url": "https://www.skyscrapercenter.com/building/8-shenton-way-redevelopment/44843",
   "source_note": "299.7m CTBUH / 305m SOM",
-  "data_quality_flags": [],
+  "data_quality_flags": [
+    "Borderline supertall height (299.7 m CTBUH; 299.7m CTBUH / 305m SOM)"
+  ],
   "data_provenance": {
     "quantitative_specs": "CTBUH Skyscraper Center",
     "engineering_dna": "Documented (SOM/CTBUH/Literature)",

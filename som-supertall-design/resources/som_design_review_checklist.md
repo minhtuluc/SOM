@@ -28,7 +28,7 @@ Score any supertall ($\ge 300\text{ m}$) architectural concept, engineering prop
 17. **[ ] Core-to-Floor Efficiency:** Core occupies $\approx 19\text{–}25\%$ of typical floor area, yielding $68\text{–}76\%$ net-to-gross efficiency; core shrinks upward as low-rise elevator banks drop off.
 18. **[ ] Floor-to-Floor Accuracy:** Uses realistic programmatic heights ($4.1\text{–}4.5\text{ m}$ office; $3.5\text{–}3.9\text{ m}$ hotel; $3.2\text{–}3.5\text{ m}$ residential).
 19. **[ ] Mechanical / Outrigger Co-Location:** Double-height MEP/refuge bands occur every $15\text{–}25$ floors and house outrigger/belt trusses cleanly (unless using SOM Ladder-Core).
-20. **[ ] Vertical Transportation Scaling:** Elevator count aligns with $\sim 4\text{–}7$ elevators per 10 floors (median 5.2) / $\sim 4,750\text{ m}^2$ GFA per lift, with sky lobbies above $\sim 350\text{–}400\text{ m}$.
+20. **[ ] Vertical Transportation Scaling:** Elevator count aligns with $\sim 4\text{–}7$ elevators per 10 floors (median 5.38) / $\sim 4,696\text{ m}^2$ GFA per lift, with sky lobbies above $\sim 350\text{–}400\text{ m}$.
 
 ## Section E: Facade Tectonics, Carbon & 3D Geometry (5 Points)
 21. **[ ] `[GATE]` Bay-to-Mullion Integer Sync:** Curtain wall module ($1.50\text{ m}$ or $1.524\text{ m}$) divides the structural bay grid ($4.5\text{–}9.14\text{ m}$) evenly.

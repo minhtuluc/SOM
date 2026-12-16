@@ -2,7 +2,7 @@ import csv
 import json
 import os
 
-BASE_DIR = r"c:\Users\tumin\Downloads\SOM"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENRICHED_JSON = os.path.join(BASE_DIR, "01_registry", "som_supertalls_enriched.json")
 OUT_DIR = os.path.join(BASE_DIR, "03_extracted")
 SKILL_RES = os.path.join(BASE_DIR, "som-supertall-design", "resources")
@@ -218,7 +218,7 @@ BUILDING_DNA = {
         "facade_expression": "Transparent low-E glazing on N/E/W vs solid Jura limestone-clad south structural shield",
         "urban_podium": "24m column-free concrete lamella atrium lobby + luxury retail podium",
         "sustainability": "Solid stone south wall eliminates direct desert solar heat gain",
-        "slenderness_hb": 7.6, "taper_ratio": 0.62, "setbacks": 0, "twist_deg": 130.0, "mullion_m": 1.5, "bay_m": 8.5, "core_ratio": 0.23, "lease_span_m": 12.5,
+        "slenderness_hb": 7.6, "taper_ratio": 0.62, "setbacks": 0, "twist_deg": 130.0, "mullion_m": 1.5, "bay_m": 9.0, "core_ratio": 0.23, "lease_span_m": 12.5,
     },
     "17-lct-the-sharp-landmark-tower": {
         "typology_family": "Stepped Core-in-Core + Outrigger & Belt Walls",
@@ -231,7 +231,7 @@ BUILDING_DNA = {
         "facade_expression": "Continuous curved wave-unitized glass panels resisting marine wind suction",
         "urban_podium": "Haeundae beachfront podium connecting 3 towers",
         "sustainability": "Marine-grade durable curtain wall & energy recovery",
-        "slenderness_hb": 8.0, "taper_ratio": 0.55, "setbacks": 4, "twist_deg": 0.0, "mullion_m": 1.5, "bay_m": 8.5, "core_ratio": 0.24, "lease_span_m": 11.5,
+        "slenderness_hb": 8.0, "taper_ratio": 0.55, "setbacks": 4, "twist_deg": 0.0, "mullion_m": 1.5, "bay_m": 7.5, "core_ratio": 0.24, "lease_span_m": 11.5,
     },
     "18-ningbo-center-tower-1": {
         "typology_family": "Hybrid RC Core + Perimeter Frame with Base Diagonal Columns",
@@ -270,7 +270,7 @@ BUILDING_DNA = {
         "facade_expression": "Clean taut curtain wall revealing 8 perimeter megacolumns and deep office bays",
         "urban_podium": "Elevated pedestrian park bridge linking two urban parks",
         "sustainability": "Elimination of bulky outrigger trusses saves material & maximizes leasable space",
-        "slenderness_hb": 9.5, "taper_ratio": 0.85, "setbacks": 1, "twist_deg": 0.0, "mullion_m": 1.5, "bay_m": 9.5, "core_ratio": 0.22, "lease_span_m": 14.2,
+        "slenderness_hb": 9.5, "taper_ratio": 0.85, "setbacks": 1, "twist_deg": 0.0, "mullion_m": 1.5, "bay_m": 9.0, "core_ratio": 0.22, "lease_span_m": 14.2,
     },
     "23-guiyang-world-trade-center-landmark-tower": {
         "typology_family": "Tapered Diagonal Braced Tube / Stepped Superframe",
@@ -335,7 +335,7 @@ BUILDING_DNA = {
         "facade_expression": "Randomly faceted unitized curtain wall strips with angled daylighting/vent slots",
         "urban_podium": "Crystalline multi-level Moscow-City base podium",
         "sustainability": "Natural ventilation slots integrated into faceted glazing",
-        "slenderness_hb": 8.0, "taper_ratio": 0.72, "setbacks": 4, "twist_deg": 0.0, "mullion_m": 1.5, "bay_m": 8.5, "core_ratio": 0.23, "lease_span_m": 10.5,
+        "slenderness_hb": 8.0, "taper_ratio": 0.72, "setbacks": 4, "twist_deg": 0.0, "mullion_m": 1.5, "bay_m": 7.5, "core_ratio": 0.23, "lease_span_m": 10.5,
     },
     "31-875-north-michigan-avenue": {
         "typology_family": "Braced / Trussed Steel Tube (Exoskeleton)",
@@ -465,7 +465,7 @@ BUILDING_DNA = {
         "facade_expression": "Staggered titanium-colored perforated metal sunshade panels over deep column reveals",
         "urban_podium": "Dubai Marina waterfront retail podium",
         "sustainability": "Deep recessed facade screen blocks harsh desert glare",
-        "slenderness_hb": 6.8, "taper_ratio": 1.0, "setbacks": 0, "twist_deg": 90.0, "mullion_m": 1.5, "bay_m": 8.0, "core_ratio": 0.21, "lease_span_m": 10.5,
+        "slenderness_hb": 6.8, "taper_ratio": 1.0, "setbacks": 0, "twist_deg": 90.0, "mullion_m": 1.5, "bay_m": 7.5, "core_ratio": 0.21, "lease_span_m": 10.5,
     },
     "48-35-hudson-yards": {
         "typology_family": "High-Strength RC Core + Perimeter Buttress Walls",
@@ -478,7 +478,7 @@ BUILDING_DNA = {
         "facade_expression": "Bavarian Jura limestone vertical fins + high-performance IGUs",
         "urban_podium": "Decked over active Hudson Rail Yards",
         "sustainability": "LEED Gold; microgrid CHP integration",
-        "slenderness_hb": 7.5, "taper_ratio": 0.65, "setbacks": 4, "twist_deg": 0.0, "mullion_m": 1.52, "bay_m": 8.5, "core_ratio": 0.22, "lease_span_m": 10.5,
+        "slenderness_hb": 7.5, "taper_ratio": 0.65, "setbacks": 4, "twist_deg": 0.0, "mullion_m": 1.524, "bay_m": 7.62, "core_ratio": 0.22, "lease_span_m": 10.5,
     },
     "49-greenland-hangzhou-century-center-south-tower": {
         "typology_family": "8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge",
@@ -627,13 +627,22 @@ def infer_dna(rec: dict) -> dict:
                 "facade_expression": "Wave-unitized glass curtain wall",
                 "urban_podium": "Haeundae beachfront podium",
                 "sustainability": "High-performance coastal glazing",
-                "slenderness_hb": 7.6, "taper_ratio": 0.72, "setbacks": 2, "twist_deg": 0.0, "mullion_m": 1.5, "bay_m": 8.5, "core_ratio": 0.22, "lease_span_m": 10.5,
+                "slenderness_hb": 7.6, "taper_ratio": 0.72, "setbacks": 2, "twist_deg": 0.0, "mullion_m": 1.5, "bay_m": 7.5, "core_ratio": 0.22, "lease_span_m": 10.5,
             }
             is_curated = True
         else:
+            if mat == "All-Steel":
+                inferred_typ = "All-Steel Perimeter Frame / Braced Tube + Outriggers" if h >= 350 else "All-Steel Perimeter Framed Tube"
+                inferred_lat = f"All-steel lateral frame / braced core + outriggers ({mat})"
+            elif mat == "All-Concrete":
+                inferred_typ = "All-Concrete Core + Outrigger & Belt Walls" if h >= 350 else "High-Strength RC Core + Perimeter Frame"
+                inferred_lat = f"High-strength RC shear-wall core + outrigger/belt walls ({mat})"
+            else:
+                inferred_typ = "Composite Core + Outriggers + Perimeter Megaframe" if h >= 350 else "Composite Core + Perimeter Frame"
+                inferred_lat = f"RC/Composite core + outrigger trusses + perimeter frame ({mat})"
             cur = {
-                "typology_family": "Composite Core + Outriggers + Perimeter Megaframe" if h >= 350 else "Composite Core + Perimeter Frame",
-                "lateral_system": f"RC/Composite core + outrigger trusses + perimeter frame ({mat})",
+                "typology_family": inferred_typ,
+                "lateral_system": inferred_lat,
                 "plan_archetype": "Chamfered / Tapered Rectangle",
                 "primary_aero_tactic": "Tapering + Corner Chamfers",
                 "corner_treatment": "Chamfered",
@@ -654,6 +663,8 @@ def infer_dna(rec: dict) -> dict:
     gfa = rec.get("tower_gfa_m2")
     fl_raw = rec.get("floors_above")
     el = rec.get("num_elevators")
+    if h < 300.0:
+        flags.append(f"Borderline supertall height ({h} m CTBUH; {rec.get('source_note') or 'rounded 300 m class'})")
     if gfa and fl_raw and (gfa / fl_raw) < 700:
         flags.append("CTBUH tower_gfa_m2 outlier (<700 m2/floor; excluded from empirical floor-plate benchmarks)")
     if el and fl_raw and (el / (fl_raw / 10.0)) < 1.5:

@@ -6,9 +6,10 @@ import re
 import subprocess
 import sys
 
-BASE_DIR = r"c:\Users\tumin\Downloads\SOM"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILL_DIR = os.path.join(BASE_DIR, "som-supertall-design")
 SKILL_MD = os.path.join(SKILL_DIR, "SKILL.md")
+CHECKLIST_PATH = os.path.join(SKILL_DIR, "resources", "som_design_review_checklist.md")
 CSV_PATH = os.path.join(SKILL_DIR, "resources", "som_supertalls_dataset.csv")
 JSON_PATH = os.path.join(SKILL_DIR, "resources", "som_supertalls_dataset.json")
 CATALOG_PATH = os.path.join(SKILL_DIR, "references", "07-building-catalog-57.md")
@@ -24,6 +25,20 @@ def run_eval(args: list) -> subprocess.CompletedProcess:
 
 def main():
     errors = []
+
+    # 0. Portability check: zero hardcoded user paths in Python scripts
+    hardcoded = []
+    for root_dir, dirs, files in os.walk(BASE_DIR):
+        dirs[:] = [d for d in dirs if d not in (".git", "__pycache__")]
+        for fn in files:
+            if fn.endswith(".py"):
+                fp = os.path.join(root_dir, fn)
+                txt = open(fp, encoding="utf-8").read()
+                if re.search(r"[cC]:\\Users\\|[cC]:/Users/", txt):
+                    hardcoded.append(os.path.relpath(fp, BASE_DIR))
+    print(f"[CHECK 0] Hardcoded user paths in .py scripts: {len(hardcoded)}")
+    if hardcoded:
+        errors.append(f"Hardcoded user paths found in: {hardcoded}")
 
     # 1. CSV check + CTBUH material integrity
     with open(CSV_PATH, encoding="utf-8") as f:
@@ -59,9 +74,19 @@ def main():
         p = by_id[tid]
         if p["data_provenance"]["engineering_dna"] != "Documented (SOM/CTBUH/Literature)" or p["massing_aerodynamics"]["helical_twist_deg"] != 45.0:
             errors.append(f"Curated twin #{tid} fell back or lost 45-deg twist: {p['data_provenance']} | twist={p['massing_aerodynamics']['helical_twist_deg']}")
-    for tid in (13, 47):
+    for tid in (13, 47, 57):
         if not by_id[tid].get("data_quality_flags"):
-            errors.append(f"Expected non-empty data_quality_flags on outlier tower #{tid} ({by_id[tid]['name']})")
+            errors.append(f"Expected non-empty data_quality_flags on flagged tower #{tid} ({by_id[tid]['name']})")
+    if "All-Steel" not in by_id[25]["structural_system"]["typology_family"]:
+        errors.append(f"Tower #25 (All-Steel) has mismatched typology: {by_id[25]['structural_system']['typology_family']}")
+    bad_sync = []
+    for p in ds_json:
+        b = p["parametric_3d_geometry"]["structural_bay_grid_m"]
+        m = p["parametric_3d_geometry"]["mullion_pitch_m"]
+        if abs((b / m) - round(b / m)) > 0.03:
+            bad_sync.append((p["id"], p["name"], b, m))
+    if bad_sync:
+        errors.append(f"Gate #21 bay-to-mullion integer sync failed on dataset profiles: {bad_sync}")
 
     # 3. SKILL.md YAML frontmatter, line count, and relative links
     skill_txt = open(SKILL_MD, encoding="utf-8").read()
@@ -87,6 +112,12 @@ def main():
     print(f"[CHECK 5] Catalog missing slugs: {len(missing_cat)}")
     if missing_cat:
         errors.append(f"Missing slugs in catalog: {missing_cat}")
+    if "None m/s" in cat_txt:
+        errors.append("07-building-catalog-57.md contains literal 'None m/s'")
+
+    chk_txt = open(CHECKLIST_PATH, encoding="utf-8").read()
+    if "5.38" not in chk_txt or "4,696" not in chk_txt:
+        errors.append("som_design_review_checklist.md elevator medians out of sync with quantitative_analysis.md (expected 5.38 & 4,696)")
 
     core_ref_txt = open(CORE_REF_PATH, encoding="utf-8").read()
     if "481 m²" in core_ref_txt or "481 m2" in core_ref_txt:
@@ -101,9 +132,11 @@ def main():
     if "02_raw_sources/" in bib_txt:
         errors.append("08-bibliography-provenance.md contains out-of-skill path '02_raw_sources/'")
     bib_low = bib_txt.lower()
-    for bad in ("additive manufacturing", "toponymic", "jakarta", "wood fabrication", "first-year studio"):
+    for bad in ("additive manufacturing", "toponymic", "jakarta", "wood fabrication", "first-year studio", "tom cruise", "hollywood", "simondon"):
         if bad in bib_low:
             errors.append(f"08-bibliography-provenance.md contains excluded noise term: '{bad}'")
+    if "tianjin ctf" not in bib_low:
+        errors.append("08-bibliography-provenance.md missing Tianjin CTF Finance Centre engineering reference")
 
     # 6. CLI evaluator baseline + regression + edge-case tests
     scenarios = [
@@ -184,6 +217,22 @@ def main():
     else:
         print(f"[CHECK 8.6b] --filter All-Steel matched {len(json.loads(p_fl.stdout))} tower(s)")
 
+    # Regression 8.7: coastal-typhoon, existing-foundation & extreme H/B warnings
+    p_ct = run_eval(["--height", "300", "--width", "45", "--depth", "45", "--program", "office", "--wind-zone", "moderate", "--site-constraint", "coastal-typhoon", "--format", "json"])
+    if p_ct.returncode != 0:
+        errors.append(f"coastal-typhoon regression failed: {p_ct.stderr}")
+    else:
+        d_ct = json.loads(p_ct.stdout)
+        if "EBF" not in d_ct["structural_recommendation"]["typology"] and "Exoskeleton" not in d_ct["structural_recommendation"]["typology"]:
+            errors.append(f"coastal-typhoon did not trigger typhoon structural routing: {d_ct['structural_recommendation']['typology']}")
+    p_ef = run_eval(["--height", "305", "--width", "54", "--depth", "54", "--program", "mixed", "--site-constraint", "existing-foundation", "--format", "json"])
+    if p_ef.returncode != 0 or "reused existing substructure" not in json.loads(p_ef.stdout)["structural_recommendation"]["material"].lower():
+        errors.append("existing-foundation did not surface substructure reuse in structural_recommendation")
+    p_ex = run_eval(["--height", "400", "--width", "25", "--depth", "75", "--program", "office", "--format", "json"])
+    if p_ex.returncode != 0 or len(json.loads(p_ex.stdout).get("feasibility_warnings", [])) < 2:
+        errors.append("Extreme slenderness / unaligned footprint failed to emit feasibility_warnings")
+    print("[CHECK 8.7] Site constraint overlays & feasibility_warnings verified.")
+
     # 9. Batch 3 Engineering Depth & Mode B Examples
     ref_checks = [
         ("02-structural-selection-matrix.md", ["Soil–Structure Interaction", "Axial Shortening"]),
@@ -212,7 +261,11 @@ def main():
             errors.append(f"{ex_name} missing locale-safe 'BSDF_PRINCIPLED' lookup")
         if "material.use_nodes = True" in ex_txt or "bpy.ops.mesh." in ex_txt:
             errors.append(f"{ex_name} uses deprecated 'material.use_nodes = True' or 'bpy.ops.mesh.'")
-    print("[CHECK 9.2] Mode B Blender 5.x example templates compiled & API-checked.")
+        if "bridge_vertex_rings" not in ex_txt:
+            errors.append(f"{ex_name} missing watertight soffit ring bridging ('bridge_vertex_rings')")
+        if ex_name == "bpy_archetype_f_helical_twist.py" and ("for sx in (-1.0, 1.0):" not in ex_txt or "for sy in (-1.0, 1.0):" not in ex_txt):
+            errors.append(f"{ex_name} missing symmetric +/-X and +/-Y facade loops")
+    print("[CHECK 9.2] Mode B Blender 5.x example templates compiled, manifold-bridged & API-checked.")
 
     if errors:
         print("\nVERIFICATION FAILED:")

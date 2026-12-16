@@ -5,7 +5,7 @@ import time
 import urllib.parse
 import urllib.request
 
-BASE_DIR = r"c:\Users\tumin\Downloads\SOM"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MASTER_JSON = os.path.join(BASE_DIR, "01_registry", "som_supertalls_master.json")
 OUT_DIR = os.path.join(BASE_DIR, "02_raw_sources", "editorial_tech")
 os.makedirs(OUT_DIR, exist_ok=True)

@@ -8,7 +8,7 @@ import zlib
 from concurrent.futures import ThreadPoolExecutor
 from bs4 import BeautifulSoup
 
-BASE_DIR = r"c:\Users\tumin\Downloads\SOM"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MASTER_JSON = os.path.join(BASE_DIR, "01_registry", "som_supertalls_master.json")
 SPECS_DIR = os.path.join(BASE_DIR, "02_raw_sources", "ctbuh_specs")
 ENRICHED_JSON = os.path.join(BASE_DIR, "01_registry", "som_supertalls_enriched.json")

@@ -2,7 +2,8 @@
 
 Lineage: Cayan Tower (90-deg helical twist) / Jiangxi Nanchang Greenland Central Plaza (45-deg morph).
 Follows blender-core (Data API + bmesh, locale-safe BSDF_PRINCIPLED lookup, zero bpy.ops.mesh)
-and 06-parametric-3d-rules.md (untwisted cylindrical RC core + rotating slabs + zero Z-fighting).
+and 06-parametric-3d-rules.md (untwisted cylindrical RC core, rotating slabs, watertight manifold
+massing, 4-face rotating columns & sunshade fins, helically twisted MEP louvers, zero Z-fighting).
 
 Run inside Blender MCP or headless CLI:
     blender -b --factory-startup -P bpy_archetype_f_helical_twist.py -- --params-json eval.json
@@ -15,7 +16,6 @@ import sys
 
 import bmesh
 import bpy
-from mathutils import Vector
 
 
 DEFAULT_PARAMS = {
@@ -35,11 +35,12 @@ DEFAULT_PARAMS = {
 }
 
 
-def normalize_params(raw: dict | None) -> dict:
+def normalize_params(raw: dict | None) -> tuple[dict, bool]:
     """Accept either flat parameters or raw JSON output from som_prelim_evaluator.py."""
     p = dict(DEFAULT_PARAMS)
+    twist_fallback_applied = False
     if not raw:
-        return p
+        return p, twist_fallback_applied
     if "inputs" in raw and "parametric_3d_bounds" in raw:
         inp = raw["inputs"]
         geo = raw["geometry_and_ratios"]
@@ -47,12 +48,18 @@ def normalize_params(raw: dict | None) -> dict:
         cv = raw["core_and_vertical_transit"]
         bw, bd = p3["base_footprint_m"]
         tw, _ = p3["top_footprint_m"]
+        rec_twist = p3.get("recommended_twist_deg")
+        if rec_twist is None or float(rec_twist) <= 0.0:
+            twist_val = 90.0
+            twist_fallback_applied = True
+        else:
+            twist_val = float(rec_twist)
         p.update({
             "height_m": float(inp["height_m"]),
             "base_w": float(bw),
             "base_d": float(bd),
             "taper": round(float(tw) / float(bw), 4),
-            "twist_deg": float(p3.get("recommended_twist_deg") or 90.0),
+            "twist_deg": twist_val,
             "f2f": float(geo["typical_floor_to_floor_m"]),
             "podium_h": float(geo["podium_height_m"]),
             "occ_h": float(geo["occupied_height_m"]),
@@ -64,7 +71,7 @@ def normalize_params(raw: dict | None) -> dict:
         })
     else:
         p.update(raw)
-    return p
+    return p, twist_fallback_applied
 
 
 def get_or_create_collection(name: str, parent=None):
@@ -125,13 +132,17 @@ def rounded_rect_pts(hw: float, hd: float, radius: float, seg_per_corner: int = 
     return pts
 
 
+def bridge_vertex_rings(bm: bmesh.types.BMesh, ring_a: list, ring_b: list):
+    n = len(ring_a)
+    for i in range(n):
+        j = (i + 1) % n
+        bm.faces.new((ring_a[i], ring_a[j], ring_b[j], ring_b[i]))
+
+
 def add_loft_rings(bm: bmesh.types.BMesh, r_bot: list, z_bot: float, r_top: list, z_top: float, cap_bot: bool = False, cap_top: bool = False):
     v_bot = [bm.verts.new((x, y, z_bot)) for x, y in r_bot]
     v_top = [bm.verts.new((x, y, z_top)) for x, y in r_top]
-    n = len(r_bot)
-    for i in range(n):
-        j = (i + 1) % n
-        bm.faces.new((v_bot[i], v_bot[j], v_top[j], v_top[i]))
+    bridge_vertex_rings(bm, v_bot, v_top)
     if cap_bot:
         bm.faces.new(list(reversed(v_bot)))
     if cap_top:
@@ -143,21 +154,22 @@ def add_cylinder(bm: bmesh.types.BMesh, radius: float, z0: float, z1: float, seg
     add_loft_rings(bm, r0, z0, r0, z1, cap_bot=True, cap_top=True)
 
 
-def add_oriented_box(bm: bmesh.types.BMesh, center: Vector, size: Vector, yaw_rad: float):
-    sx, sy, sz = size.x * 0.5, size.y * 0.5, size.z * 0.5
-    c_a, s_a = math.cos(yaw_rad), math.sin(yaw_rad)
-    local_corners = [
-        (-sx, -sy, -sz), (sx, -sy, -sz), (sx, sy, -sz), (-sx, sy, -sz),
-        (-sx, -sy, sz), (sx, -sy, sz), (sx, sy, sz), (-sx, sy, sz),
-    ]
-    v = []
-    for lx, ly, lz in local_corners:
-        wx = center.x + lx * c_a - ly * s_a
-        wy = center.y + lx * s_a + ly * c_a
-        wz = center.z + lz
-        v.append(bm.verts.new((wx, wy, wz)))
-    for f in [(0, 3, 2, 1), (4, 5, 6, 7), (0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7)]:
-        bm.faces.new([v[k] for k in f])
+def add_helical_prism(
+    bm: bmesh.types.BMesh,
+    lx0: float, ly0: float, z0: float, a0: float, sx0: float, sy0: float,
+    lx1: float, ly1: float, z1: float, a1: float, sx1: float, sy1: float,
+):
+    """Loft a closed manifold rectangular element from local frame (z0, a0) to (z1, a1)."""
+    def _ring(lx, ly, ang, sx, sy):
+        ca, sa = math.cos(ang), math.sin(ang)
+        hx, hy = sx * 0.5, sy * 0.5
+        out = []
+        for dx, dy in ((-hx, -hy), (hx, -hy), (hx, hy), (-hx, hy)):
+            px, py = lx + dx, ly + dy
+            out.append((px * ca - py * sa, px * sa + py * ca))
+        return out
+
+    add_loft_rings(bm, _ring(lx0, ly0, a0, sx0, sy0), z0, _ring(lx1, ly1, a1, sx1, sy1), z1, cap_bot=True, cap_top=True)
 
 
 def state_at_z(z: float, p: dict) -> tuple[float, float, float, float]:
@@ -173,7 +185,7 @@ def state_at_z(z: float, p: dict) -> tuple[float, float, float, float]:
 
 def build_tower(params: dict | None = None) -> dict:
     """Build SOM Archetype F helical tower across 4 clean collections and return geometry stats."""
-    p = normalize_params(params)
+    p, twist_fallback_applied = normalize_params(params)
     root = get_or_create_collection("SOM_ArchetypeF_Helical")
     c_mass = get_or_create_collection("01_Massing_Volumes", root)
     c_core = get_or_create_collection("02_Core_And_Slabs", root)
@@ -189,8 +201,10 @@ def build_tower(params: dict | None = None) -> dict:
     mech_set = set(p["mech_floors"])
     sky_sorted = sorted(p["sky_lobbies"])
 
-    # 1. 01_Massing_Volumes: Twisting glazed shaft + crown parapet
+    # 1. 01_Massing_Volumes: Watertight manifold twisting glazed shaft with bridged MEP soffits + crown
     bm_mass = bmesh.new()
+    prev_top_verts = None
+    prev_inset = None
     for fl in range(n_floors):
         z0, z1 = fl * p["f2f"], (fl + 1) * p["f2f"]
         inset = 0.45 if (fl + 1) in mech_set else 0.0
@@ -198,18 +212,35 @@ def build_tower(params: dict | None = None) -> dict:
         hw1, hd1, rad1, a1 = state_at_z(z1, p)
         r0 = rounded_rect_pts(hw0 - inset, hd0 - inset, rad0, angle_rad=a0)
         r1 = rounded_rect_pts(hw1 - inset, hd1 - inset, rad1, angle_rad=a1)
-        add_loft_rings(bm_mass, r0, z0, r1, z1, cap_bot=(fl == 0), cap_top=(fl == n_floors - 1))
 
-    hw_c, hd_c, rad_c, a_c = state_at_z(p["occ_h"], p)
-    r_cb = rounded_rect_pts(hw_c * 0.96, hd_c * 0.96, rad_c, angle_rad=a_c)
-    r_ct = rounded_rect_pts(hw_c * 0.88, hd_c * 0.88, rad_c, angle_rad=a_c + math.radians(3.0))
-    add_loft_rings(bm_mass, r_cb, p["occ_h"], r_ct, p["height_m"], cap_bot=True, cap_top=True)
+        if prev_top_verts is None:
+            v_bot = [bm_mass.verts.new((x, y, z0)) for x, y in r0]
+            bm_mass.faces.new(list(reversed(v_bot)))
+        elif abs(inset - prev_inset) > 1e-6:
+            v_bot = [bm_mass.verts.new((x, y, z0)) for x, y in r0]
+            bridge_vertex_rings(bm_mass, prev_top_verts, v_bot)
+        else:
+            v_bot = prev_top_verts
+
+        v_top = [bm_mass.verts.new((x, y, z1)) for x, y in r1]
+        bridge_vertex_rings(bm_mass, v_bot, v_top)
+        prev_top_verts = v_top
+        prev_inset = inset
+
+    shaft_top_z = n_floors * p["f2f"]
+    crown_top_z = max(p["height_m"], shaft_top_z + 4.0)
+    hw_c, hd_c, rad_c, a_c = state_at_z(shaft_top_z, p)
+    v_cb = [bm_mass.verts.new((x, y, shaft_top_z)) for x, y in rounded_rect_pts(hw_c * 0.96, hd_c * 0.96, rad_c, angle_rad=a_c)]
+    v_ct = [bm_mass.verts.new((x, y, crown_top_z)) for x, y in rounded_rect_pts(hw_c * 0.88, hd_c * 0.88, rad_c, angle_rad=a_c + math.radians(3.0))]
+    bridge_vertex_rings(bm_mass, prev_top_verts, v_cb)
+    bridge_vertex_rings(bm_mass, v_cb, v_ct)
+    bm_mass.faces.new(v_ct)
     obj_mass = create_mesh_object("SOM_F_Helical_CurtainWall", bm_mass, c_mass, mat_glass)
 
     # 2. 02_Core_And_Slabs: Untwisted cylindrical RC core (with drop-off) + rotating floor slabs inset 0.15 m
     bm_core = bmesh.new()
     core_rad_base = math.sqrt((p["base_w"] * p["base_d"] * p["core_ratio"]) / math.pi)
-    zone_bounds = [0.0] + [min(p["occ_h"] - 10.0, s * p["f2f"]) for s in sky_sorted] + [p["occ_h"] + 4.0]
+    zone_bounds = [0.0] + [min(shaft_top_z - 10.0, s * p["f2f"]) for s in sky_sorted] + [shaft_top_z + 4.0]
     for zi in range(len(zone_bounds) - 1):
         zb, zt = zone_bounds[zi], zone_bounds[zi + 1]
         if zt <= zb:
@@ -226,56 +257,93 @@ def build_tower(params: dict | None = None) -> dict:
         add_loft_rings(bm_core, rb, zt - slab_t, rt, zt, cap_bot=True, cap_top=True)
     obj_core = create_mesh_object("SOM_F_UntwistedCore_And_Slabs", bm_core, c_core, mat_slab)
 
-    # 3. 03_Primary_Structure: Helically stepping perimeter RC columns landing cleanly from Z=0
+    # 3. 03_Primary_Structure: Helically continuous perimeter RC columns on ALL 4 faces (+/-Y and +/-X)
     bm_str = bmesh.new()
-    n_bays = max(3, round(p["base_w"] / p["bay_m"]))
-    fracs = [-0.42 + 0.84 * (i / (n_bays - 1)) for i in range(n_bays)]
+    hw_b, hd_b, rad_b, _ = state_at_z(0.0, p)
+    n_bays_x = max(2, round(2.0 * max(0.5, hw_b - rad_b - 0.55) / p["bay_m"]))
+    n_bays_y = max(2, round(2.0 * max(0.5, hd_b - rad_b - 0.55) / p["bay_m"]))
+    fracs_x = [-1.0 + 2.0 * (i / n_bays_x) for i in range(n_bays_x + 1)]
+    fracs_y = [-1.0 + 2.0 * (i / n_bays_y) for i in range(n_bays_y + 1)]
+
     for fl in range(n_floors):
         z0, z1 = fl * p["f2f"], (fl + 1) * p["f2f"]
-        zc = (z0 + z1) * 0.5
-        hw, hd, _, ang = state_at_z(zc, p)
-        ca, sa = math.cos(ang), math.sin(ang)
-        col_sz = 0.90 * max(0.60, 1.0 - 0.35 * (zc / p["occ_h"]))
-        for fr in fracs:
+        hw0, hd0, rad0, a0 = state_at_z(z0, p)
+        hw1, hd1, rad1, a1 = state_at_z(z1, p)
+        cs0 = 0.90 * max(0.60, 1.0 - 0.35 * (z0 / shaft_top_z))
+        cs1 = 0.90 * max(0.60, 1.0 - 0.35 * (z1 / shaft_top_z))
+        ux0, ux1 = max(0.5, hw0 - rad0 - cs0 * 0.55), max(0.5, hw1 - rad1 - cs1 * 0.55)
+        uy0, uy1 = max(0.5, hd0 - rad0 - cs0 * 0.55), max(0.5, hd1 - rad1 - cs1 * 0.55)
+
+        for fr in fracs_x:
             for sy in (-1.0, 1.0):
-                lx, ly = fr * hw, sy * (hd - col_sz * 0.45)
-                wx, wy = lx * ca - ly * sa, lx * sa + ly * ca
-                add_oriented_box(bm_str, Vector((wx, wy, zc)), Vector((col_sz, col_sz, p["f2f"])), ang)
+                add_helical_prism(
+                    bm_str,
+                    fr * ux0, sy * (hd0 - cs0 * 0.45), z0, a0, cs0, cs0,
+                    fr * ux1, sy * (hd1 - cs1 * 0.45), z1, a1, cs1, cs1,
+                )
+        for fr in fracs_y:
+            for sx in (-1.0, 1.0):
+                add_helical_prism(
+                    bm_str,
+                    sx * (hw0 - cs0 * 0.45), fr * uy0, z0, a0, cs0, cs0,
+                    sx * (hw1 - cs1 * 0.45), fr * uy1, z1, a1, cs1, cs1,
+                )
     obj_str = create_mesh_object("SOM_F_Rotating_Perimeter_Cols", bm_str, c_str, mat_slab)
 
-    # 4. 04_Facade_Tectonics: Rotating vertical titanium sunshade fins (proud +0.08 m) + recessed mech louvers
+    # 4. 04_Facade_Tectonics: Rotating titanium sunshade fins on ALL 4 faces (+/-Y and +/-X) + twisted MEP louvers
     bm_fin = bmesh.new()
     bm_louv = bmesh.new()
     for fl in range(n_floors):
         z0, z1 = fl * p["f2f"], (fl + 1) * p["f2f"]
-        zc = (z0 + z1) * 0.5
-        hw, hd, rad, ang = state_at_z(zc, p)
+        hw0, hd0, rad0, a0 = state_at_z(z0, p)
+        hw1, hd1, rad1, a1 = state_at_z(z1, p)
         if (fl + 1) in mech_set:
-            rb = rounded_rect_pts(hw - 0.32, hd - 0.32, rad, angle_rad=ang)
-            rt = rounded_rect_pts(hw - 0.32, hd - 0.32, rad, angle_rad=ang)
-            add_loft_rings(bm_louv, rb, z0 + 0.04, rt, z1 - 0.04)
+            hw_lb, hd_lb, rad_lb, a_lb = state_at_z(z0 + 0.04, p)
+            hw_lt, hd_lt, rad_lt, a_lt = state_at_z(z1 - 0.04, p)
+            rb = rounded_rect_pts(hw_lb - 0.32, hd_lb - 0.32, rad_lb, angle_rad=a_lb)
+            rt = rounded_rect_pts(hw_lt - 0.32, hd_lt - 0.32, rad_lt, angle_rad=a_lt)
+            add_loft_rings(bm_louv, rb, z0 + 0.04, rt, z1 - 0.04, cap_bot=True, cap_top=True)
             continue
-        ca, sa = math.cos(ang), math.sin(ang)
-        span_x = max(1.0, 2.0 * (hw - rad))
-        n_m = max(2, round(span_x / p["mullion_m"]))
-        for k in range(n_m + 1):
-            lx = -(hw - rad) + k * (span_x / n_m)
+
+        span_x0, span_x1 = max(1.0, 2.0 * (hw0 - rad0)), max(1.0, 2.0 * (hw1 - rad1))
+        n_mx = max(2, round(span_x0 / p["mullion_m"]))
+        for k in range(n_mx + 1):
+            t = k / n_mx
+            lx0 = -(hw0 - rad0) + t * span_x0
+            lx1 = -(hw1 - rad1) + t * span_x1
             for sy in (-1.0, 1.0):
-                ly = sy * (hd + 0.12)
-                wx, wy = lx * ca - ly * sa, lx * sa + ly * ca
-                add_oriented_box(bm_fin, Vector((wx, wy, zc)), Vector((0.08, 0.24, p["f2f"])), ang)
+                add_helical_prism(
+                    bm_fin,
+                    lx0, sy * (hd0 + 0.12), z0, a0, 0.08, 0.24,
+                    lx1, sy * (hd1 + 0.12), z1, a1, 0.08, 0.24,
+                )
+
+        span_y0, span_y1 = max(1.0, 2.0 * (hd0 - rad0)), max(1.0, 2.0 * (hd1 - rad1))
+        n_my = max(2, round(span_y0 / p["mullion_m"]))
+        for k in range(n_my + 1):
+            t = k / n_my
+            ly0 = -(hd0 - rad0) + t * span_y0
+            ly1 = -(hd1 - rad1) + t * span_y1
+            for sx in (-1.0, 1.0):
+                add_helical_prism(
+                    bm_fin,
+                    sx * (hw0 + 0.12), ly0, z0, a0, 0.24, 0.08,
+                    sx * (hw1 + 0.12), ly1, z1, a1, 0.24, 0.08,
+                )
 
     obj_fin = create_mesh_object("SOM_F_Sunshade_Fins", bm_fin, c_fac, mat_shade)
     obj_louv = create_mesh_object("SOM_F_Mech_Louver_Bands", bm_louv, c_fac, mat_louver)
 
     created = [obj_mass, obj_core, obj_str, obj_fin, obj_louv]
+    total_tris = sum(max(0, len(poly.vertices) - 2) for o in created for poly in o.data.polygons)
     return {
         "archetype": "Archetype F — Helical Twisting Tower",
         "objects": [o.name for o in created],
-        "total_tris": sum(len(o.data.polygons) * 2 for o in created),
+        "total_tris": total_tris,
         "dimensions_m": [round(float(v), 2) for v in obj_mass.dimensions],
         "floors_modeled": n_floors,
         "twist_deg": p["twist_deg"],
+        "twist_fallback_applied": twist_fallback_applied,
     }
 
 
@@ -286,7 +354,7 @@ def main():
     args = parser.parse_args(argv)
     raw = None
     if args.params_json:
-        with open(args.params_json, "r", encoding="utf-8") as f:
+        with open(args.params_json, "r", encoding="utf-8-sig") as f:
             raw = json.load(f)
     stats = build_tower(raw)
     print("@@JSON@@" + json.dumps(stats))

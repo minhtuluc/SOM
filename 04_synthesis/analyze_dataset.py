@@ -3,7 +3,7 @@ import os
 import statistics
 from collections import Counter
 
-BASE_DIR = r"c:\Users\tumin\Downloads\SOM"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENRICHED_JSON = os.path.join(BASE_DIR, "01_registry", "som_supertalls_enriched.json")
 PROFILES_JSON = os.path.join(BASE_DIR, "03_extracted", "all_57_profiles.json")
 OUT_MD = os.path.join(BASE_DIR, "04_synthesis", "quantitative_analysis.md")

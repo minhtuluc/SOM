@@ -2,7 +2,7 @@ import json
 import os
 import re
 
-BASE_DIR = r"c:\Users\tumin\Downloads\SOM"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROFILES_JSON = os.path.join(BASE_DIR, "03_extracted", "all_57_profiles.json")
 MONO_DIR = os.path.join(BASE_DIR, "02_raw_sources", "som_monographs")
 PAPERS_JSON = os.path.join(BASE_DIR, "02_raw_sources", "papers_pdf", "papers_index.json")
@@ -30,7 +30,12 @@ def build_catalog(profiles):
     for p in canon:
         slug = p["slug"]
         gfa_str = f"{p['tower_gfa_m2']:,} m²" if p.get("tower_gfa_m2") else "N/A"
-        el_str = f"{p['num_elevators']} (@ up to {p['top_elevator_speed_ms']} m/s)" if p.get("num_elevators") else "N/A"
+        if p.get("num_elevators") and p.get("top_elevator_speed_ms"):
+            el_str = f"{p['num_elevators']} (@ up to {p['top_elevator_speed_ms']} m/s)"
+        elif p.get("num_elevators"):
+            el_str = f"{p['num_elevators']} (top speed N/A)"
+        else:
+            el_str = "N/A"
         lines += [
             f"### {p['id']:02d}. {p['name']} (`{slug}`)",
             f"- **Location & Status:** {p['city']}, {p['country']} | **{p['status']}** ({p.get('completion_year') or 'TBD'})",
@@ -87,7 +92,9 @@ def build_bibliography(profiles):
         "additive manufacturing", "moon", "prayers", "fasting", "urban wind energy",
         "computer vision", "first-year studio", "toponymic commodification",
         "city branding", "wood fabrication", "jakarta", "cultural-theoretical",
-        "filament winding",
+        "filament winding", "tom cruise", "hollywood", "film production",
+        "simondon", "making of the tallest", "project management", "doğal çevre",
+        "catalog of responses to september 11",
     ]
     rel_papers = []
     seen_titles = set()

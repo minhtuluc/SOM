@@ -2,8 +2,9 @@ import glob
 import os
 import re
 
-TEXT_DIR = r"c:\Users\tumin\Downloads\SOM\02_raw_sources\papers_pdf\extracted_text"
-OUT_MD = r"c:\Users\tumin\Downloads\SOM\02_raw_sources\papers_pdf\key_excerpts.md"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TEXT_DIR = os.path.join(BASE_DIR, "02_raw_sources", "papers_pdf", "extracted_text")
+OUT_MD = os.path.join(BASE_DIR, "02_raw_sources", "papers_pdf", "key_excerpts.md")
 
 KEYWORDS = [
     "burj", "willis", "sears", "hancock", "jin mao", "pearl river",

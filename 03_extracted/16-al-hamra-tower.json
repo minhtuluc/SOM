@@ -67,7 +67,7 @@
     "base_width_est_m": 54.3,
     "top_width_est_m": 33.7,
     "podium_height_ratio": 0.08,
-    "structural_bay_grid_m": 8.5,
+    "structural_bay_grid_m": 9.0,
     "mullion_pitch_m": 1.5,
     "estimated_floors_for_3d": 80
   }

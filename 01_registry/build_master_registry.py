@@ -3,7 +3,7 @@ import json
 import os
 import re
 
-BASE_DIR = r"c:\Users\tumin\Downloads\SOM"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRATCH_VERIFIED = os.path.join(BASE_DIR, "01_registry", "som_300m_verified.json")
 
 DIRS = [

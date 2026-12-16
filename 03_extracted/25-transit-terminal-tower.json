@@ -38,8 +38,8 @@
     "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
   },
   "structural_system": {
-    "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
-    "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (All-Steel)",
+    "typology_family": "All-Steel Perimeter Frame / Braced Tube + Outriggers",
+    "lateral_system": "All-steel lateral frame / braced core + outriggers (All-Steel)",
     "structural_material": "All-Steel",
     "ctbuh_structural_details": {}
   },

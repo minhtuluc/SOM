@@ -1190,7 +1190,7 @@
       "base_width_est_m": 54.3,
       "top_width_est_m": 33.7,
       "podium_height_ratio": 0.08,
-      "structural_bay_grid_m": 8.5,
+      "structural_bay_grid_m": 9.0,
       "mullion_pitch_m": 1.5,
       "estimated_floors_for_3d": 80
     }
@@ -1264,7 +1264,7 @@
       "base_width_est_m": 51.5,
       "top_width_est_m": 28.3,
       "podium_height_ratio": 0.08,
-      "structural_bay_grid_m": 8.5,
+      "structural_bay_grid_m": 7.5,
       "mullion_pitch_m": 1.5,
       "estimated_floors_for_3d": 101
     }
@@ -1560,7 +1560,7 @@
       "base_width_est_m": 40.8,
       "top_width_est_m": 34.7,
       "podium_height_ratio": 0.1,
-      "structural_bay_grid_m": 9.5,
+      "structural_bay_grid_m": 9.0,
       "mullion_pitch_m": 1.5,
       "estimated_floors_for_3d": 80
     }
@@ -1827,8 +1827,8 @@
       "wind_notes": "Typology-inferred aerodynamic corner softening & tapering"
     },
     "structural_system": {
-      "typology_family": "Composite Core + Outriggers + Perimeter Megaframe",
-      "lateral_system": "RC/Composite core + outrigger trusses + perimeter frame (All-Steel)",
+      "typology_family": "All-Steel Perimeter Frame / Braced Tube + Outriggers",
+      "lateral_system": "All-steel lateral frame / braced core + outriggers (All-Steel)",
       "structural_material": "All-Steel",
       "ctbuh_structural_details": {}
     },
@@ -2232,7 +2232,7 @@
       "base_width_est_m": 44.3,
       "top_width_est_m": 31.9,
       "podium_height_ratio": 0.1,
-      "structural_bay_grid_m": 8.5,
+      "structural_bay_grid_m": 7.5,
       "mullion_pitch_m": 1.5,
       "estimated_floors_for_3d": 90
     }
@@ -2380,7 +2380,7 @@
       "base_width_est_m": 44.6,
       "top_width_est_m": 32.1,
       "podium_height_ratio": 0.1,
-      "structural_bay_grid_m": 8.5,
+      "structural_bay_grid_m": 7.5,
       "mullion_pitch_m": 1.5,
       "estimated_floors_for_3d": 85
     }
@@ -2602,7 +2602,7 @@
       "base_width_est_m": 43.8,
       "top_width_est_m": 31.5,
       "podium_height_ratio": 0.1,
-      "structural_bay_grid_m": 8.5,
+      "structural_bay_grid_m": 7.5,
       "mullion_pitch_m": 1.5,
       "estimated_floors_for_3d": 85
     }
@@ -3492,7 +3492,7 @@
       "base_width_est_m": 45.1,
       "top_width_est_m": 45.1,
       "podium_height_ratio": 0.1,
-      "structural_bay_grid_m": 8.0,
+      "structural_bay_grid_m": 7.5,
       "mullion_pitch_m": 1.5,
       "estimated_floors_for_3d": 73
     }
@@ -3552,7 +3552,7 @@
     },
     "facade_tectonics": {
       "expression": "Bavarian Jura limestone vertical fins + high-performance IGUs",
-      "curtain_wall_module_m": 1.52
+      "curtain_wall_module_m": 1.524
     },
     "wind_seismic_damping": {
       "damping_strategy": "High-mass RC core + buttress walls"
@@ -3566,8 +3566,8 @@
       "base_width_est_m": 40.6,
       "top_width_est_m": 26.4,
       "podium_height_ratio": 0.1,
-      "structural_bay_grid_m": 8.5,
-      "mullion_pitch_m": 1.52,
+      "structural_bay_grid_m": 7.62,
+      "mullion_pitch_m": 1.524,
       "estimated_floors_for_3d": 72
     }
   },
@@ -4184,7 +4184,9 @@
     "completion_year": 2028,
     "ctbuh_url": "https://www.skyscrapercenter.com/building/8-shenton-way-redevelopment/44843",
     "source_note": "299.7m CTBUH / 305m SOM",
-    "data_quality_flags": [],
+    "data_quality_flags": [
+      "Borderline supertall height (299.7 m CTBUH; 299.7m CTBUH / 305m SOM)"
+    ],
     "data_provenance": {
       "quantitative_specs": "CTBUH Skyscraper Center",
       "engineering_dna": "Documented (SOM/CTBUH/Literature)",

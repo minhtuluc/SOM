@@ -46,21 +46,33 @@ def select_structural_system(
     site_constraint: str = "none",
 ) -> dict:
     """Select primary SOM lateral-force-resisting system and geometric traits."""
+    effective_wind = "typhoon" if site_constraint == "coastal-typhoon" else wind
+
+    def _apply_site_overlays(rec: dict) -> dict:
+        if site_constraint == "existing-foundation":
+            rec["material"] += " (low-carbon SCM concrete + reused existing substructure/piles)"
+            rec["lateral_notes"] += " Cap total gravity & overturning demands to audited existing pile/raft capacity (8 Shenton Way lineage)."
+        elif site_constraint == "coastal-typhoon" and "TSD" not in rec["damping_tier"]:
+            rec["damping_tier"] += " Coastal typhoon exposure: verify marine facade seals & evaluate Tier 3 TSD if residential/hotel."
+        elif site_constraint == "hot-arid":
+            rec["lateral_notes"] += " Pair structural envelope with solid/deep solar shading on high-solar azimuths (Al Hamra / Cayan lineage)."
+        return rec
+
     if height >= 600 or (height >= 500 and slenderness >= 10.0):
-        return {
+        return _apply_site_overlays({
             "typology": "Buttressed Core (Y-Shaped Tri-Wing)",
             "material": "High-strength RC (C60-C80+) transitioning to structural steel spire above ~0.72H",
             "lateral_notes": "Hexagonal central RC core buttressed by three 120-deg wing corridor shear walls + mechanical-level outriggers.",
             "damping_tier": "Tier 1 (Helical stepped setbacks) + Tier 2 (Buttressed core stiffness); auxiliary TMD typically unnecessary.",
             "archetype": "Archetype A — Tri-Wing Stepped Buttressed Core (Burj Khalifa lineage)",
             "uses_discrete_outriggers": True,
-            "plan_fill_factor": 0.40,
+            "plan_fill_factor": 0.32,
             "recommended_twist_deg": 0.0,
-        }
+        })
 
     if site_constraint == "rail-tracks":
         needs_outriggers = slenderness >= 7.5 or height >= 380
-        return {
+        return _apply_site_overlays({
             "typology": "Rail-Spanning / Subterranean-Avoiding Transfer Frame + Core",
             "material": "Composite / Steel V-Lattice or Inward-Sloping Perimeter Columns + High-Strength RC Core",
             "lateral_notes": "Concentrate perimeter gravity & lateral loads onto rail-avoiding touchdown piers, V-lattice, buttress walls, or core-funneling transfers.",
@@ -69,10 +81,10 @@ def select_structural_system(
             "uses_discrete_outriggers": needs_outriggers,
             "plan_fill_factor": 0.85,
             "recommended_twist_deg": 0.0,
-        }
+        })
 
     if slenderness >= 9.0 and program in ("residential", "hotel"):
-        return {
+        return _apply_site_overlays({
             "typology": "High-Strength All-Concrete Core + Outrigger & Belt Walls",
             "material": "High-strength cast-in-place RC (70-110 MPa)",
             "lateral_notes": "Central RC shear core coupled to perimeter columns via concrete outrigger and belt walls at setback/mech tiers.",
@@ -81,10 +93,10 @@ def select_structural_system(
             "uses_discrete_outriggers": True,
             "plan_fill_factor": 0.85,
             "recommended_twist_deg": 0.0,
-        }
+        })
 
     if 320 <= height <= 430 and slenderness >= 8.5 and program in ("office", "mixed"):
-        return {
+        return _apply_site_overlays({
             "typology": "SOM Ladder-Core System (Floor-by-Floor Composite Coupling)",
             "material": "Composite (RC core + 8 CFT/SRC perimeter megacolumns + composite coupling beams)",
             "lateral_notes": "Couples central RC core to 8 perimeter megacolumns on every floor, eliminating obstructive discrete 2-story outrigger floors.",
@@ -93,10 +105,10 @@ def select_structural_system(
             "uses_discrete_outriggers": False,
             "plan_fill_factor": 0.85,
             "recommended_twist_deg": 0.0,
-        }
+        })
 
     if height >= 400 and program == "office" and slenderness <= 7.2 and base_area >= 3600 and seismic != "high":
-        return {
+        return _apply_site_overlays({
             "typology": "Bundled Steel Framed Tube / Multi-Volume Megaframe",
             "material": "Structural Steel Framed Tube or Composite Multi-Volume Megaframe",
             "lateral_notes": "3x3 modular framed tubes (4.57 m column spacing) or linked slender shafts stepping back at major tiers to disrupt vortices.",
@@ -105,11 +117,11 @@ def select_structural_system(
             "uses_discrete_outriggers": False,
             "plan_fill_factor": 0.92,
             "recommended_twist_deg": 0.0,
-        }
+        })
 
     if height >= 400:
         if seismic == "high" and program == "office":
-            return {
+            return _apply_site_overlays({
                 "typology": "Hybrid RC Core + Perimeter Steel Moment Frame (+ Outriggers if H/B > 8.5)",
                 "material": "High-strength RC core (80-96 MPa) + ductile perimeter steel frame",
                 "lateral_notes": "Monolithic RC core resists shear while redundant perimeter steel frame delivers seismic ductility and column-free spans.",
@@ -118,8 +130,8 @@ def select_structural_system(
                 "uses_discrete_outriggers": slenderness > 8.5,
                 "plan_fill_factor": 0.85,
                 "recommended_twist_deg": 45.0,
-            }
-        return {
+            })
+        return _apply_site_overlays({
             "typology": "Composite Core + Sloping Perimeter Megaframe + Outrigger/Belt Trusses",
             "material": "Concrete-Steel Composite (RC core + CFT/SRC megacolumns + steel floor framing)",
             "lateral_notes": "Central RC core linked to 8-12 sloping/stepped perimeter megacolumns via 2-story outriggers & belt trusses every ~20-25 floors.",
@@ -128,11 +140,11 @@ def select_structural_system(
             "uses_discrete_outriggers": True,
             "plan_fill_factor": 0.85,
             "recommended_twist_deg": 0.0,
-        }
+        })
 
     # 300 - 399 m tier
-    if seismic == "high" or wind == "typhoon":
-        return {
+    if seismic == "high" or effective_wind == "typhoon":
+        return _apply_site_overlays({
             "typology": "Load-Responsive Exoskeleton / Composite Core + Outriggers & Ductile Steel Links (EBF)",
             "material": "Composite (CFT diagrid/megacolumns + RC core + replaceable steel shear links)",
             "lateral_notes": "Pair stiff core-outrigger or exterior variable-angle diagrid with Eccentrically Braced Frames (EBF) or ductile fuse links.",
@@ -141,11 +153,11 @@ def select_structural_system(
             "uses_discrete_outriggers": True,
             "plan_fill_factor": 0.85,
             "recommended_twist_deg": 0.0,
-        }
+        })
 
     if slenderness <= 6.8:
         if program in ("residential", "hotel"):
-            return {
+            return _apply_site_overlays({
                 "typology": "Circular RC Core + Rotating Perimeter Frame (Helical Twist)",
                 "material": "High-strength Cast-in-Place RC Core + Rotating Perimeter Columns",
                 "lateral_notes": "Cylindrical central RC core with identical floor plates rotating 1.2 deg/floor (90 deg total) to disrupt vortex shedding.",
@@ -154,8 +166,8 @@ def select_structural_system(
                 "uses_discrete_outriggers": False,
                 "plan_fill_factor": 0.85,
                 "recommended_twist_deg": 90.0,
-            }
-        return {
+            })
+        return _apply_site_overlays({
             "typology": "Composite Core + Perimeter Moment/Framed Tube",
             "material": "Concrete-Steel Composite (RC core + perimeter composite frame)",
             "lateral_notes": "Stiff central RC core working with perimeter frame/tube; discrete outriggers optional at this moderate slenderness.",
@@ -164,9 +176,9 @@ def select_structural_system(
             "uses_discrete_outriggers": False,
             "plan_fill_factor": 0.88,
             "recommended_twist_deg": 0.0,
-        }
+        })
 
-    return {
+    return _apply_site_overlays({
         "typology": "Composite Core + Single/Dual Outrigger & Belt Trusses",
         "material": "Concrete-Steel Composite (RC core + composite perimeter megacolumns)",
         "lateral_notes": "Central RC core + 1-2 outrigger/belt levels co-located within mechanical/refuge bands.",
@@ -175,16 +187,17 @@ def select_structural_system(
         "uses_discrete_outriggers": True,
         "plan_fill_factor": 0.85,
         "recommended_twist_deg": 0.0,
-    }
+    })
 
 
-def select_aerodynamics(height: float, slenderness: float, wind: str, twist_deg: float = 0.0) -> dict:
+def select_aerodynamics(height: float, slenderness: float, wind: str, twist_deg: float = 0.0, site_constraint: str = "none") -> dict:
     """Determine aerodynamic shaping parameters and taper targets."""
+    effective_wind = "typhoon" if site_constraint == "coastal-typhoon" else wind
     if height >= 550:
         taper = 0.25 if height >= 650 else 0.48
         setbacks = 18 if height >= 650 else 4
         tactic = "Multi-tier helical/staggered setbacks + continuous tapering + porous crown or split-core void"
-    elif height >= 400 or slenderness >= 8.5 or wind == "typhoon":
+    elif height >= 400 or slenderness >= 8.5 or effective_wind == "typhoon":
         taper = 0.55 if slenderness >= 8.5 else 0.65
         setbacks = 3
         tactic = "Continuous taper + corner fillets/chamfers (>=12% width) + 3 setbacks or porous wind-bleed crown"
@@ -297,18 +310,27 @@ def evaluate(args) -> dict:
     struct = select_structural_system(
         args.height, slenderness, base_area, args.program, args.wind_zone, args.seismic_zone, args.site_constraint
     )
-    aero = select_aerodynamics(args.height, slenderness, args.wind_zone, struct["recommended_twist_deg"])
+    aero = select_aerodynamics(
+        args.height, slenderness, args.wind_zone, struct["recommended_twist_deg"], args.site_constraint
+    )
     taper = aero["target_taper_top_to_base"]
     top_w = round(args.width * taper, 2)
     top_d = round(args.depth * taper, 2)
 
     taper_area_factor = (1.0 + taper + taper ** 2) / 3.0
     est_gfa = round(base_area * struct["plan_fill_factor"] * taper_area_factor * est_floors)
-    est_elevators = max(8, round((est_floors / 10.0) * prog["elev_per_10f"]))
+    elev_by_floors = (est_floors / 10.0) * prog["elev_per_10f"]
+    elev_by_gfa = est_gfa / 4696.0
+    est_elevators = max(8, round(0.55 * elev_by_floors + 0.45 * elev_by_gfa))
     elev_speed = 10.0 if args.height >= 480 else (8.0 if args.height >= 360 else 7.0)
-    sky_lobbies = [round(est_floors * 0.42), round(est_floors * 0.72)] if args.height >= 420 else (
-        [round(est_floors * 0.50)] if args.height >= 350 else []
-    )
+    if args.height >= 700:
+        sky_lobbies = [round(est_floors * 0.28), round(est_floors * 0.52), round(est_floors * 0.76)]
+    elif args.height >= 420:
+        sky_lobbies = [round(est_floors * 0.42), round(est_floors * 0.72)]
+    elif args.height >= 350:
+        sky_lobbies = [round(est_floors * 0.50)]
+    else:
+        sky_lobbies = []
 
     outrigger_floors = mech_floors if struct["uses_discrete_outriggers"] else []
     if "Ladder-Core" in struct["typology"]:
@@ -322,6 +344,31 @@ def evaluate(args) -> dict:
     mullion_m = 1.5
     bay_m = 9.0 if args.program in ("office", "mixed") else 7.5
 
+    # Feasibility & Gate #21 warnings
+    warnings = []
+    if slenderness > 11.5:
+        warnings.append(
+            f"Extreme slenderness H/B={slenderness} exceeds SOM empirical envelope (<=10.5-11.0); "
+            f"widen base min dimension to >= {round(args.height / 10.5, 1)} m or switch to Buttressed Core / TMD-assisted residential profile."
+        )
+    core_w_base = (base_area * prog["core_ratio"]) ** 0.5
+    core_w_top = core_w_base * 0.65
+    min_top_lease = (min(top_w, top_d) - core_w_top) * 0.5
+    if min_top_lease < 6.0 and args.height < 600:
+        warnings.append(
+            f"Upper tapered footprint ({top_w} x {top_d} m) leaves est. lease span ~{round(min_top_lease, 1)} m (<6.0 m) "
+            f"around dropped-off core (~{round(core_w_top, 1)} m); reduce taper aggressiveness or widen base."
+        )
+    rem_w = min(args.width % bay_m, bay_m - (args.width % bay_m))
+    rem_d = min(args.depth % bay_m, bay_m - (args.depth % bay_m))
+    if rem_w > 0.35 or rem_d > 0.35:
+        snap_w = max(bay_m, round(args.width / bay_m) * bay_m)
+        snap_d = max(bay_m, round(args.depth / bay_m) * bay_m)
+        warnings.append(
+            f"Gate #21 bay alignment: base footprint [{args.width}, {args.depth}] m is not an integer multiple of "
+            f"{bay_m} m bay grid (nearest snapped footprint: [{snap_w:.1f}, {snap_d:.1f}] m)."
+        )
+
     setback_z = []
     setback_floors = []
     tiers = aero["recommended_setback_tiers"]
@@ -330,6 +377,10 @@ def evaluate(args) -> dict:
         for k in range(1, tiers + 1):
             frac = 0.28 + 0.62 * (k / (tiers + 0.5))
             fl_idx = max(1, min(est_floors - 1, round(est_floors * frac)))
+            if mech_floors and tiers <= 4:
+                nearest_m = min(mech_floors, key=lambda mf: abs(mf - fl_idx))
+                if abs(nearest_m - fl_idx) <= 5 and nearest_m not in seen_fl:
+                    fl_idx = nearest_m
             if fl_idx not in seen_fl:
                 seen_fl.add(fl_idx)
                 setback_floors.append(fl_idx)
@@ -346,6 +397,7 @@ def evaluate(args) -> dict:
             "site_constraint": args.site_constraint,
         },
         "site_notes": SITE_CONSTRAINT_NOTES[args.site_constraint],
+        "feasibility_warnings": warnings,
         "geometry_and_ratios": {
             "slenderness_hb": slenderness,
             "slenderness_assessment": (
@@ -411,6 +463,13 @@ def format_markdown(res: dict) -> str:
         f"- **Vertical Zoning:** Podium `0-{geo['podium_height_m']} m` | Occupied up to `{geo['occupied_height_m']} m` (~{geo['estimated_floors_above']} floors @ `{geo['typical_floor_to_floor_m']} m` f2f) | Crown/Spire `{geo['crown_or_spire_height_m']} m`",
         f"- **Mechanical / Refuge Bands:** Floors `{geo['mech_refuge_floors']}` | **Outriggers:** `{geo['outrigger_floors']}` ({geo['outrigger_notes']})",
         f"- **Site Context (`{inp['site_constraint']}`):** {res['site_notes']}",
+    ]
+    if res.get("feasibility_warnings"):
+        lines.append("")
+        lines.append("> **Feasibility & Gate Warnings:**")
+        for w in res["feasibility_warnings"]:
+            lines.append(f"> - {w}")
+    lines += [
         "",
         "## 2. Recommended SOM Structural System",
         f"- **Typology:** **{st['typology']}**",

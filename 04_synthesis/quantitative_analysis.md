@@ -56,7 +56,7 @@ Top Cities: New York City (4), Tianjin (4), Chicago (4), Hangzhou (4), Dubai (3)
 
 ## 3. SOM Structural Typology & Aerodynamic DNA Distribution
 ### Structural Typology Families
-- **Composite Core + Outriggers + Perimeter Megaframe:** 8 (14.0%)
+- **Composite Core + Outriggers + Perimeter Megaframe:** 7 (12.3%)
 - **Composite Core + Perimeter Frame:** 7 (12.3%)
 - **Stepped Core-in-Core + Outrigger & Belt Walls:** 3 (5.3%)
 - **8 Outward-Sloping Corner Megacolumns + RC Core + Vierendeel Transfer + Skybridge:** 2 (3.5%)
@@ -79,6 +79,7 @@ Top Cities: New York City (4), Tianjin (4), Chicago (4), Hangzhou (4), Dubai (3)
 - **Ladder-Core System (SOM Patented):** 1 (1.8%)
 - **Tapered Diagonal Braced Tube / Stepped Superframe:** 1 (1.8%)
 - **Offset Steel-Gravity Core + EBF + 3-Side Mega-Braced Frame:** 1 (1.8%)
+- **All-Steel Perimeter Frame / Braced Tube + Outriggers:** 1 (1.8%)
 - **Composite CFT Shear Walls + Outriggers + EBF + TSD:** 1 (1.8%)
 - **Split-Core Upper Atrium + Composite Outrigger Frame:** 1 (1.8%)
 - **High-Strength RC Core + Perimeter Frame:** 1 (1.8%)

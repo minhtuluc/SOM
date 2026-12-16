@@ -1,7 +1,7 @@
 import json
 import os
 
-BASE_DIR = r"c:\Users\tumin\Downloads\SOM"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENRICHED_JSON = os.path.join(BASE_DIR, "01_registry", "som_supertalls_enriched.json")
 WIKI_DIR = os.path.join(BASE_DIR, "02_raw_sources", "editorial_tech")
 MONO_DIR = os.path.join(BASE_DIR, "02_raw_sources", "som_monographs")

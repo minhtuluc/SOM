@@ -6,7 +6,7 @@ import urllib.parse
 import urllib.request
 from pypdf import PdfReader
 
-BASE_DIR = r"c:\Users\tumin\Downloads\SOM"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAPERS_DIR = os.path.join(BASE_DIR, "02_raw_sources", "papers_pdf")
 TEXT_DIR = os.path.join(PAPERS_DIR, "extracted_text")
 os.makedirs(TEXT_DIR, exist_ok=True)
